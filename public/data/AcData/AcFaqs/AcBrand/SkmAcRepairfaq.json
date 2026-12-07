@@ -1,0 +1,46 @@
+[
+  {
+    "title": "What is preventive maintenance service in SKM AC?",
+    "desc": "A trained technician performs tasks like checking refrigerant levels, cleaning and straightening condenser coils, inspecting gas connections for leaks, and tightening electrical connections during preventive maintenance."
+  },
+  {
+    "title": "Why is AC not cooling?",
+    "desc": "Possible reasons include dirty air filters, incorrect thermostat settings, refrigerant leaks, dirty condenser coils, blocked vents, faulty compressors, frozen evaporator coils, or electrical problems."
+  },
+  {
+    "title": "How many hours should AC run per day?",
+    "desc": "Typically, an AC should run for 12 to 16 hours on a hot day, depending on factors such as outdoor and indoor temperatures, unit efficiency, and home insulation."
+  },
+  {
+    "title": "What is the best temperature for AC to save electricity?",
+    "desc": "Set the thermostat between 24°C (75°F) and 26°C (78°F) to balance comfort and energy efficiency. Lower settings increase energy consumption without faster cooling."
+  },
+  {
+    "title": "Can AC run continuously for 12 hours?",
+    "desc": "Yes, air conditioners can run for 12 hours continuously. Window and wall units may need breaks, but most modern systems are built to handle extended operation."
+  },
+  {
+    "title": "What is sleep mode in AC?",
+    "desc": "Sleep mode gradually increases the temperature by 0.5 to 1°C per hour (up to 3°C), helping save energy while maintaining comfort overnight."
+  },
+  {
+    "title": "Which mode is best for AC in summer?",
+    "desc": "The 'Cool' mode is ideal for summer. Setting the AC to around 78°F provides efficient cooling while minimizing energy use and humidity."
+  },
+  {
+    "title": "What is the error code F1 on SKM air conditioner?",
+    "desc": "Error code F1 indicates a communication issue between the outdoor unit and the temperature sensor or between indoor and outdoor PCBs."
+  },
+  {
+    "title": "What is error code E7 on SKM split AC unit?",
+    "desc": "E7 usually indicates a fault with the outdoor fan, such as a blocked port or a communication error. The severity varies depending on the model."
+  },
+  {
+    "title": "What is the capacity of an SKM package unit AC?",
+    "desc": "SKM packaged units range from 5 TR to 145 TR and are available in multiple series like PACVD, PACVS, APMR, and PACS, with microprocessor control and electronic expansion valves."
+  },
+  {
+    "title": "What is the VRF system in air conditioning?",
+    "desc": "A VRF system (Variable Refrigerant Flow) adjusts refrigerant flow to multiple indoor units, allowing individualized climate control across various zones."
+  }
+]

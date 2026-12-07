@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Why is my Mitsubishi AC not cooling?",
+    "desc": "Common issues with air conditioners include blocked filters, low refrigerant levels, and malfunctioning components. Blocked filters are particularly frequent as air conditioners age. Over time, dust accumulates in the filters, which can restrict airflow and negatively impact cooling performance."
+  },
+  {
+    "title": "How do I troubleshoot my Mitsubishi AC unit?",
+    "desc": "If your Mitsubishi AC is not working, here are five solutions you can try out:\n1. Keep a lookout for Mitsubishi error codes on your AC.\n2. Reset your entire Mitsubishi A/C by switching it on and off.\n3. Check your AC power supply.\n4. There may be a fuse in your AC circuit breaker.\n5. Your Mitsubishi aircon remote might have run out of power."
+  },
+  {
+    "title": "How to check AC Gas level in AC?",
+    "desc": "Steps to Check Refrigerant Levels:\n1. Turn off the AC and locate the service valves.\n2. Attach the manifold gauge set to the service valves.\n3. Turn on the air conditioner and observe the pressure readings, which should be between 30-40 PSI for most systems (though some may require higher or lower pressures)."
+  },
+  {
+    "title": "What is the error code on a Mitsubishi AC unit?",
+    "desc": "A common issue observed in Mitsubishi Electric ducted systems is the UF, UP, or U6 error code. These codes typically indicate a fault in the Outdoor Power PCB, the compressor's electrical circuit, or the compressor bearings. Among these three error codes, the most frequently encountered is the U6 code, followed by UP and UF."
+  },
+  {
+    "title": "How do I check my AC compressor?",
+    "desc": "How to Check an Air Conditioner Compressor:\n1. Turn off power. Unplug the Aircon unit to protect yourself from electrical shocks.\n2. Remove the faceplates.\n3. Look for visible damage.\n4. Test the Air Conditioner compressor with a multimeter."
+  },
+  {
+    "title": "What is EC error in Mitsubishi AC?",
+    "desc": "EC stands for 'Electronic Control.' An EC error on your air conditioner usually indicates a problem with the electronic control board, which is responsible for managing the various functions of the unit, including the compressor, fan, and other components."
+  },
+  {
+    "title": "Can AC run without start capacitor?",
+    "desc": "These components are crucial for operating your air conditioner efficiently. Without capacitors, your system cannot function properly."
+  },
+  {
+    "title": "How do I check fault AC codes?",
+    "desc": "How to read diagnostic trouble error codes (DTCs):\n1. Plug into the OBD port.\n2. Turn on the ignition.\n3. Enter necessary information.\n4. Navigate the OBD codes.\n5. Interpret the DTC."
+  },
+  {
+    "title": "What mode makes AC colder?",
+    "desc": "Cooling Mode. The main difference between dry mode and cooling mode is that cooling mode typically lowers the actual temperature in the room. In cooling mode, air is passed over the evaporator coils more quickly and powerfully, resulting in cooler air being produced."
+  },
+  {
+    "title": "Is auto mode good for AC?",
+    "desc": "Yes, Auto mode is designed to save energy. The air conditioner can help conserve energy and reduce your energy bills by automatically adjusting the temperature and fan speed depending on the room's ambient conditions and the presence of people."
+  },
+  {
+    "title": "Which mode is best for AC at night?",
+    "desc": "According to FAJ Engineer Malik Tayyeb, Sleep mode in an air conditioner (AC) is a low-power setting designed to enhance comfort while saving energy. In sleep mode, the air conditioner gradually increases the room temperature by 0.5 to 1 degree Celsius over the course of an hour, with a maximum increase of up to 3 degrees Celsius per hour. This feature allows the AC to maintain a cool and comfortable atmosphere throughout the night."
+  },
+  {
+    "title": "Can I sleep with AC on all night?",
+    "desc": "According to FAJ Engineer Malik Tayyeb, the ideal setting for your air conditioner during the summer is 'Cool' mode. When you are home, set the temperature to a comfortable level around 78°F. This setting efficiently reduces indoor humidity and maintains a pleasant environment without putting too much strain on the air conditioning system."
+  },
+  {
+    "title": "Which AC mode is best in summer?",
+    "desc": "Cool. According to FAJ Engineer Malik Tayyeb, the ideal setting for your air conditioner during the summer is 'Cool' mode. When you are home, set the temperature to a comfortable level around 78°F. This setting efficiently reduces indoor humidity and maintains a pleasant environment without putting too much strain on the air conditioning system."
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "title": "When should I do AC maintenance?",
+    "desc": "According to FAJ Engineer Malik Tayyeb, it’s recommended to service your Cooline AC twice a year—once in the spring and once in the fall. This ensures the system is clean, efficient, and functioning properly."
+  },
+  {
+    "title": "How many times does Cooline AC need to be serviced?",
+    "desc": "Service your Cooline air conditioner at least twice a year, especially before summer. Regular maintenance supports performance and prevents costly repairs due to wear or electronic faults."
+  },
+  {
+    "title": "How do I reset my Cooline AC error?",
+    "desc": "Press the TEST button until you hear a click. Then press the RESET button to restore the unit to normal operation."
+  },
+  {
+    "title": "Why is my Cooline air conditioner blinking?",
+    "desc": "A blinking blue light often signals a temperature sensor issue. It may be malfunctioning or failing to accurately detect room temperature."
+  },
+  {
+    "title": "Why is my Cooline AC showing EL and OC?",
+    "desc": "The 'EC' or 'EL 0C' error typically points to low refrigerant levels. This can result from improperly opened outdoor unit valves, preventing proper refrigerant flow during a new installation."
+  },
+  {
+    "title": "What is the Cooline AC oC fault code?",
+    "desc": "The oC code indicates an overcurrent fault, triggered when output current exceeds 180–200% of the rated level. This could be caused by an overloaded or overworked system."
+  },
+  {
+    "title": "Why is my Cooline air conditioner not turning on?",
+    "desc": "Ensure the power cord is securely connected. If it&apos;s plugged in but not working, check the breaker box for tripped circuits and reset them if needed."
+  },
+  {
+    "title": "What is the error EP in Cooline Air Conditioning?",
+    "desc": "The EP code refers to a discharge temperature sensor fault on the copper pipe, indicating a failure in detecting or regulating the discharge temperature."
+  },
+  {
+    "title": "How to fix Cooline aircon?",
+    "desc": "1. Turn off power for a few minutes and restart.\n2. Clean or replace dirty air filters.\n3. Inspect wiring and sensor connections between units.\n4. Check temperature sensors for proper function."
+  },
+  {
+    "title": "What does AC fault mean?",
+    "desc": "An AC fault refers to abnormal current flow from an electrical source. Even without direct connection, alternating current can affect nearby structures, such as pipelines close to power lines."
+  },
+  {
+    "title": "What are error codes in AC?",
+    "desc": "Example AC error codes:\n3-0: Temporary stop due to dehumidifying\n5-0: Heat exchanger thermistor open\n5-1: Outdoor temperature thermistor open\n5-2: Suction thermistor open"
+  }
+]

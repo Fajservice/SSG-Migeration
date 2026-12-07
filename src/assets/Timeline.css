@@ -1,0 +1,130 @@
+.timeline-section {
+  padding: 40px 20px;
+  position: relative;
+  text-align: center;
+}
+
+.year-label {
+  font-size: 24px;
+  margin: 20px 0;
+  color: #666;
+}
+
+.timeline-road {
+    position: relative;
+    height: 200px;
+    margin: 40px auto;
+    width: 100%;
+    max-width: 1140px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.timeline-arrow {
+  position: absolute;
+  right: 0;
+  top: 90px;
+  width: 0;
+  height: 0;
+  border-left: 20px solid #aaa;
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+}
+
+.timeline-marker {
+  max-width: 180px;
+  
+}
+
+
+.timeline-road::before {
+    display: block;
+    content: "";
+    width: 75%;
+    border: 1px solid #000000;
+    position: absolute;
+    top: 48%;
+    left: 14%;
+}
+.pin {
+  position: relative;
+  border: 4px solid;
+  border-radius: 50% 50% 50% 0;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pin-date {
+  position: absolute;
+  bottom: 20px;
+  left: 8%;
+  transform: translateX(0%) rotate(45deg);
+  font-size: 24px;
+  margin-bottom: 0px;
+  color: #333;
+}
+
+.pin-content {
+  margin-top: 30px;
+  font-size: 13px;
+  color: #333;
+}
+@media (max-width: 768px) {
+  .timeline-road {
+    flex-wrap: wrap;
+    height: fit-content;
+  }
+  .timeline-road::before{
+    display: none;
+  }
+}
+.faj-section {
+  padding: 3rem 1.5rem;
+  background: #f9f9f9;
+}
+.faj-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.faj-card {
+  background: #fff;
+  border-left: 5px solid #3c8dbc;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+.faj-card h3 {
+  color: #3c8dbc;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.faj-card ul {
+  padding-left: 1rem;
+}
+.faj-card ul li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+.faj-values .faj-card {
+  border-left-color: #a94442;
+}
+@media (min-width: 768px) {
+  .faj-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  .faj-section {
+    padding: 2rem 0.5rem;
+  }
+  .faj-section {
+    padding: 3rem 0.5rem;
+
+  }
+}

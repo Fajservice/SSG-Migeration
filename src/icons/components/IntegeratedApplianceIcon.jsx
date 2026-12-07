@@ -1,0 +1,1 @@
+export const IntegeratedApplianceIcon = ({ className = 'mobile-nav', size = 47 }) => (<img src="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/d3f0da32-12dc-4f35-d69e-2c3e627f4100/public" alt="Integrated Appliance" className={className} width={size} height={size} />);

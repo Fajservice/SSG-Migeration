@@ -1,0 +1,402 @@
+.maintenance-benefits,
+.maintenance-benefits *,
+.maintenance-benefits *::before,
+.maintenance-benefits *::after {
+  box-sizing: border-box;
+}
+
+.maintenance-benefits {
+  --maintenance-min-font-size: 11px;
+
+  position: relative;
+  overflow: clip;
+  padding: clamp(40px, 4.2vw, 54px) 0;
+  color: #0b1f2a;
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(0, 127, 163, 0.07),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 5% 85%,
+      rgba(79, 195, 216, 0.08),
+      transparent 28%
+    ),
+    #f5f8fa;
+}
+
+.maintenance-benefits.is-white {
+  background: #ffffff;
+}
+
+.maintenance-benefits.is-white .maintenance-benefits__card {
+  background: #f8fafc;
+  border-color: #dbe7ec;
+}
+
+.maintenance-benefits.is-white .maintenance-benefits__icon {
+  background: #ffffff;
+}
+
+.maintenance-benefits__container {
+  width: 100%;
+  max-width: 1440px;
+  padding-inline: 32px;
+  margin-inline: auto;
+}
+
+.maintenance-benefits__layout {
+  display: grid;
+  grid-template-columns:
+    minmax(300px, 0.9fr)
+    minmax(0, 1.6fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.maintenance-benefits__intro {
+  position: sticky;
+  top: 100px;
+  min-width: 0;
+}
+
+.maintenance-benefits__eyebrow {
+  display: inline-flex;
+  padding: 6px 14px;
+  border: 1px solid rgba(0, 127, 163, 0.2);
+  border-radius: 999px;
+  color: #007fa3;
+  background: rgba(0, 127, 163, 0.08);
+  font-size: 0.8125rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.18em;
+  text-transform: capitalize;
+}
+
+.maintenance-benefits__intro h2 {
+  max-width: 100%;
+  margin: 18px 0 16px;
+  color: #00123b;
+  font-size: clamp(1.65rem, 2.8vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.maintenance-benefits__description {
+  max-width: 480px;
+  margin: 0;
+  color: #1e293b;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.maintenance-benefits__stats {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 360px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #dbe7ec;
+}
+
+.maintenance-benefits__stat strong,
+.maintenance-benefits__stat span {
+  display: block;
+}
+
+.maintenance-benefits__stat strong {
+  color: #007fa3;
+  font-size: 1.85rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.maintenance-benefits__stat span {
+  margin-top: 6px;
+  color: #475569;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.maintenance-benefits__grid {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 16px;
+}
+
+.maintenance-benefits__grid > * {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.maintenance-benefits__card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  flex: 1 1 auto;
+  min-height: 210px;
+  padding: 24px;
+  overflow: hidden;
+  border: 1px solid #dbe7ec;
+  border-radius: 12px;
+  color: #0b1f2a;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 48, 72, 0.04);
+  transition:
+    border-color 300ms ease,
+    background-color 300ms ease,
+    box-shadow 300ms ease,
+    transform 300ms ease;
+}
+
+.maintenance-benefits__card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 0;
+  width: 100px;
+  height: 100px;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    linear-gradient(
+      225deg,
+      rgba(0, 127, 163, 0.09),
+      transparent 70%
+    );
+  transition: opacity 300ms ease;
+}
+
+.maintenance-benefits__card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.maintenance-benefits__card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.maintenance-benefits__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #dbe7ec;
+  border-radius: 12px;
+  color: #007fa3;
+  background: #f5f8fa;
+  box-shadow:
+    inset 0 1px 2px rgba(0, 48, 72, 0.04);
+  transition:
+    color 300ms ease,
+    background-color 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease,
+    transform 300ms ease;
+}
+
+.maintenance-benefits__icon svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.maintenance-benefits__number {
+  color: rgba(0, 48, 72, 0.22);
+  font-size: 0.875rem;
+  font-weight: 800;
+  line-height: 1;
+  transition: color 300ms ease;
+}
+
+.maintenance-benefits__card h3 {
+  margin: 0 0 10px;
+  color: #00123b;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.32;
+  transition: color 300ms ease;
+}
+
+.maintenance-benefits__card p {
+  max-width: 100%;
+  margin: 0;
+  color: #1e293b;
+  font-size: 1rem;
+  line-height: 1.65;
+  flex-grow: 1;
+}
+
+.maintenance-benefits__accent {
+  display: block;
+  width: 32px;
+  height: 2px;
+  margin-top: auto;
+  padding: 0;
+  border: 0;
+  background: #d7e5ea;
+  transition:
+    width 300ms ease,
+    background-color 300ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .maintenance-benefits__card:hover {
+    border-color: rgba(0, 127, 163, 0.4);
+    background: #f5f8fa;
+    box-shadow:
+      0 20px 36px rgba(0, 48, 72, 0.12);
+    transform: translateY(-6px);
+  }
+
+  .maintenance-benefits__card:hover::before {
+    opacity: 1;
+  }
+
+  .maintenance-benefits__card:hover
+    .maintenance-benefits__icon {
+    border-color: #00123b;
+    color: #ffffff;
+    background: #00123b;
+    box-shadow:
+      0 10px 20px rgba(0, 48, 72, 0.18);
+    transform: scale(1.1);
+  }
+
+  .maintenance-benefits__card:hover
+    .maintenance-benefits__number,
+  .maintenance-benefits__card:hover h3 {
+    color: #007fa3;
+  }
+
+  .maintenance-benefits__card:hover
+    .maintenance-benefits__accent {
+    width: 64px;
+    background: #007fa3;
+  }
+}
+
+@media (max-width: 900px) {
+  .maintenance-benefits__layout {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .maintenance-benefits__intro {
+    position: static;
+    text-align: center;
+  }
+
+  .maintenance-benefits__intro h2,
+  .maintenance-benefits__description,
+  .maintenance-benefits__stats {
+    margin-inline: auto;
+  }
+
+  .maintenance-benefits__grid {
+    max-width: 720px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .maintenance-benefits {
+    padding: clamp(36px, 6vw, 48px) 0;
+  }
+
+  .maintenance-benefits__container {
+    width: 100%;
+    max-width: 520px;
+    padding-inline: 16px;
+  }
+
+  .maintenance-benefits__eyebrow {
+    font-size: 0.72rem;
+    padding: 4px 12px;
+    letter-spacing: 0.12em;
+  }
+
+  .maintenance-benefits__intro h2 {
+    font-size: clamp(1.25rem, 5.2vw, 1.55rem);
+    line-height: 1.25;
+    margin: 14px 0 12px;
+  }
+
+  .maintenance-benefits__description {
+    font-size: 0.875rem;
+    line-height: 1.55;
+  }
+
+  .maintenance-benefits__stats {
+    margin-top: 20px;
+    padding-top: 16px;
+    gap: 16px;
+  }
+
+  .maintenance-benefits__stat strong {
+    font-size: 1.45rem;
+  }
+
+  .maintenance-benefits__stat span {
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+  }
+
+  .maintenance-benefits__grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+    gap: 14px;
+  }
+
+  .maintenance-benefits__card {
+    min-height: auto;
+    padding: 20px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maintenance-benefits__card,
+  .maintenance-benefits__card::before,
+  .maintenance-benefits__icon,
+  .maintenance-benefits__number,
+  .maintenance-benefits__card h3,
+  .maintenance-benefits__accent {
+    transition: none;
+  }
+
+  .maintenance-benefits__card:hover,
+  .maintenance-benefits__card:hover
+    .maintenance-benefits__icon {
+    transform: none;
+  }
+}
+
+.maintenance-benefits__actions.service-landing__cta-actions {
+  justify-content: flex-start;
+  margin-top: 28px;
+}
+
+@media (max-width: 900px) {
+  .maintenance-benefits__actions.service-landing__cta-actions {
+    justify-content: center;
+  }
+}

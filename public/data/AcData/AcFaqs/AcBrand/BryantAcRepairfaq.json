@@ -1,0 +1,42 @@
+[
+  {
+    "title": "How to read Bryant AC model numbers?",
+    "desc": "Bryant uses two styles of model number identification:\nStyle 1: Starts with a letter indicating the manufacturing location, followed by two digits representing the year of manufacture (from 2000 onward). Example: 'C12A00152' means it was made at the Clarksville Plant in 2012.\nStyle 2: Starts with numbers, where the first two digits indicate the year of manufacture."
+  },
+  {
+    "title": "How to tell the tonnage of a Bryant AC unit?",
+    "desc": "Look for a sticker or plaque on the AC unit. Tonnage is shown as an even two-digit number between 18 and 60 in or near the model number. Divide this number by 12 to get the tonnage."
+  },
+  {
+    "title": "How long does a Bryant air conditioner last?",
+    "desc": "Bryant air conditioners typically last 15 to 20 years with proper care. Lower-end systems may only last about 10 years and often need costly repairs."
+  },
+  {
+    "title": "Why won't my Bryant thermostat change temperature?",
+    "desc": "Your thermostat might be locked. To unlock it, press the '+' and '–' buttons simultaneously for 3–4 seconds. Then try adjusting the temperature again."
+  },
+  {
+    "title": "How to maintain a Bryant AC unit?",
+    "desc": "Steps to maintain your AC:\n1. Shut off power.\n2. Remove debris.\n3. Clean and straighten fins.\n4. Clear the area around the unit.\n5. Level the unit.\n6. Clean the evaporator coil.\n7. Clean the evaporator drain."
+  },
+  {
+    "title": "How do I reset a Bryant air conditioner?",
+    "desc": "To reset your Bryant AC:\n1. Turn off the unit.\n2. Locate the circuit breaker.\n3. Identify and switch off the AC breaker.\n4. Wait 30 seconds.\n5. Switch it back on."
+  },
+  {
+    "title": "How often should Bryant AC filters be changed in Dubai?",
+    "desc": "Change the air filter every 90 days (3 months), or more frequently in dusty environments, homes with pets, or if the system is older."
+  },
+  {
+    "title": "Do air conditioners need regassing?",
+    "desc": "No, not unless there’s a refrigerant leak. Properly installed ACs don’t require re-gassing. If cooling drops, have a technician check for leaks."
+  },
+  {
+    "title": "How to reset Bryant AC thermostat?",
+    "desc": "Turn off the thermostat/HVAC breaker for 20–30 seconds, then switch it back on. Wait several minutes for the system to reboot."
+  },
+  {
+    "title": "What is error 79 on Bryant thermostat?",
+    "desc": "Error 79 means the low-pressure switch has detected low suction pressure, triggering a hard lockout. This protects your HVAC system from potential compressor damage."
+  }
+]

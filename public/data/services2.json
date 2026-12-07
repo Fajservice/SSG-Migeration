@@ -1,0 +1,50 @@
+[
+  {
+    "img": "img/service_img_1.avif",
+    "icon": "img/icons/air-conditioning.png",
+    "title": "Air Conditioning Services",
+    "desc": "Stay cool this hot summer! Make your home or workplace a more comfortable place to live and work with FAJ's professional",   
+    "btnText": "READ MORE",
+    "btnLink": "/services/air-conditioning-repair/ac-service/"
+  },
+  {
+    "img": "img/Commercial-refrigeration-service.avif",
+    "icon": "img/icons/Commercial-refrigeration-service.png",
+    "title": "Commercial Refrigeration Services",
+    "desc": "Prevent losses when your refrigeration system fails. Keeping your stock in optimal condition is vital for extending storage life and managing costs. We provide reliable repair and maintenance for all refrigeration to ensure efficient operation.",   
+    "btnText": "READ MORE",
+    "btnLink": "/services/refrigeration-equipment/commercial-refrigeration-maintenance/"
+  },
+  {
+    "img": "img/Laundry-equipment-services.avif",
+    "icon": "img/icons/Laundry-equipment-services.png",
+    "title": "Laundry Equipment Services",
+    "desc": "We understand that time is of the essence when it comes to laundry system breakdowns, as these issues can significantly impact daily use or the business operation. Contact us for our comprehensive breakdown, repair, and maintenance to keep your business running smoothly.",   
+    "btnText": "READ MORE",
+    "btnLink": "/services/laundry-equipment-repair/"
+  },
+  {
+    "img": "img/coffee-machine-service.avif",
+    "icon": "img/icons/coffee-machine-service.png",
+    "title": "Coffee Machine Services",
+    "desc": "Without coffee, routines can be affected. A broken coffee machine at home, office, or in a restaurant can disrupt productivity and business.We understand the importance of having your coffee or espresso machine work smoothly. Our expert repair team provides maintenance services for various coffee machines.",   
+    "btnText": "READ MORE",
+    "btnLink": "/services/coffee-machine/coffee-machine-service-center/"
+  },
+  {
+    "img": "img/kitchen-equipment.avif",
+    "icon": "img/icons/kitchen-equipment.png",
+    "title": "Kitchen Equipment Services",
+    "desc": "When kitchen equipment stops working, it leads to downtime, which can significantly impact your profits. We provide same-day repair or maintenance services to restore equipment to working condition.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/kitchen-equipment-maintenance/commercial-cooking-appliances-repair-service/"
+  },
+  {
+    "img": "img/home-appliances-service.avif",
+    "icon": "img/icons/home-appliances-service.png",
+    "title": "Home Appliances Service Center",
+    "desc": "Daily life is affected when kitchen appliances malfunction, as they are essential for cleanliness and freshness. They keep your clothes and dishes clean, your food fresh, and your meals cooked.We are here to assist you with appliance repair and service to ensure everything runs smoothly.",   
+    "btnText": "READ MORE",
+    "btnLink": "/services/home-appliances-repair/appliances-repair-service/"
+  }
+]

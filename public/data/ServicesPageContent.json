@@ -1,0 +1,122 @@
+[
+  {
+    "img": "Commercial-Coffee-Machine-Services",
+    "icon": "icon/Commercial-Coffee-machine",
+    "title": "Commercial Coffee Machine Services",
+    "desc": "Keep your commercial coffee machines in top condition with expert maintenance, deep cleaning, and fast repairs, perfect for cafés, restaurants, hotels, and offices.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/coffee-machine/coffee-machine-repairs/"
+  },
+  {
+    "img": "Commercial-Cooking-Appliance-Services",
+    "icon": "icon/Commercial-Cooking-Appliance-Services",
+    "title": "Commercial Cooking Appliance Services",
+    "desc": "We provide expert repair and maintenance for commercial ovens, stoves, fryers, and grills to keep your kitchen running smoothly in restaurants and hotels.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/kitchen-equipment-maintenance/commercial-cooking-appliances-repair-service/"
+  },
+  {
+    "img": "Commercial-refrigeration-service",
+    "icon": "icon/Commercial-refrigeration-service",
+    "title": "Commercial Refrigeration Services",
+    "desc": "Prevent losses when your refrigeration system fails. Keeping your stock in optimal condition is vital for extending storage life and managing costs. We provide reliable repair and maintenance for all refrigeration to ensure efficient operation.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/refrigeration-equipment/commercial-refrigeration-maintenance/"
+  },
+  {
+    "img": "Commercial-Dishwasher-Services",
+    "icon": "icon/Commercial-Dishwasher-Services",
+    "title": "Commercial Dishwasher Services",
+    "desc": "Maintain flawless cleaning results with our expert commercial dishwasher repair, maintenance, and servicing, ideal for restaurants, hotels, and high-volume kitchens.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/commercial-dishwasher-repair/"
+  },
+  {
+    "img": "Laundry-equipment-services",
+    "icon": "icon/Laundry-equipment-services",
+    "title": "Laundry Equipment Services",
+    "desc": "We understand that time is of the essence when it comes to laundry system breakdowns, as these issues can significantly impact daily use or the business operation. Contact us for our comprehensive breakdown, repair, and maintenance to keep your business running smoothly.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/laundry-equipment-repair/"
+  },
+  {
+    "img": "meat-grinder-repairs",
+    "icon": "icon/Meat-Grinder-Services",
+    "title": "Meat Grinder Services",
+    "desc": "Keep your meat grinders working efficiently and safely with our expert maintenance, repair, and servicing, ideal for restaurants, hotels, and butcher shops.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/kitchen-equipment-maintenance/meat-grinder-repair/"
+  },
+  {
+    "img": "Laundry-equipment-services",
+    "icon": "icon/home-appliances-service",
+    "title": "Appliances Repair Service",
+    "desc": "Daily life is affected when kitchen appliances malfunction, as they are essential for cleanliness and freshness. They keep your clothes and dishes clean, your food fresh, and your meals cooked.We are here to assist you with appliance repair and service to ensure everything runs smoothly.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/home-appliances-repair/appliances-repair-service/"
+  },
+  {
+    "img": "kitchen-equipment",
+    "icon": "icon/kitchen-equipment",
+    "title": "Kitchen Equipment Services",
+    "desc": "When kitchen equipment stops working, it leads to downtime, which can significantly impact your profits. We provide same-day repair or maintenance services to restore equipment to working condition.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/kitchen-equipment-maintenance/commercial-kitchen-equipment-maintenance-services/"
+  },
+  {
+    "img": "service_img_1",
+    "icon": "icon/air-conditioning",
+    "title": "Air Conditioning Services",
+    "desc": "Stay cool this hot summer! Make your home or workplace a more comfortable place to live and work with FAJ's professional AC repair and maintenance contract services.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/air-conditioning-repair/ac-service/"
+  },
+  {
+    "img": "coffee-machine-service",
+    "icon": "icon/coffee-machine-service",
+    "title": "Coffee Machine Services",
+    "desc": "Without coffee, routines can be affected. A broken coffee machine at home, office, or in a restaurant can disrupt productivity and business.We understand the importance of having your coffee or espresso machine work smoothly. Our expert repair team provides maintenance services for various coffee machines.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/coffee-machine/coffee-machine-service-center/"
+  },
+  {
+    "img": "Vacuum-Cleaner-Services",
+    "icon": "icon/Vacuum-Cleaner-Services",
+    "title": "Vacuum Cleaner Services",
+    "desc": "Maintain strong, efficient cleaning with our expert vacuum cleaner maintenance, repairs, and service — ideal for hotels, offices, and commercial facilities.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/home-appliances-repair/robot-vacuum-cleaner-repair/"
+  },
+  {
+    "img": "Small-Home-Appliances-Services",
+    "icon": "icon/Small-Home-Appliances-Services",
+    "title": "Small Appliances Services",
+    "desc": "Restore and maintain your small appliances with our skilled repair, thorough servicing, and reliable care — ideal for kitchen gadgets and household essentials.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/home-appliances-repair/small-home-appliances-service-center-in-dubai/"
+  },
+  {
+    "img": "icemaker-repair",
+    "icon": "icon/Ice-Maker-Services",
+    "title": "Ice Maker Services",
+    "desc": "Ensure a steady supply of clean ice with our professional ice maker repair, maintenance, and servicing, perfect for hotels, restaurants, bars, and cafes.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/refrigeration-equipment/ice-maker-repair/"
+  },
+  {
+    "img": "Cigar-Humidor-Services",
+    "icon": "icon/Cigar-Humidor-Services",
+    "title": "Cigar Humidor Services",
+    "desc": "Protect your cigars' freshness and flavor with our expert cigar humidor repair, maintenance, and calibration — ideal for lounges, hotels, and collectors.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/home-appliances-repair/cigar-humidor-repair/"
+  },
+  {
+    "img": "BBQ-Repair-Services",
+    "icon": "icon/BBQ-Repair-Services",
+    "title": "Barbecue Repair Services",
+    "desc": "Enjoy flawless grilling with our reliable barbecue repair, thorough maintenance, and cleaning, ideal for restaurants, hotels, and home use.",
+    "btnText": "READ MORE",
+    "btnLink": "/services/home-appliances-repair/barbeque-repair-in-dubai-barbeque-maintenance-in-dubai-bbq-service-in-dubai/"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "title": "What is the warranty maintenance period?",
+    "desc": "In most cases, the maintenance period lasts between thirteen weeks and six months or longer, as specified in the contract. This means that any maintenance issues or defects that arise during this time are the builder's responsibility to fix and repair at no additional cost to you."
+  },
+  {
+    "title": "What is the E6 error in Goodman AC?",
+    "desc": "The E6 error code in air conditioners usually indicates a communication failure between the indoor and outdoor units. This issue disrupts the synchronised operation of the system, leading to reduced cooling efficiency."
+  },
+  {
+    "title": "What is the error code H3 on Goodman AC?",
+    "desc": "The H3 error code typically indicates a refrigerant leak in the AC system. Refrigerant is crucial for the cooling process, and a leak can lead to reduced cooling efficiency or even a total failure of the AC system."
+  },
+  {
+    "title": "Why is my Goodman AC not cooling?",
+    "desc": "If the Goodman air conditioner is not cooling, the compressor may be defective. The compressor is a motor that compresses the refrigerant and circulates it through the evaporator and condenser coils. If the compressor fails, the cooling cycle does not initiate, and the Goodman air conditioner will not cool properly."
+  },
+  {
+    "title": "How can I increase my AC cooling?",
+    "desc": "8 Ways to Maximize Your A/C Efficiency:\n- Seal AC Ducts\n- Raise the Thermostat\n- Install a Programmable Thermostat\n- Insulate and Weatherize\n- Check and Change AC Filters\n- Install Your Room aircon in the Shade\n- Keep Your AC Compressor Cool and Clean\n- Get Air Conditioning Annual Inspections"
+  },
+  {
+    "title": "What are the reasons for the Goodman AC not cooling?",
+    "desc": "Here are the five most common causes of not cooling the Goodman AC and how to solve it:\n- Your outdoor unit requires additional maintenance due to exposure to sunlight, rain, and debris.\n- Unfitted AC unit.\n- AC Clogged filter\n- AC Low Gas\n- The broken thermistor on the outdoor aircon unit"
+  },
+  {
+    "title": "How do I check my AC cooling capacity?",
+    "desc": "To find the tonnage of your AC unit, you can often just walk outside and check the label on the condenser unit. However, most manufacturers typically list the BTUs (British Thermal Units) instead of tons. Fortunately, you can easily convert BTUs to tons by dividing the BTUs by 12,000. This will give you the tonnage of your unit."
+  },
+  {
+    "title": "What is the benefit of VRF?",
+    "desc": "With VRF technology, it&apos;s easy to heat and cool only the spaces that require it. These systems circulate just the right amount of refrigerant needed for each individual zone to meet the building's demands. Since they do not use ducts, this approach eliminates the energy waste typically associated with duct losses."
+  },
+  {
+    "title": "How do I know the tonnage of my AC unit?",
+    "desc": "To estimate the air conditioning tonnage you need, start by multiplying the square footage of the space you want to cool by 25. This calculation will give you the total number of BTUs required for adequate cooling. Next, divide that number by 12,000 to determine the tonnage capacity necessary for your new air conditioning unit."
+  },
+  {
+    "title": "How to calculate AC tonnage from kW?",
+    "desc": "To convert tons of air conditioning (AC) to kilowatts (kW), follow these steps:\n1. Understand that 1 ton is equivalent to 12000 BTU (British Thermal Units).\n2. Additionally, 1 ton is equal to 0.0003929 horsepower (hp).\nExample: If we have an AC unit with a capacity of 1.5 tons:\n- First, calculate the BTU:\n  1.5 tons = 1.5 x 12000 = 18000 BTU\n- Next, convert BTU to horsepower:\n  hp = 18000 x 0.0003929 = 7.072 hp\n- Finally, convert horsepower to kilowatts:\n  We know that 1 hp = 0.746 kW\n  Therefore, kW = 7.072 x 0.746 = 5.275 kW\nThis is a quick reference guide for converting tonnes to kilowatts in 2 seconds."
+  },
+  {
+    "title": "What is the ideal temperature for a baby's / kids room?",
+    "desc": "When it comes to room temperature, if you feel that it&apos;s too cold, your baby likely feels the same way, and the same goes for warmth. Therefore, it&apos;s advisable to maintain a temperature between 68 and 72 degrees Fahrenheit, which is comfortable for both summer and winter."
+  },
+  {
+    "title": "How do I know if my baby is cold at night?",
+    "desc": "Keep a close eye on your baby for signs of being too cold, such as cool skin, shivering, fussiness, or pale skin. To create an ideal sleep environment, maintain your baby’s room temperature between 68 and 72 degrees Fahrenheit and keep humidity levels around 40 to 60 percent. Dress your baby in layers to ensure they stay comfortable."
+  },
+  {
+    "title": "What temperature should I set my AC in summer in Dubai, UAE?",
+    "desc": "During the summer, the ideal room temperature is between 22 and 26 degrees Celsius. This range is considered comfortable for most people, as it helps keep the room cool while ensuring a pleasant living environment, as said by FAJ Engineer Malik Tayyeb."
+  }
+]
