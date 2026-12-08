@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState, useEffect, useRef, useCallback, memo } from "react";
 import "./Testimonial1.css";
 import parse from "html-react-parser";

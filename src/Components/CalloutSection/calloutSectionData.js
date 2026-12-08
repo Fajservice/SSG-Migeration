@@ -24,6 +24,6 @@ export const calloutContactSectionData = {
 
   action: {
     label: "Call Now: +971 50 746 4712",
-    to: "/tel:+971507464712/",
+    to: "tel:+971507464712",
   },
 };

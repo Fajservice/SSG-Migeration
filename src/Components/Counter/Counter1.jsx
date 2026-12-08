@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from 'react';
 import loadBackgroudImages from '../Common/loadBackgroudImages';
 
@@ -15,7 +17,7 @@ const Counter1 = () => {
     useEffect(() => {
         const fetchData = async () => {
             try {
-                const response = await fetch(`${import.meta.env.BASE_URL}Data/counter.json`);
+                const response = await fetch(`/Data/counter.json`);
                 const counterData = await response.json();
                 setData(counterData);
             } catch (error) {
@@ -53,7 +55,7 @@ const Counter1 = () => {
             <div key={i} className="col-lg-3 col-sm-6">
               <div className="cs_iconbox cs_style_4">
                 <div className="cs_iconbox_icon cs_center">
-                  <img src={`${import.meta.env.BASE_URL}${item.img}`} alt="Counter Icon" />
+                  <img src={`/${item.img}`} alt="Counter Icon" />
                 </div>
                 <div className="cs_iconbox_info">
                   <h3 className="cs_iconbox_number cs_fs_36 cs_white_color cs_mb_2">

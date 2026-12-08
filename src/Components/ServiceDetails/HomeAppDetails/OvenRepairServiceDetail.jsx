@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -46,13 +48,13 @@ const EyeSlashIcon = () => (
 
 );
 
-const OvenRepairServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
-  const metatitle = String(titleSeo || "Oven Repair & Service | Gas - Electric Oven Maintenance in Dubai");
-  const metadescription = String(description || "Trusted oven repair and service in Dubai. FAJ provides top-quality maintenance for all brands/types of gas and electric ovens, along with a fixed warranty");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Gas Oven Repair Dubai, Electric Oven Service Near Me, Oven Repair Service Dubai, Oven Maintenance Dubai, Steam Oven Repair Dubai, Conventional Oven Repair Dubai, Oven Service Near Me, Best Oven Repair Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/oven-repair-service/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/oven-Range-Repair-Nearby-You-oven/public");
+const OvenRepairServiceDetail = ({ subtitle, title, reviewsbg }) => {
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -182,9 +184,9 @@ const OvenRepairServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/FAQs/OvenRepairServiceFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/OvenRepairServiceTestimonials.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/HomeAppData/FAQs/OvenRepairServiceFaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/OvenRepairServiceTestimonials.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -206,24 +208,9 @@ const OvenRepairServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">
+      <>
+        <>
+<script type="application/ld+json">
             {JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Service",
@@ -238,8 +225,8 @@ const OvenRepairServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
               }
             })}
           </script>
-        </Helmet>
-      </HelmetProvider>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -572,7 +559,7 @@ const OvenRepairServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your oven runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your oven runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

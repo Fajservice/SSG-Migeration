@@ -1,3 +1,5 @@
+"use client";
+
 import { memo } from "react";
 import b2bEnterpriseData from "../../data/b2bEnterpriseData";
 import B2BClients from "../B2BClients/B2BClients";

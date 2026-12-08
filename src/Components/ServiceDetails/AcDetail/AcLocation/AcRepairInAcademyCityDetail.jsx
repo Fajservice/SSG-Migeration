@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider, Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 
@@ -44,33 +46,14 @@ const AcRepairInAcademyCityDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Low-Cost AC Repair and AC Servicing in Academy City Dubai",
-	);
-	const metadescription = String(
-		description ||
-			"Top-rated air conditioning company offering AC repair and service in Academy City, Dubai. FAJ is here to assist you with HVAC maintenance nearby",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Repair in Academy City, Air Conditioning Service in Academy City, Air Con Maintenance & Air Con Installation in Academy City",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/academy-city/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -108,10 +91,10 @@ const AcRepairInAcademyCityDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAcademyCity.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAcademyCity.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -132,27 +115,6 @@ const AcRepairInAcademyCityDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 
 			<HeaderForm />
 			<div className="cs_service_details">

@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -34,14 +36,14 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const DishwasherRepairDetailDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const DishwasherRepairDetailDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Best Dishwasher Repair and Dishwasher Service Center Near You");
-  const metadescription = String(description || "Trustworthy dishwasher repair and service in Dubai. Schedule with us for built-in dishwasher repairs, error fixing, and top-rated glass washer maintenance");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Dishwasher Repair Service, Dishwasher Repair Dubai, Dishwasher Service Dubai, Dishwasher Fix Dubai, Dishwasher Maintenance Dubai, Dishwasher Machine Repair Dubai, Dishwasher Machine Service Dubai, Dishwasher Machine Fix Dubai, Dishwasher Machine Maintenance Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/dishwasher-repair-service/");
-  const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-repair/public";
+
+
+
+
+
+
   const schema ={
   "@context": "https://schema.org",
   "@graph": [
@@ -391,9 +393,9 @@ const DishwasherRepairDetailDetail = ({ subtitle, title, reviewsbg, titleSeo, de
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/FAQs/DishwasherRepairFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/DishwasherRepairTestimonial.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/HomeAppData/FAQs/DishwasherRepairFaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/DishwasherRepairTestimonial.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -415,28 +417,11 @@ const DishwasherRepairDetailDetail = ({ subtitle, title, reviewsbg, titleSeo, de
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -760,7 +745,7 @@ const DishwasherRepairDetailDetail = ({ subtitle, title, reviewsbg, titleSeo, de
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your dishwasher runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your dishwasher runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

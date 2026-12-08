@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -38,37 +40,19 @@ const getImageSrc = (imgPath) => {
 const SiemensHomeApplianceDetail = ({
     subtitle,
     title,
-    reviewsbg,
-    titleSeo,
-    description,
-    Author,
-    Keyword,
-    Image,
-    URL }) => {
+    reviewsbg }) => {
 
-    const metaTitle = String(
-        titleSeo || "Siemens Washing Machine Repair – Refrigerator Service Dubai"
-    );
 
-    const metaDescription = String(
-        description || "Get Siemens home appliances Repair - FAJ Experts Siemens fridges, Simenes dishwasher, dryer, washing machine, stove service near me 04 3300002"
-    );
 
-    const metaAuthor = String(
-        Author || "FAJ Technical Services L.L.C"
-    );
 
-    const metaKeyword = String(
-        Keyword || "Siemens home appliances repair, Siemens washing machine repair, Siemens fridge repair, Siemens dishwasher repair, Siemens dryer repair, Siemens stove service Dubaie"
-    );
 
-    const metaURL = String(
-        URL || "https://www.fajservices.ae/services/home-appliances-repair/brands/siemens/"
-    );
 
-    const metaImage = String(
-        Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/The-Most-Common-Reasons-for-Appliance-Breakdowns/public"
-    );
+
+
+
+
+
+
     
 
     subtitle = "Testimonial"
@@ -107,8 +91,8 @@ const SiemensHomeApplianceDetail = ({
         const fetchData = async () => {
             try {
                 const [faqsResponse, testimonialsResponse] = await Promise.all([
-                    fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
-                    fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
+                    fetch(`/data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
+                    fetch(`/data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
                 ]);
 
                 const faqsData = await faqsResponse.json();
@@ -131,33 +115,6 @@ const SiemensHomeApplianceDetail = ({
 
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-                    <meta httpEquiv="Content-Type" content="text/html; charset=utf-8" />
-                    <meta name="language" content="English" />
-                    <title>{metaTitle}</title>
-                    <meta name="description" content={metaDescription} />
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href={metaURL} />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:title" content={metaTitle} />
-                    <meta property="og:description" content={metaDescription} />
-                    <meta property="og:image" content={metaImage} />
-                    <meta property="og:image:alt" content="Siemens Home Appliance" />
-                    <meta property="og:site_name" content="FAJ Technical Services L.L.C" />
-                    <meta name="twitter:card" content="summary_large_image" />
-                    
-                    <meta name="twitter:title" content={metaTitle} />
-                    <meta name="twitter:description" content={metaDescription} />
-                    <meta name="twitter:image" content={metaImage} />
-                    <meta name="twitter:image:alt" content="Siemens Home Appliance" />
-                </Helmet>
-            </HelmetProvider>
             <HeaderForm />
 
             <div className="cs_service_details">
@@ -507,7 +464,7 @@ const SiemensHomeApplianceDetail = ({
                                     </div>
                                     <div className="usptext">
                                         <h3>Feeling Of Calm</h3>
-                                        <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>,  you get year-round service to keep your Siemens appliance running smoothly and reliably.</p>
+                                        <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>,  you get year-round service to keep your Siemens appliance running smoothly and reliably.</p>
                                     </div>
                                 </div>
 

@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -36,15 +38,15 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const MitsubishiAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const MitsubishiAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = String(titleSeo || "Best Mitsubishi AC Repair and Maintenance Services in Dubai");
-  const metadescription = String(description || "Top-rated Mitsubishi AC repair and service in Dubai. Call us for expert technicians in Mitsubishi VRF, central & split air conditioning maintenance near you");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Mitsubishi AC Repair, Mitsubishi AC Service, Mitsubishi Air Conditioner Maintenance, Mitsubishi HVAC Repair, Mitsubishi VRF System Service, Mitsubishi Ducted Split AC Repair, Mitsubishi Wall-Mounted AC Service");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/mitsubishi/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
   subtitle = "Testimonial"
   title = "What our clients say <br> About Us"
   reviewsbg = getImageSrc('testimonialbg')
@@ -75,8 +77,8 @@ const MitsubishiAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description,
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/MitsubishiAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/MitsubishiAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/MitsubishiAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/MitsubishiAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -95,31 +97,6 @@ const MitsubishiAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description,
   }, []);
   return (
     <>
-
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
 
       <div className="cs_service_details">

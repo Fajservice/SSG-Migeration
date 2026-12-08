@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -36,15 +38,15 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const GoodmanAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const GoodmanAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = String(titleSeo || "Expert Goodman AC Repair and Cleaning Services in Dubai");
-  const metadescription = String(description || "When your AC isn't cooling, learn what to expect when you have to make that urgent HVAC service call, FAJ for Goodman AC repair and services in Dubai");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Goodman AC Repair Dubai, Goodman Air Conditioner Service, Goodman AC Maintenance Dubai, Goodman Air Conditioning Repair, Goodman AC Cleaning");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/goodman/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
 
 
   subtitle = "Testimonial"
@@ -251,8 +253,8 @@ const GoodmanAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Au
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/GoodmanAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/GoodmanAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/GoodmanAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/GoodmanAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -271,31 +273,11 @@ const GoodmanAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Au
   }, []);
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">

@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
@@ -42,33 +44,14 @@ const AcRepairInJvcDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Repair and Maintenance Service in JVC, Dubai",
-	);
-	const metadescription = String(
-		description ||
-			"Book top-quality AC cleaning and AC repair service in JVC, Dubai. We provide maintenance solutions for ducted, split, and central AC systems near you",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Repair JVC, AC Services Jumeirah Village Circle, AC Maintenance JVC, AC Cleaning Service JVC, Air Conditioner Repair JVC, Central AC Repair JVC, Split AC Repair JVC, Best AC Repair Near Me JVC, AC Technician JVC, Emergency AC Repair JVC",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvc/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -106,10 +89,10 @@ const AcRepairInJvcDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInJumeirahVillageCircle.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInJumeirahVillageCircle.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -129,27 +112,6 @@ const AcRepairInJvcDetail = ({
 	}, []);
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription} />
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">

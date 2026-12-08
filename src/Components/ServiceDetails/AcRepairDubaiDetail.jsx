@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../Contact/Serviceappointemnt';
 import CallNowButton from '../Buttons/CallNowButton';
 import GetQuoteButton from "../Buttons/GetQuoteButton";
@@ -36,14 +38,14 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const AcRepairDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcRepairDubaiDetails = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "AC Repair & Maintenance Services in Dubai | AC Fix Near Me");
-  const metadescription = String(description || "Keep your home / office cool with FAJ expert AC repair in Dubai. We offer fast, reliable air conditioner maintenance & HVAC services near you.");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Ac Repair, AC Repair In Dubai, AC Repair Service, AC Repair Near Me, AC Repair Dubai, Air Conditioner Repair, Air Conditioner Repair In Dubai, Air Conditioner Repair Service, Air Conditioner Repair Near Me, Air Conditioner Repair Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract/public");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -88,8 +90,8 @@ const AcRepairDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo, descriptio
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcRepairFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcRepairTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcRepairFaqs.json`),
+          fetch(`/data/AcData/AcTestimonial/AcRepairTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -109,29 +111,8 @@ const AcRepairDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo, descriptio
 
   return (
     <>
-      <Helmet>
-        <title>{metatitle}</title>
-        <meta name="description" content={metadescription}></meta>
-        <meta name="keywords" content={metaKeyword} />
-        <meta name="author" content={metaAuthor} />
-        <meta name="robots" content="index, follow" />
-
-        <link rel="canonical" href={metaURL} />
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:title" content={metatitle} />
-        <meta property="og:description" content={metadescription} />
-        <meta property="og:url" content={metaURL} />
-        <meta property="og:image" content={metaImage} />
-
-
-        {/* Twitter Card */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={metatitle} />
-        <meta name="twitter:description" content={metadescription} />
-        <meta name="twitter:image" content={metaImage} />
-
-        <script type="application/ld+json">
+      <>
+<script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
@@ -219,8 +200,7 @@ const AcRepairDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo, descriptio
             ]
           })}
         </script>
-
-      </Helmet>
+</>
       <HeaderForm />
 
       <div className="cs_service_details">

@@ -1,8 +1,10 @@
+"use client";
+
 
 
 import { useCallback, useEffect, useRef, useState, Suspense } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import WhatsappIconButton from "../../Buttons/WhatsappIconButton";
 import MaintenanceContract from "../../MaintenanceContract/MaintenanceContract";
@@ -31,13 +33,13 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg, Author, Keyword, URL }) => {
+const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "Commercial Washing Machine repair, Commercial Washing Machine service, Commercial Washing Machine maintenance, Commercial Washing Machine AMC, Commercial Washing Machine Dubai, Commercial Washing Machine Sharjah, Commercial Washing Machine repair Dubai, Commercial Washing Machine repair Sharjah, Commercial Laundry Equipment Service, Commercial Laundry Equipment Repair");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/commercial-washing-machine-repair/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/banners/Commercial-Laundry-Equipment-Services/Laundry-Equipment-Service/public");
+
+
+
+
 
 
   subtitle = "Testimonial"
@@ -88,9 +90,9 @@ const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg, Auth
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/CommercialLaundryEquipData/FAQs/CommercialWashingMachineRepairFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/WashingMachineRepairServiceTestimonials.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/CommercialLaundryEquipData/FAQs/CommercialWashingMachineRepairFaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/WashingMachineRepairServiceTestimonials.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -113,28 +115,6 @@ const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg, Auth
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>Commercial Washing Machine Repair & Maintenance Service</title>
-          <meta name="description" content="FAJ Experts provide commercial washing machine repair in Dubai. Book for quality work, commercial laundry, washer, dryer maintenance & AMC services"></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content="Commercial Washing Machine Repair & Maintenance Service" />
-          <meta property="og:description" content="FAJ Experts provide commercial washing machine repair in Dubai. Book for quality work, commercial laundry, washer, dryer maintenance & AMC services" />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Commercial Washing Machine Repair & Maintenance Service" />
-          <meta name="twitter:description" content="FAJ Experts provide commercial washing machine repair in Dubai. Book for quality work, commercial laundry, washer, dryer maintenance & AMC services" />
-          <meta name="twitter:image" content={metaImage} />
-          
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -180,7 +160,7 @@ const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg, Auth
                   </div>
                   <div className="usptext">
                     <h3 >Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { CareerIcon } from "./CareerIcons";
 
 function CareerOpenings({ jobs = [], content = {} }) {
@@ -47,7 +49,7 @@ function CareerOpenings({ jobs = [], content = {} }) {
 							<div className="career-job-card__footer">
 								<Link
 									className="career-job-card__action"
-									to={`/career/${job.slug}/`}
+									href={`/career/${job.slug}/`} prefetch={false}
 									aria-label={`View and apply for ${job.title}`}
 								>
 									View Position

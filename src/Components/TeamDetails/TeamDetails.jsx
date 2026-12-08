@@ -7,7 +7,7 @@ const TeamDetails = () => {
           <div className="row cs_row_gap_60 cs_gap_y_30">
             <div className="col-lg-6">
               <div className="cs_team_thumbnail">
-                <img src={`${import.meta.env.BASE_URL}img/team_img_9.avif`} alt="Team Image" />
+                <img src={`/img/team_img_9.avif`} alt="Team Image" />
               </div>
             </div>
             <div className="col-lg-6">

@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -36,15 +38,15 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const SkmAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const SkmAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = String(titleSeo || "SKM Air Conditioning | SKM AC Repair and Maintenance Services");
-  const metadescription = String(description || "FAJ is now offering AMC contract services and SKM AC repair in Dubai and Sharjah. Call FAJ for central & package unit SKM air conditioner maintenance");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Skm AC Repair, Skm Air Conditioner Service, Skm AC Maintenance, Skm Air Conditioner Repair, Skm Air Conditioner Service Dubai, Skm Air Conditioner Maintenance Dubai, Skm AC Fix Dubai, Skm AC Service Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/skm/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
   subtitle = "Testimonial"
   title = "What our clients say <br> About Us"
   reviewsbg = getImageSrc('testimonialbg')
@@ -244,8 +246,8 @@ const SkmAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/SkmAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/SkmAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/SkmAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/SkmAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -266,32 +268,11 @@ const SkmAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author
   return (
     <>
 
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-
-
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">

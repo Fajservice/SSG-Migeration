@@ -1,3 +1,5 @@
+"use client";
+
 import React, { memo } from "react";
 import { getCloudflareImageUrl } from "../../utils/cloudflareImages";
 import "./ServicesGrid.css";

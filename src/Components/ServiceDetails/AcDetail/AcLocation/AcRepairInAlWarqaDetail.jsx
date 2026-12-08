@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,34 +42,14 @@ const AcRepairInAlWarqaDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo ||
-			"Cheap & Reliable AC Repair Services Near Me in Al Warqa, Dubai",
-	);
-	const metadescription = String(
-		description ||
-			"Do you have an A/C cooling problem? Call us at 043300002 for AC repair or service in Al Warqa. We specialize in central air conditioning maintenance",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Services In Al Warqa, Air Conditioning Maintenance, AC Repair in Al Warqa, AC Service in Al Warqa, Central Unit Air Conditioning Maintenance, Air Conditioning Repair in Al Warqa, Air Conditioning Installation in Al Warqa",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-warqa/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -105,10 +87,10 @@ const AcRepairInAlWarqaDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInDip.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInDip.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -129,27 +111,6 @@ const AcRepairInAlWarqaDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -166,7 +127,7 @@ const AcRepairInAlWarqaDetail = ({
 							electricity bills can quickly become a concern.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been
 							providing AC repair and maintenance services in Dubai since 2010.
 							Our AC technicians deal with cooling problems, water leakage,
 							electrical faults, airflow issues, unusual noises and regular
@@ -193,7 +154,7 @@ const AcRepairInAlWarqaDetail = ({
 								</h2>
 								<p className="mb-2">
 									When searching for{" "}
-									<Link to="/services/air-conditioning-repair/ac-service/">
+									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 										AC Repair Near Me
 									</Link>{" "}
 									or an AC Service Near Me in Al Warqa, finding the actual cause
@@ -201,7 +162,7 @@ const AcRepairInAlWarqaDetail = ({
 									prevent the same fault from happening again
 								</p>
 								<p>
-									<Link to="/">FAJ Technical Services L.L.C</Link> provides Air
+									<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> provides Air
 									Conditioner Repair and AC Maintenance for residential and
 									commercial properties. Our technicians check the cooling
 									system, airflow, electrical parts and major components before
@@ -394,7 +355,7 @@ const AcRepairInAlWarqaDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											An{" "}
-											<Link to="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>{" "}
 											includes scheduled inspections and preventive servicing.
@@ -420,7 +381,7 @@ const AcRepairInAlWarqaDetail = ({
 							Why is AC Maintenance Service Important in Al Warqa?
 						</h2>
 						<p>
-							<Link to="/services/air-conditioning-repair/ac-service/">
+							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC Maintenance
 							</Link>{" "}
 							is important in Al Warqa because cooling systems may run for long
@@ -632,7 +593,7 @@ const AcRepairInAlWarqaDetail = ({
 								<p>
 									AC problems can become urgent when the system stops cooling
 									during very hot weather. Quick{" "}
-									<Link to="/services/air-conditioning-repair/ac-service/">
+									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 										Emergency AC Repair
 									</Link>{" "}
 									can help restore cooling and reduce the risk of further

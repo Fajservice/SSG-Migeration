@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -36,17 +38,15 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const DaikoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const DaikoolAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = titleSeo?.trim()
-        ? titleSeo
-        : "Trusted Daikool Air Conditioning Maintenance and Service Dubai";
-  const metadescription = String(description || "For Daikool AC repair service in Dubai, call us at 043300002. Get the best central & split air conditioner (A/C) maintenance and service near your location");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Daikool AC Repair in Dubai, Daikool Air Conditioner Maintenance, Daikool AC Service, Daikool AC Fix, Daikool Air Condition Repair, Daikool Air Condition Maintenance, Daikool Air Condition Service");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/daikool/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say <br> About Us"
@@ -260,8 +260,8 @@ const DaikoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Au
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/DaikoolAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/DaikoolAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/DaikoolAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/DaikoolAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -280,31 +280,11 @@ const DaikoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Au
   }, []);
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">

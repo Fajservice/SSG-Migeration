@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -140,7 +142,7 @@ function HomeHero({
 						{primaryAction && (
 							<Link
 								className="faj-home-hero__primary-action"
-								to={primaryAction.to}
+								href={primaryAction.to} prefetch={false}
 							>
 								{primaryAction.label}
 								<ArrowIcon />

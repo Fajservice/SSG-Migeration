@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,33 +42,14 @@ const AcRepairInAlSafaDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = titleSeo?.trim()
-		? titleSeo
-		: "Low Cost AC Cleaning | AC Repair & Maintenance Service Al Safa";
-	const metadescription = String(
-		description ||
-			"Get Expert AC Repair and Maintenance in Al Safa. We are offering a lower price for central & split AC (Air Conditioner) service near your location Dubai",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Service in Al Safa, AC Repair in Al Safa, AC Maintenance in Al Safa, Air Conditioning Service in Al Safa, Air Conditioning Repair in Al Safa, Air Conditioning Maintenance in Al Safa, Split AC Service in Al Safa, Central AC Service in Al Safa",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-safa/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -104,10 +87,10 @@ const AcRepairInAlSafaDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInBusinessBay.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInBusinessBay.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -128,28 +111,6 @@ const AcRepairInAlSafaDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -168,7 +129,7 @@ const AcRepairInAlSafaDetail = ({
 							leak water, it can soon impact everyday comfort.
 						</p>
 						<p>
-							Since 2010, <Link to="/">FAJ Technical Services L.L.C</Link> has
+							Since 2010, <Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has
 							been serving AC Repair Dubai, AC maintenance, and AC Cleaning
 							services to professionals. Our experienced AC technicians handle
 							all types of cooling problems, including AC not cooling, airflow
@@ -204,7 +165,7 @@ const AcRepairInAlSafaDetail = ({
 								<p className="mb-2">
 									When your air conditioner stops working properly, it is
 									crucial to find the right{" "}
-									<Link to="/services/air-conditioning-repair/ac-service/">
+									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 										AC repair
 									</Link>{" "}
 									company to help you out. FAJ Technical Services L.L.C is an
@@ -410,7 +371,7 @@ const AcRepairInAlSafaDetail = ({
 										<p className="p-2 mb-0">
 											Scheduled inspections, routine servicing and priority
 											support are all covered in our{" "}
-											<Link to="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>
 											. It enables customers to keep their air conditioning

@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import SectionTitle2 from "../Common/SectionTitle2";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
@@ -29,7 +31,7 @@ const BlogFridge = () => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const response = await fetch(`${import.meta.env.BASE_URL}data/fridgeblog.json`);
+        const response = await fetch(`/data/fridgeblog.json`);
         const jsonData = await response.json();
         setData(jsonData);
       } catch (error) {
@@ -60,7 +62,7 @@ const BlogFridge = () => {
             <div key={i} className="col-lg-4">
               <div className="cs_post cs_style_1 cs_type_1">
                 <Link
-                  to={`/blog/${item.slug}/`}
+                  href={`/blog/${item.slug}/`} prefetch={false}
                   className="cs_post_thumbnail cs_mb_16 position-relative"
                 >
                   <img src={getImageSrc(item.img)} alt="FAJ Technical Services L.L.C" />
@@ -115,14 +117,14 @@ const BlogFridge = () => {
                     </div>
 
                     <h3 className="cs_fs_20 cs_mb_5">
-                      <Link to={`/blog/${item.slug}/`}>{item.title}</Link>
+                      <Link href={`/blog/${item.slug}/`} prefetch={false}>{item.title}</Link>
                     </h3>
 
                     <p className="cs_mb_15">{item.shortdesc}</p>
 
                     {/* READ MORE */}
                     <Link
-                      to={`/blog/${item.slug}/`}
+                      href={`/blog/${item.slug}/`} prefetch={false}
                       className="cs_text_btn cs_style_1 cs_logo_blue cs_white_color"
                       aria-label={`Read article: ${item.title}`}
                     >
@@ -150,7 +152,7 @@ const BlogFridge = () => {
 
         {/* VIEW ALL */}
         <div className="cs_section_heading_right text-center mt-4">
-          <Link to="/blogs/" className="cs_btn cs_style_1">
+          <Link href="/blogs/" prefetch={false} className="cs_btn cs_style_1">
             <span>View all Articles</span>
             <svg
               width="16"

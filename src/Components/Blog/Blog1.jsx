@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
+
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -57,7 +59,7 @@ const BlogCard = ({ post }) => {
   return (
     <article className="blog-archive__card">
       <Link
-        to={postUrl}
+        href={postUrl} prefetch={false}
         className="blog-archive__image-link"
         aria-label={`Read ${post.title}`}
       >
@@ -95,12 +97,12 @@ const BlogCard = ({ post }) => {
         </div>
 
         <h2>
-          <Link to={postUrl}>{post.title}</Link>
+          <Link href={postUrl} prefetch={false}>{post.title}</Link>
         </h2>
 
         {post.shortdesc && <p>{post.shortdesc}</p>}
 
-        <Link to={postUrl} className="blog-archive__read-more">
+        <Link href={postUrl} prefetch={false} className="blog-archive__read-more">
           Read More <ArrowRightIcon />
         </Link>
       </div>
@@ -108,43 +110,12 @@ const BlogCard = ({ post }) => {
   );
 };
 
-const Blog1 = ({ titleSeo, description, Author, Keyword, URL }) => {
-  const [posts, setPosts] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [loadError, setLoadError] = useState(false);
+const Blog1 = ({ posts }) => {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [currentPage, setCurrentPage] = useState(1);
   const [searchQuery, setSearchQuery] = useState("");
   const archiveRef = useRef(null);
 
-  useEffect(() => {
-    const controller = new AbortController();
-
-    fetch("/data/blog.json", { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) {
-          throw new Error(`Unable to load blog data (${response.status})`);
-        }
-        return response.json();
-      })
-      .then((blogPosts) => {
-        setPosts(Array.isArray(blogPosts) ? blogPosts : []);
-        setLoadError(false);
-      })
-      .catch((error) => {
-        if (error.name !== "AbortError") {
-          console.error("Error loading blogs:", error);
-          setLoadError(true);
-        }
-      })
-      .finally(() => {
-        if (!controller.signal.aborted) {
-          setLoading(false);
-        }
-      });
-
-    return () => controller.abort();
-  }, []);
 
   const categories = useMemo(() => {
     const categoryCounts = posts.reduce((counts, post) => {
@@ -208,32 +179,8 @@ const Blog1 = ({ titleSeo, description, Author, Keyword, URL }) => {
     return [1, "start-gap", currentPage - 1, currentPage, currentPage + 1, "end-gap", totalPages];
   }, [currentPage, totalPages]);
 
-  const metatitle = String(titleSeo || "Discover The Ultimate Guide To Home Maintenance - FAJ Blogs");
-  const metadescription = String(description || "Welcome to FAJ Services blog! Expert insights, tips, and tricks for homeowners.");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "Latest Blogs");
-  const metaURL = String(URL || "https://www.fajservices.ae/blogs/");
-  const metaImage = getCloudflareImageUrl("page_heading_1", "public");
-
   return (
     <>
-      <Helmet>
-        <title>{metatitle}</title>
-        <meta name="description" content={metadescription} />
-        <meta name="keywords" content={metaKeyword} />
-        <meta name="author" content={metaAuthor} />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href={metaURL} />
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:title" content={metatitle} />
-        <meta property="og:description" content={metadescription} />
-        <meta property="og:image" content={metaImage} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={metatitle} />
-        <meta name="twitter:description" content={metadescription} />
-        <meta name="twitter:image" content={metaImage} />
-      </Helmet>
 
       <section className="blog-archive" ref={archiveRef} aria-labelledby="blog-archive-title">
         <div className="blog-archive__container">
@@ -277,24 +224,12 @@ const Blog1 = ({ titleSeo, description, Author, Keyword, URL }) => {
                 <p className="blog-archive__eyebrow">Expert Advice</p>
                 <h2>{selectedCategory === "All" ? "Latest Articles" : selectedCategory}</h2>
               </div>
-              {!loading && !loadError && (
                 <p className="blog-archive__result-count" aria-live="polite">
                   {filteredPosts.length} {filteredPosts.length === 1 ? "article" : "articles"}
                 </p>
-              )}
             </div>
 
-            {loading && (
-              <p className="blog-archive__status" role="status">Loading articles...</p>
-            )}
-
-            {!loading && loadError && (
-              <p className="blog-archive__status" role="alert">
-                Articles could not be loaded. Please refresh the page and try again.
-              </p>
-            )}
-
-            {!loading && !loadError && paginatedPosts.length === 0 && (
+            {paginatedPosts.length === 0 && (
               <div className="blog-archive__empty">
                 <SearchIcon />
                 <h3>No Articles Found</h3>

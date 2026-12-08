@@ -1,3 +1,5 @@
+"use client";
+
 import { memo, useState } from "react";
 import b2bClientsData from "../../data/b2bClientsData";
 import "./B2BClients.css";

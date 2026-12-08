@@ -1,4 +1,6 @@
-import { Link } from "react-router-dom";
+"use client";
+
+import Link from "next/link";
 import SectionTitle2 from "../Common/SectionTitle2";
 import data from '../../Data/services2.json';
 import { useState } from "react";
@@ -26,15 +28,15 @@ const Services2 = () => {
               </div>
               <div className="cs_card_content_wrapper cs_white_bg">
                 <div className="cs_card_content">
-                  <Link to={item.btnLink} className="cs_card_thumbnail" aria-label={`View details for ${item.title}`}>
-                    <img src={`${import.meta.env.BASE_URL}${item.img}`} alt="Service Image" />
+                  <Link href={item.btnLink} prefetch={false} className="cs_card_thumbnail" aria-label={`View details for ${item.title}`}>
+                    <img src={`/${item.img}`} alt="Service Image" />
                   </Link>
                   <div className="cs_card_info cs_bg_filed" data-src="/assets/img/card_bg_1.svg">
                     <h3 className="cs_fs_24 cs_semibold cs_mb_14">
-                      <Link to={item.btnLink}>{item.title}</Link>
+                      <Link href={item.btnLink} prefetch={false}>{item.title}</Link>
                     </h3>
                     <p className="cs_mb_38">{parse(item.desc)}</p>
-                    <Link to={item.btnLink} className="cs_btn cs_style_1">
+                    <Link href={item.btnLink} prefetch={false} className="cs_btn cs_style_1">
                       <span>{item.btnText}</span>
                       <i className="bi bi-arrow-right"></i>
                     </Link>

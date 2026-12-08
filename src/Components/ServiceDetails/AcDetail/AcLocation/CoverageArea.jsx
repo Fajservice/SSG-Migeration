@@ -1,4 +1,6 @@
-import { Helmet } from "react-helmet-async";
+"use client";
+
+
 
 import BreadCumb from "../../../Common/BreadCumb";
 
@@ -22,12 +24,7 @@ import "../../../ServicePageSections/ServicePageSections.css";
 
 import pageData from "../../../../data/servicePages/locations/ac/coverageArea";
 
-const CoverageArea = ({
-  titleSeo,
-  description,
-  Author,
-  URL,
-}) => {
+const CoverageArea = ({}) => {
   const {
     modalOpen,
     selectedItem,
@@ -39,108 +36,18 @@ const CoverageArea = ({
     contact: pageData.contactData,
   });
 
-  const metatitle = String(
-    titleSeo || pageData.seoData.title
-  );
 
-  const metadescription = String(
-    description || pageData.seoData.description
-  );
 
-  const metaAuthor = String(
-    Author || pageData.seoData.author
-  );
 
-  const metaURL = String(
-    URL || pageData.seoData.url
-  );
 
-  const metaImage = String(
-    pageData.seoData.image
-  );
+
+
+
+
+
 
   return (
     <>
-      <Helmet>
-        <title>{metatitle}</title>
-
-        <meta
-          name="description"
-          content={metadescription}
-        />
-
-        <meta
-          name="author"
-          content={metaAuthor}
-        />
-
-        <meta
-          name="robots"
-          content={
-            pageData.seoData.robots ||
-            "index, follow"
-          }
-        />
-
-        <link
-          rel="canonical"
-          href={metaURL}
-        />
-
-        <meta
-          property="og:type"
-          content={
-            pageData.seoData.ogType ||
-            "website"
-          }
-        />
-
-        <meta
-          property="og:locale"
-          content={
-            pageData.seoData.ogLocale ||
-            "en_US"
-          }
-        />
-
-        <meta
-          property="og:title"
-          content={metatitle}
-        />
-
-        <meta
-          property="og:description"
-          content={metadescription}
-        />
-
-        <meta
-          property="og:image"
-          content={metaImage}
-        />
-
-        <meta
-          name="twitter:card"
-          content={
-            pageData.seoData.twitterCard ||
-            "summary_large_image"
-          }
-        />
-
-        <meta
-          name="twitter:title"
-          content={metatitle}
-        />
-
-        <meta
-          name="twitter:description"
-          content={metadescription}
-        />
-
-        <meta
-          name="twitter:image"
-          content={metaImage}
-        />
-      </Helmet>
 
       <main className="service-landing">
         <AboutHeroSection

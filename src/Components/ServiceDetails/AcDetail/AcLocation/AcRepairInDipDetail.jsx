@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
@@ -42,34 +44,15 @@ const AcRepairInDipDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Repair & AC Maintenance Servicing Near You DIP Dubai",
-	);
-	const metadescription = String(
-		description ||
-			"Book the Best AC repair in DIP, Dubai. We specialise in central, Ducted, split, HVAC, VRF air conditioning maintenance and cleaning services near you",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Repair in DIP, Air Conditioning Service in DIP, Air Con Maintenance & AC Installation in DIP",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dip/",
-	);
 
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
-	);
+
+
+
+
+
+
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
 	reviewsbg = getImageSrc("testimonialbg");
@@ -106,10 +89,10 @@ const AcRepairInDipDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInDip.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInDip.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -130,27 +113,6 @@ const AcRepairInDipDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 
 			<HeaderForm />
 			<div className="cs_service_details">
@@ -169,12 +131,12 @@ const AcRepairInDipDetail = ({
 							comfort.
 						</p>
 						<p>
-							<Link to="https://www.fajservices.ae">
+							<Link href="https://www.fajservices.ae" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							has been providing professional AC solutions in Dubai since 2010.
 							We offer{" "}
-							<Link to="/services/air-conditioning-repair">AC repair</Link>, AC
+							<Link href="/services/air-conditioning-repair" prefetch={false}>AC repair</Link>, AC
 							cleaning, AC maintenance, and AC installation services across
 							Dubai Investment Park for different residential and commercial
 							requirements.
@@ -400,7 +362,7 @@ const AcRepairInDipDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											Our{" "}
-											<Link to="/annual-maintenance-contract">
+											<Link href="/annual-maintenance-contract" prefetch={false}>
 												AMC services
 											</Link>{" "}
 											include planned inspections, preventive maintenance, and

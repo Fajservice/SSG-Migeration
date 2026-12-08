@@ -1,3 +1,5 @@
+"use client";
+
 const VideoModal = ({ isTrue, iframeSrc, handelClose }) => {
     return (
         <div className={`cs_video_popup ${isTrue === true ? 'active' : ''}`}>

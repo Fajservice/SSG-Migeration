@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
@@ -40,15 +42,15 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const AcRepairInJebelAliFreeZoneDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcRepairInJebelAliFreeZoneDetail = ({ subtitle, title, reviewsbg }) => {
 
     // For SEO
-    const metatitle = String(titleSeo || "Best AC Repair and Maintenance Service in Jebel Ali Free Zone");
-    const metadescription = String(description || "Are you looking for the best AC repair and service in Jebel Ali Free Zone? Call 043300002 for split, HVAC & central air conditioner maintenance near me");
-    const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-    const metaKeyword = String(Keyword || "AC Repair in Jebel Ali Free Zone, Air Conditioning Service in Jebel Ali Free Zone, Air Con Maintenance & AC Installation in Jebel Ali Free Zone");
-    const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-free-zone/");
-    const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public");
+
+
+
+
+
+
 
     subtitle = "Testimonial"
     title = "What our clients say About Us"
@@ -85,8 +87,8 @@ const AcRepairInJebelAliFreeZoneDetail = ({ subtitle, title, reviewsbg, titleSeo
         const fetchData = async () => {
             try {
                 const [faqsResponse, testimonialsResponse] = await Promise.all([
-                    fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInJebelAliFreeZone.json`),
-                    fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
+                    fetch(`/data/AcData/AcFaqs/AcLocation/AcRepairInJebelAliFreeZone.json`),
+                    fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`)
                 ]);
 
                 const faqsData = await faqsResponse.json();
@@ -107,28 +109,6 @@ const AcRepairInJebelAliFreeZoneDetail = ({ subtitle, title, reviewsbg, titleSeo
 
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>{metatitle}</title>
-                    <meta name="description" content={metadescription}></meta>
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href={metaURL} />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:title" content={metatitle} />
-                    <meta property="og:description" content={metadescription} />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:image" content={metaImage} />
-                    {/* Twitter Card */}
-                    <meta name="twitter:card" content="summary_large_image" />
-                    <meta name="twitter:title" content={metatitle} />
-                    <meta name="twitter:description" content={metadescription} />
-                    <meta name="twitter:image" content={metaImage} />
-
-                </Helmet>
-            </HelmetProvider>
             <HeaderForm />
             <div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -147,10 +127,10 @@ const AcRepairInJebelAliFreeZoneDetail = ({ subtitle, title, reviewsbg, titleSeo
 							maintenance of the air conditioning is necessary.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been helping
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been helping
 							people in Dubai with their air conditioning needs since 2010. We
 							are experts in AC maintenance,{" "}
-							<Link to="/services/air-conditioning-repair/ac-service/">
+							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC repair
 							</Link>{" "}
 							and AC services near you in Dubai and the UAE. We install new air
@@ -181,7 +161,7 @@ const AcRepairInJebelAliFreeZoneDetail = ({ subtitle, title, reviewsbg, titleSeo
 								<p className="mb-2">
 									Finding a dependable AC company is important when cooling
 									problems interrupt your workplace or property.{" "}
-									<Link to="/">FAJ Technical Services L.L.C</Link> provides
+									<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> provides
 									professional AC repair, cleaning, maintenance and installation
 									services for both domestic and commercial places throughout
 									JAFZA.
@@ -373,7 +353,7 @@ const AcRepairInJebelAliFreeZoneDetail = ({ subtitle, title, reviewsbg, titleSeo
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											The{" "}
-											<Link to="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												AMC plans
 											</Link>{" "}
 											include things like scheduled inspections and preventive

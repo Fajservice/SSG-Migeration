@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
 import MaintenanceContract from "../../../MaintenanceContract/MaintenanceContract";
@@ -33,14 +35,14 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const KelvinatorHomeAppInstallationDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL, Image }) => {
+const KelvinatorHomeAppInstallationDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Best Kelvinator Home Appliances Service | Repair Fridge Near You");
-  const metadescription = String(description || "Find here the best Kelvinator home appliances repair. Call now your Kelvinator fridge repair, washing machine, stove, oven service center near you Dubai");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/The-Most-Common-Reasons-for-Appliance-Breakdowns/public");
-  const metaKeyword = String(Keyword || "Kelvinator Home Appliance Service, Kelvinator Home Appliance Repair, Kelvinator Fridge Repair, Kelvinator Washing Machine Repair, Kelvinator Cooker Repair, Kelvinator Dishwasher Repair, Kelvinator Oven Repair, Kelvinator Appliance Installation Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/brands/kelvinator/").replace(/\/?$/, '/');
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -142,8 +144,8 @@ const KelvinatorHomeAppInstallationDetail = ({ subtitle, title, reviewsbg, title
           const fetchData = async () => {
               try {
                   const [faqsResponse, testimonialsResponse] = await Promise.all([
-                      fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
-                      fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
+                      fetch(`/data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
+                      fetch(`/data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
                   ]);
   
                   const faqsData = await faqsResponse.json();
@@ -196,30 +198,11 @@ const KelvinatorHomeAppInstallationDetail = ({ subtitle, title, reviewsbg, title
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -572,7 +555,7 @@ const KelvinatorHomeAppInstallationDetail = ({ subtitle, title, reviewsbg, title
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>,  you get year-round service to keep your Kelvinator appliance running smoothly and reliably.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>,  you get year-round service to keep your Kelvinator appliance running smoothly and reliably.</p>
                   </div>
                 </div>
 

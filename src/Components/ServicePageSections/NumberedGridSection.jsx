@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
 import CallNowButton from "../Buttons/CallNowButton";
@@ -44,7 +46,7 @@ function Description({ value }) {
 					}
 
 					return (
-						<Link key={`${part.text}-${index}`} to={part.href}>
+						<Link key={`${part.text}-${index}`} href={part.href} prefetch={false}>
 							{content}
 						</Link>
 					);

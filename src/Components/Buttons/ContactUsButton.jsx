@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useState } from 'react';
 
 const ContactUsButton = ({ phone = 'tel:+971507464712' }) => {
@@ -11,7 +13,7 @@ const ContactUsButton = ({ phone = 'tel:+971507464712' }) => {
             onMouseLeave={() => setHovered(false)}>
             <img
                 className="contact-icon"
-                src={`${import.meta.env.BASE_URL}img/icons/${hovered ? 'contact-hover.png' : 'contact.png'}`}
+                src={`/img/icons/${hovered ? 'contact-hover.png' : 'contact.png'}`}
                 alt="Contact Now"
             />
         </a>

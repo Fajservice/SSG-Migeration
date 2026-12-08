@@ -1,5 +1,7 @@
+"use client";
+
 import React, { useEffect, useRef, useState, memo, useCallback } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import SectionTitle from "../Common/SectionTitle";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
@@ -69,7 +71,7 @@ const Services1 = () => {
   const touchEndX = useRef(0);
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/services1.json`)
+    fetch(`/data/services1.json`)
       .then((res) => {
         if (!res.ok) throw new Error("Failed to load JSON");
         return res.json();
@@ -235,13 +237,13 @@ const ServiceCard = memo(({ item }) => {
           </div>
 
           <h3 className="cs_card_title cs_fs_24 cs_mb_8">
-            <Link to={item.btnLink}>{item.title}</Link>
+            <Link href={item.btnLink} prefetch={false}>{item.title}</Link>
           </h3>
 
           <p className="cs_card_subtitle cs_mb_18">{item.desc}</p>
 
           <Link
-            to={item.btnLink}
+            href={item.btnLink} prefetch={false}
             className="cs_text_btn cs_style_1 cs_bold cs_heading_color"
           >
             <span className="cs_btn_text text-uppercase">

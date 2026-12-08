@@ -1,3 +1,5 @@
+"use client";
+
 import { createElement, memo } from "react";
 
 // Lucide icon paths from lucide-static v0.546.0 (ISC license), matching

@@ -1,3 +1,5 @@
+"use client";
+
 import { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
 
 const PopupContext = createContext(null);

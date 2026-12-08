@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -36,15 +38,15 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const CrafftAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const CrafftAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = String(titleSeo || "Affordable Crafft Air Conditioning Repair and Maintenance Dubai");
-  const metadescription = String(description || "Need fast and the best Crafft air conditioning repair in Dubai? Get expert VRF, central, split AC installation, service, and emergency repairs near you");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Crafft AC Repair, Crafft AC Maintenance, Crafft Air Conditioner Service, Crafft Air Conditioner Repair, Crafft Air Conditioner Maintenance, Crafft Air Conditioner Fix, Crafft Air Conditioner Installation, Crafft Air Conditioner Cleaning Service");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/crafft/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
   const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -271,8 +273,8 @@ const CrafftAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Aut
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/CrafftAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/CrafftAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/CrafftAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/CrafftAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -292,31 +294,11 @@ const CrafftAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Aut
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content="Affordable Crafft Air Conditioning Repair and Maintenance Dubai" />
-          <meta property="og:description" content="Need fast and the best Crafft air conditioning repair in Dubai? Get expert VRF, central, split AC installation, service, and emergency repairs near you" />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Affordable Crafft Air Conditioning Repair and Maintenance Dubai" />
-          <meta name="twitter:description" content="Need fast and the best Crafft air conditioning repair in Dubai? Get expert VRF, central, split AC installation, service, and emergency repairs near you" />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">

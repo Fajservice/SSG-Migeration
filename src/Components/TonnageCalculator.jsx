@@ -1,5 +1,7 @@
+"use client";
+
 import { useState } from "react";
-import "./TonnageCalculator.css";
+import "./tonnagecalculator.css";
 
 export default function TonnageCalculator({ data }) {
   const [form, setForm] = useState({

@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from "react";
 import loadBackgroudImages from "../Common/loadBackgroudImages";
 import VideoModal from "../VideoModal/VideoModal";
@@ -21,7 +23,7 @@ const Video1 = () => {
 	  };
 
     return (
-        <section className="cs_video cs_style_1 cs_bg_filed position-relative" data-background={`${import.meta.env.BASE_URL}img/video_bg_1.avif`}>
+        <section className="cs_video cs_style_1 cs_bg_filed position-relative" data-background={`/img/video_bg_1.avif`}>
         <div className="container">
           <div className="cs_video_overlay cs_heading_bg position-absolute"></div>
           <div className="cs_video_content">
@@ -35,7 +37,7 @@ const Video1 = () => {
             </a>
           </div>
           <div className="cs_video_shape_1 position-absolute">
-            <img src={`${import.meta.env.BASE_URL}img/shapes/video_shape_1.svg`} alt="Video Shapw" />
+            <img src={`/img/shapes/video_shape_1.svg`} alt="Video Shapw" />
           </div>
         </div>
         <VideoModal

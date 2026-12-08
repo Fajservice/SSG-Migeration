@@ -1,6 +1,8 @@
+"use client";
+
 import { memo, useState } from "react";
-import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
+
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -215,7 +217,7 @@ function RichText({ content }) {
         {content.strong ? <strong>{content.text}</strong> : content.text}
       </a>
     ) : (
-      <Link className="service-landing__inline-link" to={content.href}>
+      <Link className="service-landing__inline-link" href={content.href} prefetch={false}>
         {content.strong ? <strong>{content.text}</strong> : content.text}
       </Link>
     );
@@ -251,7 +253,7 @@ function RichText({ content }) {
           <Link
             key={index}
             className="service-landing__inline-link"
-            to={part.href}
+            href={part.href} prefetch={false}
           >
             {part.strong ? <strong>{part.text}</strong> : part.text}
           </Link>
@@ -571,7 +573,7 @@ function AboutHeroSection({
                 const cardProps = item.href
                   ? isExternal
                     ? { href: item.href, target: "_blank", rel: "noopener noreferrer" }
-                    : { to: item.href }
+                    : { href: item.href, prefetch: false }
                   : {};
 
                 return (

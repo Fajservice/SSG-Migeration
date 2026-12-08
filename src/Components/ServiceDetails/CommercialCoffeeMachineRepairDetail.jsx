@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../Contact/Serviceappointemnt';
 import CallNowButton from '../Buttons/CallNowButton';
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
@@ -43,14 +45,14 @@ const EyeSlashIcon = () => (
 </svg>
 
 );
-const CommercialCoffeeMachineRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL, Image }) => {
+const CommercialCoffeeMachineRepairDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Coffee Machine Repairs | Espresso Machine Maintenance Services");
-  const metadescription = String(description || "Trusted coffee machine repairs in UAE. Get fast coffee equipment, vending, grinder & automatic coffee machine maintenance servicing near you in Dubai");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Commercial COffee Machine repair, 3 Group Coffee Machine Repair");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/coffee-machine/coffee-machine-repairs/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Coffee-machine-servicing-title-image/public");
+
+
+
+
+
+
 const schema ={
   "@context": "https://schema.org",
   "@graph": [
@@ -341,9 +343,9 @@ const coffeemachineServicesData = [
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/commercialcoffeemachinesrepairFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/CoffeeMAchineReapairTestimonials.json`),
-          fetch(`${import.meta.env.BASE_URL}data/coffeemachineServicebrand.json`)
+          fetch(`/data/commercialcoffeemachinesrepairFaqs.json`),
+          fetch(`/data/CoffeeMAchineReapairTestimonials.json`),
+          fetch(`/data/coffeemachineServicebrand.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -365,29 +367,11 @@ const coffeemachineServicesData = [
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -764,7 +748,7 @@ const coffeemachineServicesData = [
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your coffee machine runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your coffee machine runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

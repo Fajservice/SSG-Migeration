@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt.jsx';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton.jsx";
 import MaintenanceContract from "../../../MaintenanceContract/MaintenanceContract.jsx";
@@ -31,14 +33,14 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const JuraCoffeeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo , description, Author, Keyword, URL, Image }) => {
+const JuraCoffeeRepairDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Best Jura Coffee Machine Repair and Maintenance Servicing Dubai");
-  const metadescription = String(description || "Top-rated Jura coffee machine repair in Dubai. Get fast Jura automatic coffee machine & coffee maker fixing, descaling & cleaning service near you.");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "Jura appliance repair Dubai, Jura microwave repair, Jura fryer repair, Jura repair, Jura rice cooker repair, Jura toaster repair, Jura vacuum repair, Jura tools repair, Jura appliance service Dubai, Jura appliance maintenance Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/brands/jura-coffee-machine-repair-and-service-in-dubai/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/jura-coffee-machine-repair/public");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -167,8 +169,8 @@ const JuraCoffeeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo , descrip
           const fetchData = async () => {
               try {
                   const [faqsResponse, testimonialsResponse] = await Promise.all([
-                      fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesFaqs/JuraFaqs.json`),
-                      fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
+                      fetch(`/data/AppliancesData/AppliancesFaqs/JuraFaqs.json`),
+                      fetch(`/data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
                   ]);
   
                   const faqsData = await faqsResponse.json();
@@ -187,27 +189,6 @@ const JuraCoffeeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo , descrip
       }, []);
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-           <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
       <div className="cs_service_details">
         {/* intro */}
@@ -452,7 +433,7 @@ const JuraCoffeeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo , descrip
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your Jura runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your Jura runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
                 <div className="uspitem mb-0">

@@ -1,0 +1,2341 @@
+{
+  "recoveryCommit": "8b0a87560dee014aea29ea680d64d521fc28edef",
+  "added": [
+    ".env.example",
+    "MIGRATION_PLAN.md",
+    "MIGRATION_REPORT.md",
+    "deploy/ecosystem.config.cjs",
+    "deploy/nginx-next.conf",
+    "docs/LIGHTSAIL_DEPLOYMENT.md",
+    "docs/legacy-url-inventory.json",
+    "docs/migrated-url-inventory.json",
+    "docs/migration-file-inventory.json",
+    "jsconfig.json",
+    "next.config.mjs",
+    "public/robots.txt",
+    "src/app/[...segments]/page.jsx",
+    "src/app/blog/[slug]/page.jsx",
+    "src/app/career/[jobSlug]/page.jsx",
+    "src/app/layout.jsx",
+    "src/app/not-found.jsx",
+    "src/app/page.jsx",
+    "src/app/services/[...segments]/page.jsx",
+    "src/site/analytics.js",
+    "src/site/blog-posts.js",
+    "src/site/catalog.jsx",
+    "src/site/gallery-password.js",
+    "src/site/legacy-metadata.json",
+    "src/site/metadata-loaders.js",
+    "src/site/metadata.js",
+    "src/site/organization.json",
+    "src/site/page-loaders.js",
+    "src/site/redirects.json",
+    "src/utils/serializeJsonLd.js"
+  ],
+  "modified": [
+    ".gitignore",
+    "README.md",
+    "eslint.config.js",
+    "package-lock.json",
+    "package.json",
+    "src/Components/AIHandsetWidget.jsx/AIHandsetWidget.jsx",
+    "src/Components/About/About1.jsx",
+    "src/Components/About/About2.jsx",
+    "src/Components/AboutCompany/AboutCompany.jsx",
+    "src/Components/Animations/ScrollAnimation.jsx",
+    "src/Components/B2BClients/B2BClients.jsx",
+    "src/Components/B2BEnterpriseContent/B2BEnterpriseContent.jsx",
+    "src/Components/BeforeAfter/BeforeAfter.jsx",
+    "src/Components/Blog/Blog1.jsx",
+    "src/Components/Blog/Blog2.jsx",
+    "src/Components/Blog/Blog3.jsx",
+    "src/Components/Blog/BlogAppliances.jsx",
+    "src/Components/Blog/BlogCategoryHomePage.jsx",
+    "src/Components/Blog/BlogFridge.jsx",
+    "src/Components/Blog/BlogHomeAppliances.jsx",
+    "src/Components/Blog/BlogKitchenEquipmentCatg.jsx",
+    "src/Components/Blog/BlogWashingMachine.jsx",
+    "src/Components/BlogDetails/BlogArticleHeader.jsx",
+    "src/Components/BlogDetails/BlogArticleSidebar.jsx",
+    "src/Components/BlogDetails/BlogComments.jsx",
+    "src/Components/BlogDetails/BlogDetails.jsx",
+    "src/Components/BookingFormModal.jsx",
+    "src/Components/Brand/Brand1.jsx",
+    "src/Components/BrandsSliderSection.jsx",
+    "src/Components/Buttons/AMCbutton.jsx",
+    "src/Components/Buttons/AcRepairService.jsx",
+    "src/Components/Buttons/CallNowButton.jsx",
+    "src/Components/Buttons/CoffeeMachineButton.jsx",
+    "src/Components/Buttons/CommCoffeeMachineButton.jsx",
+    "src/Components/Buttons/ContactUsButton.jsx",
+    "src/Components/Buttons/WhatsappIconButton.jsx",
+    "src/Components/CalloutSection/CalloutSection.jsx",
+    "src/Components/CalloutSection/calloutSectionData.js",
+    "src/Components/Career/CareerOpenings.jsx",
+    "src/Components/Career/JobDescription.jsx",
+    "src/Components/Career/WhatsAppApplicationForm.jsx",
+    "src/Components/ChatWidget/ChatWidget.jsx",
+    "src/Components/Choose/Choose1.jsx",
+    "src/Components/ClientLogoMarquee/ClientLogoMarquee.jsx",
+    "src/Components/ClientTestimonials/ClientTestimonials.jsx",
+    "src/Components/Common/AcAppointmentCol.jsx",
+    "src/Components/Common/Accordion.jsx",
+    "src/Components/Common/BlogCategoryFilter.jsx",
+    "src/Components/Common/BreadCumb.jsx",
+    "src/Components/Common/BreadCumbPort.jsx",
+    "src/Components/Common/BreadCumbServ.jsx",
+    "src/Components/ContactBooking/ContactBooking.jsx",
+    "src/Components/ContactInfo/Contact1.jsx",
+    "src/Components/ContactMap/ContactMap.jsx",
+    "src/Components/ContactSidebar/ContactSidebar.jsx",
+    "src/Components/ContentImageSplit/ContentImageSplit.jsx",
+    "src/Components/CorePrinciples/CorePrinciples.jsx",
+    "src/Components/Counter/Counter1.jsx",
+    "src/Components/Faq/Faq1.jsx",
+    "src/Components/FaqAccordion/FaqAccordion.jsx",
+    "src/Components/Footer/Footer.jsx",
+    "src/Components/Footer/PaymentMethodsIcon.jsx",
+    "src/Components/Form/Form1.jsx",
+    "src/Components/Form/Form2.jsx",
+    "src/Components/Headeform/HeaderForm.jsx",
+    "src/Components/Header/ClassicHeader.jsx",
+    "src/Components/Header/DropDown.jsx",
+    "src/Components/Header/Header1.jsx",
+    "src/Components/Header/Nav.jsx",
+    "src/Components/Hero/HomeHero.jsx",
+    "src/Components/ImageSlider/ImageSlider.jsx",
+    "src/Components/ImpactStats/ImpactStats.jsx",
+    "src/Components/LandingPages/CMAppoitmentBanner.jsx",
+    "src/Components/LandingPages/CMBannerCta.jsx",
+    "src/Components/LandingPages/CMFaqs.jsx",
+    "src/Components/LandingPages/CMTechinicanCarousel.jsx",
+    "src/Components/LandingPages/CMTestimonial.jsx",
+    "src/Components/LandmarkProjects/LandmarkProjects.jsx",
+    "src/Components/MaintenanceBenefits/MaintenanceBenefits.jsx",
+    "src/Components/Miscellaneous/FAJACPrice.jsx",
+    "src/Components/NewsUpdates/NewsUpdates.jsx",
+    "src/Components/OldFooter/Footer1.jsx",
+    "src/Components/PageHero/PageHero.jsx",
+    "src/Components/PopupContext.jsx",
+    "src/Components/PremiumServices/PremiumServices.jsx",
+    "src/Components/Pricing/Pricing1.jsx",
+    "src/Components/Pricing/PricingCard.jsx",
+    "src/Components/Process/Process.jsx",
+    "src/Components/Process/Process2.jsx",
+    "src/Components/Project/Project1.jsx",
+    "src/Components/Project/Project2.jsx",
+    "src/Components/Project/Project3.jsx",
+    "src/Components/ProjectDetails/ProjectDetails.jsx",
+    "src/Components/ServiceContractCard/ServiceContractCard.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcAnnualMaintenanceContractDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/AftronAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/BlueStarAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/Brands.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/BryantAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/ColemenAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/CoolineAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/CrafftAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/DaewooAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/DaikinAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/DaikoolAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/FujitsuAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/GoodmanAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/GreeAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/HaierAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/HitachiAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/LennoxAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/LgAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/McquayAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/MideaAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/MitsubishiAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/NikaiAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/OGeneralAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/PanasonicAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/RheemAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/RuudAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/SamsungAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/SanyoAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/SkmAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/SubZeroAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/SuperGeneralAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/SupraAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/TclAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/ToshibaAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/TraneAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/WestpointAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/WhirlpoolAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/WhiteWestingHouseAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcBrand/YorkAcRepairDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAcademyCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlBadaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlBadaaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlBarariDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlBarshaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlBarshaSouthDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlFurjanDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlJafzaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlKhawaneejDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlMamzarDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlManaraDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlMirdifDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlMizharDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlQuozDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlQusaisDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlRaffaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlRashidiyaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlSafaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlSatwaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlTawarDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlWahaCommunityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlWarqaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlWaslDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlaweerDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInAlkaramaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInArabianRanches2Detail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInArabianRanchesDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInBaySquareDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInBurDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInBurjKhalifaLakeDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInBusinessBayDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInCedreVillasSiliconOasisDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDamacHillsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDeiraDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDifcDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDipDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDiscoveryGardensDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDownTownDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubaiHealthcareCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubaiHillsEstateDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubaiInternationalFinancialCenterDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubaiInternetCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubaiMarinaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubaiSportCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubaiStudioCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubailandMazayaQueueDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInDubailandTheVillaPointDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInEmiratesHillsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInFlamingoVillasDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInGardensDetails.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInHudaibaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInImpzDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInIndexTowerDifcDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInInternationalMediaAndProductionZoneDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInInvestmentsParkDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJBRDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJLTDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJebelAliDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJebelAliDipDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJebelAliFreeZoneDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJebelAliIndustrialAreaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJebelAliVillageDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJqeDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahBeachResidenceDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahGolfEstatesDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahHeightsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahIslandsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahLakeTowersDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahParkDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahVillageCircleDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeirahVillageDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJumeriahVillageTriangleDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJvcDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInJvtDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInKnowledgeVillageDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInLayanCommunityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInLimestoneHouseDifcDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInMankhoolDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInMediaCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInMethaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInMotorCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInMudonDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInNadAlHammarDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInNadAlShebaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInOldTownDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInPalmJumeirahDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInProductionCityDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInQuozIndustrialAreaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInRasAlKhorIndustrialAreaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInRemraam2Detail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInRemraamDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInRitzDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInSiliconOasisDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInSufouhDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInTheLakesDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInTheSpringsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInTheViewsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInTheVillaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInUmmRamoolDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInUmmSuqeimDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInVictoryHeightsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairInsouthRidgeDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairandServiceInEmiratesHillsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairandServiceInTownSquareDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairinAlJafiliyaDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairinTheGreensDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairinTheMeadowsDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/AcRepairinUmmAlSheifDetail.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/CoverageArea.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/LocationKeyword.jsx",
+    "src/Components/ServiceDetails/AcDetail/AcLocation/PriceCard.jsx",
+    "src/Components/ServiceDetails/AcMaintenanceDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AcRepairDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AcServiceInDubaiArabicDetail.jsx",
+    "src/Components/ServiceDetails/AcServiceInDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/AdmiralFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/AegFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/AftronFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/AristonFrideRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BaumaticAppliancesDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BaumaticRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BekoFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BertazzoniRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BlackAndDeckerRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BlombergFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BompaniFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BoschHomeApplianceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BoschHomeApplianceRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BostonRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BrandtFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/BraunRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/CandyRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/DaewooHomeApplianceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/DaewooHomeApplianceRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/DeDietrichFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/DelonghiCoffeeMachineRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/DysonRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/ElectroluxFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/ElectroluxHomeApplianceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/ElicaAppliancesServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/FaberAppliancesServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/FagorFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/FisherPaykelFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/FosterApplianceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/FosterAppliancesServicesDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/FrankeAppliancesRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/FrigidaireRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/GaggenauFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/GeGeneralElectricFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/GibsoneFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/GorenjeFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/HaierFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/HisenseFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/HitachiFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/HomeAppBrand.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/HooverFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/HotpointRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/IceCreamMachineRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/IfbRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/IndesitWashingMachineDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/JuraCoffeeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/KarcherVacuumRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/KelvinatorHomeAppInstallationDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/KenmoreAppliancesServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/KenwoodStandMixerRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/KitchenaidRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/KitchenaidStandMixerRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/LaGermaniaCookingRangeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/LgFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/LiebherrRefrigeratorRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/MarvelFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/MaytagFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/MieleFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/NeffFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/PanasonicFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/PhilipsRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SageRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SamsungFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SamsungHomeApplianceRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SanyoHomeApplianceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SearsHomeAppInstallationDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SharpHomeAppliancesInstallationDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SiemensHomeAppUnstallationDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SiemensHomeApplianceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SmegFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SmegMixerRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SpeedQueenWashingMachineRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/SubZeroFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/TekaHomeAppInstllationDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/TerimApplianceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/ThemadorAppliancesServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/ToshibaHomeAppMaintenanceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/UnimacWashingMachineRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/VikingAppliancesServiceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/WestpointFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/WhirlpoolFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/WhiteWestinghouseFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/WolfHomeAppMaintenanceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesBrand/ZanussiFridgeRepairDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAcademyCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAlBarshaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAlKaramDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAlManaraDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAlRaffaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAlWahaCommunityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAlWaslDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInAlbarariDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInArabianRanches2Detail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInArabianRanchesDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInBurDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInCedreVillasSiliconOasisDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDeiraDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDifcDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDipDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubaiInternetCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubaiMarinaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubaiMediaCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubaiMotorCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubaiSiliconOasisDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubaiSportCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubaiStudioCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubailandMazayaQueuePointDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInDubailandTheVillaDetai.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInFlamingoVillasDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInHudaibaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInImpzDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInIndexTowerDifcDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJbrDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJbrDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJebelAliDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJebelAliDipDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJebelAliFreeZoneDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJebelAliIndustrialAreaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJgeDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJumeirahBeachResidenceDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJumeirahLakeTowersDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJumeirahParkDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJumeirahVillageCircleDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJumeirahVillageTriangleDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJumeriahDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJumeriahHeightsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJvcDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInJvtDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInLayanComminityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInMankhoolDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInMeadowsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInMudonDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInNadAlShebaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInOudMethaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInTheGreensDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInTheRitzCarltonDifcDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInTheSpringsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInTheVillaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInUmmAlSheifDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceServiceInUmmSuqeimDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/ApplianceSpecialise/ApplianceSpecialise.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInAlGhadeerCommunityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInAlMamzarDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInAlMizharDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInBusinessBayDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInDamacHillsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInDubaiHillsEstateDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInDubaiProductionCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInInternationalMediaAndProductionZoneDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInLimestoneHouseDifcDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInTheGardensDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServiceInTownSquareDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlBadaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlBadaaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlBarshaSouthDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlFurjanDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlJafiliyaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlSafaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlSatwaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInAlSufouhDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInDiscoveryGardensDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInDubaiHealthcareCityDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInDubaiInvestmentsParkDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInDubailandMazayaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInEmiratesHillsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInFalconCityDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInJebelAliVillageDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInJltDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInJumeirahDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInJumeirahGolfEstatesDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInJumeirahIslandsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInJumeirahVillageDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInPalmJumeirahDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInRemraamDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInTecomDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInTheLakesDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInTheViewsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesInVictoryHeightsDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/AppliancesServicesJumeirahDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/CoverageArea.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/FridgeRepairDubaiMarinaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/FridgeRepairInDubaiMarinaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/HomeAppliancesServiceCentreInJltDubaiDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/WashingMachineRepairAlBarshaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/WashingMachineRepairBusinessBayDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/WashingMachineRepairInAlQuozDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/WashingMachineRepairInDubaiMarinaDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/WashingMachineRepairPalmJumeirahDetail.jsx",
+    "src/Components/ServiceDetails/AppliancesDetail/AppliancesLocation/WashingMachineRepairTownDubaiDetail.jsx",
+    "src/Components/ServiceDetails/B2bServicesPageDetail.jsx",
+    "src/Components/ServiceDetails/CoffeeMachineServiceCenterInDubaiDetail.jsx",
+    "src/Components/ServiceDetails/ColdRoomRepairDetail.jsx",
+    "src/Components/ServiceDetails/CommercialCoffeeMachineRepairDetail.jsx",
+    "src/Components/ServiceDetails/CommercialDishwasherServicesDetail.jsx",
+    "src/Components/ServiceDetails/CommercialLaundryEquipDetails/CommercialLaundryEquipmentServiceDetail.jsx",
+    "src/Components/ServiceDetails/CommercialLaundryEquipDetails/CommercialWashingMachineRepairDetail.jsx",
+    "src/Components/ServiceDetails/DubaiDetails/AcRepairNearMeDetail.jsx",
+    "src/Components/ServiceDetails/DubaiDetails/NearMeDetail.jsx",
+    "src/Components/ServiceDetails/DubaiDetails/RefrigeratorRepairNearMeDetail.jsx",
+    "src/Components/ServiceDetails/DubaiDetails/WashingMachineRepairNearMeDetail.jsx",
+    "src/Components/ServiceDetails/ElectricalServiceDetail.jsx",
+    "src/Components/ServiceDetails/FajPriceListDetail.jsx",
+    "src/Components/ServiceDetails/FaqsDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/AppliancesMaintenanceContractDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/BBQServiceDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/CigarcabnitServiceDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/DishwasherRepairDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/EcovacsVacuumCleanerRepairAndServiceDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/FreestandingHomeAppliancesRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/GasRangeRepairDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/HobRepairDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/IntegratedApplianceRepairDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/OvenRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/RefrigeratorRepairInDubaiDetails.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/RoboRockVacuumCleanerRepairAndServiceDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/SmallAppliancesRepairDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/VacuumCleanerRepairDetail.jsx",
+    "src/Components/ServiceDetails/HomeAppDetails/WashingMachineRepairServiceDubaiDetail.jsx",
+    "src/Components/ServiceDetails/KitchenEquipDetails/CookingEquipmentServiceDetail.jsx",
+    "src/Components/ServiceDetails/KitchenEquipDetails/KitchenEquipmentAMCDetail.jsx",
+    "src/Components/ServiceDetails/KitchenEquipDetails/KitchenEquipmentRepairDetail.jsx",
+    "src/Components/ServiceDetails/KitchenEquipDetails/MeatGrinderRepairDetail.jsx",
+    "src/Components/ServiceDetails/KitchenEquipDetails/OvenRepairDetail.jsx",
+    "src/Components/ServiceDetails/KitchenEquipDetails/RationalCommercialKitchenEquipmentRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/KitchenEquipDetails/UnoxCommercialOvenRepairServiceDetail.jsx",
+    "src/Components/ServiceDetails/MEPServiceDetail.jsx",
+    "src/Components/ServiceDetails/PcbRepairServicesDubaiDetail.jsx",
+    "src/Components/ServiceDetails/PlumbingServiceDetail.jsx",
+    "src/Components/ServiceDetails/PortfolioDetail.jsx",
+    "src/Components/ServiceDetails/RefrigerationEquipDetails/CommercialRefrigerationMaintenceDetail.jsx",
+    "src/Components/ServiceDetails/RefrigerationEquipDetails/IceMakerRepairDetail.jsx",
+    "src/Components/ServiceDetails/RefrigerationEquipDetails/RefrigerationAMCServicesDetail.jsx",
+    "src/Components/ServiceDetails/RefrigeratorRepairServiceDetails.jsx",
+    "src/Components/ServiceDetails/ServiceDetails.jsx",
+    "src/Components/ServiceDetails/WashingMachineRepairServiceDubaiDetails.jsx",
+    "src/Components/ServicePageSections/AboutHeroSection.jsx",
+    "src/Components/ServicePageSections/AccordionSection.jsx",
+    "src/Components/ServicePageSections/ActionCardsSection.jsx",
+    "src/Components/ServicePageSections/BeforeAfterSection.jsx",
+    "src/Components/ServicePageSections/BookingFields.jsx",
+    "src/Components/ServicePageSections/BookingForm.jsx",
+    "src/Components/ServicePageSections/BookingModal.jsx",
+    "src/Components/ServicePageSections/BookingSection.jsx",
+    "src/Components/ServicePageSections/CalloutBannerSection.jsx",
+    "src/Components/ServicePageSections/ChecklistSection.jsx",
+    "src/Components/ServicePageSections/ContentCardSection.jsx",
+    "src/Components/ServicePageSections/ContentGridSection.jsx",
+    "src/Components/ServicePageSections/DetailColumnsSection.jsx",
+    "src/Components/ServicePageSections/EmbeddedVideoSection.jsx",
+    "src/Components/ServicePageSections/FeatureDetailSection.jsx",
+    "src/Components/ServicePageSections/MediaGallerySection.jsx",
+    "src/Components/ServicePageSections/MetricCardsSection.jsx",
+    "src/Components/ServicePageSections/ModernBookingSection.jsx",
+    "src/Components/ServicePageSections/NoticeBarSection.jsx",
+    "src/Components/ServicePageSections/NumberedGridSection.jsx",
+    "src/Components/ServicePageSections/PageMetadata.jsx",
+    "src/Components/ServicePageSections/PlanCardsSection.jsx",
+    "src/Components/ServicePageSections/PricingCardsSection.jsx",
+    "src/Components/ServicePageSections/PricingTableSection.jsx",
+    "src/Components/ServicePageSections/ProblemSolutionSection.jsx",
+    "src/Components/ServicePageSections/ProcessCardsSection.jsx",
+    "src/Components/ServicePageSections/ResourceCTASection.jsx",
+    "src/Components/ServicePageSections/SearchableDirectorySection.jsx",
+    "src/Components/ServicePageSections/SectionHeader.jsx",
+    "src/Components/ServicePageSections/ServiceIcon.jsx",
+    "src/Components/ServicePageSections/ServiceTabsNav.jsx",
+    "src/Components/ServicePageSections/SplitHeroSection.jsx",
+    "src/Components/ServicePageSections/SplitListSection.jsx",
+    "src/Components/ServicePageSections/SplitMediaSection.jsx",
+    "src/Components/ServicePageSections/SpotlightSection.jsx",
+    "src/Components/ServicePageSections/StackedServicesPanelSection.jsx",
+    "src/Components/ServicePageSections/TestimonialsSection.jsx",
+    "src/Components/ServicePageSections/TwoColumnInfoSection.jsx",
+    "src/Components/ServicePageSections/WhatsAppIcon.jsx",
+    "src/Components/ServicePageSections/index.js",
+    "src/Components/ServicePageSections/useBookingRequest.js",
+    "src/Components/Services/RefrigratorEquipment/RefrigerationEquipmentCatg.jsx",
+    "src/Components/Services/Services1.jsx",
+    "src/Components/Services/Services2.jsx",
+    "src/Components/Services/Services3.jsx",
+    "src/Components/Services/Services4.jsx",
+    "src/Components/Services/aircondtioning/AirConditioningCatg.jsx",
+    "src/Components/Services/coffeemachine/BlogCoffeeMachine.jsx",
+    "src/Components/Services/coffeemachine/CoffeeMachineCatg.jsx",
+    "src/Components/Services/commercialdishwasher/CommercialDishwasherCatg.jsx",
+    "src/Components/Services/commerciallaundryequipment/CommercialLaundryEquipmentCatg.jsx",
+    "src/Components/Services/homeappliances/ApplianceCategories.jsx",
+    "src/Components/Services/homeappliances/HomeAppliancesCatg.jsx",
+    "src/Components/Services/homeappliances/PriceCardHomeappCat.jsx",
+    "src/Components/Services/kitchenequipment/KitchenEmergencyPpmSection.jsx",
+    "src/Components/Services/kitchenequipment/KitchenEquipmentCategories.jsx",
+    "src/Components/Services/kitchenequipment/KitchenEquipmentCatg.jsx",
+    "src/Components/Services/ovenrepair/OvenEmergencyPpmSection.jsx",
+    "src/Components/ServicesGrid/ServicesGrid.jsx",
+    "src/Components/ServicesGrid/ServicesHeroBanner.jsx",
+    "src/Components/ServicesShowcase/ServicesShowcase.jsx",
+    "src/Components/ServicesShowcase/ServicesShowcaseIcon.jsx",
+    "src/Components/StatementImageSplit/StatementImageSplit.jsx",
+    "src/Components/Team/Team1.jsx",
+    "src/Components/Team/Team2.jsx",
+    "src/Components/TeamDetails/TeamDetails.jsx",
+    "src/Components/Testimonial/Testimonial1.jsx",
+    "src/Components/Testimonial/TestimonialCard.jsx",
+    "src/Components/TonnageCalculator.jsx",
+    "src/Components/TradingSection/TradingSection.jsx",
+    "src/Components/ValueCards/ValueCards.jsx",
+    "src/Components/Video/Video1.jsx",
+    "src/Components/VideoModal/VideoModal.jsx",
+    "src/Components/WaitForOutletReady.jsx",
+    "src/Components/WelcomePopup.jsx",
+    "src/Components/WhyChooseUS/ACWhyChooseUs.jsx",
+    "src/Components/usePreloadImage.js",
+    "src/Layout/Layout2.jsx",
+    "src/Layout/Main.jsx",
+    "src/assets/custom.css",
+    "src/assets/main.css",
+    "src/icons/LogoSvg.jsx",
+    "src/icons/components/AmcAcIcon.jsx",
+    "src/icons/components/ComercialcoffeeIcon.jsx",
+    "src/icons/components/CookingEquipmentServiceIcon.jsx",
+    "src/icons/components/MACIcon.jsx"
+  ],
+  "moved": [
+    {
+      "from": "src/Pages/AboutPage.jsx",
+      "to": "src/screens/AboutPage.jsx"
+    },
+    {
+      "from": "src/Pages/AcAnnualMaintenanceContract.jsx",
+      "to": "src/screens/AcAnnualMaintenanceContract.jsx"
+    },
+    {
+      "from": "src/Pages/AcCalculator.jsx",
+      "to": "src/screens/AcCalculator.jsx"
+    },
+    {
+      "from": "src/Pages/AcMaintenanceDubai.jsx",
+      "to": "src/screens/AcMaintenanceDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/AftronAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/AftronAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/BlueStarAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/BlueStarAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/BrandsPage.jsx",
+      "to": "src/screens/AcPages/AcBrand/BrandsPage.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/BryantAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/BryantAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/ColemenAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/ColemenAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/CoolineAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/CoolineAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/CrafftAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/CrafftAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/DaewooAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/DaewooAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/DaikinAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/DaikinAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/DaikoolAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/DaikoolAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/FujitsuAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/FujitsuAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/GoodmanAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/GoodmanAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/GreeAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/GreeAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/HaierAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/HaierAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/HitachiAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/HitachiAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/LennoxAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/LennoxAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/LgAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/LgAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/McquayAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/McquayAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/MideaAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/MideaAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/MitsubishiAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/MitsubishiAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/NikaiAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/NikaiAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/OGeneralAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/OGeneralAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/PanasonicAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/PanasonicAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/RheemAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/RheemAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/RuudAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/RuudAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/SamsungAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/SamsungAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/SanyoAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/SanyoAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/SkmAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/SkmAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/SubZeroAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/SubZeroAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/SuperGeneralAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/SuperGeneralAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/SupraAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/SupraAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/TCLAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/TCLAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/ToshibaAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/ToshibaAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/TraneAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/TraneAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/WestpointAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/WestpointAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/WhirlpoolAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/WhirlpoolAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/WhiteWestingHouseAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/WhiteWestingHouseAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcBrand/YorkAcRepair.jsx",
+      "to": "src/screens/AcPages/AcBrand/YorkAcRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAcademyCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAcademyCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlBada.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlBada.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlBadaa.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlBadaa.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlBarari.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlBarari.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlBarsha.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlBarsha.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlBarshaSouth.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlBarshaSouth.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlFurjan.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlFurjan.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlJafza.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlJafza.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlKhawaneej.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlKhawaneej.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlMamzar.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlMamzar.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlManara.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlManara.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlMirdif.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlMirdif.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlMizhar.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlMizhar.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlQuoz.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlQuoz.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlQusais.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlQusais.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlRaffa.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlRaffa.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlRashidiya.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlRashidiya.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlSafa.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlSafa.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlSatwa.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlSatwa.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlWahaCommunity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlWahaCommunity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlWarqa.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlWarqa.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlWasl.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlWasl.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlaweer.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlaweer.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInAlkarama.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInAlkarama.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInArabianRanches.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInArabianRanches.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInArabianRanches2.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInArabianRanches2.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInBaySquare.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInBaySquare.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInBurDubai.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInBurDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInBurjKhalifaLake.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInBurjKhalifaLake.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInBusinessBay.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInBusinessBay.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInCedreVillasSiliconOasisDubai.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInCedreVillasSiliconOasisDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDamacHills.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDamacHills.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDeira.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDeira.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDifc.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDifc.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDip.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDip.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDiscoveryGardens.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDiscoveryGardens.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDownTown.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDownTown.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubaiHealthcareCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubaiHealthcareCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubaiHillsEstate.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubaiHillsEstate.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubaiInternationalFinancialCenter.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubaiInternationalFinancialCenter.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubaiInternetCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubaiInternetCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubaiMarina.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubaiMarina.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubaiSportCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubaiSportCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubaiStudioCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubaiStudioCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubailandMazayaQueue.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubailandMazayaQueue.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInDubailandTheVillaPoint.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInDubailandTheVillaPoint.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInEmiratesHills.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInEmiratesHills.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInFlamingoVillas.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInFlamingoVillas.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInGardens.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInGardens.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInHudaiba.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInHudaiba.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInImpz.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInImpz.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInIndexTowerDifc.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInIndexTowerDifc.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInInternationalMediaAndProductionZone.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInInternationalMediaAndProductionZone.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInInvestmentsPark.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInInvestmentsPark.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJBR.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJBR.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJLT.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJLT.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJaeblAliIndustrialArea.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJaeblAliIndustrialArea.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJebelAli.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJebelAli.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJebelAliDip.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJebelAliDip.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJebelAliFreeZone.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJebelAliFreeZone.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJebelAliIndustrialArea.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJebelAliIndustrialArea.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJebelAliVillage.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJebelAliVillage.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJqe.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJqe.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirah.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirah.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahBeachResidence.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahBeachResidence.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahGolfEstates.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahGolfEstates.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahHeights.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahHeights.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahIslands.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahIslands.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahLakeTowers.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahLakeTowers.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahPark.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahPark.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahVillage.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahVillage.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeirahVillageCircle.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeirahVillageCircle.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJumeriahVillageTriangle.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJumeriahVillageTriangle.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJvc.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJvc.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInJvt.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInJvt.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInKnowledgeVillage.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInKnowledgeVillage.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInLayanCommunity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInLayanCommunity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInLimestoneHouseDifc.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInLimestoneHouseDifc.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInMankhool.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInMankhool.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInMediaCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInMediaCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInMetha.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInMetha.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInMotorCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInMotorCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInMudon.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInMudon.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInNadAlHammar.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInNadAlHammar.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInNadAlSheba.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInNadAlSheba.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInOldTown.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInOldTown.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInPalmJumeirah.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInPalmJumeirah.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInProductionCity.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInProductionCity.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInQuozIndustrialArea.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInQuozIndustrialArea.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInRasAlKhorIndustrialArea.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInRasAlKhorIndustrialArea.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInRemraam.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInRemraam.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInRemraam2.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInRemraam2.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInRitz.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInRitz.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInSiliconOasis.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInSiliconOasis.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInSufouh.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInSufouh.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInTheLakes.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInTheLakes.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInTheSprings.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInTheSprings.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInTheViews.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInTheViews.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInTheVilla.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInTheVilla.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInUmmAlSheif.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInUmmAlSheif.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInUmmRamool.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInUmmRamool.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInUmmSuqeim.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInUmmSuqeim.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInVictoryHeights.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInVictoryHeights.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairInsouthRidge.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairInsouthRidge.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairandServiceInEmiratesHills.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairandServiceInEmiratesHills.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairandServiceInTownSquare.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairandServiceInTownSquare.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairinAlJafiliya.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairinAlJafiliya.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairinAlTawar.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairinAlTawar.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairinTheGreens.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairinTheGreens.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/AcRepairinTheMeadows.jsx",
+      "to": "src/screens/AcPages/AcLocation/AcRepairinTheMeadows.jsx"
+    },
+    {
+      "from": "src/Pages/AcPages/AcLocation/CoverageAreaPage.jsx",
+      "to": "src/screens/AcPages/AcLocation/CoverageAreaPage.jsx"
+    },
+    {
+      "from": "src/Pages/AcRepairDubai.jsx",
+      "to": "src/screens/AcRepairDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AcServiceInDubai.jsx",
+      "to": "src/screens/AcServiceInDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AcServiceInDubaiArabic.jsx",
+      "to": "src/screens/AcServiceInDubaiArabic.jsx"
+    },
+    {
+      "from": "src/Pages/AcTonnageCalculator.jsx",
+      "to": "src/screens/AcTonnageCalculator.jsx"
+    },
+    {
+      "from": "src/Pages/AirConditioning.jsx",
+      "to": "src/screens/AirConditioning.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/AdmiralFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/AdmiralFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/AegFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/AegFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/AftronFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/AftronFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/AristonFrideRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/AristonFrideRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BaumaticAppliances.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BaumaticAppliances.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BaumaticRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BaumaticRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BekoFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BekoFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BertazzoniRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BertazzoniRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BlackAndDeckerRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BlackAndDeckerRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BlombergFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BlombergFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BompaniFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BompaniFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BoschHomeAppliance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BoschHomeAppliance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BoschHomeApplianceRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BoschHomeApplianceRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BostonRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BostonRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BrandtFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BrandtFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/BraunRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/BraunRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/CandyRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/CandyRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/DaewooHomeAppliance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/DaewooHomeAppliance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/DaewooHomeApplianceRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/DaewooHomeApplianceRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/DeDietrichFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/DeDietrichFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/DelonghiCoffeeMachineRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/DelonghiCoffeeMachineRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/DysonRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/DysonRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/EcovacsVacuumCleanerRepairAndService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/EcovacsVacuumCleanerRepairAndService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/ElectroluxFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/ElectroluxFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/ElectroluxHomeAppliance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/ElectroluxHomeAppliance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/ElicaAppliancesService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/ElicaAppliancesService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/FaberAppliancesService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/FaberAppliancesService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/FagorFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/FagorFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/FisherPaykelFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/FisherPaykelFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/FosterAppliance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/FosterAppliance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/FosterAppliancesServices.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/FosterAppliancesServices.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/FrankeAppliancesRepairService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/FrankeAppliancesRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/FrigidaireRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/FrigidaireRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/GaggenauFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/GaggenauFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/GeGeneralElectricFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/GeGeneralElectricFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/GibsoneFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/GibsoneFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/GorenjeFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/GorenjeFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/HaierFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/HaierFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/HisenseFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/HisenseFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/HitachiFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/HitachiFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/HomeAppBrandPage.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/HomeAppBrandPage.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/HooverFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/HooverFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/HotpointRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/HotpointRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/IceCreamMachineRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/IceCreamMachineRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/IfbRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/IfbRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/IndesitWashingMachine.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/IndesitWashingMachine.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/JuraCoffeeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/JuraCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/KarcherVacuumRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/KarcherVacuumRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/KelvinatorHomeAppInstallation.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/KelvinatorHomeAppInstallation.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/KenmoreAppliancesService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/KenmoreAppliancesService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/KenwoodStandMixerRepairService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/KenwoodStandMixerRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/KitchenaidRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/KitchenaidRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/KitchenaidStandMixerRepairService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/KitchenaidStandMixerRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/LaGermaniaCookingRangeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/LaGermaniaCookingRangeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/LgFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/LgFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/LiebherrRefrigeratorRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/LiebherrRefrigeratorRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/MarvelFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/MarvelFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/MaytagFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/MaytagFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/MieleFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/MieleFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/NeffFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/NeffFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/PanasonicFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/PanasonicFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/PhilipsRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/PhilipsRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/RoboRockVacuumCleanerRepairAndService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/RoboRockVacuumCleanerRepairAndService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SageRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SageRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SamsungFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SamsungFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SamsungHomeApplianceRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SamsungHomeApplianceRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SanyoHomeAppliance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SanyoHomeAppliance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SearsHomeAppInstallation.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SearsHomeAppInstallation.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SharpHomeAppliancesInstallation.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SharpHomeAppliancesInstallation.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SiemensHomeAppUnstallation.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SiemensHomeAppUnstallation.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SiemensHomeAppliance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SiemensHomeAppliance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SmegFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SmegFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SmegMixerRepairService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SmegMixerRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SpeedQueenWashingMachineRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SpeedQueenWashingMachineRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/SubZeroFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/SubZeroFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/TekaHomeAppInstllation.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/TekaHomeAppInstllation.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/TerimAppliance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/TerimAppliance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/ThemadorAppliancesService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/ThemadorAppliancesService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/ToshibaHomeAppMaintenance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/ToshibaHomeAppMaintenance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/UnimacWashingMachineRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/UnimacWashingMachineRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/VikingAppliancesService.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/VikingAppliancesService.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/WestpointFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/WestpointFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/WhirlpoolFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/WhirlpoolFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/WhiteWestinghouseFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/WhiteWestinghouseFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/WolfHomeAppMaintenance.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/WolfHomeAppMaintenance.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesBrand/ZanussiFridgeRepair.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesBrand/ZanussiFridgeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAcademyCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAcademyCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAlBarsha.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAlBarsha.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAlKaram.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAlKaram.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAlManara.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAlManara.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAlRaffa.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAlRaffa.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAlWahaCommunity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAlWahaCommunity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAlWasl.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAlWasl.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInAlbarari.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInAlbarari.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInArabianRanches.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInArabianRanches.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInArabianRanches2.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInArabianRanches2.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInBurDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInBurDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInCedreVillasSiliconOasisDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInCedreVillasSiliconOasisDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDeira.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDeira.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDifc.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDifc.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDip.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDip.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiInternetCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiInternetCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiMarina.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiMarina.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiMediaCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiMediaCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiMotorCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiMotorCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiSiliconOasis.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiSiliconOasis.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiSportCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiSportCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiStudioCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubaiStudioCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubailandMazayaQueuePoint.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubailandMazayaQueuePoint.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInDubailandTheVilla.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInDubailandTheVilla.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInFlamingoVillasDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInFlamingoVillasDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInHudaiba.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInHudaiba.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInImpz.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInImpz.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInIndexTowerDifc.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInIndexTowerDifc.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJbr.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJbr.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJbrDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJbrDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAli.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAli.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAliDip.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAliDip.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAliFreeZone.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAliFreeZone.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAliIndustrialArea.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJebelAliIndustrialArea.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJge.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJge.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahBeachResidence.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahBeachResidence.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahLakeTowers.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahLakeTowers.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahPark.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahPark.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahVillageCircle.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahVillageCircle.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahVillageTriangle.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeirahVillageTriangle.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeriahDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeriahDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeriahHeights.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJumeriahHeights.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJvc.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJvc.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInJvt.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInJvt.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInLayanComminity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInLayanComminity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInMankhool.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInMankhool.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInMeadows.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInMeadows.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInMudon.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInMudon.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInNadAlSheba.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInNadAlSheba.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInOudMetha.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInOudMetha.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInTheGreens.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInTheGreens.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInTheRitzCarltonDifc.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInTheRitzCarltonDifc.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInTheSprings.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInTheSprings.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInTheVilla.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInTheVilla.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInUmmAlSheif.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInUmmAlSheif.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/ApplianceServiceInUmmSuqeim.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/ApplianceServiceInUmmSuqeim.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInAlGhadeerCommunity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInAlGhadeerCommunity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInAlMamzar.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInAlMamzar.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInAlMizhar.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInAlMizhar.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInBusinessBay.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInBusinessBay.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInDamacHills.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInDamacHills.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInDubaiHillsEstate.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInDubaiHillsEstate.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInDubaiProductionCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInDubaiProductionCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInInternationalMediaAndProductionZone.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInInternationalMediaAndProductionZone.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInLimestoneHouseDifc.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInLimestoneHouseDifc.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInTheGardens.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInTheGardens.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServiceInTownSquare.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServiceInTownSquare.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlBada.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlBada.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlBadaa.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlBadaa.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlBarshaSouth.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlBarshaSouth.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlFurjan.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlFurjan.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlJafiliya.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlJafiliya.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlSafa.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlSafa.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlSatwa.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlSatwa.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInAlSufouh.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInAlSufouh.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInDiscoveryGardens.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInDiscoveryGardens.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInDubaiHealthcareCity.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInDubaiHealthcareCity.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInDubaiInvestmentsPark.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInDubaiInvestmentsPark.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInDubailandMazaya.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInDubailandMazaya.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInEmiratesHills.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInEmiratesHills.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInFalconCityDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInFalconCityDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInJebelAliVillage.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInJebelAliVillage.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInJlt.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInJlt.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirah.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirah.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirahGolfEstates.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirahGolfEstates.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirahIslands.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirahIslands.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirahVillage.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInJumeirahVillage.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInPalmJumeirah.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInPalmJumeirah.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInRemraam.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInRemraam.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInTecom.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInTecom.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInTheLakes.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInTheLakes.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInTheViews.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInTheViews.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesInVictoryHeights.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesInVictoryHeights.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/AppliancesServicesJumeirah.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/AppliancesServicesJumeirah.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/FridgeRepairDubaiMarina.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/FridgeRepairDubaiMarina.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/FridgeRepairInDubaiMarina.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/FridgeRepairInDubaiMarina.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/HomeAppliancesServiceCentreInJltDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/HomeAppliancesServiceCentreInJltDubai.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/HomeCoveragePage.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/HomeCoveragePage.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/WashingMachineRepairAlBarsha.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/WashingMachineRepairAlBarsha.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/WashingMachineRepairBusinessBay.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/WashingMachineRepairBusinessBay.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/WashingMachineRepairInAlQuoz.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/WashingMachineRepairInAlQuoz.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/WashingMachineRepairInDubaiMarina.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/WashingMachineRepairInDubaiMarina.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/WashingMachineRepairPalmJumeirah.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/WashingMachineRepairPalmJumeirah.jsx"
+    },
+    {
+      "from": "src/Pages/AppliancesPage/AppliancesLocation/WashingMachineRepairTownDubai.jsx",
+      "to": "src/screens/AppliancesPage/AppliancesLocation/WashingMachineRepairTownDubai.jsx"
+    },
+    {
+      "from": "src/Pages/B2bServicesPage.jsx",
+      "to": "src/screens/B2bServicesPage.jsx"
+    },
+    {
+      "from": "src/Pages/BlogDetailsPage.jsx",
+      "to": "src/screens/BlogDetailsPage.jsx"
+    },
+    {
+      "from": "src/Pages/BlogPage.jsx",
+      "to": "src/screens/BlogPage.jsx"
+    },
+    {
+      "from": "src/Pages/Career/Career.jsx",
+      "to": "src/screens/Career/Career.jsx"
+    },
+    {
+      "from": "src/Pages/Career/JobDetails.jsx",
+      "to": "src/screens/Career/JobDetails.jsx"
+    },
+    {
+      "from": "src/Pages/Career/css/career.css",
+      "to": "src/screens/Career/css/career.css"
+    },
+    {
+      "from": "src/Pages/CloudApi.jsx",
+      "to": "src/screens/CloudApi.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachine.jsx",
+      "to": "src/screens/CoffeeMachine.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/BrevilleCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/BrevilleCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/DelonghiCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/DelonghiCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/FrankeCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/FrankeCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/GaggiaCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/GaggiaCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/JuraCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/JuraCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/LaMarzoccoCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/LaMarzoccoCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/LelitCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/LelitCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/MerakiCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/MerakiCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/NespressoCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/NespressoCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/PhilipsCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/PhilipsCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/ProfitecCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/ProfitecCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/SageCoffeeRepair.jsx",
+      "to": "src/screens/CoffeeMachinePages/Brands/SageCoffeeRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CoffeeMachinePages/Brands/index.js",
+      "to": "src/screens/CoffeeMachinePages/Brands/index.js"
+    },
+    {
+      "from": "src/Pages/CoffeeMachineServiceCenterInDubai.jsx",
+      "to": "src/screens/CoffeeMachineServiceCenterInDubai.jsx"
+    },
+    {
+      "from": "src/Pages/ColdRoomRepair.jsx",
+      "to": "src/screens/ColdRoomRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CommercialCoffeeMachineRepair.jsx",
+      "to": "src/screens/CommercialCoffeeMachineRepair.jsx"
+    },
+    {
+      "from": "src/Pages/CommercialDishwasherServices.jsx",
+      "to": "src/screens/CommercialDishwasherServices.jsx"
+    },
+    {
+      "from": "src/Pages/CommercialLaundaryEquipmentPage.jsx",
+      "to": "src/screens/CommercialLaundaryEquipmentPage.jsx"
+    },
+    {
+      "from": "src/Pages/CommercialLaundryEquipPages/CommercialLaundryEquipmentService.jsx",
+      "to": "src/screens/CommercialLaundryEquipPages/CommercialLaundryEquipmentService.jsx"
+    },
+    {
+      "from": "src/Pages/CommercialLaundryEquipPages/CommercialWashingMachineRepair.jsx",
+      "to": "src/screens/CommercialLaundryEquipPages/CommercialWashingMachineRepair.jsx"
+    },
+    {
+      "from": "src/Pages/ContactPage.jsx",
+      "to": "src/screens/ContactPage.jsx"
+    },
+    {
+      "from": "src/Pages/Dubai/AcRepairNearMe.jsx",
+      "to": "src/screens/Dubai/AcRepairNearMe.jsx"
+    },
+    {
+      "from": "src/Pages/Dubai/NearMe.jsx",
+      "to": "src/screens/Dubai/NearMe.jsx"
+    },
+    {
+      "from": "src/Pages/Dubai/RefrigeratorRepairNearMe.jsx",
+      "to": "src/screens/Dubai/RefrigeratorRepairNearMe.jsx"
+    },
+    {
+      "from": "src/Pages/Dubai/WashingMachineRepairNearMe.jsx",
+      "to": "src/screens/Dubai/WashingMachineRepairNearMe.jsx"
+    },
+    {
+      "from": "src/Pages/DubaiAcServicePriceList.jsx",
+      "to": "src/screens/DubaiAcServicePriceList.jsx"
+    },
+    {
+      "from": "src/Pages/ElectricalService.jsx",
+      "to": "src/screens/ElectricalService.jsx"
+    },
+    {
+      "from": "src/Pages/FajPriceList.jsx",
+      "to": "src/screens/FajPriceList.jsx"
+    },
+    {
+      "from": "src/Pages/Faqs.jsx",
+      "to": "src/screens/Faqs.jsx"
+    },
+    {
+      "from": "src/Pages/Home.jsx",
+      "to": "src/screens/Home.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/AppliancesMaintenanceContract.jsx",
+      "to": "src/screens/HomeAppPages/AppliancesMaintenanceContract.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/BBQService.jsx",
+      "to": "src/screens/HomeAppPages/BBQService.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/CigarcabnitService.jsx",
+      "to": "src/screens/HomeAppPages/CigarcabnitService.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/DishwasherRepair.jsx",
+      "to": "src/screens/HomeAppPages/DishwasherRepair.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/FreestandingHomeAppliancesRepairService.jsx",
+      "to": "src/screens/HomeAppPages/FreestandingHomeAppliancesRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/GasRangeRepairService.jsx",
+      "to": "src/screens/HomeAppPages/GasRangeRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/HobRepair.jsx",
+      "to": "src/screens/HomeAppPages/HobRepair.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/IntegratedApplianceRepair.jsx",
+      "to": "src/screens/HomeAppPages/IntegratedApplianceRepair.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/OvenRepairService.jsx",
+      "to": "src/screens/HomeAppPages/OvenRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/RefrigeratorRepairInDubai.jsx",
+      "to": "src/screens/HomeAppPages/RefrigeratorRepairInDubai.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/SmallAppliancesRepair.jsx",
+      "to": "src/screens/HomeAppPages/SmallAppliancesRepair.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/VacuumCleanerRepair.jsx",
+      "to": "src/screens/HomeAppPages/VacuumCleanerRepair.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppPages/WashingMachineRepairServiceDubai.jsx",
+      "to": "src/screens/HomeAppPages/WashingMachineRepairServiceDubai.jsx"
+    },
+    {
+      "from": "src/Pages/HomeAppliancesPage.jsx",
+      "to": "src/screens/HomeAppliancesPage.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipPages/CookingEquipmentService.jsx",
+      "to": "src/screens/KitchenEquipPages/CookingEquipmentService.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipPages/KitchenEquipmentAMC.jsx",
+      "to": "src/screens/KitchenEquipPages/KitchenEquipmentAMC.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipPages/KitchenEquipmentRepair.jsx",
+      "to": "src/screens/KitchenEquipPages/KitchenEquipmentRepair.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipPages/MeatGrinderRepair.jsx",
+      "to": "src/screens/KitchenEquipPages/MeatGrinderRepair.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipPages/OvenRepair.jsx",
+      "to": "src/screens/KitchenEquipPages/OvenRepair.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipPages/RationalCommercialKitchenEquipmentRepairService.jsx",
+      "to": "src/screens/KitchenEquipPages/RationalCommercialKitchenEquipmentRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipPages/UnoxCommercialOvenRepairService.jsx",
+      "to": "src/screens/KitchenEquipPages/UnoxCommercialOvenRepairService.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipmentPage.jsx",
+      "to": "src/screens/KitchenEquipmentPage.jsx"
+    },
+    {
+      "from": "src/Pages/KitchenEquipmentsAMC.jsx",
+      "to": "src/screens/KitchenEquipmentsAMC.jsx"
+    },
+    {
+      "from": "src/Pages/LandingPages/CoffeeMachineLandingPage.jsx",
+      "to": "src/screens/LandingPages/CoffeeMachineLandingPage.jsx"
+    },
+    {
+      "from": "src/Pages/MEPService.jsx",
+      "to": "src/screens/MEPService.jsx"
+    },
+    {
+      "from": "src/Pages/NotFound.jsx",
+      "to": "src/screens/NotFound.jsx"
+    },
+    {
+      "from": "src/Pages/Orphan.jsx",
+      "to": "src/screens/Orphan.jsx"
+    },
+    {
+      "from": "src/Pages/OurHistoryPage.jsx",
+      "to": "src/screens/OurHistoryPage.jsx"
+    },
+    {
+      "from": "src/Pages/OurTeamPage.jsx",
+      "to": "src/screens/OurTeamPage.jsx"
+    },
+    {
+      "from": "src/Pages/OurVisionOurMissionPage.jsx",
+      "to": "src/screens/OurVisionOurMissionPage.jsx"
+    },
+    {
+      "from": "src/Pages/PcbRepairServicesDubai.jsx",
+      "to": "src/screens/PcbRepairServicesDubai.jsx"
+    },
+    {
+      "from": "src/Pages/PlumbingService.jsx",
+      "to": "src/screens/PlumbingService.jsx"
+    },
+    {
+      "from": "src/Pages/PortfolioPage.jsx",
+      "to": "src/screens/PortfolioPage.jsx"
+    },
+    {
+      "from": "src/Pages/PrivacyPolicyPage.jsx",
+      "to": "src/screens/PrivacyPolicyPage.jsx"
+    },
+    {
+      "from": "src/Pages/ProjectPage.jsx",
+      "to": "src/screens/ProjectPage.jsx"
+    },
+    {
+      "from": "src/Pages/RefrigerationEquipPages/CommercialRefrigerationMaintence.jsx",
+      "to": "src/screens/RefrigerationEquipPages/CommercialRefrigerationMaintence.jsx"
+    },
+    {
+      "from": "src/Pages/RefrigerationEquipPages/IceMakerRepair.jsx",
+      "to": "src/screens/RefrigerationEquipPages/IceMakerRepair.jsx"
+    },
+    {
+      "from": "src/Pages/RefrigerationEquipPages/RefrigerationAMCServices.jsx",
+      "to": "src/screens/RefrigerationEquipPages/RefrigerationAMCServices.jsx"
+    },
+    {
+      "from": "src/Pages/RefrigerationEquipmentCategory.jsx",
+      "to": "src/screens/RefrigerationEquipmentCategory.jsx"
+    },
+    {
+      "from": "src/Pages/RefundPolicyPage.jsx",
+      "to": "src/screens/RefundPolicyPage.jsx"
+    },
+    {
+      "from": "src/Pages/ServicesPage.jsx",
+      "to": "src/screens/ServicesPage.jsx"
+    },
+    {
+      "from": "src/Pages/TermsConditionsPage.jsx",
+      "to": "src/screens/TermsConditionsPage.jsx"
+    },
+    {
+      "from": "src/Pages/TestimonialsPage.jsx",
+      "to": "src/screens/TestimonialsPage.jsx"
+    },
+    {
+      "from": "src/Pages/WhoWeArePage.jsx",
+      "to": "src/screens/WhoWeArePage.jsx"
+    }
+  ],
+  "removed": [
+    ".htaccess",
+    "backup of worker prerender.js",
+    "index.html",
+    "src/Components/ScrollToTop.jsx",
+    "src/Routes/Routes.jsx",
+    "src/Routes/allComponents.jsx",
+    "src/Routes/preloadRoutes.js",
+    "src/Routes/utils.jsx",
+    "src/main.jsx",
+    "vite.config.js"
+  ]
+}

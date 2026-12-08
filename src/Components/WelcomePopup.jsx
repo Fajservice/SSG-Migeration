@@ -1,3 +1,5 @@
+"use client";
+
 import { usePopup } from './PopupContext';
 import './WelcomePopup.css';
 import { useEffect } from 'react';

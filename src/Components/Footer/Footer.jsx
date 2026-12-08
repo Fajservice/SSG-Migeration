@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo, useId } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 import FAJLogoSVG from "../../icons/FAJLogoSVG";
 import {
@@ -44,7 +46,7 @@ const FooterLink = ({ item }) => {
 	return (
 		<Link
 			className={linkClassName}
-			to={item.to}
+			href={item.to} prefetch={false}
 		>
 			{item.highlighted && <Icons.Cart />}
 
@@ -221,7 +223,7 @@ const Footer = ({
 					<div className="site-footer__brand">
 						<Link
 							className="site-footer__logo"
-							to="/"
+							href="/" prefetch={false}
 							aria-label="FAJ Technical Services home"
 						>
 							<img src="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/6f6a67bf-cd1a-4aff-bc10-6ed4b5017700/full" alt="FAJ LOGO" />

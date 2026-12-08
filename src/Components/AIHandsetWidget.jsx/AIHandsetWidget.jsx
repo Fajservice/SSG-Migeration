@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useCallback } from 'react';
 import './AIHandsetWidget.css';
-import aiicon from '/img/icons/aiicon.png';
+const aiicon = "/img/icons/aiicon.png";
 
 const AIHandsetWidget = () => {
   const popupRef = useRef(null);

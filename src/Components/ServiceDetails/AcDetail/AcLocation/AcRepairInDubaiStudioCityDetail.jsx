@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
@@ -38,15 +40,15 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const AcRepairInDubaiStudioCityDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcRepairInDubaiStudioCityDetail = ({ subtitle, title, reviewsbg }) => {
 
     // For SEO
-    const metatitle = String(titleSeo || "Best AC Repair and Maintenance Service in Dubai Studio City");
-    const metadescription = String(description || "Do you need AC repair and services in Dubai Studio City? Call 043300002 for central, ceiling, and FCU air conditioner cleaning & maintenance near you");
-    const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-    const metaKeyword = String(Keyword || "AC Repair in Dubai Studio City, Air Conditioning Service in Dubai Studio City, Air Con Maintenance & AC Installation in Dubai Studio City");
-    const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-studio-city/");
-    const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public");
+
+
+
+
+
+
 
     subtitle = "Testimonial"
     title = "What our clients say About Us"
@@ -83,8 +85,8 @@ const AcRepairInDubaiStudioCityDetail = ({ subtitle, title, reviewsbg, titleSeo,
         const fetchData = async () => {
             try {
                 const [faqsResponse, testimonialsResponse] = await Promise.all([
-                    fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlBadaa.json`),
-                    fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
+                    fetch(`/data/AcData/AcFaqs/AcLocation/AcRepairInAlBadaa.json`),
+                    fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`)
                 ]);
 
                 const faqsData = await faqsResponse.json();
@@ -105,28 +107,6 @@ const AcRepairInDubaiStudioCityDetail = ({ subtitle, title, reviewsbg, titleSeo,
 
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>{metatitle}</title>
-                    <meta name="description" content={metadescription}></meta>
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href={metaURL} />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:title" content={metatitle} />
-                    <meta property="og:description" content={metadescription} />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:image" content={metaImage} />
-                    {/* Twitter Card */}
-                    <meta name="twitter:card" content="summary_large_image" />
-                    <meta name="twitter:title" content={metatitle} />
-                    <meta name="twitter:description" content={metadescription} />
-                    <meta name="twitter:image" content={metaImage} />
-
-                </Helmet>
-            </HelmetProvider>
             <HeaderForm />
             <div className="cs_service_details">
 
@@ -154,7 +134,7 @@ const AcRepairInDubaiStudioCityDetail = ({ subtitle, title, reviewsbg, titleSeo,
                         <div className="row gx-md-5 expert_section_wrapper">
                             <div className="col-md-6">
                                 <h2 className="cs_fs_24 mb-1 text-align-left">Best AC Repair in Dubai Studio City</h2>
-                                <p className="mb-2">When it comes to <Link to="/services/air-conditioning-repair/ac-service/"><b>AC repair</b></Link> near me in Dubai Studio City, it’s essential to hire a professional and trustworthy <Link to="/services/air-conditioning-repair/ac-service/"><b>AC technician</b></Link> near me for your home AC or office AC.</p>
+                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC repair</b></Link> near me in Dubai Studio City, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
                                 <p>We specialise in air conditioner (AC) repair, service, and maintenance near me in Dubai Studio City. The FAJ team is dedicated to ensuring a comfortable temperature all year round.</p>
                                 <h2 className="cs_fs_24 text-align-left">Signs You Need An AC Service</h2>
                                 <p className="mb-2">If you notice any of these signs, please contact us via WhatsApp. We are here to assist your AC cooling system in achieving optimal efficiency.</p>
@@ -201,7 +181,7 @@ const AcRepairInDubaiStudioCityDetail = ({ subtitle, title, reviewsbg, titleSeo,
                     <div className="container">
                         <h2 className="cs_fs_30">Why is AC Maintenance Service Important in Dubai Studio City?</h2>
                         <p>
-                            Regular air conditioner (AC) maintenance service in Dubai Studio City is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link to="/services/air-conditioning-repair/ac-service/">AC maintenance</Link> near you in Dubai Studio City, contact us.
+                            Regular air conditioner (AC) maintenance service in Dubai Studio City is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>AC maintenance</Link> near you in Dubai Studio City, contact us.
                         </p>
 
                         <div className="row align-items-center">

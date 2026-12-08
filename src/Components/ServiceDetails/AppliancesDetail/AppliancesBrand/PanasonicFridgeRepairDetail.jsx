@@ -1,7 +1,9 @@
+"use client";
+
 
 import { useEffect, useRef, useState } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -36,14 +38,14 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const PanasonicFridgeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL, Image }) => {
+const PanasonicFridgeRepairDetail = ({ subtitle, title, reviewsbg }) => {
 
-    const metatitle = String(titleSeo || "Panasonic Fridge Repair and Washing Machine Service in Dubai ");
-    const metadescription = String(description || "If you need reliable Panasonic fridge repair in Dubai, Call us now for Panasonic washing machine, dishwasher, and refrigerator repair center & service.");
-    const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-    const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/The-Most-Common-Reasons-for-Appliance-Breakdowns/public");
-    const metaKeyword = String(Keyword || "Panasonic Fridge Repair Dubai, Panasonic Washing Machine Repair Dubai, Panasonic Cooker Repair Dubai, Panasonic Oven Repair Dubai, Panasonic Appliances Maintenance Dubai, Panasonic Refrigerator Service Dubai");
-    const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/brands/panasonic/");
+
+
+
+
+
+
 
 
     subtitle = "Testimonial"
@@ -82,8 +84,8 @@ const PanasonicFridgeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, des
         const fetchData = async () => {
             try {
                 const [faqsResponse, testimonialsResponse] = await Promise.all([
-                    fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
-                    fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
+                    fetch(`/data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
+                    fetch(`/data/AppliancesData/AppliancesTestimonial/AppliancesTestimonials.json`)
                 ]);
 
                 const faqsData = await faqsResponse.json();
@@ -135,29 +137,6 @@ const PanasonicFridgeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, des
     };
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>Panasonic Fridge Repair in Dubai | Washing Machine Service</title>
-                    <meta name="description" content="If you need reliable Panasonic fridge repair in Dubai, call 043300002 for Panasonic washing machine, dishwasher, and refrigerator repair center & service."></meta>
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href="https://www.fajservices.ae/services/home-appliances-repair/brands/panasonic/" />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:title" content="Panasonic Fridge Repair in Dubai | Washing Machine Service" />
-                    <meta property="og:description" content="If you need reliable Panasonic fridge repair in Dubai, call 043300002 for Panasonic washing machine, dishwasher, and refrigerator repair center & service." />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:image" content={metaImage} />
-
-                    {/* Twitter Card */}
-                    <meta name="twitter:card" content="summary_large_image" />
-                    <meta name="twitter:title" content="Panasonic Fridge Repair in Dubai | Washing Machine Service" />
-                    <meta name="twitter:description" content="If you need reliable Panasonic fridge repair in Dubai, call 043300002 for Panasonic washing machine, dishwasher, and refrigerator repair center & service." />
-                    <meta name="twitter:image" content={metaImage} />
-                    
-                </Helmet>
-            </HelmetProvider>
             <HeaderForm />
 
             <div className="cs_service_details">
@@ -496,7 +475,7 @@ const PanasonicFridgeRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, des
                                     </div>
                                     <div className="usptext">
                                         <h3>Feeling Of Calm</h3>
-                                        <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>,  you get year-round service to keep your Panasonic appliance running smoothly and reliably.</p>
+                                        <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>,  you get year-round service to keep your Panasonic appliance running smoothly and reliably.</p>
                                     </div>
                                 </div>
 

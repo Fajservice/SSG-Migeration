@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from 'react';
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 import { getCloudflareImageUrl } from '../../../utils/cloudflareImages';
 import SectionHeader from '../../ServicePageSections/SectionHeader';
 import './ApplianceCategories.css';
@@ -32,7 +34,7 @@ function ApplianceCategories() {
         <div className="appliance-pills-grid">
           {categories.map((category, index) => (
             <Link
-              to={category.link}
+              href={category.link} prefetch={false}
               key={index}
               className="appliance-pill-card"
             >

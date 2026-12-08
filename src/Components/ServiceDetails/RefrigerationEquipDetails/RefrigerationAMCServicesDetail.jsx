@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -30,14 +32,14 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const RefrigerationAMCServicesDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL, Image }) => {
+const RefrigerationAMCServicesDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Refrigeration Annual Maintenance Contract Services in Dubai");
-  const metadescription = String(description || "FAJ offers commercial refrigeration, including restaurant, hotel, hospital freezer, chiller, cold room, refrigerator annual maintenance contract services Dubai");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "Refrigeration Annual Maintenance Contract Service");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/refrigeration-equipment/commercial-refrigeration-maintenance-contract-services/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/techfridge/public");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -87,9 +89,9 @@ const RefrigerationAMCServicesDetail = ({ subtitle, title, reviewsbg, titleSeo, 
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/RefrigerationEquipData/FAQs/RefrigerationAMCServicesFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/RefrigerationEquipData/Testmonials/RefrigerationAMCServicesTestimonial.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/RefrigerationEquipData/FAQs/RefrigerationAMCServicesFaqs.json`),
+          fetch(`/data/RefrigerationEquipData/Testmonials/RefrigerationAMCServicesTestimonial.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -112,26 +114,9 @@ const RefrigerationAMCServicesDetail = ({ subtitle, title, reviewsbg, titleSeo, 
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">
+      <>
+        <>
+<script type="application/ld+json">
             {JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Service",
@@ -146,7 +131,7 @@ const RefrigerationAMCServicesDetail = ({ subtitle, title, reviewsbg, titleSeo, 
               }
             })}
           </script>
-          <script type="application/ld+json">
+<script type="application/ld+json">
             {JSON.stringify(
               {
                 "@context": "https://schema.org",
@@ -224,9 +209,8 @@ const RefrigerationAMCServicesDetail = ({ subtitle, title, reviewsbg, titleSeo, 
                 }]
               })}
           </script>
-
-        </Helmet>
-      </HelmetProvider>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">

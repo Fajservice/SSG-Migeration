@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,34 +42,14 @@ const AcRepairInArabianRanchesDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo ||
-			"Emergency AC Repair and Service in Arabian Ranches with Expert",
-	);
-	const metadescription = String(
-		description ||
-			"Looking for the best AC repair & service in Arabian Ranches, Dubai? Call 043300002 for LG AC & Carrier air conditioning repair & maintenance near you",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Repair in Arabian Ranches, Air Conditioning Service in Arabian Ranches, Air Con Maintenance & AC Installation in Arabian Ranches",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/arabian-ranches/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -105,10 +87,10 @@ const AcRepairInArabianRanchesDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInArabianRanches.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInArabianRanches.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -129,27 +111,6 @@ const AcRepairInArabianRanchesDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -168,11 +129,11 @@ const AcRepairInArabianRanchesDetail = ({
 						</p>
 						<p>
 							Ever since 2010,{" "}
-							<Link to="https://www.fajservices.ae">
+							<Link href="https://www.fajservices.ae" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							has been serving customers all over Dubai. We offer{" "}
-							<Link to="https://www.fajservices.ae/services/air-conditioning-repair/">
+							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/" prefetch={false}>
 								AC repair
 							</Link>
 							, AC cleaning, AC maintenance and AC installation in Arabian
@@ -394,7 +355,7 @@ const AcRepairInArabianRanchesDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											Our{" "}
-											<Link to="/annual-maintenance-contract">AMC plans</Link>{" "}
+											<Link href="/annual-maintenance-contract" prefetch={false}>AMC plans</Link>{" "}
 											include scheduled inspections, preventive servicing, and
 											priority technical support to help keep your AC running
 											throughout the year.
@@ -639,7 +600,7 @@ const AcRepairInArabianRanchesDetail = ({
 							<div className="col-xl-6">
 								<p>
 									An AC failure during Dubai's hot weather needs immediate
-									attention. At <Link to="/">FAJ Technical Services L.L.C</Link>{" "}
+									attention. At <Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link>{" "}
 									our emergency repair service helps restore cooling quickly and
 									prevents further damage to your system.
 								</p>

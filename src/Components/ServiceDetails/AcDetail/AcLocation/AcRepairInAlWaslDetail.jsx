@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
@@ -42,33 +44,14 @@ const AcRepairInAlWaslDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Repair and Maintenance Servicing in Al Wasl",
-	);
-	const metadescription = String(
-		description ||
-			"Dial 043300002 for the low cost AC repair & services in Al Wasl, Dubai. We specialize in HVAC and split AC maintenance & fix A/C error near you in Dubai",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Service in Al Wasl, AC Repair in Al Wasl, AC Maintenance in Al Wasl, Air Conditioning Company in Al Wasl, Best AC Services in Al Wasl, Split AC Repair in Al Wasl, Central AC Repair in Al Wasl",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-wasl/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -106,10 +89,10 @@ const AcRepairInAlWaslDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlWasl.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlWasl.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -129,27 +112,6 @@ const AcRepairInAlWaslDetail = ({
 	}, []);
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -167,7 +129,7 @@ const AcRepairInAlWaslDetail = ({
 							comfort can quickly suffer.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been
 							providing air conditioning services in Dubai since 2010. Our AC
 							technicians handle cooling problems, airflow issues, water leaks,
 							electrical faults, cleaning and routine maintenance in Al Wasl and
@@ -200,7 +162,7 @@ const AcRepairInAlWaslDetail = ({
 								</p>
 								<p>
 									FAJ Technical Services L.L.C provides{" "}
-									<Link to="/services/air-conditioning-repair/ac-service/">
+									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 										AC Repair
 									</Link>
 									, AC Maintenance and Air Conditioning Services in Al Wasl. Our
@@ -397,7 +359,7 @@ const AcRepairInAlWaslDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											An{" "}
-											<Link to="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>{" "}
 											offers regular maintenance and scheduled inspections.

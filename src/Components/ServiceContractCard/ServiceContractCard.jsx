@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo, useId, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 import {
   getCloudflareImageSrcSet,
@@ -280,7 +282,7 @@ const ServiceContractCard = ({
             </ul>
 
             <ScrollSlide direction="up" delay={0.45}>
-              <Link className="service-contract-card__cta" to={ctaTo}>
+              <Link className="service-contract-card__cta" href={ctaTo} prefetch={false}>
                 <span>{ctaLabel}</span>
                 <ArrowIcon />
               </Link>

@@ -1,11 +1,11 @@
-import { Link } from 'react-router-dom'
+import Link from "next/link";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
 const AMCbutton = () => {
     return (
         <div>
             <Link
-                to="/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+                href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}
                 className="ac-service-btn"
                 aria-label="AC Repair & Services"
             >

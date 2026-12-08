@@ -1,39 +1,20 @@
-import { Link, useParams } from "react-router-dom";
+"use client";
+
+import Link from "next/link";
+import { htmlToDOM } from "html-react-parser";
 import { useEffect, useState, useMemo } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import { createClient } from "@supabase/supabase-js";
 import TonnageCalculator from "../TonnageCalculator";
 import BlogArticleSidebar from "./BlogArticleSidebar";
+import { getCloudflareImageUrl } from "../../utils/cloudflareImages";
 import "./BlogDetails.css";
-const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
-const supabase = createClient(
-  import.meta.env.VITE_SUPABASE_URL,
-  import.meta.env.VITE_SUPABASE_ANON_KEY
-);
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const supabase = supabaseUrl && supabaseKey ? createClient(supabaseUrl, supabaseKey) : null;
 
-const getImageSrc = (imgPath) => {
-  if (!imgPath) return '';
-  if (imgPath.startsWith('https')) return imgPath;
-
-  let variant = 'mobile';
-
-  if (typeof window !== 'undefined') {
-    const width = window.innerWidth;
-    const realWidth = width;
-    if (realWidth > 1200) {
-      variant = 'large';
-    } else if (realWidth > 768) {
-      variant = 'desktop';
-    } else if (realWidth > 480) {
-      variant = 'tablet';
-    } else {
-      variant = 'mobile';
-    }
-  }
-
-  return `${CDN}/${imgPath}/${variant}`;
-};
+const getImageSrc = (imgPath) => getCloudflareImageUrl(imgPath, "desktop");
 const FacebookIcon = ({ size = 14, color = "currentColor" }) => (
   <svg width={size} height={size} viewBox="0 0 320 512" fill={color}>
     <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" />
@@ -92,20 +73,8 @@ const renderBannerImg = (imgValue, altText) => {
   );
 };
 
-const BlogDetails = ({
-  titleSeo,
-  description,
-  Author,
-  Keyword,
-  URL,
-  blogPostData = null,
-  allPostsData = [],
-}) => {
-  const { slug } = useParams();
-  const [blogPost, setBlogPost] = useState(blogPostData);
-  const [allPosts, setAllPosts] = useState(allPostsData);
-  const [loading, setLoading] = useState(!blogPostData);
-  const [error, setError] = useState(null);
+const BlogDetails = ({ blogPost, allPosts }) => {
+  const { slug } = blogPost;
 
   // Comments state
   const [comments, setComments] = useState([]);
@@ -115,12 +84,9 @@ const BlogDetails = ({
   const [submitting, setSubmitting] = useState(false);
   const [formErrors, setFormErrors] = useState({});
 
-  const cleanSlug = slug.replace(/\/$/, "");
+  const cleanSlug = slug;
 
-  const shareUrl = useMemo(() =>
-    blogPost ? `${window.location.origin}/blog/${slug}` : '',
-    [blogPost, slug]
-  );
+  const shareUrl = "https://www.fajservices.ae/blog/" + slug;
 
   const blogTitle = useMemo(() =>
     blogPost?.sec_one_h2 || blogPost?.title || '',
@@ -131,42 +97,9 @@ const BlogDetails = ({
     `Hello FAJ Services! Check this out: ${blogTitle} - ${shareUrl}`,
     [blogTitle, shareUrl]
   );
-  useEffect(() => {
-    if (blogPostData) {
-      setBlogPost(blogPostData);
-      setAllPosts(allPostsData);
-      setError(null);
-      setLoading(false);
-      return;
-    }
-
-    const fetchData = async () => {
-      try {
-        const response = await fetch(`${import.meta.env.BASE_URL}data/blog.json`);
-        const data = await response.json();
-        setAllPosts(data);
-        const post = data.find(item => item.slug === slug);
-        if (post) {
-          setBlogPost(post);
-        } else {
-          if (data && data.length > 0) {
-            setBlogPost(data[0]);
-          } else {
-            setError("No blog posts available");
-          }
-        }
-      } catch (err) {
-        setError("Failed to load blog post");
-        console.error("Error loading blog post:", err);
-      } finally {
-        setLoading(false);
-      }
-    };
-    fetchData();
-  }, [allPostsData, blogPostData, slug]);
 
   useEffect(() => {
-    if (!slug) return;
+    if (!supabase || !slug) return;
     const fetchComments = async () => {
       setCommentsLoading(true);
       const { data, error } = await supabase
@@ -179,7 +112,6 @@ const BlogDetails = ({
       setCommentsLoading(false);
     };
     fetchComments();
-    console.log("Fetched comments for slug:", slug);
   }, [slug]);
 
   const handleFormChange = (e) => {
@@ -202,6 +134,10 @@ const BlogDetails = ({
 
   const handleCommentSubmit = async (e) => {
     e.preventDefault();
+    if (!supabase) {
+      setSubmitStatus("error");
+      return;
+    }
     const errors = validateForm();
     if (Object.keys(errors).length > 0) {
       setFormErrors(errors);
@@ -249,7 +185,7 @@ const BlogDetails = ({
     if (hasRegularHTML) return renderMixedContent(paragraph);
 
     const parts = [];
-    const tagRegex = /<Link url="(.*?)">(.*?)<\/Link>|<b>(.*?)<\/b>/g;
+    const tagRegex = /<Link url="([^"]*)"\s*>(.*?)<\/Link>|<b>(.*?)<\/b>/g;
     let lastIndex = 0;
     let key = 0;
     let match;
@@ -270,7 +206,7 @@ const BlogDetails = ({
           } else if (isAbsolutePath) {
             parts.push(<a key={`link-${key++}`} href={`https://www.fajservices.ae${linkUrl}`} target="_blank" rel="noopener noreferrer">{linkText}</a>);
           } else {
-            parts.push(<Link key={`router-link-${key++}`} to={linkUrl}>{linkText}</Link>);
+            parts.push(<Link key={`router-link-${key++}`} href={linkUrl} prefetch={false}>{linkText}</Link>);
           }
         } else if (boldText) {
           parts.push(<b key={`bold-${key++}`}>{boldText}</b>);
@@ -292,7 +228,7 @@ const BlogDetails = ({
       const linkMap = new Map();
       let linkCounter = 0;
 
-      const linkRegex = /<Link url="(.*?)">(.*?)<\/Link>/g;
+      const linkRegex = /<Link url="([^"]*)"\s*>(.*?)<\/Link>/g;
       let linkMatch;
       while ((linkMatch = linkRegex.exec(content)) !== null) {
         const [fullMatch, linkUrl, linkText] = linkMatch;
@@ -310,12 +246,11 @@ const BlogDetails = ({
         break;
       }
 
-      const parser = new DOMParser();
-      const doc = parser.parseFromString(`<div>${processedContent}</div>`, 'text/html');
+      const nodes = htmlToDOM(processedContent);
 
       const convertNodeToReact = (node, index = 0) => {
-        if (node.nodeType === Node.TEXT_NODE) {
-          let text = node.textContent;
+        if (node.type === "text") {
+          const text = node.data;
           for (const [token, linkData] of linkMap) {
             if (text.includes(token)) {
               const parts = text.split(token);
@@ -334,7 +269,7 @@ const BlogDetails = ({
                     } else if (isAbsolutePath) {
                       result.push(<a key={`mixed-link-${index}-${i}`} href={`https://www.fajservices.ae${linkData.url}`} target="_blank" rel="noopener noreferrer">{linkData.text}</a>);
                     } else {
-                      result.push(<Link key={`mixed-router-link-${index}-${i}`} to={linkData.url}>{linkData.text}</Link>);
+                      result.push(<Link key={`mixed-router-link-${index}-${i}`} href={linkData.url} prefetch={false}>{linkData.text}</Link>);
                     }
                   }
                 }
@@ -343,11 +278,11 @@ const BlogDetails = ({
             }
           }
           return text;
-        } else if (node.nodeType === Node.ELEMENT_NODE) {
-          const children = Array.from(node.childNodes).map((child, childIndex) =>
+        } else if (node.type === "tag") {
+          const children = Array.from(node.children).map((child, childIndex) =>
             convertNodeToReact(child, childIndex)
           ).flat();
-          switch (node.tagName.toLowerCase()) {
+          switch (node.name.toLowerCase()) {
             case 'ul': return <ul key={`element-${index}`}>{children}</ul>;
             case 'ol': return <ol key={`element-${index}`}>{children}</ol>;
             case 'li': return <li key={`element-${index}`}>{children}</li>;
@@ -371,8 +306,7 @@ const BlogDetails = ({
         return null;
       };
 
-      const rootDiv = doc.querySelector('div');
-      const children = Array.from(rootDiv.childNodes).map((child, index) =>
+      const children = nodes.map((child, index) =>
         convertNodeToReact(child, index)
       ).flat();
       return <>{children}</>;
@@ -604,16 +538,6 @@ const BlogDetails = ({
     );
   };
   
-  if (loading) return <div className="container py-5 text-center">Loading...</div>;
-  if (error) return <div className="container py-5 text-center text-danger">{error}</div>;
-  if (!blogPost) return <div className="container py-5 text-center">Blog post not found.</div>;
-
-  const metatitle = String(titleSeo || blogPost.metatitle || blogPost.title || '');
-  const metadescription = String(description || blogPost.metadesc || '');
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "");
-  const metaURL = String(URL || `https://www.fajservices.ae/blog/${blogPost.slug}/`);
-  const metaImage = blogPost.img ? getImageSrc(blogPost.img) : '';
   const articleTags = Array.isArray(blogPost.sec_tag_content)
     ? blogPost.sec_tag_content.filter(Boolean)
     : blogPost.sec_tag_content
@@ -622,25 +546,6 @@ const BlogDetails = ({
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          <meta property="og:url" content={metaURL} />
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-        </Helmet>
-      </HelmetProvider>
 
       <section className="blog-article-content">
         

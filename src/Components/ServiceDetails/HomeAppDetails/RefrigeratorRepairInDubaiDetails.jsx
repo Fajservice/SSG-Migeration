@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -34,14 +36,14 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const RefrigeratorRepairInDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL, Image }) => {
+const RefrigeratorRepairInDubaiDetails = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Refrigerator Repair | Best Fridge Service Center in Dubai");
-  const metadescription = String(description || "Same day refrigerator repair and service in Dubai. Call FAJ experts for fridge repair & maintenance near you and freezer fixing خدمات صيانة وتصليح ثلاجات في دبي");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Refrigerator repair, Fridge repair, Refrigerator service, Freezer repair, Dubai refrigerator repair, Fridge service Dubai, Appliance repair Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/refrigerator-repair-service/").replace(/\/?$/, '/');
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/fridgerepair/public");
+
+
+
+
+
+
   const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -419,9 +421,9 @@ const RefrigeratorRepairInDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/FAQs/HomeappRefrigeratorServicefaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/RefrigeratorTestimonials.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/HomeAppData/FAQs/HomeappRefrigeratorServicefaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/RefrigeratorTestimonials.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -444,28 +446,11 @@ const RefrigeratorRepairInDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
       <div className="cs_service_details">
 
@@ -799,7 +784,7 @@ const RefrigeratorRepairInDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your refrigerator runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your refrigerator runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 
@@ -879,95 +864,95 @@ const RefrigeratorRepairInDubaiDetails = ({ subtitle, title, reviewsbg, titleSeo
                 </ul>
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/aeg/">AEG</Link>
+                  <Link href="/services/home-appliances-repair/brands/aeg/" prefetch={false}>AEG</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/ariston/">Ariston</Link>
+                  <Link href="/services/home-appliances-repair/brands/ariston/" prefetch={false}>Ariston</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/beko/">Beko</Link>
+                  <Link href="/services/home-appliances-repair/brands/beko/" prefetch={false}>Beko</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/blomberg/">Blomberg</Link>
+                  <Link href="/services/home-appliances-repair/brands/blomberg/" prefetch={false}>Blomberg</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/faber/">Faber</Link>
+                  <Link href="/services/home-appliances-repair/brands/faber/" prefetch={false}>Faber</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/fagor/">Fagor</Link>
+                  <Link href="/services/home-appliances-repair/brands/fagor/" prefetch={false}>Fagor</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/fisher-paykel/">Fisher and Paykel</Link>
+                  <Link href="/services/home-appliances-repair/brands/fisher-paykel/" prefetch={false}>Fisher and Paykel</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/foster/">Foster</Link>
+                  <Link href="/services/home-appliances-repair/brands/foster/" prefetch={false}>Foster</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/gaggenau/">Gaggenau</Link>
+                  <Link href="/services/home-appliances-repair/brands/gaggenau/" prefetch={false}>Gaggenau</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/hitachi/">Hitachi</Link>
+                  <Link href="/services/home-appliances-repair/brands/hitachi/" prefetch={false}>Hitachi</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/hoover/">Hoover</Link>
+                  <Link href="/services/home-appliances-repair/brands/hoover/" prefetch={false}>Hoover</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/indesit/">Indesit</Link>
+                  <Link href="/services/home-appliances-repair/brands/indesit/" prefetch={false}>Indesit</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/lg/">LG</Link>
+                  <Link href="/services/home-appliances-repair/brands/lg/" prefetch={false}>LG</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/neff/">Neff</Link>
+                  <Link href="/services/home-appliances-repair/brands/neff/" prefetch={false}>Neff</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/smeg/">Smeg</Link>
+                  <Link href="/services/home-appliances-repair/brands/smeg/" prefetch={false}>Smeg</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/sub-zero/">Sub Zero</Link>
+                  <Link href="/services/home-appliances-repair/brands/sub-zero/" prefetch={false}>Sub Zero</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/terim/">Terim</Link>
+                  <Link href="/services/home-appliances-repair/brands/terim/" prefetch={false}>Terim</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/whirlpool/">Whirlpool</Link>
+                  <Link href="/services/home-appliances-repair/brands/whirlpool/" prefetch={false}>Whirlpool</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/zanussi/">Zanussi</Link>
+                  <Link href="/services/home-appliances-repair/brands/zanussi/" prefetch={false}>Zanussi</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/de-dietrich/">De Dietrich</Link>
+                  <Link href="/services/home-appliances-repair/brands/de-dietrich/" prefetch={false}>De Dietrich</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/baumatic/">Baumatic</Link>
+                  <Link href="/services/home-appliances-repair/brands/baumatic/" prefetch={false}>Baumatic</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/bertazzoni/">Bertazzoni</Link>
+                  <Link href="/services/home-appliances-repair/brands/bertazzoni/" prefetch={false}>Bertazzoni</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/bompani/">Bompani</Link>
+                  <Link href="/services/home-appliances-repair/brands/bompani/" prefetch={false}>Bompani</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/boston/">Boston</Link>
+                  <Link href="/services/home-appliances-repair/brands/boston/" prefetch={false}>Boston</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/brandt/">Brandt</Link>
+                  <Link href="/services/home-appliances-repair/brands/brandt/" prefetch={false}>Brandt</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/gibson/">Gibson</Link>
+                  <Link href="/services/home-appliances-repair/brands/gibson/" prefetch={false}>Gibson</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/gorenje/">Gorenje</Link>
+                  <Link href="/services/home-appliances-repair/brands/gorenje/" prefetch={false}>Gorenje</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/hisense/">Hisense</Link>
+                  <Link href="/services/home-appliances-repair/brands/hisense/" prefetch={false}>Hisense</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/kelvinator/">Kelvinator</Link>
+                  <Link href="/services/home-appliances-repair/brands/kelvinator/" prefetch={false}>Kelvinator</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/kenmore/">Kenmore</Link>
+                  <Link href="/services/home-appliances-repair/brands/kenmore/" prefetch={false}>Kenmore</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/panasonic/">Panasonic</Link>
+                  <Link href="/services/home-appliances-repair/brands/panasonic/" prefetch={false}>Panasonic</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/sanyo/">Sanyo</Link>
+                  <Link href="/services/home-appliances-repair/brands/sanyo/" prefetch={false}>Sanyo</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/sears/">Sears</Link>
+                  <Link href="/services/home-appliances-repair/brands/sears/" prefetch={false}>Sears</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/wolf/">Wolf</Link>
+                  <Link href="/services/home-appliances-repair/brands/wolf/" prefetch={false}>Wolf</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/haier/">Haier</Link>
+                  <Link href="/services/home-appliances-repair/brands/haier/" prefetch={false}>Haier</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/elica/">Elica</Link>
+                  <Link href="/services/home-appliances-repair/brands/elica/" prefetch={false}>Elica</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/marvel/">Marvel</Link>
+                  <Link href="/services/home-appliances-repair/brands/marvel/" prefetch={false}>Marvel</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/miele/">Miele</Link>
+                  <Link href="/services/home-appliances-repair/brands/miele/" prefetch={false}>Miele</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/maytag/">Maytag</Link>
+                  <Link href="/services/home-appliances-repair/brands/maytag/" prefetch={false}>Maytag</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/toshiba/">Toshiba</Link>
+                  <Link href="/services/home-appliances-repair/brands/toshiba/" prefetch={false}>Toshiba</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/thermador/">Thermador</Link>
+                  <Link href="/services/home-appliances-repair/brands/thermador/" prefetch={false}>Thermador</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/sharp/">Sharp</Link>
+                  <Link href="/services/home-appliances-repair/brands/sharp/" prefetch={false}>Sharp</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/admiral/">Admiral</Link>
+                  <Link href="/services/home-appliances-repair/brands/admiral/" prefetch={false}>Admiral</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/aftron/">Aftron</Link>
+                  <Link href="/services/home-appliances-repair/brands/aftron/" prefetch={false}>Aftron</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/home-appliances-repair/brands/unimac/">Unimac</Link>
+                  <Link href="/services/home-appliances-repair/brands/unimac/" prefetch={false}>Unimac</Link>
                 </p>
               </div>
             </div>

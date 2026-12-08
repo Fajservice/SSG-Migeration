@@ -1,8 +1,10 @@
+"use client";
+
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import Testimonial1 from '../../Testimonial/Testimonial1';
 import CoffeeMachineButton from '../../Buttons/CoffeeMachineButton';
 import CommCoffeeMachineButton from '../../Buttons/CommCoffeeMachineButton';
-import { Helmet } from 'react-helmet-async';
+
 import WhatsappIconButton from '../../Buttons/WhatsappIconButton';
 import loadBackgroudImages from '../../Common/loadBackgroudImages';
 import BlogCoffeeMachine from './BlogCoffeeMachine';
@@ -142,12 +144,12 @@ const MinusIcon = () => (
   </svg>
 );
 
-const CoffeeMachineCatg = ({ titleSeo, description, Author, URL }) => {
-  const metatitle = titleSeo || 'Coffee Machine Maintenance in UAE | Home, Office & Commercial';
-  const metadescription = description || 'We provide the best coffee machine maintenance contract (AMC) in UAE. Regular service of espresso machine & coffee equipment can help save costs';
-  const metaAuthor = Author || 'FAJ Technical Services L.L.C';
-  const metaURL = URL || 'https://www.fajservices.ae/services/coffee-machine/';
-  const metaImage = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public';
+const CoffeeMachineCatg = ({}) => {
+
+
+
+
+
 
 
   const [openItemIndex, setOpenItemIndex] = useState(0);
@@ -169,8 +171,8 @@ const CoffeeMachineCatg = ({ titleSeo, description, Author, URL }) => {
     const fetchData = async () => {
       try {
         const [faqsRes, testimonialsRes] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/coffeemachinesserviceFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/CoffeeMAchineReapairTestimonials.json`),
+          fetch(`/data/coffeemachinesserviceFaqs.json`),
+          fetch(`/data/CoffeeMAchineReapairTestimonials.json`),
         ]);
         const [faqsData, testimonialsData] = await Promise.all([faqsRes.json(), testimonialsRes.json()]);
         setFaqs(faqsData);
@@ -229,23 +231,6 @@ const CoffeeMachineCatg = ({ titleSeo, description, Author, URL }) => {
   return (
     <>
       <style>{BULLET_LIST_CSS}</style>
-
-      <Helmet>
-        <title>{metatitle}</title>
-        <meta name="description" content={metadescription} />
-        <meta name="author" content={metaAuthor} />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href={metaURL} />
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:title" content={metatitle} />
-        <meta property="og:description" content={metadescription} />
-        <meta property="og:image" content={metaImage} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={metatitle} />
-        <meta name="twitter:description" content={metadescription} />
-        <meta name="twitter:image" content={metaImage} />
-      </Helmet>
 
       <div className="cs_service_details">
 

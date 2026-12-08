@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import ServiceIcon from "./ServiceIcon";
 
@@ -41,7 +43,7 @@ function CalloutBannerSection({
       return (
         <Link
           className="service-landing__button"
-          to={content.actionHref}
+          href={content.actionHref} prefetch={false}
         >
           {content.actionLabel}
           <span aria-hidden="true">{"\u2192"}</span>

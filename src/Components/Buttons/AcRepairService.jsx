@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import Link from "next/link";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
 
@@ -7,7 +7,7 @@ const AcRepairService = () => {
     return (
         <div>
             <Link
-                to="/services/air-conditioning-repair/ac-service/"
+                href="/services/air-conditioning-repair/ac-service/" prefetch={false}
                 className="ac-service-btn"
                 aria-label="AC Repair & Services"
             >

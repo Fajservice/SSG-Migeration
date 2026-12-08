@@ -1,4 +1,6 @@
-import { Link } from "react-router-dom";
+"use client";
+
+import Link from "next/link";
 import { memo, useState, useEffect, useRef } from "react";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
@@ -231,7 +233,7 @@ const About1 = ({ img1, img2, img3, subTitle, Content }) => {
               </ul>
 
               <div className="cs_about_btns">
-                <Link to="/about-us/" className="cs_btn cs_style_1">
+                <Link href="/about-us/" prefetch={false} className="cs_btn cs_style_1">
                   <span>Read more</span>
                   <ArrowForwardIcon size={24} />
                 </Link>

@@ -1,3 +1,5 @@
+"use client";
+
 import {
 	memo,
 	useEffect,
@@ -5,7 +7,8 @@ import {
 	useRef,
 	useState,
 } from "react";
-import { Link, useLocation } from "react-router-dom";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 import { contactSidebarData } from "./contactSidebarData";
 import "./ContactSidebar.css";
@@ -206,7 +209,7 @@ const ContactSidebar = ({
 	const closeButtonRef = useRef(null);
 	const triggerRef = useRef(null);
 
-	const location = useLocation();
+	const pathname = usePathname();
 
 	const sidebarClassName = [
 		"contact-sidebar",
@@ -226,7 +229,7 @@ const ContactSidebar = ({
 
 	useEffect(() => {
 		setIsOpen(false);
-	}, [location.pathname]);
+	}, [pathname]);
 
 	useEffect(() => {
 		if (!isOpen) {
@@ -338,7 +341,7 @@ const ContactSidebar = ({
 				aria-modal="true"
 				aria-labelledby={titleId}
 				aria-hidden={!isOpen}
-				inert={!isOpen ? "" : undefined}
+				inert={!isOpen}
 			>
 				<header className="contact-sidebar__header">
 					<div className="contact-sidebar__brand-mark">
@@ -405,7 +408,7 @@ const ContactSidebar = ({
 							primaryAction?.label && (
 								<Link
 									className="contact-sidebar__primary-action"
-									to={primaryAction.to}
+									href={primaryAction.to} prefetch={false}
 									onClick={closeSidebar}
 								>
 									<span>

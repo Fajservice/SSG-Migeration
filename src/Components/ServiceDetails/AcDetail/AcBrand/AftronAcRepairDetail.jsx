@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -37,15 +39,15 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const AftronAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AftronAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metaTitle = String(titleSeo || "Best Aftron Split AC Repair, Maintenance Servicing in Dubai");
-  const metaDescription = String(description || "Need affordable Aftron air conditioning repair this summer? Call 043300002 for Aftron AC repair and maintenance services near you in Dubai");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Aftron AC Repair, Aftron AC Maintenance, Aftron AC Service, Aftron Air Conditioner Repair Dubai, Aftron Air Conditioner Service Dubai, Aftron Air Conditioner Maintenance Dubai, Aftron Air Conditioner Installation Dubai, Aftron Air Conditioner Cleaning Dubai, Aftron AC Repair Dubai, Aftron AC Service Dubai, Aftron AC Maintenance Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/aftron/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract/public");
+
+
+
+
+
+
 
 
   subtitle = "Testimonial"
@@ -289,8 +291,8 @@ const AftronAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Aut
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/AftronAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AftronAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/AftronAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/AftronAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -309,30 +311,11 @@ const AftronAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Aut
   }, []);
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metaTitle}</title>
-          <meta name="description" content={metaDescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metaTitle} />
-          <meta property="og:description" content={metaDescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metaTitle} />
-          <meta name="twitter:description" content={metaDescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
       <div className="cs_service_details">
         <section className="section cs_py_30">

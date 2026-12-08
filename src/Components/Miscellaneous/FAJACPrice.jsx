@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 
 
 const FAJACPrice = () => {
@@ -11,7 +11,7 @@ const FAJACPrice = () => {
                             <div className="inner-acsvs-dis-sec">
                                 <h4 className="acsvs-dis-sec-inner-p text-center mb-0 mt-0 text-white">How much does it cost Premier AC Cleaning Service, AC Repair and AC Maintenance?</h4>
 
-                                <Link to="/dubai-ac-service-price-list/">Check Here For Price</Link>
+                                <Link href="/dubai-ac-service-price-list/" prefetch={false}>Check Here For Price</Link>
                             </div>
                         </div>
                     </div>

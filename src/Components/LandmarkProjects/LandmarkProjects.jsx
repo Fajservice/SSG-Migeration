@@ -1,3 +1,5 @@
+"use client";
+
 import { memo, useMemo, useState } from "react";
 import { getCloudflareImageUrl } from "../../utils/cloudflareImages";
 import { ScrollSlide, ScrollZoomText } from "../Animations/ScrollAnimation";

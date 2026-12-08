@@ -1,8 +1,10 @@
+"use client";
+
 
 
 import { useEffect, useRef, useState, useCallback } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import WhatsappIconButton from "../../Buttons/WhatsappIconButton";
 import MaintenanceContract from "../../MaintenanceContract/MaintenanceContract";
@@ -33,14 +35,14 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const RoboRockVacuumCleanerRepairAndServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const RoboRockVacuumCleanerRepairAndServiceDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Roborock Vacuum Cleaner Repair | Vacuum Service Center");
-  const metadescription = String(description || "Cost-Effective Roborock Vacuum Cleaner Repair in Dubai. Contact us for upright, canister, wet/dry & cordless vacuum cleaner fix & service center nearby");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "RoboRock vacuum cleaner repair in Dubai, RoboRock vacuum cleaner service center in Dubai, RoboRock vacuum cleaner repair near me, fix RoboRock vacuum cleaner, RoboRock vacuum cleaner servicing, RoboRock vacuum cleaner maintenance");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/roborock-vacuum-cleaner-repair-service-in-dubai/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/inspection-robot-vacuum-cleaner/public");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -90,8 +92,8 @@ const RoboRockVacuumCleanerRepairAndServiceDetail = ({ subtitle, title, reviewsb
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/FAQs/RoboRockVacuumCleanerHomeappFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/VacuumCleanerHomeappTestimonials.json`)
+          fetch(`/data/HomeAppData/FAQs/RoboRockVacuumCleanerHomeappFaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/VacuumCleanerHomeappTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -112,26 +114,9 @@ const RoboRockVacuumCleanerRepairAndServiceDetail = ({ subtitle, title, reviewsb
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">
+      <>
+        <>
+<script type="application/ld+json">
             {JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Service",
@@ -146,8 +131,8 @@ const RoboRockVacuumCleanerRepairAndServiceDetail = ({ subtitle, title, reviewsb
               }
             })}
           </script>
-        </Helmet>
-      </HelmetProvider>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -446,7 +431,7 @@ const RoboRockVacuumCleanerRepairAndServiceDetail = ({ subtitle, title, reviewsb
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your vacuum cleaner runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your vacuum cleaner runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 
@@ -530,48 +515,48 @@ const RoboRockVacuumCleanerRepairAndServiceDetail = ({ subtitle, title, reviewsb
         />
         {/* Gallery */}
         <section className="section cs_py_30 gallery-section bg-light-gray mb-4">
-          <div class="container">
-            <h3 class="mb-4 text-center">Gallery</h3>
-            <div class="row g-4">
+          <div className="container">
+            <h3 className="mb-4 text-center">Gallery</h3>
+            <div className="row g-4">
 
-              <div class="col-lg-4 col-md-6">
+              <div className="col-lg-4 col-md-6">
                 <img
                   src={getImageSrc('vacuum-cleaners/inspection-robot-vacuum-celaner')}
-                  class="img-fluid rounded shadow mb-4"
+                  className="img-fluid rounded shadow mb-4"
                   alt="BBQ Grill Repair Service Dubai"
                 />
 
                 <img
                   src={getImageSrc('vacuum-cleaners/robot-vacuum-celaner')}
-                  class="img-fluid rounded shadow"
+                  className="img-fluid rounded shadow"
                   alt="BBQ Grill Cleaning Service Dubai"
                 />
               </div>
 
-              <div class="col-lg-4 col-md-6">
+              <div className="col-lg-4 col-md-6">
                 <img
                   src={getImageSrc('vacuum-cleaners/vacuum-cleaner-repair-service')}
-                  class="img-fluid rounded shadow mb-4"
+                  className="img-fluid rounded shadow mb-4"
                   alt="BBQ Grill Service"
                 />
 
                 <img
                   src={getImageSrc('vacuum-cleaners/robot-vacuum-celaner-repair')}
-                  class="img-fluid rounded shadow"
+                  className="img-fluid rounded shadow"
                   alt="BBQ Grill Repair"
                 />
               </div>
 
-              <div class="col-lg-4 col-md-6">
+              <div className="col-lg-4 col-md-6">
                 <img
                   src={getImageSrc('vacuum-cleaners/inspection-robot-vacuum-celaner-repair')}
-                  class="img-fluid rounded shadow mb-4"
+                  className="img-fluid rounded shadow mb-4"
                   alt="BBQ Grill Repair Service"
                 />
 
                 <img
                   src={getImageSrc('vacuum-cleaners/vacuum-celaner-repair')}
-                  class="img-fluid rounded shadow"
+                  className="img-fluid rounded shadow"
                   alt="BBQ Grill Cleaning Service"
                 />
               </div>

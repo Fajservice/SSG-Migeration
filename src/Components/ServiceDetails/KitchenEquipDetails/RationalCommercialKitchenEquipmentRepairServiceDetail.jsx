@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -29,14 +31,14 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const RationalCommercialKitchenEquipmentRepairServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const RationalCommercialKitchenEquipmentRepairServiceDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Rational Commercial Kitchen Equipment Repair & Services Dubai");
-  const metadescription = String(description || "Top-Quality Rational commercial kitchen equipment repair & maintenance Dubai. FAJ offers best Rational oven & professional cooking appliances services");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "Rational Oven Repair Service, Rational Combi Oven Repair Service, Rational Commercial Oven Repair Service");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/kitchen-equipment-maintenance/rational-commercial-kitchen-equipment-repair-and-maintenance-service-dubai/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Camercial-Kitchen-Equipment/public");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -86,8 +88,8 @@ const RationalCommercialKitchenEquipmentRepairServiceDetail = ({ subtitle, title
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/KitchenEquipments/FAQs/RationalCommercialKitchenEquipmentRepairServiceFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/KitchenEquipments/Testmonials/RationalCommercialKitchenEquipmentRepairServiceTestimonials.json`)
+          fetch(`/data/KitchenEquipments/FAQs/RationalCommercialKitchenEquipmentRepairServiceFaqs.json`),
+          fetch(`/data/KitchenEquipments/Testmonials/RationalCommercialKitchenEquipmentRepairServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -107,28 +109,6 @@ const RationalCommercialKitchenEquipmentRepairServiceDetail = ({ subtitle, title
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -529,48 +509,48 @@ const RationalCommercialKitchenEquipmentRepairServiceDetail = ({ subtitle, title
         <MaintenanceContract />
         {/* Gallery */}
         <section className="section cs_py_30 gallery-section bg-light-gray">
-          <div class="container">
-            <h3 class="mb-4 text-center">Gallery</h3>
-            <div class="row g-4">
+          <div className="container">
+            <h3 className="mb-4 text-center">Gallery</h3>
+            <div className="row g-4">
 
-              <div class="col-lg-4 col-md-6">
+              <div className="col-lg-4 col-md-6">
                 <img
                   src={getImageSrc('oven-gallery/oven repair service')}
-                  class="img-fluid rounded shadow mb-4"
+                  className="img-fluid rounded shadow mb-4"
                   alt="Oven Repair Service Dubai"
                 />
 
                 <img
                   src={getImageSrc('oven-gallery/rational oven repairs')}
-                  class="img-fluid rounded shadow"
+                  className="img-fluid rounded shadow"
                   alt="Oven Repair Service Dubai"
                 />
               </div>
 
-              <div class="col-lg-4 col-md-6">
+              <div className="col-lg-4 col-md-6">
                 <img
                   src={getImageSrc('oven-gallery/rational oven service')}
-                  class="img-fluid rounded shadow mb-4"
+                  className="img-fluid rounded shadow mb-4"
                   alt="Rational Oven Service"
                 />
 
                 <img
                   src={getImageSrc('oven-gallery/oven repair')}
-                  class="img-fluid rounded shadow"
+                  className="img-fluid rounded shadow"
                   alt="Oven Repair"
                 />
               </div>
 
-              <div class="col-lg-4 col-md-6">
+              <div className="col-lg-4 col-md-6">
                 <img
                   src={getImageSrc('rational-oven-service')}
-                  class="img-fluid rounded shadow mb-4"
+                  className="img-fluid rounded shadow mb-4"
                   alt="Oven Repair Maintenance"
                 />
 
                 <img
                   src={getImageSrc('oven-gallery/rational oven repair')}
-                  class="img-fluid rounded shadow"
+                  className="img-fluid rounded shadow"
                   alt="Rational Oven Repair"
                 />
               </div>

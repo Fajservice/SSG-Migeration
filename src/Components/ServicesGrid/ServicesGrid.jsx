@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import KitchenServiceIcon from "../../icons/KitchenServiceIcon";
 import FanServiceIcon from "../../icons/FanServiceIcon";
 import LaundryServiceIcon from "../../icons/LaundryServiceIcon";
@@ -44,7 +46,7 @@ function ServiceCard({ item }) {
 
       <div className="service-feature-card__content">
         <h3 className="service-feature-card__title">
-          <Link to={item.btnLink}>{item.title}</Link>
+          <Link href={item.btnLink} prefetch={false}>{item.title}</Link>
         </h3>
 
         <div className="service-feature-card__divider" />
@@ -53,7 +55,7 @@ function ServiceCard({ item }) {
 
         <div className="service-feature-card__divider" />
 
-        <Link to={item.btnLink} className="service-feature-card__cta">
+        <Link href={item.btnLink} prefetch={false} className="service-feature-card__cta">
           <span>{item.btnText || "READ MORE"}</span>
           <ArrowRightIcon className="service-feature-card__arrow" size={18} color="#0A84A6" />
         </Link>

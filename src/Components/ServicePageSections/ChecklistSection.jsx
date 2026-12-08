@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
 import CallNowButton from "../Buttons/CallNowButton";
@@ -63,7 +65,7 @@ function renderRichContent(content, keyPrefix = "content") {
     }
 
     return (
-      <Link to={content.href}>
+      <Link href={content.href} prefetch={false}>
         {renderedText}
       </Link>
     );
@@ -94,7 +96,7 @@ function renderItemTitle(item) {
   }
 
   return (
-    <Link to={item.href}>
+    <Link href={item.href} prefetch={false}>
       <strong>{item.title}</strong>
     </Link>
   );

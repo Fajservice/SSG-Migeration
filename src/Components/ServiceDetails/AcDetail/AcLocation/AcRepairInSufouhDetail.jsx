@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
@@ -42,34 +44,14 @@ const AcRepairInSufouhDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo ||
-			"AC Service & AC Repair Near Me in Al Sufouh | Expert Technicians",
-	);
-	const metadescription = String(
-		description ||
-			"Best AC cleaning service in Al Sufouh, Dubai. We are experts in central & split air conditioning repairs & maintenance. Also AC compressor & motor fix",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Services in Al Sufouh, AC Repair in Al Sufouh, Air Conditioner Maintenance Dubai, Aircon Service Dubai, Split AC Repair Dubai, Central AC Service Dubai, AC Installation Dubai, AC Cleaning Dubai, Air Conditioning Services Dubai",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-sufouh/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -107,10 +89,10 @@ const AcRepairInSufouhDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInSufouh.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInSufouh.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -131,27 +113,6 @@ const AcRepairInSufouhDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -170,9 +131,9 @@ const AcRepairInSufouhDetail = ({
 							helps them work properly and last a long time.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been
 							providing{" "}
-							<Link to="/services/air-conditioning-repair/ac-service/">
+							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC Repair service
 							</Link>
 							, AC Maintenance Dubai, AC cleaning and Air Conditioning Services
@@ -401,7 +362,7 @@ const AcRepairInSufouhDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											In our{" "}
-											<Link to="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>
 											, we provide scheduled inspections and we check your AC

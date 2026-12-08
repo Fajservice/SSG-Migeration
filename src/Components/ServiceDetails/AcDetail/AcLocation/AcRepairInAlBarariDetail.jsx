@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider, Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import MaintenanceContract from "../../../MaintenanceContract/MaintenanceContract";
@@ -35,15 +37,15 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const AcRepairInAlBarariDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcRepairInAlBarariDetail = ({ subtitle, title, reviewsbg }) => {
 
     // For SEO
-    const metatitle = String(titleSeo || "AC Service Al Barari - Chiller FCU AC Repair & Maintenance");
-    const metadescription = String(description || "We are providing AC Service in Al Barari Dubai. We are experts in central, chiller air conditioner repair and maintenance near me Dubai 043300002");
-    const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-    const metaKeyword = String(Keyword || "AC Service Al Barari, AC Repair Al Barari, Chiller AC Service Al Barari, FCU AC Repair Al Barari, Air Conditioner Maintenance Al Barari, Central AC Service Al Barari, Air Conditioning Service Al Barari, AC Installation Al Barari, HVAC Service Al Barari");
-    const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barari/");
-    const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
 
 
     subtitle = "Testimonial"
@@ -81,8 +83,8 @@ const AcRepairInAlBarariDetail = ({ subtitle, title, reviewsbg, titleSeo, descri
               const fetchData = async () => {
                   try {
                       const [faqsResponse, testimonialsResponse] = await Promise.all([
-                          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAcademyCity.json`),
-                          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
+                          fetch(`/data/AcData/AcFaqs/AcLocation/AcRepairInAcademyCity.json`),
+                          fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`)
                       ]);
       
                       const faqsData = await faqsResponse.json();
@@ -103,28 +105,6 @@ const AcRepairInAlBarariDetail = ({ subtitle, title, reviewsbg, titleSeo, descri
     
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>{metatitle}</title>
-                    <meta name="description" content={metadescription}></meta>
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href={metaURL} />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:title" content={metatitle} />
-                    <meta property="og:description" content={metadescription} />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:image" content={metaImage} />
-                    {/* Twitter Card */}
-                    <meta name="twitter:card" content="summary_large_image" />
-                    <meta name="twitter:title" content={metatitle} />
-                    <meta name="twitter:description" content={metadescription} />
-                    <meta name="twitter:image" content={metaImage} />
-                    
-                </Helmet>
-            </HelmetProvider>
             <HeaderForm />
             <div className="cs_service_details">
 
@@ -153,7 +133,7 @@ const AcRepairInAlBarariDetail = ({ subtitle, title, reviewsbg, titleSeo, descri
                         <div className="row gx-md-5 expert_section_wrapper">
                             <div className="col-md-6">
                                 <h2 className="cs_fs_24 mb-1 text-align-left">Best AC Repair in Al Barari</h2>
-                                <p className="mb-2">When it comes to <Link to="/services/air-conditioning-repair/ac-service/"><b>AC repair</b></Link> near me in Al Barari, it’s essential to hire a professional and trustworthy <Link to="/services/air-conditioning-repair/ac-service/"><b>AC technician</b></Link> near me for your home AC or office AC.</p>
+                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC repair</b></Link> near me in Al Barari, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
 
                                 <p>We specialise in air conditioner (AC) repair, service, and maintenance near me in Al Barari Dubai. The <a href="https://www.facebook.com/FAJTechnicalServicesLLC">FAJ team</a> is dedicated to ensuring a comfortable temperature all year round.</p>
                                 <h2 className="cs_fs_24 text-align-left">Signs You Need An AC Service</h2>
@@ -202,7 +182,7 @@ const AcRepairInAlBarariDetail = ({ subtitle, title, reviewsbg, titleSeo, descri
                     <div className="container">
                         <h2 className="cs_fs_30">Why is AC Maintenance Service Important in Al Barari?</h2>
                         <p>
-                            Regular air conditioner (AC) maintenance service in Al Barari is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link to="/services/air-conditioning-repair/ac-service/">AC maintenance</Link> near you in Al Barari, contact us.
+                            Regular air conditioner (AC) maintenance service in Al Barari is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>AC maintenance</Link> near you in Al Barari, contact us.
                         </p>
 
                         <div className="row align-items-center">

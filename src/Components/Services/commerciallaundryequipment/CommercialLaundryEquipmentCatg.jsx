@@ -1,9 +1,11 @@
+"use client";
+
 
 import { useEffect, useRef, useState } from 'react';
 import CallNowButton from '../../Buttons/CallNowButton';
 import Testimonial1 from '../../Testimonial/Testimonial1';
 import Blog2 from '../../Blog/Blog2';
-import { Helmet, HelmetProvider } from 'react-helmet-async';
+
 import loadBackgroudImages from '../../Common/loadBackgroudImages';
 import WhatsappIconButton from '../../Buttons/WhatsappIconButton';
 
@@ -27,12 +29,12 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const CommercialLaundaryEquipmentCatg = ({ subtitle, title, reviewsbg, titleSeo, description, Author, URL, Image }) => {
-  const metatitle = String(titleSeo || "Commercial Laundry Equipment Maintenance Service Company in Dubai");
-  const metadescription = String(description || "Book your home appliance repair today, and FAJ Service Center will arrange for an expert technician to fix your washing machine, fridge or dishwasher.");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/commercial-laundry-equipment/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+const CommercialLaundaryEquipmentCatg = ({ subtitle, title, reviewsbg }) => {
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -70,8 +72,8 @@ const CommercialLaundaryEquipmentCatg = ({ subtitle, title, reviewsbg, titleSeo,
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/CommercialLaundryEquipData/FAQs/CommercialLaundryEquipmentServiceFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/CommercialLaundryEquipData/Testmonials/CommercialLaundryEquipmentServiceTestimonial.json`)
+          fetch(`/data/CommercialLaundryEquipData/FAQs/CommercialLaundryEquipmentServiceFaqs.json`),
+          fetch(`/data/CommercialLaundryEquipData/Testmonials/CommercialLaundryEquipmentServiceTestimonial.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -91,27 +93,6 @@ const CommercialLaundaryEquipmentCatg = ({ subtitle, title, reviewsbg, titleSeo,
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content="Best commercial laundry equipment maintenance! FAJ offers installation and servicing for restaurant, hotel, schools in Dubai, including cooking ranges, fryers, ovens"></meta>
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content="Commercial Laundry Equipment Repair Service in Dubai - FAJ Technical Services L.L.C" />
-          <meta property="og:url" content={metaURL}></meta>
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Commercial Laundry Equipment Repair Service in Dubai - FAJ Technical Services L.L.C" />
-          <meta name="twitter:description" content="Commercial Laundry Equipment Repair and Maintenance Services in Dubai" />
-          <meta name="twitter:image" content={metaImage} />
-
-        </Helmet>
-      </HelmetProvider>
 
       <div className="cs_service_details">
         {/* Technical Services to Keep Your Coffee Flowing */}

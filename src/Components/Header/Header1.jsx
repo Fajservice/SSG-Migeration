@@ -1,7 +1,9 @@
+"use client";
+
 import React, { useEffect, useRef, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import FAJLogoSVG from "../../icons/FAJLogoSVG";
-import { preloadRoute } from "../../Routes/preloadRoutes";
 import { aboutNavigation, servicesNavigation } from "./headerNavigation";
 import "./Header1.css";
 
@@ -16,9 +18,6 @@ const pathIsActive = (pathname, path, includeChildren = false) => {
 		: current === target;
 };
 
-const warmRoute = (path) => {
-	if (path) preloadRoute(path);
-};
 
 function ChevronIcon({ className = "" }) {
 	return (
@@ -100,13 +99,14 @@ function ArrowIcon() {
 }
 
 function HeaderLink({ to, className = "", children, onClick, ...props }) {
+	const router = useRouter();
 	return (
 		<Link
-			to={to}
+			href={to} prefetch={false}
 			className={className}
 			onClick={onClick}
-			onFocus={() => warmRoute(to)}
-			onMouseEnter={() => warmRoute(to)}
+			onFocus={() => router.prefetch(to)}
+			onMouseEnter={() => router.prefetch(to)}
 			{...props}
 		>
 			{children}
@@ -436,9 +436,9 @@ function Header1({
 	hideOnScroll = true,
 	overlay = false,
 }) {
-	const { pathname } = useLocation();
+	const pathname = usePathname();
 	const [mobileOpen, setMobileOpen] = useState(false);
-	const [isScrolled, setIsScrolled] = useState(() => window.scrollY > 24);
+	const [isScrolled, setIsScrolled] = useState(false);
 	const [isVisible, setIsVisible] = useState(true);
 	const previousY = useRef(window.scrollY);
 	const frameId = useRef(0);

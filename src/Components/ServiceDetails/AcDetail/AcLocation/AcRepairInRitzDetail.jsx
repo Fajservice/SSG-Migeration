@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
@@ -42,36 +44,19 @@ const getImageSrc = (imgPath) => {
 const AcRepairInRitzDetail = ({
     subtitle,
     title,
-    reviewsbg,
-    titleSeo,
-    description,
-    Author,
-    Keyword,
-    URL }) => {
+    reviewsbg }) => {
 
-    const metaTitle = String(
-        titleSeo || "Top Air Conditioning Repair & Service in The Ritz Carlton DIFC"
-    );
 
-    const metaDescription = String(
-        description || "Top AC repair and service in The Ritz Carlton DIFC, Dubai. We specialise in HVAC repairs and central A/C maintenance. Contact us today at 04-3300002"
-    );
 
-    const metaAuthor = String(
-        Author || "FAJ Technical Services L.L.C"
-    );
 
-    const metaKeyword = String(
-        Keyword || "AC Services at The Ritz-Carlton DIFC, Dubai. AC Repair in The Ritz-Carlton DIFC, Air Con Maintenance & Installation in The Ritz-Carlton DIFC"
-    );
 
-    const metaURL = String(
-        URL || "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-ritz-carlton-difc/"
-    );
 
-    const metaImage = String(
-        Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public"
-    );
+
+
+
+
+
+
 
     subtitle = "Testimonial"
     title = "What our clients say About Us"
@@ -108,8 +93,8 @@ const AcRepairInRitzDetail = ({
                 const fetchData = async () => {
                     try {
                         const [faqsResponse, testimonialsResponse] = await Promise.all([
-                            fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInRitz.json`),
-                            fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
+                            fetch(`/data/AcData/AcFaqs/AcLocation/AcRepairInRitz.json`),
+                            fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`)
                         ]);
         
                         const faqsData = await faqsResponse.json();
@@ -129,35 +114,12 @@ const AcRepairInRitzDetail = ({
     
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-                    <meta httpEquiv="Content-Type" content="text/html; charset=utf-8" />
-                    <meta name="language" content="English" />
-                    <title>{metaTitle}</title>
-                    <meta name="description" content={metaDescription} />
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href={metaURL} />
-                    <link rel="preconnect" href="https://img.youtube.com" />
-                    <link rel="preconnect" href="https://www.youtube.com" />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:title" content={metaTitle} />
-                    <meta property="og:description" content={metaDescription} />
-                    <meta property="og:image" content={metaImage} />
-                    <meta property="og:image:alt" content="Ac Repair in Ritz" />
-                    <meta property="og:site_name" content="FAJ Technical Services L.L.C" />
-                    <meta name="twitter:card" content="summary_large_image" />
-                    
-                    <meta name="twitter:title" content={metaTitle} />
-                    <meta name="twitter:description" content={metaDescription} />
-                    <meta name="twitter:image" content={metaImage} />
-                    <meta name="twitter:image:alt" content="Ac Repair in Ritz" />
-                </Helmet>
-            </HelmetProvider>
+            <>
+                <>
+<link rel="preconnect" href="https://img.youtube.com" />
+<link rel="preconnect" href="https://www.youtube.com" />
+</>
+            </>
             <HeaderForm />
             <div className="cs_service_details">
 
@@ -184,7 +146,7 @@ const AcRepairInRitzDetail = ({
                         <div className="row gx-md-5 expert_section_wrapper">
                             <div className="col-md-6">
                                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Best AC Repair in the Ritz Carlton DIFC</h2>
-                                <p className="mb-2">When it comes to <Link to="/services/air-conditioning-repair/ac-service/"><b>AC repair</b></Link> near me in the Ritz Carlton DIFC, it’s essential to hire a professional and trustworthy <Link to="/services/air-conditioning-repair/ac-service/"><b>AC technician</b></Link> near me for your home AC or office AC.</p>
+                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC repair</b></Link> near me in the Ritz Carlton DIFC, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
                                 <p>We specialise in air conditioner (AC) repair, service, and maintenance near me in the Ritz Carlton DIFC Dubai. The <a href="https://www.facebook.com/FAJTechnicalServicesLLC">FAJ team</a> is dedicated to ensuring a comfortable temperature all year round.</p>
                                 <h2 className="cs_fs_24 mb-1 pt-1 mt-0 text-align-left">Signs You Need An AC Service</h2>
                                 <p className="mb-2">If you notice any of these signs, please contact us via WhatsApp. We are here to assist your AC cooling system in achieving optimal efficiency.</p>
@@ -230,7 +192,7 @@ const AcRepairInRitzDetail = ({
                     <div className="container">
                         <h2 className="cs_fs_30">Why is AC Maintenance Service Important in the Ritz Carlton DIFC?</h2>
                         <p>
-                            Regular air conditioner (AC) maintenance service in the Ritz Carlton DIFC is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link to="/services/air-conditioning-repair/ac-service/">AC maintenance</Link> near you in the Ritz Carlton DIFC, contact us.
+                            Regular air conditioner (AC) maintenance service in the Ritz Carlton DIFC is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>AC maintenance</Link> near you in the Ritz Carlton DIFC, contact us.
                         </p>
 
                         <div className="row align-items-center">

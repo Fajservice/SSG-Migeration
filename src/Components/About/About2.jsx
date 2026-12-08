@@ -1,5 +1,7 @@
+"use client";
+
 import { memo, useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const ToolSvgIcon = memo(() => (
   <svg
@@ -58,7 +60,7 @@ const IconBox = memo(({ icon, title, content }) => {
       <div className="cs_iconbox_icon cs_center cs_white_bg cs_radius_50">
         {visible && (
           <img
-            src={`${import.meta.env.BASE_URL}${icon}`}
+            src={`/${icon}`}
             width={48}
             height={48}
             loading="lazy"
@@ -109,7 +111,7 @@ const About2 = ({
             <IconBox icon="img/icons/break_icon.svg" title={box1} content={boxContent1} />
             <IconBox icon="img/icons/car_2.svg" title={box2} content={boxContent2} />
 
-            <Link to="/about-us/" className="cs_btn cs_style_1">
+            <Link href="/about-us/" prefetch={false} className="cs_btn cs_style_1">
               <span>Read more</span>
               <ArrowSvgIcon />
             </Link>

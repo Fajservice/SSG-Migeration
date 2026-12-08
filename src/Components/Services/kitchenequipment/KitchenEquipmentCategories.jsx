@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import SectionHeader from "../../ServicePageSections/SectionHeader";
 import "./KitchenEquipmentCategories.css";
 
@@ -62,7 +64,7 @@ function KitchenEquipmentCategories({ tone = "white" }) {
           <div className="kitchen-pills-row">
             {firstRowCategories.map((category) => (
               <Link
-                to={category.link}
+                href={category.link} prefetch={false}
                 key={category.name}
                 className="kitchen-pill-card"
               >
@@ -76,7 +78,7 @@ function KitchenEquipmentCategories({ tone = "white" }) {
           <div className="kitchen-pills-row">
             {secondRowCategories.map((category) => (
               <Link
-                to={category.link}
+                href={category.link} prefetch={false}
                 key={category.name}
                 className="kitchen-pill-card"
               >

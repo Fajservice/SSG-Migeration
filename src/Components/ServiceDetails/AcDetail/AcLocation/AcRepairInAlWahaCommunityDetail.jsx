@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import GetQuoteButton from "../../../Buttons/GetQuoteButton";
@@ -40,33 +42,14 @@ const AcRepairInAlWahaCommunityDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Repair and Maintenance Servicing in Al Waha Community",
-	);
-	const metadescription = String(
-		description ||
-			"Get quality & reliability in AC repair in Al Waha Community, Dubai. We are experts in central aircon maintenance services near you for AC repairs in Dubai",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"ac service in al waha community, AC repair in al waha community, AC maintenance in al waha community, AC cleaning in al waha community, AC installation in al waha community, AC technician in al waha community, AC servicing in al waha community, AC service near me, AC repair near me, AC maintenance near me, AC cleaning near me, AC installation near me, AC technician near me",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-waha-community/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -104,10 +87,10 @@ const AcRepairInAlWahaCommunityDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlWahaCommunity.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlWahaCommunity.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -128,27 +111,6 @@ const AcRepairInAlWahaCommunityDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -165,7 +127,7 @@ const AcRepairInAlWahaCommunityDetail = ({
 							uncomfortable.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has provided AC
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has provided AC
 							repair and maintenance services in Dubai since 2010. Our
 							technicians handle AC not cooling, airflow problems, water leaks,
 							electrical faults and routine servicing in Al Waha Community and
@@ -650,7 +612,7 @@ const AcRepairInAlWahaCommunityDetail = ({
 								</ul>
 								<p className="mb-0">
 									We provide{" "}
-									<Link to="/services/air-conditioning-repair/ac-service/">
+									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 										AC repair
 									</Link>{" "}
 									support for residential and commercial properties in Al Waha

@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useState } from "react";
 import SectionTitle from "../Common/SectionTitle";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const Project2 = () => {
 
@@ -12,7 +14,7 @@ const Project2 = () => {
     useEffect(() => {
         const fetchData = async () => {
             try {
-                const response = await fetch(`${import.meta.env.BASE_URL}Data/project2.json`);
+                const response = await fetch(`/Data/project2.json`);
                 const projectData = await response.json();
                 setData(projectData);
             } catch (error) {
@@ -38,7 +40,7 @@ const Project2 = () => {
             </div>
           </div>
           <ul className="cs_tab_links cs_style_1 cs_type_2 cs_heading_color cs_mp_0 wow fadeInUp">
-            <li className="active"><Link to="/project">View All Project</Link></li>
+            <li className="active"><Link href="/project" prefetch={false}>View All Project</Link></li>
           </ul>
           <div className="cs_height_60"></div>
           <div className="cs_portfolio_body">
@@ -47,14 +49,14 @@ const Project2 = () => {
               {data.map((item, i) => (
                 <div key={i} className="cs_card cs_style_5 position-relative">
                   <div className="cs_card_thumbnail">
-                    <img src={`${import.meta.env.BASE_URL}${item.img}`} alt="Portfolio Image" />
+                    <img src={`/${item.img}`} alt="Portfolio Image" />
                   </div>
                   <div className="cs_card_info_wrapper cs_heading_bg position-absolute">
                     <div className="cs_portfolio_text">
-                      <h3 className="cs_fs_20 cs_semibold cs_white_color mb-0"><Link to="/project/project-details">{item.title}</Link></h3>
+                      <h3 className="cs_fs_20 cs_semibold cs_white_color mb-0"><Link href="/project/project-details" prefetch={false}>{item.title}</Link></h3>
                       <p className="cs_white_color mb-0">{item.desc}</p>
                     </div>
-                    <Link to="/project/project-details" className="cs_text_btn cs_style_1 cs_bold cs_white_color cs_accent_bg" aria-label={`View details for ${item.title}`}>
+                    <Link href="/project/project-details" prefetch={false} className="cs_text_btn cs_style_1 cs_bold cs_white_color cs_accent_bg" aria-label={`View details for ${item.title}`}>
                       <img src="img/icons/arrow_long.svg" alt="Arrow Icon" />
                     </Link>
                   </div>

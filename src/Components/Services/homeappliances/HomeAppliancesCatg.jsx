@@ -1,14 +1,16 @@
+"use client";
+
 import { useCallback, useEffect, useMemo, useState, Suspense  } from 'react';
 import CallNowButton from '../../Buttons/CallNowButton';
 import Testimonial1 from '../../Testimonial/Testimonial1';
-import { Helmet } from 'react-helmet-async';
+
 import loadBackgroudImages from '../../Common/loadBackgroudImages';
 import WhatsappIconButton from '../../Buttons/WhatsappIconButton';
 import ApplianceCategories from './ApplianceCategories';
 import BlogHomeAppliances from '../../Blog/BlogHomeAppliances';
 import PriceCardHomeCat from './PriceCardHomeappCat';
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 import MaintenanceContract from '../../MaintenanceContract/MaintenanceContract';
 import BrandsSliderSection from '../../BrandsSliderSection';
 import GetQuoteButton from '../../Buttons/GetQuoteButton';
@@ -100,12 +102,12 @@ const MinusIcon = () => (
 );
 
 
-const HomeAppliancesCatg = ({ titleSeo, description, Author, URL }) => {
-  const metatitle = titleSeo || 'Home Appliances Repair and Service Center Near You in Dubai';
-  const metadescription = description || 'Book your home appliance repair today with FAJ Service Center. We will send an expert technician to fix your washing machine, fridge or dishwasher';
-  const metaAuthor = Author || 'FAJ Technical Services L.L.C';
-  const metaURL = URL || 'https://www.fajservices.ae/services/home-appliances-repair/';
-  const metaImage = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public';
+const HomeAppliancesCatg = ({}) => {
+
+
+
+
+
 
 
   const [openItemIndex, setOpenItemIndex] = useState(0);
@@ -128,9 +130,9 @@ const HomeAppliancesCatg = ({ titleSeo, description, Author, URL }) => {
     const fetchData = async () => {
       try {
         const [faqsRes, testimonialsRes, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/FAQs/SmallAppliancesFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/SmallAppliancesRepairTestimonials.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/HomeAppData/FAQs/SmallAppliancesFaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/SmallAppliancesRepairTestimonials.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
         const [faqsData, testimonialsData] = await Promise.all([faqsRes.json(), testimonialsRes.json()]);
         const brandsData = await brandsResponse.json();
@@ -192,23 +194,6 @@ const GALLERY_ITEMS = [
   // ── Render ──
   return (
     <>
-      <Helmet>
-        <title>{metatitle}</title>
-        <meta name="description" content={metadescription} />
-        <meta name="author" content={metaAuthor} />
-        <meta name="robots" content="index, follow" />
-        <link rel="canonical" href={metaURL} />
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:title" content={metatitle} />
-        <meta property="og:url" content={metaURL} />
-        <meta property="og:description" content={metadescription} />
-        <meta property="og:image" content={metaImage} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={metatitle} />
-        <meta name="twitter:description" content={metadescription} />
-        <meta name="twitter:image" content={metaImage} />
-      </Helmet>
 
       <div className="cs_service_details">
 
@@ -434,7 +419,7 @@ const GALLERY_ITEMS = [
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

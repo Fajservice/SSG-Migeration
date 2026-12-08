@@ -1,5 +1,7 @@
+"use client";
+
 import { Fragment, memo, useMemo, useState, useEffect, useCallback } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -57,7 +59,7 @@ function RichText({ value, as: Tag = "p", className }) {
           <Link
             key={`${part.text}-${index}`}
             className="service-landing__inline-link"
-            to={part.href}
+            href={part.href} prefetch={false}
           >
             {elContent}
           </Link>

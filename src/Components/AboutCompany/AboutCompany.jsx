@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo, useId } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 import { aboutCompanyFeatures } from "./aboutCompanyData";
 import {
@@ -196,7 +198,7 @@ const AboutCompany = ({
           <ScrollSlide direction="up" delay={0.62}>
             <Link
               className="about-company__cta"
-              to={ctaTo}
+              href={ctaTo} prefetch={false}
               aria-label={`${ctaLabel} about FAJ Technical Services`}
             >
               <span>{ctaLabel}</span>

@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider, Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,34 +42,14 @@ const AcRepairInAlkaramaDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
-	Image,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Emergency AC Repair and Service in Al Karama | Aircon Fixing",
-	);
-	const metadescription = String(
-		description ||
-			"Best AC repair and service in Al Karama. We also offer AC compressor replacement, AC motor changing, and AC gas refill, with AC spare parts warranty",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Services In Al Karama, AC Maintenance, AC Repair, Air Conditioner Service, Air Conditioner Repair, Air Conditioner Maintenance, Central AC Service, Split AC Service, Dubai",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-karama/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -105,10 +87,10 @@ const AcRepairInAlkaramaDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlKarama.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlKarama.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -129,27 +111,6 @@ const AcRepairInAlkaramaDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -166,9 +127,9 @@ const AcRepairInAlkaramaDetail = ({
 							the year.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been serving
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been serving
 							Dubai since 2010. We do{" "}
-							<Link to="/services/air-conditioning-repair/ac-service/">
+							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, installation, maintenance, and cleaning in Al Karama and the

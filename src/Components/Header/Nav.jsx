@@ -1,8 +1,10 @@
+"use client";
+
 import { Suspense, startTransition, useEffect, useRef, useCallback, useState } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import DropDown from './DropDown';
 import * as NavIcons from '../../icons/NavIcons';
-import { preloadRoute } from '../../Routes/preloadRoutes';
 
 // SVG components
 const ChevronDown = ({ className = '', size = 14 }) => (
@@ -45,10 +47,7 @@ const ChevronForward = ({ className = '', size = 12 }) => (
 );
 // Custom hook for responsive breakpoint
 const useMediaQuery = (query) => {
-  const [matches, setMatches] = useState(() => {
-    if (typeof window === 'undefined') return false;
-    return window.matchMedia(query).matches;
-  });
+  const [matches, setMatches] = useState(false);
 
   useEffect(() => {
     const media = window.matchMedia(query);
@@ -163,10 +162,6 @@ const getItemKey = (item, parentKey, index) => item.path || `${parentKey}-${item
 
 const isExternalLink = (item) => item.external || item.path?.startsWith('http');
 
-const preloadNavItem = (item) => {
-  if (!item || isExternalLink(item)) return;
-  preloadRoute(item.path);
-};
 
 const desktopLinkStyle = (level, hasChildren) => ({
   display: 'flex',
@@ -268,7 +263,7 @@ const DesktopItemLabel = ({ item, hasChildren, isHovered, level }) => (
 
 // ====================== MAIN NAV COMPONENT ======================
 export default function Nav({ setMobileToggle }) {
-  const navigate = useNavigate();
+  const router = useRouter();
   const navRef = useRef(null);
   const [hoveredItems, setHoveredItems] = useState(new Set());
   const [openMobileSubmenus, setOpenMobileSubmenus] = useState(new Set());
@@ -287,17 +282,17 @@ export default function Nav({ setMobileToggle }) {
     }
 
     startTransition(() => {
-      navigate(path);
+      router.push(path);
     });
-  }, [closeMobileMenu, navigate]);
+  }, [closeMobileMenu, router]);
 
   const handleMouseEnter = useCallback((itemKey) => {
     setHoveredItems(prev => new Set(prev).add(itemKey));
   }, []);
 
   const handleItemWarmup = useCallback((item) => {
-    preloadNavItem(item);
-  }, []);
+    if (item.path?.startsWith("/") && !item.path.startsWith("//")) router.prefetch(item.path);
+  }, [router]);
 
   const handleMouseLeave = useCallback((itemKey) => {
     setHoveredItems(prev => {
@@ -425,7 +420,7 @@ export default function Nav({ setMobileToggle }) {
     }
 
     return (
-      <Link {...commonProps} to={item.path} onClick={closeMobileMenu}>
+      <Link {...commonProps} href={item.path} prefetch={false} onClick={closeMobileMenu}>
         {content}
       </Link>
     );
@@ -510,7 +505,7 @@ export default function Nav({ setMobileToggle }) {
       return <a href={item.path} {...commonProps}>{content}</a>;
     }
 
-    return <Link to={item.path} {...commonProps}>{content}</Link>;
+    return <Link href={item.path} prefetch={false} {...commonProps}>{content}</Link>;
   }, [closeMobileMenu, handleItemWarmup, handleNavigation, toggleMobileSubmenu]);
 
   const renderMobileNavItems = useCallback((items, level = 0, parentKey = 'mobile') => {

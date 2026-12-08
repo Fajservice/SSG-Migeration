@@ -1,5 +1,7 @@
+"use client";
+
 import { memo, useId } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -77,7 +79,7 @@ function BlogArticleHeader({ post = null, loading = false }) {
       <div className="blog-article-header__overlay" aria-hidden="true" />
 
       <div className="blog-article-header__container">
-        <Link to="/blogs/" className="blog-article-header__back">
+        <Link href="/blogs/" prefetch={false} className="blog-article-header__back">
           <ArrowLeftIcon /> Back to Blog Grid
         </Link>
 

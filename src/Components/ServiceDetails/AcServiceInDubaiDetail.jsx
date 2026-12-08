@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, memo, Suspense } from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import HeaderForm from "../Headeform/HeaderForm";
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
 import BookingFormModal from '../BookingFormModal';
@@ -294,7 +296,7 @@ const BrandLinks = memo(() => (
   <p className="mt-2 mb-0">
     {BRANDS_LIST.map((brand, i) => (
       <span key={brand.name}>
-        {brand.url ? <Link to={brand.url}>{brand.name}</Link> : brand.name}
+        {brand.url ? <Link href={brand.url} prefetch={false}>{brand.name}</Link> : brand.name}
         {i < BRANDS_LIST.length - 1 && <span>&nbsp;-&nbsp;</span>}
       </span>
     ))}
@@ -405,12 +407,12 @@ const FAQSection = memo(({ data, openItemIndex, onItemClick }) => {
   );
 });
 
-const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
-  const metatitle       = String(titleSeo    || "Best AC Repair | HVAC Maintenance & AC Service in Dubai");
-  const metadescription = String(description || "Top AC Service and AC Repair - FAJ has been providing fast air conditioning maintenance, servicing & cleaning from expert technicians near you in Dubai");
-  const metaAuthor      = String(Author  || "FAJ Technical Services L.L.C");
-  const metaURL         = String(URL     || "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/");
-  const metaImage       = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract/public";
+const AcServiceInDubai = ({ subtitle, title, reviewsbg }) => {
+
+
+
+
+
 
   const [isModalOpen,     setIsModalOpen]     = useState(false);
   const [faqData,         setFaqData]         = useState([]);
@@ -433,7 +435,7 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, A
   useEffect(() => {
     if (!faqSectionInView || faqData.length > 0) return;
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcServiceInDubaiFaqs.json`, { signal: controller.signal })
+    fetch(`/data/AcData/AcFaqs/AcServiceInDubaiFaqs.json`, { signal: controller.signal })
       .then(res => res.json())
       .then(data => setFaqData(data))
       .catch(err => { if (err.name !== 'AbortError') console.error('FAQ fetch error:', err); });
@@ -443,7 +445,7 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, A
   useEffect(() => {
     if (!testimonialSectionInView || testimonialData.length > 0) return;
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`, { signal: controller.signal })
+    fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`, { signal: controller.signal })
       .then(res => res.json())
       .then(data => setTestimonialData(data))
       .catch(err => { if (err.name !== 'AbortError') console.error('Testimonial fetch error:', err); });
@@ -452,26 +454,12 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, A
 
   return (
     <>
-      <Helmet>
-        <title>{metatitle}</title>
-        <meta name="description"         content={metadescription} />
-        <meta name="author"              content={metaAuthor} />
-        <meta name="robots"              content="index, follow" />
-        <link rel="canonical"            href={metaURL} />
-        <meta property="og:type"         content="website" />
-        <meta property="og:locale"       content="en_US" />
-        <meta property="og:title"        content={metatitle} />
-        <meta property="og:description"  content={metadescription} />
-        <meta property="og:url"          content={metaURL} />
-        <meta property="og:image"        content={metaImage} />
-        <meta name="twitter:title"       content={metatitle} />
-        <meta name="twitter:description" content={metadescription} />
-        <meta name="twitter:image"       content={metaImage} />
-        <link rel="preconnect" href="https://imagedelivery.net" />
-        <link rel="dns-prefetch" href="https://imagedelivery.net" />
-        <link rel="preconnect" href="https://img.youtube.com" />
-        <script type="application/ld+json">{SCHEMA_STRING}</script>
-      </Helmet>
+      <>
+<link rel="preconnect" href="https://imagedelivery.net" />
+<link rel="dns-prefetch" href="https://imagedelivery.net" />
+<link rel="preconnect" href="https://img.youtube.com" />
+<script type="application/ld+json">{SCHEMA_STRING}</script>
+</>
 
       <HeaderForm />
 

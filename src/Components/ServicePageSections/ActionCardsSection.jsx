@@ -1,5 +1,7 @@
+"use client";
+
 import { Fragment, memo, useCallback, useEffect, useRef } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -57,7 +59,7 @@ function RichText({ value, as: Tag = "p", className }) {
           <Link
             key={`${part.text}-${index}`}
             className="service-landing__inline-link"
-            to={part.href}
+            href={part.href} prefetch={false}
           >
             {content}
           </Link>
@@ -272,7 +274,7 @@ function ActionCardsSection({
                   </a>
                 ) : (
                   <Link
-                    to={item.href}
+                    href={item.href} prefetch={false}
                     className="service-landing__action-title-link"
                   >
                     {item.title}
@@ -337,7 +339,7 @@ function ActionCardsSection({
                 </a>
               ) : (
                 <Link
-                  to={item.href}
+                  href={item.href} prefetch={false}
                   className="service-landing__action-media-link"
                   aria-label={`Read ${item.title}`}
                 >
@@ -445,7 +447,7 @@ function ActionCardsSection({
                 </a>
               ) : (
                 <Link
-                  to={item.href}
+                  href={item.href} prefetch={false}
                   className="service-landing__action-title-link"
                 >
                   {item.title}
@@ -475,7 +477,7 @@ function ActionCardsSection({
           {item.actionLabel && item.href && !item.external && (
             <Link
               className="service-landing__action-link"
-              to={item.href}
+              href={item.href} prefetch={false}
             >
               {item.actionLabel}
               <span aria-hidden="true">{"\u2192"}</span>
@@ -660,7 +662,7 @@ function ActionCardsSection({
             <div className="service-landing__action-bottom-btn">
               {(content.button || content.viewAll)?.href ? (
                 <Link
-                  to={(content.button || content.viewAll).href}
+                  href={(content.button || content.viewAll).href} prefetch={false}
                   className="service-landing__button is-dark"
                 >
                   {(content.button || content.viewAll).label ||

@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const PricingCard = ({price,planName,title,subTitle,featureList,btnName,btnUrl}) => {
     return (
@@ -52,7 +52,7 @@ const PricingCard = ({price,planName,title,subTitle,featureList,btnName,btnUrl})
             </li>
             ))}
           </ul>
-          <Link to={btnUrl}
+          <Link href={btnUrl} prefetch={false}
             className="cs_pricing_btn cs_fs_14 cs_bold cs_heading_color text-uppercase cs_radius_10">{btnName}</Link>
         </div>
       </div>

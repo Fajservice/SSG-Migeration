@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,33 +42,14 @@ const AcRepairInAlMamzarDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Same-Day AC Repair & Maintenance in Al Mamzar | AC Servicing",
-	);
-	const metadescription = String(
-		description ||
-			"Affordable AC service and repair in Al Mamzar, Dubai. Call now at 043300002 for repairs of your VRV and VRF AC units and to fix errors near you",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Repair in Al Mamzar, AC Service in Al Mamzar, Air Conditioner Repair Dubai, AC Repair Dubai, Air Conditioning Service Dubai",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-mamzar/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
 	reviewsbg = getImageSrc("testimonialbg");
@@ -103,10 +86,10 @@ const AcRepairInAlMamzarDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlMamzar.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlMamzar.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -127,27 +110,6 @@ const AcRepairInAlMamzarDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -164,12 +126,12 @@ const AcRepairInAlMamzarDetail = ({
 							and increased electricity costs.
 						</p>
 						<p>
-							<Link to="https://www.fajservices.ae">
+							<Link href="https://www.fajservices.ae" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							provides professional air conditioning solutions in Al Mamzar,
 							including{" "}
-							<Link to="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">
+							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, cleaning, maintenance and installation services. Since 2010, our

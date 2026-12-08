@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider, Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,34 +42,14 @@ const AcRepairInAlBadaaDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
-	Image,
 }) => {
 	// For SEO
-	const metatitle = titleSeo?.trim()
-		? titleSeo
-		: "Best AC Repair Company in Al Badaa | AC Servicing Near Me";
-	const metadescription = String(
-		description ||
-			"Fast AC repair and services in Al Badaa, Dubai, call 043300002. FAJ offers help with split and central air conditioning cleaning and error fixing near you",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Service Al Badaa, AC Repair Al Badaa, Air Conditioning Service Al Badaa, Air Conditioner Repair Al Badaa, Split AC Service Al Badaa, Central AC Service Al Badaa, Aircon Cleaning Al Badaa, Air Conditioner Maintenance Al Badaa",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-badaa/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
-	);
+
+
+
+
+
+
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
 	reviewsbg = getImageSrc("testimonialbg");
@@ -104,10 +86,10 @@ const AcRepairInAlBadaaDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlBadaa.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlBadaa.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -128,27 +110,6 @@ const AcRepairInAlBadaaDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30">
@@ -165,10 +126,10 @@ const AcRepairInAlBadaaDetail = ({
 							summer, in Dubai, when it is hot outside.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been
 							providing professional air conditioning services across Dubai
 							since 2010. Our technicians provide{" "}
-							<Link to="/services/air-conditioning-repair/ac-service/">
+							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, AC cleaning, AC maintenance, and AC installation services for

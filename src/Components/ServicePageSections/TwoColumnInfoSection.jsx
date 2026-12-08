@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
 import CallNowButton from "../Buttons/CallNowButton";
@@ -23,7 +25,7 @@ function RichText({ content }) {
         {content.text}
       </a>
     ) : (
-      <Link className="service-landing__inline-link" to={content.href}>
+      <Link className="service-landing__inline-link" href={content.href} prefetch={false}>
         {content.text}
       </Link>
     );
@@ -65,7 +67,7 @@ function RichText({ content }) {
           <Link
             key={index}
             className="service-landing__inline-link"
-            to={part.href}
+            href={part.href} prefetch={false}
           >
             {linkContent}
           </Link>

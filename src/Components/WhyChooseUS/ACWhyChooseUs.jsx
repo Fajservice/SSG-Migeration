@@ -1,3 +1,5 @@
+"use client";
+
 import { memo } from "react";
 
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';

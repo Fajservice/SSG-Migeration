@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,33 +42,14 @@ const AcRepairInAlRaffaDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Repair Near Me and Broken AC Service Al Raffa Dubai",
-	);
-	const metadescription = String(
-		description ||
-			"Trusted AC repair in Al Raffa. FAJ helps with central & split AC servicing near you Dubai, including AC compressor repair & AC fixes from HVAC contractor",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Service in Al Raffa, AC Repair in Al Raffa, AC Maintenance in Al Raffa, Air Conditioning Service in Al Raffa, Air Conditioner Repair in Al Raffa, Air Conditioner Maintenance in Al Raffa",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-raffa/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -104,10 +87,10 @@ const AcRepairInAlRaffaDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlRaffa.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlRaffa.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -128,27 +111,6 @@ const AcRepairInAlRaffaDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -166,12 +128,12 @@ const AcRepairInAlRaffaDetail = ({
 							homes and offices in Al Raffa.
 						</p>
 						<p>
-							<Link to="https://www.fajservices.ae/">
+							<Link href="https://www.fajservices.ae/" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							has been providing services to people with their AC problems in
 							Dubai since 2010. Our company provides{" "}
-							<Link to="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">
+							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, AC cleaning, AC maintenance and AC installation services in Al
@@ -401,7 +363,7 @@ const AcRepairInAlRaffaDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											With an{" "}
-											<Link to="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												AMC
 											</Link>
 											, we come to your place on a regular schedule to service
@@ -832,7 +794,7 @@ const AcRepairInAlRaffaDetail = ({
 							We Specialise in All Types of AC Systems
 						</h2>
 						<p>
-							<Link to="https://www.fajservices.ae/">
+							<Link href="https://www.fajservices.ae/" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							works on all kinds of AC systems that are found in Al Raffa. Our

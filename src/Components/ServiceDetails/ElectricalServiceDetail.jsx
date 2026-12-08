@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../Contact/Serviceappointemnt';
 import CallNowButton from '../Buttons/CallNowButton';
 import GetQuoteButton from "../Buttons/GetQuoteButton";
@@ -43,15 +45,15 @@ const EyeSlashIcon = () => (
   </svg>
 );
 
-const ElectricalServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/professional-electricians-at-work/public";
-  const metatitle = String(titleSeo || "Electrical Work Repair Services & Maintenance Services in Dubai");
-  const metadescription = String(description || "Best Electrical Work Service in Dubai: Book a qualified electrician for repair, troubleshooting and installations. Fast response and transparent pricing.");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Electrical services in dubai, Electrical work near me, water leak fixing, water pump repair, water pump replacement, Electrical maintenance, emergency Electrical services, affordable Electrical services");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/electrical-services-in-dubai/");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -88,8 +90,8 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/ElectricalServiceFAQs.json`),
-           fetch(`${import.meta.env.BASE_URL}data/ElectricalServicesTestimonials.json`),
+          fetch(`/data/ElectricalServiceFAQs.json`),
+           fetch(`/data/ElectricalServicesTestimonials.json`),
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -110,28 +112,6 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -336,7 +316,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg, titleSeo, descrip
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

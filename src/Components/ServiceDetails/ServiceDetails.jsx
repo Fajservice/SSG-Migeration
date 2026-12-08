@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import data from '../../Data/faq.json';
 
 const ServiceDetails = () => {
@@ -103,23 +105,23 @@ const ServiceDetails = () => {
                   <div className="cs_separator"></div>
                   <h3 className="cs_sidebar_title cs_fs_30 cs_mb_43">All Services</h3>
                   <ul className="cs_categories cs_fs_18 cs_semibold cs_mp_0">
-                    <li><Link to="/service/service-details">
+                    <li><Link href="/service/service-details" prefetch={false}>
                       <span>Structural Mastery</span>
                       <span><i className="bi bi-arrow-right"></i></span>
                     </Link></li>
-                    <li><Link to="/service/service-details">
+                    <li><Link href="/service/service-details" prefetch={false}>
                       <span>Foundation Forte</span>
                       <span><i className="bi bi-arrow-right"></i></span>
                     </Link></li>
-                    <li><Link to="/service/service-details">
+                    <li><Link href="/service/service-details" prefetch={false}>
                       <span>Build Smart Solutions</span>
                       <span><i className="bi bi-arrow-right"></i></span>
                     </Link></li>
-                    <li><Link to="/service/service-details">
+                    <li><Link href="/service/service-details" prefetch={false}>
                       <span>Precision Builds</span>
                       <span><i className="bi bi-arrow-right"></i></span>
                     </Link></li>
-                    <li><Link to="/service/service-details">
+                    <li><Link href="/service/service-details" prefetch={false}>
                       <span>Apex Remodeling</span>
                       <span><i className="bi bi-arrow-right"></i></span>
                     </Link></li>
@@ -134,7 +136,7 @@ const ServiceDetails = () => {
                     <p className="cs_white_color cs_mb_5">Requesting A Call</p>
                     <a href="tel:+111(564)56825" className="cs_call_text cs_fs_30 cs_bold cs_heading_font cs_mb_23">+111 (564) 568 25</a>
                     <p className="cs_card_subtitle cs_white_color cs_mb_33">Invest in high-quality diagnostic tools, lifts, and other essential repair equipment certified mechanics and provide</p>
-                    <Link to="/about-us/" className="cs_card_btn">
+                    <Link href="/about-us/" prefetch={false} className="cs_card_btn">
                       <span>Read more</span>
                       <span><i className="bi bi-arrow-right"></i></span>
                     </Link>

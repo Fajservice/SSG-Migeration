@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import WhatsappIconButton from "../../Buttons/WhatsappIconButton";
 import MaintenanceContract from "../../MaintenanceContract/MaintenanceContract";
@@ -34,37 +36,22 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 const WalkInRefrigerationServicesDetail = ({
-  titleSeo,
-  description,
-  Author,
-  Keyword,
-  URL,
   subtitle,
   title,
   reviewsbg
 }) => {
 
-  const metaTitle = String(
-    titleSeo || "Commercial Laundry Equipment Repair & Maintenance Services"
-  );
 
-  const metaDescription = String(
-    description || "Top-rated Laundry equipment repair and services in Dubai. Book the best professional washing machine maintenance contract for industrial washer dryers"
-  );
 
-  const metaAuthor = String(
-    Author || "FAJ Technical Services L.L.C"
-  );
 
-  const metaKeyword = String(
-    Keyword || "Commercial Laundry Equipment Service, Commercial Laundry Equipment Repair, Commercial Laundry Equipment Maintenance, Dryer Repair Dubai, Washer Repair Dubai, Ironing Machine Repair Dubai, Commercial Laundry AMC Services"
-  );
 
-  const metaURL = String(
-    URL || "https://www.fajservices.ae/services/laundry-equipment-repair/"
-  );
 
-  const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/banners/Commercial-Laundry-Equipment-Services/Laundry-Equipment-Service.avif";
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -176,9 +163,9 @@ const OptimizedImage = ({ src, alt, className, width, height, priority = false }
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/CommercialLaundryEquipData/FAQs/CommercialLaundryEquipmentServiceFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/CommercialLaundryEquipData/Testmonials/CommercialLaundryEquipmentServiceTestimonial.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/CommercialLaundryEquipData/FAQs/CommercialLaundryEquipmentServiceFaqs.json`),
+          fetch(`/data/CommercialLaundryEquipData/Testmonials/CommercialLaundryEquipmentServiceTestimonial.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -200,31 +187,6 @@ const OptimizedImage = ({ src, alt, className, width, height, priority = false }
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metaTitle}</title>
-          <meta name="description" content={metaDescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metaTitle} />
-          <meta property="og:description" content={metaDescription} />
-          <meta property="og:image" content={metaImage} />
-          <meta property="og:image:alt" content="Laundary Equipment Repair" />
-          <meta property="og:site_name" content="FAJ Technical Services L.L.C" />
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metaTitle} />
-          <meta name="twitter:description" content={metaDescription} />
-          <meta name="twitter:image" content={metaImage} />
-          
-          <meta name="twitter:image:alt" content="Laundary Equipment Repair" />
-          <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-          <meta name="language" content="English" />
-        </Helmet>
-      </HelmetProvider>
 
       <HeaderForm />
 
@@ -558,7 +520,7 @@ const OptimizedImage = ({ src, alt, className, width, height, priority = false }
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <Link to="/services/home-appliances-repair/appliances-amc-service/">maintenance contract</Link>, you get a full year of service, ensuring your washing machine runs smoothly and providing peace of mind.</p>
+                    <p>With <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}>maintenance contract</Link>, you get a full year of service, ensuring your washing machine runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

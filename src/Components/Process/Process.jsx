@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from "react";
 import SectionTitle2 from "../Common/SectionTitle2";
 
@@ -29,7 +31,7 @@ const Process = () => {
   const [data, setData] = useState([]);
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/process.json`)
+    fetch(`/data/process.json`)
       .then(res => {
         if (!res.ok) throw new Error("Failed to load process.json");
         return res.json();

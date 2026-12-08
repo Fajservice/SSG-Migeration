@@ -1,4 +1,6 @@
-import { Link } from "react-router-dom";
+"use client";
+
+import Link from "next/link";
 import { useState, useEffect } from "react";
 import SectionTitle from "../Common/SectionTitle";
 
@@ -73,7 +75,7 @@ const Blog3 = () => {
             <SectionTitle SubTitle="NEWS & UPDATES" Title="" />
           </div>
           <div className="cs_section_heading_right wow fadeInLeft">
-            <Link to="/blogs/" className="cs_btn cs_style_1">
+            <Link href="/blogs/" prefetch={false} className="cs_btn cs_style_1">
               <span>View all news</span>
               <ArrowRightIcon size={16} />
             </Link>
@@ -87,7 +89,7 @@ const Blog3 = () => {
             {data.slice(0, 3).map((item, i) => (
               <div key={i} className="col-lg-4">
                 <div className="cs_post cs_style_1">
-                  <Link to={`/blog/${item.slug}/`} className="cs_post_thumbnail" aria-label={`Read article: ${item.title}`}>
+                  <Link href={`/blog/${item.slug}/`} prefetch={false} className="cs_post_thumbnail" aria-label={`Read article: ${item.title}`}>
                     <img 
                       src={getImageSrc(item.img)} 
                       alt={item.title}
@@ -108,10 +110,10 @@ const Blog3 = () => {
                         </div>
                       </div>
                       <h3 className="cs_fs_20 cs_mb_5">
-                        <Link to={`/blog/${item.slug}/`}>{item.title}</Link>
+                        <Link href={`/blog/${item.slug}/`} prefetch={false}>{item.title}</Link>
                       </h3>
                       <p className="cs_mb_19">{item.desc}</p>
-                      <Link to={`/blog/${item.slug}/`} className="cs_text_btn cs_style_1 cs_heading_color">
+                      <Link href={`/blog/${item.slug}/`} prefetch={false} className="cs_text_btn cs_style_1 cs_heading_color">
                         <span className="cs_btn_text text-uppercase">Read More</span>
                         <span className="cs_btn_icon cs_center">
                           <ArrowRightIcon size={16} />

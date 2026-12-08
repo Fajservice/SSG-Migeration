@@ -1,10 +1,10 @@
-import { Link } from 'react-router-dom'
+import Link from "next/link";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 const CoffeeMachineButton = () => {
     return (
         <div>
             <Link
-                to="/services/coffee-machine/coffee-machine-service-center/"
+                href="/services/coffee-machine/coffee-machine-service-center/" prefetch={false}
                 className="ac-service-btn"
                 aria-label="AC Repair & Services"
             >

@@ -1,3 +1,5 @@
+"use client";
+
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import ServiceIcon from "./ServiceIcon";

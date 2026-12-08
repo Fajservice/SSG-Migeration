@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../Contact/Serviceappointemnt';
 import CallNowButton from '../Buttons/CallNowButton';
 import GetQuoteButton from "../Buttons/GetQuoteButton";
@@ -33,14 +35,14 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Commercial Dishwasher Repair & Maintenance Service Near You");
-  const metadescription = String(description || "Top-Quality Commercial dishwasher repair & services in Dubai. FAJ offers maintenance for Fagor, Electrolux, Meiko, Elettrobar, Hobart near you & AMC");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "Commercial Dishwasher Repair, Commercial Dishwasher Maintenance Service");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/commercial-dishwasher-repair/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/commercial-dishwasher-service/public");
+
+
+
+
+
+
   const schema ={
   "@context": "https://schema.org",
   "@graph": [
@@ -211,9 +213,9 @@ const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleS
       const fetchData = async () => {
         try {
           const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-            fetch(`${import.meta.env.BASE_URL}data/CommercialDishwasherServiceFaqs.json`),
-            fetch(`${import.meta.env.BASE_URL}data/KitchenEquipments/Testmonials/KitchenEquipmentsAMCTestimonials.json`),
-            fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+            fetch(`/data/CommercialDishwasherServiceFaqs.json`),
+            fetch(`/data/KitchenEquipments/Testmonials/KitchenEquipmentsAMCTestimonials.json`),
+            fetch(`/data/AppliancesBrandsLogo.json`)
           ]);
   
           const faqsData = await faqsResponse.json();
@@ -236,28 +238,11 @@ const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleS
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -624,7 +609,7 @@ const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleS
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 
@@ -694,13 +679,13 @@ const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleS
               <div className="col-12">
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/smeg/">
+                  <Link href="/services/home-appliances-repair/brands/smeg/" prefetch={false}>
                     <b>LG Dishwasher Repair</b>
                   </Link>: FAJ is here to support you when things go wrong. We understand that your LG cooker or induction are essential for daily life, helping you prepare meals efficiently and on time.
                 </p>
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/siemens/">
+                  <Link href="/services/home-appliances-repair/brands/siemens/" prefetch={false}>
                     <b>Samsung Dishwasher Repair</b>
                   </Link>
                   : If you are facing any problems with your Samsung dishwasher, contact the FAJ team for same-day repair service in Dubai.
@@ -708,13 +693,13 @@ const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleS
                 </p>
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/la-germania/">
+                  <Link href="/services/home-appliances-repair/brands/la-germania/" prefetch={false}>
                     <b> Electrolux Dishwasher Repair</b>
                   </Link>:  When you need Electrolux dishwasher repair in Dubai, we have a team of professional and qualified technicians available throughout the UAE.
                 </p>
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/">
+                  <Link href="/services/home-appliances-repair/" prefetch={false}>
                     <b> Bosch Dishwasher Repair</b>
                   </Link>: If you are looking for the best Bosch dishwasher repair company in Dubai, FAJ is the ideal choice. They are known for providing exceptional service for all Bosch home appliance repair and are recognized as the leading Bosch dishwasher service provider in the area.
 
@@ -722,21 +707,21 @@ const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleS
 
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/viking/">
+                  <Link href="/services/home-appliances-repair/brands/viking/" prefetch={false}>
                     <b> Viking Dishwasher Repair</b>
                   </Link>: Your Viking dishwasher may require repair or maintenance and we can help. For high-quality Viking dishwashers in Dubai, rely on FAJ.
 
                 </p>
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/daewoo/">
+                  <Link href="/services/home-appliances-repair/brands/daewoo/" prefetch={false}>
                     <b> Daewoo Dishwasher Repair</b>
                   </Link>: We provide expert services for Daewoo dishwasher repair in Dubai. Our skilled technicians have the knowledge and expertise to diagnose and fix issues with Daewoo refrigerator, dishwasher, dryer and more.
 
                 </p>
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/neff/">
+                  <Link href="/services/home-appliances-repair/brands/neff/" prefetch={false}>
                     <b> Siemens Dishwasher Repair</b>
                   </Link>: Are you concerned about your Siemens dishwasher malfunctioning and searching for a reliable Siemens dishwasher repair company in Dubai? Contact us for same-day service!
 
@@ -744,7 +729,7 @@ const CommercialDishwasherServicesDetail = ({ subtitle, title, reviewsbg, titleS
                 </p>
 
                 <p className="mb-0">
-                  <Link to="/services/home-appliances-repair/brands/teka/">
+                  <Link href="/services/home-appliances-repair/brands/teka/" prefetch={false}>
                     <b> Teka Dishwasher Repair</b>
                   </Link>: If you&apos;re searching for the best Teka dishwasher repair company in Dubai, FAJ is the ideal choice. They are renowned for delivering exceptional service for Teka dishwashers, refrigerators, washing machines, and oven repairs. FAJ is recognized as the leading Teka appliance service provider in the area.
 

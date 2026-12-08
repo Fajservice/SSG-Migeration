@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useRef, useState, memo, useCallback } from "react";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 

@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
@@ -38,15 +40,15 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const AcRepairInJebelAliDipDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcRepairInJebelAliDipDetail = ({ subtitle, title, reviewsbg }) => {
 
     // For SEO
-    const metatitle = String(titleSeo || "Best AC Maintenance Service & AC Repair in Jebel Ali | DIP Dubai");
-    const metadescription = String(description || "Fast AC maintenance services are available in Jebel Ali, DIP. FAJ provides central HVAC, split AC, and repair services. Contact us for service near you ");
-    const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-    const metaKeyword = String(Keyword || "ac services in jebel ali dip, AC repair in jebel ali dip, AC maintenance in jebel ali dip, AC service in jebel ali dip, air conditioning service in jebel ali dip, air conditioner service in jebel ali dip, AC installation in jebel ali dip, AC fixing in jebel ali dip, AC technician in jebel ali dip, AC company in jebel ali dip, AC servicing in jebel ali dip");
-    const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-dip/");
-    const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public");
+
+
+
+
+
+
 
     subtitle = "Testimonial"
     title = "What our clients say About Us"
@@ -83,8 +85,8 @@ const AcRepairInJebelAliDipDetail = ({ subtitle, title, reviewsbg, titleSeo, des
         const fetchData = async () => {
             try {
                 const [faqsResponse, testimonialsResponse] = await Promise.all([
-                    fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInJebelAliFreeZone.json`),
-                    fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
+                    fetch(`/data/AcData/AcFaqs/AcLocation/AcRepairInJebelAliFreeZone.json`),
+                    fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`)
                 ]);
 
                 const faqsData = await faqsResponse.json();
@@ -105,28 +107,6 @@ const AcRepairInJebelAliDipDetail = ({ subtitle, title, reviewsbg, titleSeo, des
 
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>{metatitle}</title>
-                    <meta name="description" content={metadescription}></meta>
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href={metaURL} />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:title" content={metatitle} />
-                    <meta property="og:description" content={metadescription} />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:image" content={metaImage} />
-                    {/* Twitter Card */}
-                    <meta name="twitter:card" content="summary_large_image" />
-                    <meta name="twitter:title" content={metatitle} />
-                    <meta name="twitter:description" content={metadescription} />
-                    <meta name="twitter:image" content={metaImage} />
-
-                </Helmet>
-            </HelmetProvider>
             <HeaderForm />
             <div className="cs_service_details">
 
@@ -154,7 +134,7 @@ const AcRepairInJebelAliDipDetail = ({ subtitle, title, reviewsbg, titleSeo, des
                         <div className="row gx-md-5  expert_section_wrapper">
                             <div className="col-md-6">
                                 <h2 className="cs_fs_24 mb-1 text-align-left">Best AC Repair in Jebel Ali Dip</h2>
-                                <p className="mb-2">When it comes to <Link to="/services/air-conditioning-repair/ac-service/"><b>AC repair</b></Link> near me in Jebel Ali Dip, it’s essential to hire a professional and trustworthy <Link to="/services/air-conditioning-repair/ac-service/"><b>AC technician</b></Link> near me for your home AC or office AC.</p>
+                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC repair</b></Link> near me in Jebel Ali Dip, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
 
                                 <p>We specialise in air conditioner (AC) repair, service, and maintenance near me in Jebel Ali Dip Dubai. The <a href="https://www.facebook.com/FAJTechnicalServicesLLC">FAJ team</a> is dedicated to ensuring a comfortable temperature all year round.</p>
                                 <h2 className="cs_fs_24 text-align-left">Signs You Need An AC Service</h2>
@@ -201,7 +181,7 @@ const AcRepairInJebelAliDipDetail = ({ subtitle, title, reviewsbg, titleSeo, des
                     <div className="container">
                         <h2 className="cs_fs_30">Why is AC Maintenance Service Important in Jebel Ali Dip?</h2>
                         <p>
-                            Regular air conditioner (AC) maintenance service in Jebel Ali Dip is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link to="/services/air-conditioning-repair/ac-service/">AC maintenance</Link> near you in Jebel Ali Dip, contact us.
+                            Regular air conditioner (AC) maintenance service in Jebel Ali Dip is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>AC maintenance</Link> near you in Jebel Ali Dip, contact us.
                         </p>
 
                         <div className="row align-items-center">

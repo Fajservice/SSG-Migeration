@@ -1,3 +1,5 @@
+"use client";
+
 import { useRef, useState, useEffect, useCallback, memo } from 'react';
 
 /* --------------------------- FORM CONSTANTS --------------------------- */

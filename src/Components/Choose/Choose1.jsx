@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useState, useRef, memo } from "react";
 import SectionTitle2 from "../Common/SectionTitle2";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
@@ -50,7 +52,7 @@ const Choose1 = ({ img1, content, btnName, btnUrl, img2, img3 }) => {
 
   useEffect(() => {
     // Fetch to update with real data (optional, since we have static fallback)
-    fetch(`${import.meta.env.BASE_URL}data/choose.json`)
+    fetch(`/data/choose.json`)
       .then((res) => {
         if (!res.ok) throw new Error("Failed to load JSON");
         return res.json();
@@ -124,7 +126,7 @@ const Choose1 = ({ img1, content, btnName, btnUrl, img2, img3 }) => {
               ))}
             </div>
 
-            <Link to={btnUrl} className="cs_btn cs_style_1 mt-2">
+            <Link href={btnUrl} prefetch={false} className="cs_btn cs_style_1 mt-2">
               <span>{btnName}</span>
               <ArrowForwardIcon size={28} />
             </Link>

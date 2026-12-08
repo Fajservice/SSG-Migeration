@@ -1,4 +1,4 @@
-import HomeCoveragePage from "../../../../Pages/AppliancesPage/AppliancesLocation/HomeCoveragePage";
+import HomeCoveragePage from "../../../../screens/AppliancesPage/AppliancesLocation/HomeCoveragePage";
 
 const HomeCoverageArea = (props) => {
   return <HomeCoveragePage {...props} />;

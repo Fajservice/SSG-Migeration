@@ -1,10 +1,12 @@
+"use client";
+
 import {
   memo,
   useEffect,
   useRef,
   useState,
 } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -352,7 +354,7 @@ function ServicesShowcase({
                         (subpage) => (
                           <Link
                             key={subpage.path}
-                            to={subpage.path}
+                            href={subpage.path} prefetch={false}
                             className="services-showcase__subservice-link"
                           >
                             <span
@@ -374,7 +376,7 @@ function ServicesShowcase({
                 )}
 
                 <Link
-                  to={activeService.path}
+                  href={activeService.path} prefetch={false}
                   className="services-showcase__button"
                 >
                   <span className="services-showcase__button-label">

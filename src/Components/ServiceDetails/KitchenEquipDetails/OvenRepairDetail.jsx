@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -34,35 +36,19 @@ const getImageSrc = (imgPath) => {
 const OvenRepairDetail = ({
   subtitle,
   title,
-  reviewsbg,
-  titleSeo,
-  description,
-  Author,
-  Keyword,
-  URL }) => {
+  reviewsbg }) => {
 
-   const metaTitle = String(
-    titleSeo || "Commercial Oven Repair | Best Pizza Oven Services in Dubai"
-  );
 
-  const metaDescription = String(
-    description || "High-rated commercial oven repair in Dubai. FAJ expert deck, convection, conveyor, bakery, combi gas & electric ovens maintenance services near you"
-  );
 
-  const metaAuthor = String(
-    Author || "FAJ Technical Services L.L.C"
-  );
 
-  const metaKeyword = String(
-    Keyword || "Rational Oven Repair Service, Combi Oven Repair Service, Commercial Oven Repair Service"
-  );
 
-  const metaURL = String(URL || "https://www.fajservices.ae/services/kitchen-equipment-maintenance/oven-repair/"
-  );
 
-  const metaImage = String(
-    Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Camercial-Kitchen-Equipment/public"
-  );
+
+
+
+
+
+
 
   subtitle = "Testimonial"
     title = "What our clients say About Us"
@@ -112,9 +98,9 @@ const OvenRepairDetail = ({
       const fetchData = async () => {
         try {
           const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/KitchenEquipments/FAQs/OvenRepairFaqs.json`),
-            fetch(`${import.meta.env.BASE_URL}data/KitchenEquipments/Testmonials/OvenRepairTestimonials.json`),
-            fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/KitchenEquipments/FAQs/OvenRepairFaqs.json`),
+            fetch(`/data/KitchenEquipments/Testmonials/OvenRepairTestimonials.json`),
+            fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
   
           const faqsData = await faqsResponse.json();
@@ -136,31 +122,9 @@ const OvenRepairDetail = ({
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metaTitle}</title>
-          <meta name="description" content={metaDescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:title" content={metaTitle} />
-          <meta property="og:description" content={metaDescription} />
-          <meta property="og:image" content={metaImage} />
-          <meta property="og:image:alt" content="Built-in Appliances Repair Dubai" />
-          <meta property="og:site_name" content="FAJ Technical Services L.L.C" />
-          <meta name="twitter:card" content="summary_large_image" />
-          
-          <meta name="twitter:title" content={metaTitle} />
-          <meta name="twitter:description" content={metaDescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <meta name="twitter:image:alt" content="Built-in Appliances Repair Dubai" />
-          <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-          <meta name="language" content="English" />
-          <script type="application/ld+json">
+      <>
+        <>
+<script type="application/ld+json">
             {JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Service",
@@ -175,8 +139,8 @@ const OvenRepairDetail = ({
               }
             })}
           </script>
-        </Helmet>
-      </HelmetProvider>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">

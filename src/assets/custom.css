@@ -1968,5 +1968,5 @@ img.ac-bordered-img{
 .main-page-area--title-case h4,
 .main-page-area--title-case h5,
 .main-page-area--title-case h6 {
-  text-transform: none !important;
+  text-transform: capitalize !important;
 }

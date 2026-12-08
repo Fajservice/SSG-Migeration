@@ -1,6 +1,8 @@
+"use client";
+
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Helmet, HelmetProvider } from 'react-helmet-async';
+
 import loadBackgroudImages from '../../../Common/loadBackgroudImages';
 import '../../../../assets/main.css';
 import BlogCategoryHomePage from '../../../Blog/BlogCategoryHomePage';
@@ -43,12 +45,12 @@ const EyeSlashIcon = () => (
     <path d="M2 8H14" stroke="#1E1E1E" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
-const Brands = ({ subtitle, title, reviewsbg, titleSeo, description, Author, URL }) => {
-  const metatitle = String(titleSeo || "Top Brands AC Maintenance Dubai | AC Cleaning & AC Repairing");
-  const metadescription = String(description || "We provide top brand HVAC maintenance, installation & services across Dubai, including Samsung, LG, O General, Rheem, Mitsubishi, Carrier & Daikin.");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/");
-  const metaImage = String(Image || "https://imagedelivery.net/diswasherrr/public");
+const Brands = ({ subtitle, title, reviewsbg }) => {
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -97,8 +99,8 @@ const Brands = ({ subtitle, title, reviewsbg, titleSeo, description, Author, URL
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/categorybrandsfaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/FreestandingHomeAppliancesRepairServiceTestimonials.json`),
+          fetch(`/data/categorybrandsfaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/FreestandingHomeAppliancesRepairServiceTestimonials.json`),
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -118,26 +120,6 @@ const Brands = ({ subtitle, title, reviewsbg, titleSeo, description, Author, URL
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-
-        </Helmet>
-      </HelmetProvider>
 
 
       <div className="cs_service_details">

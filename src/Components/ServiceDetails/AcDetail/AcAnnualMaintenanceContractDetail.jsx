@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -51,20 +53,14 @@ const EyeSlashIcon = () => (
 );
 
 
-const AcAnnualMaintenanceContractDetail = ({
-  titleSeo,
-  description,
-  Author,
-  Keyword,
-  URL
-}) => {
+const AcAnnualMaintenanceContractDetail = ({}) => {
 
-  const metatitle = String(titleSeo || "Best AC Annual Maintenance Contract Services in Dubai | AC AMC");
-  const metadescription = String(description || "FAJ has been offering an AC annual maintenance contract in Dubai. A regular maintenance agreement (AMC) service saves costs in your yearly budget");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "AC Annual Maintenance Contract Service Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/");
-  const metaImage = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract.avif";
+
+
+
+
+
+
    const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -251,8 +247,8 @@ const AcAnnualMaintenanceContractDetail = ({
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AMCFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcAmcTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AMCFaqs.json`),
+          fetch(`/data/AcData/AcTestimonial/AcAmcTestimonials.json`)
         ]);
 
         if (!faqsResponse.ok || !testimonialsResponse.ok) {
@@ -278,23 +274,6 @@ const AcAnnualMaintenanceContractDetail = ({
 
   return (
     <>
-        <Helmet script={[{ type: 'application/ld+json', innerHTML: JSON.stringify(schema) }]}>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-        </Helmet>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -528,75 +507,75 @@ const AcAnnualMaintenanceContractDetail = ({
                 <br />
 
                 <p className="mb-0">
-                  <Link to="/services/air-conditioning-repair/brands/sanyo/">Sanyo AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/sanyo/" prefetch={false}>Sanyo AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/rheem/">Rheem Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/rheem/" prefetch={false}>Rheem Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/skm/">SKM AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/skm/" prefetch={false}>SKM AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/daewoo/">Daewoo AC Maintenance Dubai</Link>
+                  <Link href="/services/air-conditioning-repair/brands/daewoo/" prefetch={false}>Daewoo AC Maintenance Dubai</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/midea/">Midea Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/midea/" prefetch={false}>Midea Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/lennox/">Lennox Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/lennox/" prefetch={false}>Lennox Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/goodman/">Goodman Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/goodman/" prefetch={false}>Goodman Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/coleman/">Coleman AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/coleman/" prefetch={false}>Coleman AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/westpoint/">Westpoint Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/westpoint/" prefetch={false}>Westpoint Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/aftron/">Aftron AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/aftron/" prefetch={false}>Aftron AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/crafft/">Crafft Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/crafft/" prefetch={false}>Crafft Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/bryant/">Bryant AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/bryant/" prefetch={false}>Bryant AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/ruud/">Ruud Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/ruud/" prefetch={false}>Ruud Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/mcquay/">McQuay Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/mcquay/" prefetch={false}>McQuay Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/blue-star/">Blue Star Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/blue-star/" prefetch={false}>Blue Star Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/supra/">Supra AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/supra/" prefetch={false}>Supra AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/toshiba/">Toshiba Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/toshiba/" prefetch={false}>Toshiba Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/whirlpool/">Whirlpool Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/whirlpool/" prefetch={false}>Whirlpool Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/super-general/">Super General AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/super-general/" prefetch={false}>Super General AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/hitachi/">Hitachi AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/hitachi/" prefetch={false}>Hitachi AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/o-general/">O General Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/o-general/" prefetch={false}>O General Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/cooline/">Cooline Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/cooline/" prefetch={false}>Cooline Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/white-westinghouse/">White Westinghouse AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/white-westinghouse/" prefetch={false}>White Westinghouse AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/panasonic/">Panasonic Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/panasonic/" prefetch={false}>Panasonic Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/daikin/">Daikin AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/daikin/" prefetch={false}>Daikin AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/daikool/">Daikool Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/daikool/" prefetch={false}>Daikool Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/fujitsu/">Fujitsu Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/fujitsu/" prefetch={false}>Fujitsu Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/gree/">Gree AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/gree/" prefetch={false}>Gree AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/haier/">Haier Air Condition</Link>
+                  <Link href="/services/air-conditioning-repair/brands/haier/" prefetch={false}>Haier Air Condition</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/lg/">LG Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/lg/" prefetch={false}>LG Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/nikai/">Nikai AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/nikai/" prefetch={false}>Nikai AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/samsung/">Samsung Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/samsung/" prefetch={false}>Samsung Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/trane/">Trane Air Conditioner</Link>
+                  <Link href="/services/air-conditioning-repair/brands/trane/" prefetch={false}>Trane Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/sub-zero/">Sub Zero AC</Link>
+                  <Link href="/services/air-conditioning-repair/brands/sub-zero/" prefetch={false}>Sub Zero AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link to="/services/air-conditioning-repair/brands/york/">York Air Conditioning</Link>
+                  <Link href="/services/air-conditioning-repair/brands/york/" prefetch={false}>York Air Conditioning</Link>
                 </p>
               </div>
             </div>

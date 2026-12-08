@@ -1,10 +1,12 @@
+"use client";
+
 import { useEffect, useState, useRef } from "react";
 import Testimonial1 from "../../Testimonial/Testimonial1";
 import CallNowButton from "../../Buttons/CallNowButton";
 import AcRepairService from "../../Buttons/AcRepairService";
 import AMCbutton from "../../Buttons/AMCbutton";
 import Blog2 from "../../Blog/Blog2";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from "../../Contact/Serviceappointemnt";
 import WhatsappIconButton from "../../Buttons/WhatsappIconButton";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
@@ -29,12 +31,12 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const AirConditioningCatg = ({ subtitle, title, reviewsbg, titleSeo, description, Author, URL }) => {
-  const metatitle = String(titleSeo || "AC Repair Service and HVAC Maintenance خدمات صيانة وتصليح المكيفات");
-  const metadescription = String(description || "FAJ has been providing the best AC repair service in Dubai since 2010. Get fast AC maintenance, servicing & AC cleaning from expert technician near you");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+const AirConditioningCatg = ({ subtitle, title, reviewsbg }) => {
+
+
+
+
+
 
 
   subtitle = "Testimonial"
@@ -68,9 +70,9 @@ const AirConditioningCatg = ({ subtitle, title, reviewsbg, titleSeo, description
     const fetchData = async () => {
       try {
         const [cardResponse, faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/maincategory.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcRepairFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/MideaAcServiceTestimonials.json`)
+          fetch(`/data/maincategory.json`),
+          fetch(`/data/AcData/AcFaqs/AcRepairFaqs.json`),
+          fetch(`/data/AcData/AcTestimonial/MideaAcServiceTestimonials.json`)
         ]);
         const cardData = await cardResponse.json();
         const faqsData = await faqsResponse.json();
@@ -91,26 +93,6 @@ const AirConditioningCatg = ({ subtitle, title, reviewsbg, titleSeo, description
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-
-        </Helmet>
-      </HelmetProvider>
       <div className="cs_service_details">
         {/* Section 1 - Intro */}
         <section className="section cs_py_30">

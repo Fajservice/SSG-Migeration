@@ -1,12 +1,12 @@
-const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
-
-
 const WhatsappIconButton = ({
   whatsapp = 'https://api.whatsapp.com/send?phone=+971507464712&text=Hello'
 }) => {
+  const href = /^\+?\d+$/.test(whatsapp)
+    ? "https://wa.me/" + whatsapp.replace(/^\+/, "")
+    : whatsapp;
   return (
     <a
-      href={whatsapp}
+      href={href}
       className="whatsapp-now-btn"
       target="_blank"
       rel="noopener noreferrer"

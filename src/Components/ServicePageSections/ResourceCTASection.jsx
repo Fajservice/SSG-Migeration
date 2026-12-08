@@ -1,5 +1,7 @@
+"use client";
+
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
 
@@ -55,7 +57,7 @@ function ResourceCTASection({ content, tone, onAction }) {
       return (
         <Link
           className={buttonClass}
-          to={actionHref}
+          href={actionHref} prefetch={false}
         >
           {actionLabel}
         </Link>

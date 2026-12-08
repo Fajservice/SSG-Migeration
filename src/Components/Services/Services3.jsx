@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
 const getImageSrc = (imgPath) => {
@@ -29,7 +31,7 @@ const Services3 = () => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const response = await fetch(`${import.meta.env.BASE_URL}data/ServicesPageContent.json`);
+        const response = await fetch(`/data/ServicesPageContent.json`);
         const data = await response.json();
         setServicesPageData(data);
       } catch (error) {
@@ -59,10 +61,10 @@ const Services3 = () => {
                       <img src={getImageSrc(item.icon)} alt="Service Icon" />
                     </div>
                     <h2 className="cs_card_title cs_fs_24 cs_mb_8">
-                      <Link to={item.btnLink}>{item.title}</Link>
+                      <Link href={item.btnLink} prefetch={false}>{item.title}</Link>
                     </h2>
                     <p className="cs_card_subtitle cs_mb_18">{item.desc}</p>
-                    <Link to={item.btnLink} className="cs_text_btn cs_style_1 cs_bold cs_heading_color">
+                    <Link href={item.btnLink} prefetch={false} className="cs_text_btn cs_style_1 cs_bold cs_heading_color">
                       <span className="cs_btn_text text-uppercase">{item.btnText}</span>
                       <span className="cs_btn_icon cs_center">
                         <i className="bi bi-arrow-right"></i>

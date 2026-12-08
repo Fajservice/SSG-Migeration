@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -40,33 +42,14 @@ const AcRepairInAlTawarDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Repair and Service in Al Tawar | Central AC Near Me",
-	);
-	const metadescription = String(
-		description ||
-			"Are you finding AC repair in Al Tawar? Contact us at 043300002 for your central, split, VRF air conditioning maintenance and service needs in your area",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Repair in Al Tawar, Air Conditioning Service in Al Tawar, Air Con Maintenance & Air Con Installation in Al Tawar",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-tawar/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -104,10 +87,10 @@ const AcRepairInAlTawarDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlTawar.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlTawar.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -128,27 +111,6 @@ const AcRepairInAlTawarDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -166,9 +128,9 @@ const AcRepairInAlTawarDetail = ({
 							becomes insufficient, or the power bill unexpectedly increases.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been serving
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been serving
 							customers since 2010 with professional AC Repair Dubai,{" "}
-							<Link to="/services/air-conditioning-repair/ac-service/">
+							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC Maintenance service
 							</Link>
 							, AC deep Cleaning and Air Conditioning Services in Al Twar near
@@ -198,7 +160,7 @@ const AcRepairInAlTawarDetail = ({
 									When an AC starts giving trouble, finding an experienced AC
 									repair company can save time and prevent unnecessary part
 									replacement. FAJ Technical Services L.L.C provides{" "}
-									<Link to="/services/air-conditioning-repair/">
+									<Link href="/services/air-conditioning-repair/" prefetch={false}>
 										top-rated Air Conditioner Repair
 									</Link>{" "}
 									and AC Service Near Me for residential and commercial
@@ -400,7 +362,7 @@ const AcRepairInAlTawarDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											An{" "}
-											<Link to="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>{" "}
 											provides scheduled inspections and preventive servicing.

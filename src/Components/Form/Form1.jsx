@@ -1,3 +1,5 @@
+"use client";
+
 import { useRef, useState, useCallback } from 'react';
 
 const ArrowForwardIcon = ({ className = '', size = 24 }) => (

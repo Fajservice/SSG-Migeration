@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../Contact/Serviceappointemnt';
 import CallNowButton from '../Buttons/CallNowButton';
@@ -8,6 +10,8 @@ import WhatsappIconButton from "../Buttons/WhatsappIconButton";
 import loadBackgroudImages from "../Common/loadBackgroudImages";
 import HeaderForm from "../Headeform/HeaderForm";
 import GetQuoteButton from "../Buttons/GetQuoteButton";
+import data from "../../../public/data/AcData/AcFaqs/AcServiceInDubaiArabicDetailFaqs.json";
+import testimonial_data from "../../../public/data/AcData/AcTestimonial/AcServiceTestimonials.json";
 import Testimonial1 from "../Testimonial/Testimonial1";
 
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
@@ -31,14 +35,14 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "تصليح مكيفات دبي | صيانة مكيفات إصلاح مكيفات |  فني تكييف قريب مني");
-  const metadescription = String(description || "إذا أردت نفس اليوم تصليح مكيفات دبي، صيانة مكيفات إصلاح مكيفات، فني تكييف قريب مني اتصل الآن 043300002 أفضل شركات  · صيانة مكيفات المنزلية · غسيل المكيفات المركزية");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "خدمة التكييف، صيانة التكييف، خدمة تكييف الهواء، إصلاح التكييف، صيانة التكييف في دبي، فني تكييف، تنظيف التكييف، شركة تكييف في دبي، أفضل خدمة تكييف، أسعار صيانة التكييف");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/تصليح-مكيفات-الهواء-خدمة-وصيانة-دبي/");
-  const metaImage = "https://www.fajservices.ae/img/What-is-covered-in-an-AC-Maintenance-Contract/public";
+
+
+
+
+
+
  subtitle = "Testimonial"
   title = "What our clients say About Us"
   reviewsbg = getImageSrc('testimonialbg')
@@ -46,11 +50,6 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg, titleSeo, de
   const accordionContentRef = useRef(null);
   const [openItemIndex, setOpenItemIndex] = useState(-1);
   const [firstItemOpen, setFirstItemOpen] = useState(true);
-
-  // State for fetched data
-  const [data, setData] = useState([]);
-  const [testimonial_data, setTestimonialData] = useState([]);
-  const [isLoading, setIsLoading] = useState(true);
 
   const handleItemClick = index => {
     if (index === openItemIndex) {
@@ -68,30 +67,6 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg, titleSeo, de
 
   useEffect(() => {
     loadBackgroudImages();
-  }, []);
-
-  // Fetch JSON data
-  useEffect(() => {
-    const fetchData = async () => {
-      try {
-        const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}Data/AcData/AcFaqs/AcServiceInDubaiArabicDetailFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
-        ]);
-
-        const faqsData = await faqsResponse.json();
-        const testimonialsData = await testimonialsResponse.json();
-
-        setData(faqsData);
-        setTestimonialData(testimonialsData);
-      } catch (error) {
-        console.error('Error fetching data:', error);
-      } finally {
-        setIsLoading(false);
-      }
-    };
-
-    fetchData();
   }, []);
 
   const settings = {
@@ -129,28 +104,6 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg, titleSeo, de
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
       <style>{`
             .cs_slider.cs_style_2 {
@@ -224,7 +177,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg, titleSeo, de
                 <div className="col-sm-12">
                     <div className="inner-acsvs-dis-sec">
                         <p className="acsvs-dis-sec-inner-p text-center mb-0">كم تكلفة خدمة تنظيف التكييف الممتازة، وإصلاح التكييف وصيانته؟</p>
-                        <Link to="/dubai-ac-service-price-list/">تحقق من الأسعار هنا</Link>
+                        <Link href="/dubai-ac-service-price-list/" prefetch={false}>تحقق من الأسعار هنا</Link>
                     </div>
                 </div>
             </div>
@@ -586,52 +539,52 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg, titleSeo, de
 
             </ul>
             <p className="mb-0">
-              <Link to="/services/air-conditioning-repair/brands/sanyo/">خدمة تكييف Sanyo دبي</Link>
+              <Link href="/services/air-conditioning-repair/brands/sanyo/" prefetch={false}>خدمة تكييف Sanyo دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/rheem/">خدمة تكييف Rheem</Link>
+              <Link href="/services/air-conditioning-repair/brands/rheem/" prefetch={false}>خدمة تكييف Rheem</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/skm/">خدمة تكييف SKM دبي</Link>
+              <Link href="/services/air-conditioning-repair/brands/skm/" prefetch={false}>خدمة تكييف SKM دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/daewoo/">خدمة تكييف Daewoo دبي</Link>
+              <Link href="/services/air-conditioning-repair/brands/daewoo/" prefetch={false}>خدمة تكييف Daewoo دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="#">خدمة تكييف Carrier</Link>
+              <Link href="#" prefetch={false}>خدمة تكييف Carrier</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/midea/">خدمة تكييف Midea بالقرب مني</Link>
+              <Link href="/services/air-conditioning-repair/brands/midea/" prefetch={false}>خدمة تكييف Midea بالقرب مني</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/lennox/">خدمات تكييف الهواء Lennox</Link>
+              <Link href="/services/air-conditioning-repair/brands/lennox/" prefetch={false}>خدمات تكييف الهواء Lennox</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/goodman/">خدمة تكييف Goodman دبي</Link>
+              <Link href="/services/air-conditioning-repair/brands/goodman/" prefetch={false}>خدمة تكييف Goodman دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/coleman/">خدمات تكييف Coleman</Link>
+              <Link href="/services/air-conditioning-repair/brands/coleman/" prefetch={false}>خدمات تكييف Coleman</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/westpoint/">خدمة تكييف Westpoint</Link>
+              <Link href="/services/air-conditioning-repair/brands/westpoint/" prefetch={false}>خدمة تكييف Westpoint</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/aftron/">خدمة صيانة تكييف Aftron بالقرب مني</Link>
+              <Link href="/services/air-conditioning-repair/brands/aftron/" prefetch={false}>خدمة صيانة تكييف Aftron بالقرب مني</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/crafft/">خدمة تكييف Crafft</Link>
+              <Link href="/services/air-conditioning-repair/brands/crafft/" prefetch={false}>خدمة تكييف Crafft</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/bryant/">خدمة تكييف Bryant دبي</Link>
+              <Link href="/services/air-conditioning-repair/brands/bryant/" prefetch={false}>خدمة تكييف Bryant دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/ruud/">خدمة تكييف Ruud</Link>
+              <Link href="/services/air-conditioning-repair/brands/ruud/" prefetch={false}>خدمة تكييف Ruud</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/mcquay/">خدمة تكييف McQuay</Link>
+              <Link href="/services/air-conditioning-repair/brands/mcquay/" prefetch={false}>خدمة تكييف McQuay</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/blue-star/">Blue Star</Link>
+              <Link href="/services/air-conditioning-repair/brands/blue-star/" prefetch={false}>Blue Star</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/supra/">خدمة تكييف Supra</Link>
+              <Link href="/services/air-conditioning-repair/brands/supra/" prefetch={false}>خدمة تكييف Supra</Link>
               <span>&nbsp;-&nbsp;</span>
 
-              <Link to="/services/air-conditioning-repair/brands/toshiba/">خدمة تكييف Toshiba</Link>
+              <Link href="/services/air-conditioning-repair/brands/toshiba/" prefetch={false}>خدمة تكييف Toshiba</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/whirlpool/">خدمة تكييف Whirlpool</Link>
+              <Link href="/services/air-conditioning-repair/brands/whirlpool/" prefetch={false}>خدمة تكييف Whirlpool</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/super-general/">خدمة تكييف Super General</Link>
+              <Link href="/services/air-conditioning-repair/brands/super-general/" prefetch={false}>خدمة تكييف Super General</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/hitachi/">خدمة تكييف Hitachi</Link>
+              <Link href="/services/air-conditioning-repair/brands/hitachi/" prefetch={false}>خدمة تكييف Hitachi</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/o-general/">خدمة تكييف O General</Link>
+              <Link href="/services/air-conditioning-repair/brands/o-general/" prefetch={false}>خدمة تكييف O General</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link to="/services/air-conditioning-repair/brands/cooline/">خدمة تكييف Cooline بالقرب مني</Link>
+              <Link href="/services/air-conditioning-repair/brands/cooline/" prefetch={false}>خدمة تكييف Cooline بالقرب مني</Link>
             </p>
 
 
@@ -737,7 +690,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg, titleSeo, de
     </div>
 </section>
         {/* قسم الشهادات */}
-        {!isLoading && testimonial_data.length > 0 && (
+        {testimonial_data.length > 0 && (
           <Testimonial1
             subtitle="What Our Clients Say"
             title="Customer <span>Reviews</span>"

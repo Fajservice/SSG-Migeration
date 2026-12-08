@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
@@ -38,15 +40,15 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const AcRepairInBurDubaiDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcRepairInBurDubaiDetail = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = String(titleSeo || "Top Split & Window AC Repair Service in Bur Dubai with Low Cost");
-  const metadescription = String(description || "Book the best and fastest AC repair and maintenance services in Bur Dubai. Call us at 043300002 for window and split AC servicing near you in Dubai");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "AC Repair in Bur Dubai, AC Service in Bur Dubai, Air Conditioning Service in Bur Dubai, AC Maintenance in Bur Dubai, AC Installation in Bur Dubai, Split AC Service in Bur Dubai, Window AC Service in Bur Dubai, Air Conditioner Repair in Bur Dubai, Air Conditioner Service in Bur Dubai, Air Conditioner Maintenance in Bur Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/bur-dubai/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public");
+
+
+
+
+
+
   subtitle = "Testimonial"
   title = "What our clients say About Us"
   reviewsbg = getImageSrc('testimonialbg')
@@ -82,8 +84,8 @@ const AcRepairInBurDubaiDetail = ({ subtitle, title, reviewsbg, titleSeo, descri
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInBurDubai.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcLocation/AcRepairInBurDubai.json`),
+          fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -102,28 +104,6 @@ const AcRepairInBurDubaiDetail = ({ subtitle, title, reviewsbg, titleSeo, descri
   }, []);
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
       <div className="cs_service_details">
 

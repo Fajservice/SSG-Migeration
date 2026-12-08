@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -37,13 +39,13 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const BlueStarAcRepair = ({ subtitle, title, reviewsbg, Author, Keyword, URL }) => {
+const BlueStarAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Bluestar AC Repair in Dubai, BlueStar Air Conditioner Service, BlueStar AC Maintenance, BlueStar AC Installation, BlueStar AC Cleaning Service, BlueStar Air Conditioner Repair Near Me");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/blue-star/");
-  const metaImage = getImageSrc('https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract/public');
+
+
+
+
 
 
   subtitle = "Testimonial"
@@ -240,8 +242,8 @@ const BlueStarAcRepair = ({ subtitle, title, reviewsbg, Author, Keyword, URL }) 
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/BlueStarAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/BlueStarAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/BlueStarAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/BlueStarAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -262,31 +264,11 @@ const BlueStarAcRepair = ({ subtitle, title, reviewsbg, Author, Keyword, URL }) 
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>Low Prices Service | Blue Star AC Repair and Maintenance Dubai</title>
-          <meta name="description" content="FAJ, providing Blue Star AC repair in Dubai, with the finest and most comprehensive range of services, to take care of your air conditioning system." />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content="Low Prices Service | Blue Star AC Repair and Maintenance Dubai" />
-          <meta property="og:description" content="FAJ, providing Blue Star AC repair in Dubai, with the finest and most comprehensive range of services, to take care of your air conditioning system." />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Low Prices Service | Blue Star AC Repair and Maintenance Dubai" />
-          <meta name="twitter:description" content="FAJ, providing Blue Star AC repair in Dubai, with the finest and most comprehensive range of services, to take care of your air conditioning system." />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
       <div className="cs_service_details">
         {/* intro */}

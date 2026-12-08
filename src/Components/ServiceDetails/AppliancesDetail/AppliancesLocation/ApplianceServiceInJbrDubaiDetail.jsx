@@ -1,6 +1,8 @@
+"use client";
+
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt.jsx';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton.jsx";
@@ -37,36 +39,19 @@ const getImageSrc = (imgPath) => {
 const ApplianceServiceInJbrDubaiDetail = ({
     subtitle,
     title,
-    reviewsbg,
-    titleSeo,
-    description,
-    Author,
-    Keyword,
-    Image,
-    URL }) => {
+    reviewsbg }) => {
 
-    const metaTitle = String(
-        titleSeo || "Expert Appliances Repair & Washing Machine Repair in JBR Dubai"
-    );
 
-    const metaDescription = String(
-        description || "Are you looking for home appliance services in JBR, Dubai? Call us for best repair of refrigerator, washing machine, dryer, dishwasher, and oven near you"
-    );
 
-    const metaAuthor = String(
-        Author || "FAJ Technical Services L.L.C"
-    );
 
-    const metaKeyword = String(
-        Keyword || "Washing Machine in JBR, Fridge in JBR, Dishwasher in JBR, Appliance Service in JBR, Appliance Repair in JBR, Appliance Maintenance in JBR, Appliance Installation in JBR"
-    );
 
-    const metaURL = String(URL || "https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jbr-dubai/"
-    );
 
-    const metaImage = String(
-        Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/The-Most-Common-Reasons-for-Appliance-Breakdowns/public"
-    );
+
+
+
+
+
+
 
     subtitle = "Testimonial"
     title = "What our clients say About Us"
@@ -115,9 +100,9 @@ const ApplianceServiceInJbrDubaiDetail = ({
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/FreestandingHomeAppliancesRepairServiceTestimonials.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AppliancesBrandsLogo.json`)
+          fetch(`/data/AppliancesData/AppliancesFaqs/AppliancesFaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/FreestandingHomeAppliancesRepairServiceTestimonials.json`),
+          fetch(`/data/AppliancesBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -138,34 +123,6 @@ const ApplianceServiceInJbrDubaiDetail = ({
   }, []);
     return (
         <>
-            <HelmetProvider>
-                <Helmet>
-                    <title>{metaTitle}</title>
-                    <meta name="description" content={metaDescription} />
-                    <meta name="keywords" content={metaKeyword} />
-                    <meta name="author" content={metaAuthor} />
-                    <meta name="robots" content="index, follow" />
-                    <link rel="canonical" href={metaURL} />
-                    <meta property="og:type" content="website" />
-                    <meta property="og:locale" content="en_US" />
-                    <meta property="og:url" content={metaURL} />
-                    <meta property="og:title" content={metaTitle} />
-                    <meta property="og:description" content={metaDescription} />
-                    <meta property="og:image" content={metaImage} />
-                    <meta property="og:image:alt" content="Built-in Appliances Repair Dubai" />
-                    <meta property="og:site_name" content="FAJ Technical Services L.L.C" />
-
-                    {/* Twitter Card */}
-                    <meta name="twitter:card" content="summary_large_image" />
-                    
-                    <meta name="twitter:title" content={metaTitle} />
-                    <meta name="twitter:description" content={metaDescription} />
-                    <meta name="twitter:image" content={metaImage} />
-                    <meta name="twitter:image:alt" content="Built-in Appliances Repair Dubai" />
-                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-                    <meta name="language" content="English" />
-                </Helmet>
-            </HelmetProvider>
             <HeaderForm />
 
             <div className="cs_service_details">
@@ -491,7 +448,7 @@ const ApplianceServiceInJbrDubaiDetail = ({
                                     </div>
                                     <div className="usptext">
                                         <h3>Feeling Of Calm</h3>
-                                        <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
+                                        <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
                                     </div>
                                 </div>
 

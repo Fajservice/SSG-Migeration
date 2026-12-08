@@ -1,8 +1,10 @@
+"use client";
+
 
 
 import { useEffect, useRef, useState, useCallback, Suspense } from "react";
-import { Link, parsePath } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 import CallNowButton from '../../Buttons/CallNowButton';
 import GetQuoteButton from "../../Buttons/GetQuoteButton";
@@ -14,14 +16,14 @@ import AppliancesAppointmentCol from "../../ApplianceCommons/AppliancesAppointme
 import Testimonial1 from "../../Testimonial/Testimonial1";
 import BrandsSliderSection from "../../BrandsSliderSection";
 
-const IceMakerRepairDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const IceMakerRepairDetail = ({ subtitle, title, reviewsbg }) => {
   // For SEO
-  const metatitle = String(titleSeo || "Commercial Ice Maker Repair - Ice Machine Services Near You");
-  const metadescription = String(description || "High-rated ice maker repair in Dubai. FAJ expert in Hoshizaki, Manitowoc, Generaltec, Brema & Scotsman ice cube machine maintenance & servicing");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C.");
-  const metaKeyword = String(Keyword || "Ice Maker Repair, IceMaker Repair, Commercial Ice Maker Repair Service");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/refrigeration-equipment/ice-maker-repair/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/newicemaker/public");
+
+
+
+
+
+
   const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
   const schema ={
   "@context": "https://schema.org",
@@ -237,9 +239,9 @@ const getImageSrc = (imgPath) => {
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse, brandsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/RefrigerationEquipData/FAQs/IceMakerRepairFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/RefrigerationEquipData/Testmonials/IceMakerRepairTestimonial.json`),
-          fetch(`${import.meta.env.BASE_URL}data/IceMakersBrandsLogo.json`)
+          fetch(`/data/RefrigerationEquipData/FAQs/IceMakerRepairFaqs.json`),
+          fetch(`/data/RefrigerationEquipData/Testmonials/IceMakerRepairTestimonial.json`),
+          fetch(`/data/IceMakersBrandsLogo.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -261,28 +263,11 @@ const getImageSrc = (imgPath) => {
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -638,7 +623,7 @@ const getImageSrc = (imgPath) => {
                   </div>
                   <div className="usptext">
                     <h3 >Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 

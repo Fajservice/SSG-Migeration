@@ -1,3 +1,5 @@
+"use client";
+
 import { memo } from "react";
 import SectionHeader from "../../ServicePageSections/SectionHeader";
 import "./OvenEmergencyPpmSection.css";

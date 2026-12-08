@@ -1,5 +1,7 @@
+"use client";
+
 import React from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -155,7 +157,7 @@ function ServiceCard({ service, delay = 0 }) {
           <p>{service.description}</p>
         </div>
 
-        <Link to={service.path} className="faj-premium-services__card-link">
+        <Link href={service.path} prefetch={false} className="faj-premium-services__card-link">
           Explore Service
           <ArrowIcon />
         </Link>
@@ -205,7 +207,7 @@ function UrgentServiceCard({ content }) {
 
         <Link
           className="faj-premium-services__urgent-action"
-          to={content.action.path}
+          href={content.action.path} prefetch={false}
         >
           {content.action.label}
           <ArrowIcon />

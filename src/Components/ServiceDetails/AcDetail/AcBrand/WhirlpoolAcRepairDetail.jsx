@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -36,15 +38,15 @@ const getImageSrc = (imgPath) => {
   return `${CDN}/${imgPath}/${variant}`;
 };
 
-const WhirpoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const WhirpoolAcRepair = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = String(titleSeo || "Best Whirlpool AC and Whirlpool Appliance Repair Service in Dubai");
-  const metadescription = String(description || "Top Whirlpool AC repair & service in Dubai. We are offering fridge, washing machine, dryer, laundry, dishwasher, oven, and maintenance with part warranty");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "Whirpool Air Conditioner Repair in Dubai, Whirlpool AC Maintenance, Whirlpool AC Service, Whirlpool Air Conditioner Installation, Whirlpool AC Cleaning Service, Whirlpool AC Repair Dubai, Whirlpool AC AMC Dubai");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/whirlpool/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
   subtitle = "Testimonial"
   title = "What our clients say <br> About Us"
   reviewsbg = getImageSrc('testimonialbg')
@@ -249,8 +251,8 @@ const WhirpoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, A
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/WhirpoolAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/WhirpoolAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/WhirpoolAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/WhirpoolAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -270,31 +272,11 @@ const WhirpoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, A
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription} />
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-          
-        </Helmet>
-      </HelmetProvider>
+      <>
+        <>
+<script type="application/ld+json">{JSON.stringify(schema)}</script>
+</>
+      </>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -654,19 +636,19 @@ const WhirpoolAcRepair = ({ subtitle, title, reviewsbg, titleSeo, description, A
                 </p>
 
                 <p className="mb-0"><strong>  Our installation services include: </strong></p>
-                <p class="mb-0"> <strong>   Climate Check: </strong> Understanding your unique requirements based on the local climate and your building's features. </p>
-                <p class="mb-0"> <strong>   Expert AC Installation: </strong> Our skilled AC technicians ensure that the AC installation is performed to the highest standards, adhering to all safety protocols. </p>
-                <p class="mb-0"> <strong>   Post-Installation Support: </strong> We provide advice on operating your new air conditioner, including tips on energy efficiency and maintenance. </p>
-                <p class="mb-0"> <strong>   Warranty and Service Packages: </strong> To ensure your peace of mind, we offer warranty options and additional service packages for maintenance and repair in Dubai and Sharjah. </p>
-                <p class="mb-0"> <strong>   Whirlpool AC AMC Services in Dubai: </strong> We offer comprehensive air conditioning AMC (Annual Maintenance Contract) and PPM (Planned Preventive Maintenance) services, along with repair support, throughout the year for both contract and non-contract customers. While we are dedicated to serving all our clients, please note that those with service contracts may receive priority assistance. </p>
-                <p class="mb-0"> <strong>   Whirlpool Air Conditioner Repair in Dubai: </strong> Stay cool during the hot Dubai summer with our expert Whirlpool inverter AC repair in Dubai and Sharjah. Our team provides efficient and reliable cooling solutions tailored to your needs. We guide you through the selection and installation process for optimal comfort. Contact us today to schedule your installation and beat the heat! </p>
-                <p class="mb-0"> <strong>   Whirlpool AC Cleaning Service in Dubai: </strong> AC Deep cleaning your air conditioner brings several key benefits:  </p>
-                <p class="mb-0"> <strong>   Improved Air Quality: </strong> It removes dust, allergens, and bacteria, leading to healthier air, especially for those with allergies. </p>
-                <p class="mb-0"> <strong>   Reduced Energy Consumption: </strong> A clean unit operates more efficiently, lowering your electricity bills. </p>
-                <p class="mb-0"> <strong>   Extended Lifespan: </strong> Regular AC maintenance prevents wear and tear, prolonging the life of your AC and minimising costly repairs. </p>
-                <p class="mb-0"> <strong>   Odour Elimination: </strong> It eliminates mold and mildew, resulting in fresher indoor air. </p>
-                <p class="mb-0"> <strong>   Reduced Mold Growth: </strong> Regular cleaning prevents the growth of mold and bacteria, which is crucial in humid climates. </p>
-                <p class="mb-0"> <strong>   Better Breathing: </strong> Cleaner air improves overall well-being. In short, deep cleaning your AC is an investment in your health, comfort, and energy efficiency. </p>
+                <p className="mb-0"> <strong>   Climate Check: </strong> Understanding your unique requirements based on the local climate and your building's features. </p>
+                <p className="mb-0"> <strong>   Expert AC Installation: </strong> Our skilled AC technicians ensure that the AC installation is performed to the highest standards, adhering to all safety protocols. </p>
+                <p className="mb-0"> <strong>   Post-Installation Support: </strong> We provide advice on operating your new air conditioner, including tips on energy efficiency and maintenance. </p>
+                <p className="mb-0"> <strong>   Warranty and Service Packages: </strong> To ensure your peace of mind, we offer warranty options and additional service packages for maintenance and repair in Dubai and Sharjah. </p>
+                <p className="mb-0"> <strong>   Whirlpool AC AMC Services in Dubai: </strong> We offer comprehensive air conditioning AMC (Annual Maintenance Contract) and PPM (Planned Preventive Maintenance) services, along with repair support, throughout the year for both contract and non-contract customers. While we are dedicated to serving all our clients, please note that those with service contracts may receive priority assistance. </p>
+                <p className="mb-0"> <strong>   Whirlpool Air Conditioner Repair in Dubai: </strong> Stay cool during the hot Dubai summer with our expert Whirlpool inverter AC repair in Dubai and Sharjah. Our team provides efficient and reliable cooling solutions tailored to your needs. We guide you through the selection and installation process for optimal comfort. Contact us today to schedule your installation and beat the heat! </p>
+                <p className="mb-0"> <strong>   Whirlpool AC Cleaning Service in Dubai: </strong> AC Deep cleaning your air conditioner brings several key benefits:  </p>
+                <p className="mb-0"> <strong>   Improved Air Quality: </strong> It removes dust, allergens, and bacteria, leading to healthier air, especially for those with allergies. </p>
+                <p className="mb-0"> <strong>   Reduced Energy Consumption: </strong> A clean unit operates more efficiently, lowering your electricity bills. </p>
+                <p className="mb-0"> <strong>   Extended Lifespan: </strong> Regular AC maintenance prevents wear and tear, prolonging the life of your AC and minimising costly repairs. </p>
+                <p className="mb-0"> <strong>   Odour Elimination: </strong> It eliminates mold and mildew, resulting in fresher indoor air. </p>
+                <p className="mb-0"> <strong>   Reduced Mold Growth: </strong> Regular cleaning prevents the growth of mold and bacteria, which is crucial in humid climates. </p>
+                <p className="mb-0"> <strong>   Better Breathing: </strong> Cleaner air improves overall well-being. In short, deep cleaning your AC is an investment in your health, comfort, and energy efficiency. </p>
 
                 <p>
                   <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barsha/">Al Barsha</a> &nbsp;|&nbsp;

@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
@@ -42,33 +44,14 @@ const AcRepairInDubaiMarinaDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Cleaning Service and AC Repair in Dubai Marina",
-	);
-	const metadescription = String(
-		description ||
-			"Get it done affordably. Call at 043300002 for AC repair and service in Dubai Marina and chiller FCU air conditioner maintenance & AC cleaning near me",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"ac services in dubai marina, AC repair in dubai marina, AC maintenance in dubai marina, air conditioner repair in dubai marina, AC service near me, AC technician in dubai marina, AC cleaning service in dubai marina, AC installation in dubai marina",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-marina/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -106,10 +89,10 @@ const AcRepairInDubaiMarinaDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInDip.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInDip.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -129,27 +112,6 @@ const AcRepairInDubaiMarinaDetail = ({
 	}, []);
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30">
@@ -167,10 +129,10 @@ const AcRepairInDubaiMarinaDetail = ({
 							cool and comfortable all the time.
 						</p>
 						<p>
-							<Link to="/">FAJ Technical Services L.L.C</Link> has been offering
+							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been offering
 							services in Dubai since 2010. We are good at fixing air
 							conditioners, cleaning them deeply and doing{" "}
-							<Link to="/services/air-conditioning-repair/ac-service/">
+							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
 								AC maintenance
 							</Link>{" "}
 							work in Dubai Marina. We can help you whether you live in a
@@ -200,7 +162,7 @@ const AcRepairInDubaiMarinaDetail = ({
 								<p className="mb-2">
 									When your AC breaks during the months you need a reliable
 									company to fix it.{" "}
-									<Link to="/">FAJ Technical Services L.L.C</Link> offers AC
+									<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> offers AC
 									repair and AC maintenance services for homes and offices in
 									Dubai Marina.
 								</p>

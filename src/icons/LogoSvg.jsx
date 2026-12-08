@@ -1,23 +1,23 @@
 export default function LogoSvg() {
   return (
     <svg width="206" height="84" viewBox="0 0 206 81" fill="none" xmlns="http://www.w3.org/2000/svg">
-<mask id="mask0_494_23373" masktype="luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="206" height="81">
+<mask id="mask0_494_23373" maskType="luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="206" height="81">
 <path d="M206 0H0V81H206V0Z" fill="white"/>
 </mask>
 <g mask="url(#mask0_494_23373)">
-<mask id="mask1_494_23373" masktype="luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="206" height="81">
+<mask id="mask1_494_23373" maskType="luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="206" height="81">
 <path d="M206 0H0V81H206V0Z" fill="white"/>
 </mask>
 <g mask="url(#mask1_494_23373)">
 <path d="M0 0H188.043L205.959 33.4075L182.242 81.3948L0 81V0Z" fill="#00334E"/>
 </g>
-<mask id="mask2_494_23373" masktype="luminance" maskUnits="userSpaceOnUse" x="0" y="-15" width="193" height="97">
+<mask id="mask2_494_23373" maskType="luminance" maskUnits="userSpaceOnUse" x="0" y="-15" width="193" height="97">
 <path d="M192.447 -14.6875H0V81.2873H192.447V-14.6875Z" fill="white"/>
 </mask>
 <g mask="url(#mask2_494_23373)">
 <path d="M0 81H181.266L192.067 33.4075L164.664 0H0V81Z" fill="white"/>
 </g>
-<mask id="mask3_494_23373" masktype="luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="177" height="81">
+<mask id="mask3_494_23373" maskType="luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="177" height="81">
 <path d="M176.184 0H0V81H176.184V0Z" fill="white"/>
 </mask>
 <g mask="url(#mask3_494_23373)">
@@ -25,7 +25,7 @@ export default function LogoSvg() {
 </g>
 </g>
 <path d="M91.4302 20.0859V25.6955H79.8788V31.7678H88.5079V37.1915H79.8788V48.8267H72.9844V20.0859H91.4302ZM120.39 43.7512H109.843L108.132 48.8278H100.918L111.167 20.0859H119.134L129.384 48.8267H122.078L120.39 43.7512ZM118.632 38.3508L115.117 27.8282L111.647 38.3508H118.632ZM157.964 20.0859V39.6481C157.964 42.6787 157.119 45.0139 155.431 46.6483C153.752 48.2882 151.493 49.1048 148.65 49.1048C145.666 49.1048 143.269 48.247 141.46 46.5326C139.662 44.817 138.766 42.3783 138.766 39.2086H145.614C145.614 40.4135 145.854 41.3291 146.345 41.9433C146.83 42.5463 147.532 42.8478 148.445 42.8478C149.278 42.8478 149.929 42.5808 150.385 42.0367C150.842 41.4982 151.07 40.7039 151.07 39.6492V20.0859H157.964Z" fill="white"/>
-<mask id="mask4_494_23373" masktype="luminance" maskUnits="userSpaceOnUse" x="71" y="49" width="88" height="13">
+<mask id="mask4_494_23373" maskType="luminance" maskUnits="userSpaceOnUse" x="71" y="49" width="88" height="13">
 <path d="M158.84 49.8594H71.1797V61.727H158.84V49.8594Z" fill="white"/>
 </mask>
 <g mask="url(#mask4_494_23373)">
@@ -68,7 +68,7 @@ export default function LogoSvg() {
 <path d="M23.6641 51.1086H27.2376V39.2169H28.4784V51.1086H36.6182C36.1864 50.4394 34.0812 46.7312 34.881 42.1633C35.7173 37.3867 39.0989 34.9517 39.6954 34.5374C39.3724 34.2554 39.0247 34.006 38.6572 33.792C38.0285 33.4194 37.1807 33.0469 36.3038 33.0469H29.5203C29.5203 33.0469 24.0274 33.532 23.6641 39.3556V51.1086Z" fill="url(#paint10_linear_494_23373)"/>
 <path d="M29.5195 33.0596H36.2988C37.1716 33.0596 38.018 33.4307 38.6455 33.8027L38.8984 33.958C39.1474 34.1188 39.3861 34.2972 39.6133 34.4902L39.6621 34.5312L39.6094 34.5684C38.8492 35.1071 35.6685 37.5392 34.8604 42.1543C34.0942 46.531 35.993 50.1183 36.5381 51.0088L36.584 51.084H28.4902V39.1924H27.2168V51.084H23.6768V39.3516C23.858 36.4477 25.3179 34.8744 26.7324 34.0273C27.4398 33.6041 28.1369 33.3627 28.6562 33.2266L29.0098 33.1426C29.1147 33.1206 29.2061 33.1041 29.2812 33.0918C29.3564 33.0795 29.4169 33.0714 29.457 33.0664C29.4759 33.064 29.492 33.0616 29.5029 33.0605V33.0615C29.5048 33.0613 29.5069 33.0608 29.5088 33.0605C29.5098 33.0604 29.5111 33.0597 29.5117 33.0596H29.5127L29.5195 33.0586V33.0596Z" stroke="url(#paint11_linear_494_23373)" strokeWidth="0.1"/>
 </g>
-<mask id="mask5_494_23373" masktype="luminance" maskUnits="userSpaceOnUse" x="39" y="36" width="13" height="15">
+<mask id="mask5_494_23373" maskType="luminance" maskUnits="userSpaceOnUse" x="39" y="36" width="13" height="15">
 <path d="M51.9375 36.4141H39.6719V50.3546H51.9375V36.4141Z" fill="white"/>
 </mask>
 <g mask="url(#mask5_494_23373)">

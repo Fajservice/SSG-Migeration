@@ -1,5 +1,7 @@
+"use client";
+
 import { memo, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 function renderParagraphContent(content, keyPrefix = "p") {
   if (content === null || content === undefined) return null;
@@ -24,7 +26,7 @@ function renderParagraphContent(content, keyPrefix = "p") {
         </a>
       );
     }
-    return <Link to={content.href}>{renderedText}</Link>;
+    return <Link href={content.href} prefetch={false}>{renderedText}</Link>;
   }
   return null;
 }

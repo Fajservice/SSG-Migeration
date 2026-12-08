@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo, useId, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 import {
   getCloudflareImageSrcSet,
@@ -170,7 +172,7 @@ const FeaturedArticle = ({ article }) => (
   >
     <Link
       className="news-updates__featured-image-link"
-      to={article.to}
+      href={article.to} prefetch={false}
       aria-label={`Read ${article.title}`}
     >
       <ArticleImage article={article} />
@@ -191,7 +193,7 @@ const FeaturedArticle = ({ article }) => (
       />
 
       <h3 className="news-updates__featured-title">
-        <Link to={article.to}>{article.title}</Link>
+        <Link href={article.to} prefetch={false}>{article.title}</Link>
       </h3>
 
       {article.excerpt && (
@@ -200,7 +202,7 @@ const FeaturedArticle = ({ article }) => (
         </p>
       )}
 
-      <Link className="news-updates__article-link" to={article.to}>
+      <Link className="news-updates__article-link" href={article.to} prefetch={false}>
         <span>{article.ctaLabel || "Read Article"}</span>
         <ArrowIcon />
       </Link>
@@ -217,7 +219,7 @@ const CompactArticle = ({ article, index }) => (
   >
     <Link
       className="news-updates__compact-image-link"
-      to={article.to}
+      href={article.to} prefetch={false}
       aria-label={`Read ${article.title}`}
     >
       <ArticleImage
@@ -241,7 +243,7 @@ const CompactArticle = ({ article, index }) => (
       />
 
       <h3 className="news-updates__compact-title">
-        <Link to={article.to}>{article.title}</Link>
+        <Link href={article.to} prefetch={false}>{article.title}</Link>
       </h3>
 
       {article.excerpt && (
@@ -252,7 +254,7 @@ const CompactArticle = ({ article, index }) => (
 
       <Link
         className="news-updates__article-link news-updates__article-link--compact"
-        to={article.to}
+        href={article.to} prefetch={false}
       >
         <span>{article.ctaLabel || "Read Article"}</span>
         <ArrowIcon />
@@ -305,7 +307,7 @@ const NewsUpdates = ({
 
           {viewAllTo && (
             <ScrollSlide direction="left" delay={0.2}>
-              <Link className="news-updates__view-all" to={viewAllTo}>
+              <Link className="news-updates__view-all" href={viewAllTo} prefetch={false}>
                 <span>{viewAllLabel}</span>
                 <ArrowIcon />
               </Link>

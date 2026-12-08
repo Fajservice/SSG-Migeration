@@ -1,6 +1,6 @@
 const CallNowButton = ({ phone = 'tel:+971507464712' }) => {
   return (
-    <a href={phone} className="call-now-btn" aria-label="Call FAJ Technical Services">
+    <a href={/^\+?\d+$/.test(phone) ? 'tel:+' + phone.replace(/^\+/, '') : phone} className="call-now-btn" aria-label="Call FAJ Technical Services">
       <svg className="call-icon" width="250" height="80" viewBox="0 0 209 63" fill="none" xmlns="http://www.w3.org/2000/svg">
         <g filter="url(#filter0_d_549_24666)">
         <path fillRule="evenodd" clipRule="evenodd" d="M52.0967 12.8454C52.0967 12.8454 57.4912 21.6177 57.5229 28.3868C57.555 35.2412 50.2734 45.4696 50.2734 45.4696H170.374L204.526 12.5156L52.0967 12.8454Z" fill="#53CBDE"/>

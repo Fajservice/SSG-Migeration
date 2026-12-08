@@ -1,12 +1,11 @@
-import { Outlet } from 'react-router-dom';
 import Header2 from '../Components/Header/Header2';
 import Footer2 from '../Components/Footer/Footer2';
 
-const Layout2 = () => {
+const Layout2 = ({ children }) => {
     return (
         <div className='main-page-area2'>
             <Header2></Header2>
-            <Outlet></Outlet>
+            {children}
             <Footer2></Footer2>
         </div>
     );

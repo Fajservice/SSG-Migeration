@@ -1,11 +1,14 @@
-import { Link, useLocation } from 'react-router-dom';
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Breadcrumb = () => {
-  const location = useLocation();
-  const isArabic = /[\u0600-\u06FF]/.test(decodeURIComponent(location.pathname));
+  const pathname = usePathname();
+  const isArabic = /[\u0600-\u06FF]/.test(decodeURIComponent(pathname));
   
   const generateBreadcrumbs = () => {
-    const pathnames = location.pathname.split('/').filter((x) => x);
+    const pathnames = pathname.split('/').filter((x) => x);
     
     const formatLabel = (segment) => {
       const decoded = decodeURIComponent(segment);
@@ -108,7 +111,7 @@ const Breadcrumb = () => {
               <li key={crumb.path} className="breadcrumb-item">
                 {!isLast ? (
                   <>
-                    <Link to={crumb.path} className="breadcrumb-link">
+                    <Link href={crumb.path} prefetch={false} className="breadcrumb-link">
                       {crumb.label}
                     </Link>
                     <span className="breadcrumb-separator">

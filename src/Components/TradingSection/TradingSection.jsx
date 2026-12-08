@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo, useId } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 import { tradingSectionData } from "./tradingSectionData";
 import {
@@ -177,7 +179,7 @@ const TradingSection = ({
               {secondaryCta?.to && (
                 <Link
                   className="trading-section__button trading-section__button--secondary"
-                  to={secondaryCta.to}
+                  href={secondaryCta.to} prefetch={false}
                 >
                   <ShoppingBagIcon />
                   <span>{secondaryCta.label}</span>

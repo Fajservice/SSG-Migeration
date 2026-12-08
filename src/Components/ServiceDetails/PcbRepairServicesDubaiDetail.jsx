@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState, useCallback, memo, Suspense } from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import HeaderForm from "../Headeform/HeaderForm";
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
 import BookingFormModal from '../BookingFormModal';
@@ -102,12 +104,12 @@ const FAQSection = memo(({ data, openItemIndex, onItemClick }) => {
   );
 });
 
-const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
-  const metatitle       = String(titleSeo    || "Best Electronic PCB Repair | Printed Circuit Board Services Dubai");
-  const metadescription = String(description || "Get expert electronic PCB repair in Dubai, including for appliances, AC, industrial equipment, AC / DC drives. Call us for PCB board service near you");
-  const metaAuthor      = String(Author  || "FAJ Technical Services L.L.C");
-  const metaURL         = String(URL     || "https://www.fajservices.ae/services/pcb-repair-services/");
-  const metaImage       = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract/public";
+const AcServiceInDubai = ({ subtitle, title, reviewsbg }) => {
+
+
+
+
+
 
   const [isModalOpen,     setIsModalOpen]     = useState(false);
   const [faqData,         setFaqData]         = useState([]);
@@ -130,7 +132,7 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, A
   useEffect(() => {
     if (!faqSectionInView || faqData.length > 0) return;
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/pcbrepairfaqs.json`, { signal: controller.signal })
+    fetch(`/data/pcbrepairfaqs.json`, { signal: controller.signal })
       .then(res => res.json())
       .then(data => setFaqData(data))
       .catch(err => { if (err.name !== 'AbortError') console.error('FAQ fetch error:', err); });
@@ -140,7 +142,7 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, A
   useEffect(() => {
     if (!testimonialSectionInView || testimonialData.length > 0) return;
     const controller = new AbortController();
-    fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`, { signal: controller.signal })
+    fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`, { signal: controller.signal })
       .then(res => res.json())
       .then(data => setTestimonialData(data))
       .catch(err => { if (err.name !== 'AbortError') console.error('Testimonial fetch error:', err); });
@@ -149,25 +151,11 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, A
 
   return (
     <>
-      <Helmet>
-        <title>{metatitle}</title>
-        <meta name="description"         content={metadescription} />
-        <meta name="author"              content={metaAuthor} />
-        <meta name="robots"              content="index, follow" />
-        <link rel="canonical"            href={metaURL} />
-        <meta property="og:type"         content="website" />
-        <meta property="og:locale"       content="en_US" />
-        <meta property="og:title"        content={metatitle} />
-        <meta property="og:description"  content={metadescription} />
-        <meta property="og:url"          content={metaURL} />
-        <meta property="og:image"        content={metaImage} />
-        <meta name="twitter:title"       content={metatitle} />
-        <meta name="twitter:description" content={metadescription} />
-        <meta name="twitter:image"       content={metaImage} />
-        <link rel="preconnect" href="https://imagedelivery.net" />
-        <link rel="dns-prefetch" href="https://imagedelivery.net" />
-        <link rel="preconnect" href="https://img.youtube.com" />
-      <style>{`
+      <>
+<link rel="preconnect" href="https://imagedelivery.net" />
+<link rel="dns-prefetch" href="https://imagedelivery.net" />
+<link rel="preconnect" href="https://img.youtube.com" />
+<style>{`
         /* custom-pcb-cards grid */
         .custom-pcb-cards {
           display: grid;
@@ -268,7 +256,7 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg, titleSeo, description, A
           }
         }
       `}</style>
-      </Helmet>
+</>
 
       <HeaderForm />
 

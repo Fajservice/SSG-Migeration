@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Helmet, HelmetProvider } from "react-helmet-async";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -39,35 +41,19 @@ const getImageSrc = (imgPath) => {
 const TCLAcRepair = ({
   subtitle,
   title,
-  reviewsbg,
-  titleSeo,
-  description,
-  Author,
-  Keyword,
-  URL }) => {
+  reviewsbg }) => {
 
-  const metaTitle = String(
-    titleSeo || "Best TCL AC Cleaning Service and Repair Near You in Dubai"
-  );
 
-  const metaDescription = String(
-    description || "FAJ offers TCL AC repair in Dubai. Contact us at 043300002 for split air conditioning maintenance services near you. Book Top Maintenance Company"
-  );
 
-  const metaAuthor = String(
-    Author || "FAJ Technical Services L.L.C"
-  );
 
-  const metaKeyword = String(
-    Keyword || "TCL AC Repair, TCL Air Conditioner Service, TCL AC Maintenance Dubai, TCL AC Cleaning Service, TCL AC Installation Dubai, TCL AC AMC Dubai, TCL Air Conditioner Repair Dubai, TCL Air Conditioner Service Near Me, Split Air Conditioner Maintenance Service Near Me, Best Aircon Fix Company Nearby"
-  );
 
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/brands/tcl/"
-  );
 
-  const metaImage = String(
-    Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac%20filter.avif"
-  );
+
+
+
+
+
+
 
 
   subtitle = "Testimonial"
@@ -102,8 +88,8 @@ const TCLAcRepair = ({
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcBrand/TclAcRepairfaq.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/TclAcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcBrand/TclAcRepairfaq.json`),
+          fetch(`/data/AcData/AcTestimonial/TclAcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -123,28 +109,6 @@ const TCLAcRepair = ({
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metaTitle}</title>
-          <meta name="description" content={metaDescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metaTitle} />
-          <meta property="og:description" content={metaDescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metaTitle} />
-          <meta name="twitter:description" content={metaDescription} />
-          <meta name="twitter:image" content={metaImage} />
-          
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
 
       <div className="cs_service_details">

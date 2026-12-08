@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider, Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../../Contact/Serviceappointemnt';
 import CallNowButton from '../../../Buttons/CallNowButton';
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -38,15 +40,15 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg, titleSeo, description, Author, Keyword, URL }) => {
+const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const metatitle = String(titleSeo || "Best AC Repair and AC Maintenance Service in Al Barsha South");
-  const metadescription = String(description || "Reliable AC repair and service in Al Barsha South, Dubai. We offer same-day maintenance & servicing for central and split air conditioning units near you");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaKeyword = String(Keyword || "AC Repair  in Al Barsha South, Air Conditioning Service in Al Barsha South, Air Con Maintenance & AC Installation in Al Barsha South");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barsha-south/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -84,8 +86,8 @@ const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg, titleSeo, d
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlBarshaSouth.json`),
-          fetch(`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`)
+          fetch(`/data/AcData/AcFaqs/AcLocation/AcRepairInAlBarshaSouth.json`),
+          fetch(`/data/AcData/AcTestimonial/AcServiceTestimonials.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -105,28 +107,6 @@ const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg, titleSeo, d
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content={metadescription}></meta>
-          <meta name="keywords" content={metaKeyword} />
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content={metatitle} />
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:url" content={metaURL} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content={metatitle} />
-          <meta name="twitter:description" content={metadescription} />
-          <meta name="twitter:image" content={metaImage} />
-
-        </Helmet>
-      </HelmetProvider>
       <HeaderForm />
       <div className="cs_service_details">
 
@@ -134,7 +114,7 @@ const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg, titleSeo, d
           <div className="container">
             <h1 className="cs_fs_30">Reliable AC Repair and Maintenance Services in Al Barsha South, Dubai | AC Service Near Me</h1>
             <p>Al Barsha South has villas, apartments, schools and clinics. People work there, and they use their air conditioners for a long time every day. When an AC stops cooling, it gets really uncomfortable inside, especially during Dubai's hot months.</p>
-            <p><Link to="https://www.fajservices.ae">FAJ Technical Services L.L.C</Link> has been fixing air conditioners in Dubai since 2010. Our technicians can repair, clean, maintain and install AC units for homes and businesses in Al Barsha South and nearby areas. We help with all kinds of HVAC systems from room units to big cooling systems for large properties. Our team provides support and does good work. <Link to="https://www.fajservices.ae/services/air-conditioning-repair/">AC repair</Link> is our speciality. </p>
+            <p><Link href="https://www.fajservices.ae" prefetch={false}>FAJ Technical Services L.L.C</Link> has been fixing air conditioners in Dubai since 2010. Our technicians can repair, clean, maintain and install AC units for homes and businesses in Al Barsha South and nearby areas. We help with all kinds of HVAC systems from room units to big cooling systems for large properties. Our team provides support and does good work. <Link href="https://www.fajservices.ae/services/air-conditioning-repair/" prefetch={false}>AC repair</Link> is our speciality. </p>
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
                 <WhatsappIconButton />
@@ -289,7 +269,7 @@ const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg, titleSeo, d
                     <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Annual Maintenance Contract (AMC)</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
-                    <p className="p-2 mb-0">The <Link to="/annual-maintenance-contract">Annual Maintenance Contract</Link> plans include things like scheduled visits, servicing and priority support throughout the year. Also, get emergency services.</p>
+                    <p className="p-2 mb-0">The <Link href="/annual-maintenance-contract" prefetch={false}>Annual Maintenance Contract</Link> plans include things like scheduled visits, servicing and priority support throughout the year. Also, get emergency services.</p>
                   </div>
                 </div>
               </div>

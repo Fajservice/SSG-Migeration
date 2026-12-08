@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider, Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -42,34 +44,14 @@ const AcRepairInAlQusaisDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo ||
-			"Low Cost AC Repair & Maintenance Servicing in Al Qusais, Dubai",
-	);
-	const metadescription = String(
-		description ||
-			"Top-rated air conditioning company: AC Repair and Service in Al Qusais, with cost-effective Aircon cleaning near me for all your HVAC needs in Dubai",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Repair in Al Qusais,, Air Conditioning Service in Al Qusais, Air Con Maintenance & AC Installation in Al Qusais",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-qusais/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
-	);
+
+
+
+
+
+
 
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
@@ -108,10 +90,10 @@ const AcRepairInAlQusaisDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlQusais.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlQusais.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -132,27 +114,6 @@ const AcRepairInAlQusaisDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -172,7 +133,7 @@ const AcRepairInAlQusaisDetail = ({
 							becomes very hard to manage.
 						</p>
 						<p>
-							<Link to="https://www.fajservices.ae/">
+							<Link href="https://www.fajservices.ae/" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							has been providing their services of air conditioners in Dubai
@@ -205,7 +166,7 @@ const AcRepairInAlQusaisDetail = ({
 									get it fixed. Here, you need a professional who helps you at a
 									reasonable cost. FAJ Technical Services L.L.C offers its
 									premium services to fix your AC system. We provide{" "}
-									<Link to="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">
+									<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" prefetch={false}>
 										AC repair
 									</Link>
 									, AC maintenance, AC service and AC cleaning for both
@@ -402,7 +363,7 @@ const AcRepairInAlQusaisDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											With an{" "}
-											<Link to="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
 												AMC
 											</Link>
 											, we visit your property regularly to service your AC and
@@ -830,7 +791,7 @@ const AcRepairInAlQusaisDetail = ({
 							We Specialise in All Types of AC Systems
 						</h2>
 						<p>
-							<Link to="https://www.fajservices.ae/">
+							<Link href="https://www.fajservices.ae/" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							repairs and maintains all kinds of AC systems found in the area of

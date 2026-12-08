@@ -1,3 +1,5 @@
+"use client";
+
 import React, { lazy, Suspense, memo } from "react";
 
 // Eager exports: Hero sections (first component on page), metadata, and hooks

@@ -1,3 +1,5 @@
+"use client";
+
 import { memo, useId, useState } from "react";
 import contactFaqData from "../../data/contactFaqData";
 import "./FaqAccordion.css";

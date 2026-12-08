@@ -1,5 +1,7 @@
+"use client";
+
 import { memo, useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
@@ -162,7 +164,7 @@ function BlogArticleSidebar({ currentPost = null, posts = [] }) {
           <h2 id="recommended-articles-title"><BookIcon /> Recommended Articles</h2>
           <div className="blog-sidebar-recommended__list">
             {recommendedPosts.map((post) => (
-              <Link key={post.slug} to={`/blog/${post.slug}/`}>
+              <Link key={post.slug} href={`/blog/${post.slug}/`} prefetch={false}>
                 <span className="blog-sidebar-recommended__image">
                   <img
                     src={getCloudflareImageUrl(post.img, "mobile")}

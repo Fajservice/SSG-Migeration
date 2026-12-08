@@ -1,5 +1,7 @@
+"use client";
+
 import React, { memo, useId } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 import {
   ScrollSlide,
@@ -105,7 +107,7 @@ const CalloutSection = ({
 
         {action?.to && action?.label && (
           <ScrollSlide direction="up" delay={0.3}>
-            <Link className="callout-section__button" to={action.to}>
+            <Link className="callout-section__button" href={action.to} prefetch={false}>
               <span>{action.label}</span>
               <ArrowIcon />
             </Link>

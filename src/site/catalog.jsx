@@ -1,0 +1,29 @@
+import { notFound } from "next/navigation";
+import { getPageMetadata } from "./metadata";
+import { pageLoaders } from "./page-loaders";
+
+export function catalogParams(prefix) {
+  return Object.keys(pageLoaders)
+    .filter(path => path !== "/" && (
+      prefix ? path.startsWith(prefix + "/") && path !== prefix + "/" :
+        !path.startsWith("/services/") || path === "/services/"
+    ))
+    .map(path => ({ segments: path.slice(prefix.length + 1, -1).split("/") }));
+}
+
+async function catalogPath(params, prefix = "") {
+  const { segments } = await params;
+  const path = prefix + "/" + segments.map(decodeURIComponent).join("/") + "/";
+  if (!Object.hasOwn(pageLoaders, path)) notFound();
+  return path;
+}
+
+export async function catalogPage(params, prefix) {
+  const path = await catalogPath(params, prefix);
+  const { default: Page } = await pageLoaders[path]();
+  return <Page />;
+}
+
+export async function catalogMetadata(params, prefix) {
+  return getPageMetadata(await catalogPath(params, prefix));
+}

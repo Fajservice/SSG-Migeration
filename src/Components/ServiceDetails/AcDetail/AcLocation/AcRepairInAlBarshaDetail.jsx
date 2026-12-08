@@ -1,6 +1,8 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider, Helmet } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from "../../../Contact/Serviceappointemnt";
 import CallNowButton from "../../../Buttons/CallNowButton";
 import WhatsappIconButton from "../../../Buttons/WhatsappIconButton";
@@ -42,33 +44,14 @@ const AcRepairInAlBarshaDetail = ({
 	subtitle,
 	title,
 	reviewsbg,
-	titleSeo,
-	description,
-	Author,
-	Keyword,
-	URL,
 }) => {
 	// For SEO
-	const metatitle = String(
-		titleSeo || "Best AC Repair in Al Barsha | Emergency AC Service Al Barsha",
-	);
-	const metadescription = String(
-		description ||
-			"Get affordable AC repair in Al Barsha, Dubai. We specialise in the central & split AC maintenance & servicing near me. Call us for Genuine AC spare parts",
-	);
-	const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-	const metaKeyword = String(
-		Keyword ||
-			"AC Service in Al Barsha, AC Repair in Al Barsha, Air Conditioning Service in Al Barsha, Air Conditioner Repair in Al Barsha, AC Maintenance in Al Barsha, Air Conditioning Maintenance in Al Barsha, AC Installation in Al Barsha, Air Conditioner Installation in Al Barsha, AC Cleaning in Al Barsha, Air Conditioner Cleaning in Al Barsha",
-	);
-	const metaURL = String(
-		URL ||
-			"https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barsha/",
-	);
-	const metaImage = String(
-		Image ||
-			"https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
-	);
+
+
+
+
+
+
 	subtitle = "Testimonial";
 	title = "What our clients say About Us";
 	reviewsbg = getImageSrc("testimonialbg");
@@ -105,10 +88,10 @@ const AcRepairInAlBarshaDetail = ({
 			try {
 				const [faqsResponse, testimonialsResponse] = await Promise.all([
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcFaqs/AcLocation/AcRepairInAlBarsha.json`,
+						`/data/AcData/AcFaqs/AcLocation/AcRepairInAlBarsha.json`,
 					),
 					fetch(
-						`${import.meta.env.BASE_URL}data/AcData/AcTestimonial/AcServiceTestimonials.json`,
+						`/data/AcData/AcTestimonial/AcServiceTestimonials.json`,
 					),
 				]);
 
@@ -129,27 +112,6 @@ const AcRepairInAlBarshaDetail = ({
 
 	return (
 		<>
-			<HelmetProvider>
-				<Helmet>
-					<title>{metatitle}</title>
-					<meta name="description" content={metadescription}></meta>
-					<meta name="keywords" content={metaKeyword} />
-					<meta name="author" content={metaAuthor} />
-					<meta name="robots" content="index, follow" />
-					<link rel="canonical" href={metaURL} />
-					<meta property="og:type" content="website" />
-					<meta property="og:locale" content="en_US" />
-					<meta property="og:title" content={metatitle} />
-					<meta property="og:description" content={metadescription} />
-					<meta property="og:url" content={metaURL} />
-					<meta property="og:image" content={metaImage} />
-					{/* Twitter Card */}
-					<meta name="twitter:card" content="summary_large_image" />
-					<meta name="twitter:title" content={metatitle} />
-					<meta name="twitter:description" content={metadescription} />
-					<meta name="twitter:image" content={metaImage} />
-				</Helmet>
-			</HelmetProvider>
 			<HeaderForm />
 			<div className="cs_service_details">
 				<section className="section cs_py_30 bg-light-white">
@@ -166,12 +128,12 @@ const AcRepairInAlBarshaDetail = ({
 							especially when Dubai's summer heat is at its peak.
 						</p>
 						<p>
-							<Link to="https://www.fajservices.ae">
+							<Link href="https://www.fajservices.ae" prefetch={false}>
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							has been serving the Dubai community with AC solutions since 2010.
 							Our skilled professionals can handle{" "}
-							<Link to="https://www.fajservices.ae/services/air-conditioning-repair/">
+							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/" prefetch={false}>
 								AC repairs
 							</Link>
 							, deep cleaning and new installations for both homes and
@@ -396,7 +358,7 @@ const AcRepairInAlBarshaDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											Our{" "}
-											<Link to="/annual-maintenance-contract">
+											<Link href="/annual-maintenance-contract" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>{" "}
 											options include planned visits, routine servicing, and

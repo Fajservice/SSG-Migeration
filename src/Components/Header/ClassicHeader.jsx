@@ -1,5 +1,7 @@
+"use client";
+
 import { useEffect, useState, useCallback, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import Link from "next/link";
 import Nav, { activateNavIcons } from './Nav';
 import BookingFormModal from '../BookingFormModal';
 import PhoneIcon from '../../icons/PhoneIcon';
@@ -100,7 +102,7 @@ export default function ClassicHeader({ variant = '' }) {
           <div className="container-fluidd">
             <div className="cs_main_header_in">
               <div className="cs_main_header_left">
-                <Link className="cs_site_branding" to="/" aria-label="Home">
+                <Link className="cs_site_branding" href="/" prefetch={false} aria-label="Home">
                   <LogoSvg />
                 </Link>
               </div>

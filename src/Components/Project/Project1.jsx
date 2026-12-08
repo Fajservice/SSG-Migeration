@@ -1,4 +1,6 @@
-import { Link } from "react-router-dom";
+"use client";
+
+import Link from "next/link";
 import SectionTitle from "../Common/SectionTitle";
 import { useEffect, useState } from "react";
 
@@ -45,7 +47,7 @@ const Project1 = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/project1.json`)
+    fetch(`/data/project1.json`)
       .then((res) => {
         if (!res.ok) throw new Error("Failed to load JSON");
         return res.json();
@@ -69,7 +71,7 @@ const Project1 = () => {
         </div>
         <div className="position-absolute top-0 end-0 d-none d-md-block">
           <ul className="cs_tab_links cs_style_1 cs_heading_color cs_mp_0 wow fadeInDown">
-            <li className="active"><Link to="/services/">View All Services</Link></li>
+            <li className="active"><Link href="/services/" prefetch={false}>View All Services</Link></li>
           </ul>
         </div>
       </div>
@@ -81,7 +83,7 @@ const Project1 = () => {
               {data.map((item, i) => (
                 <div key={i} className="col-xl-3 col-md-6 wow fadeInLeft">
                   <div className="cs_card cs_style_2 position-relative">
-                    <Link to={item.serviceLink} className="cs_card_thumbnail position-relative" aria-label={`View project: ${item.title || "Portfolio Project"}`}>
+                    <Link href={item.serviceLink} prefetch={false} className="cs_card_thumbnail position-relative" aria-label={`View project: ${item.title || "Portfolio Project"}`}>
                       <img 
                         src={getImageSrc(item.img)} 
                         alt={item.title || "Portfolio Image"}
@@ -91,10 +93,10 @@ const Project1 = () => {
                     </Link>
                     <div className="cs_card_info cs_white_bg">
                       <h3 className="cs_card_title cs_fs_20 cs_mb_15">
-                        <Link to={item.serviceLink}>{item.title}</Link>
+                        <Link href={item.serviceLink} prefetch={false}>{item.title}</Link>
                       </h3>
                       <p className="cs_card_subtitle">{item.desc}</p>
-                      <Link to={item.serviceLink} className="cs_text_btn cs_style_1 cs_heading_color">
+                      <Link href={item.serviceLink} prefetch={false} className="cs_text_btn cs_style_1 cs_heading_color">
                         <span className="cs_btn_text text-uppercase">Read More</span>
                         <span className="cs_btn_icon cs_center">
                           <ArrowRightIcon size={18} />

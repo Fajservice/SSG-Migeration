@@ -1,5 +1,7 @@
+"use client";
+
 import { memo, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import getBrandServiceRoute from "../../data/servicePages/brandServiceRoutes";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
@@ -190,7 +192,7 @@ function SearchableDirectorySection({
                       ) : (
                         <Link
                           className="service-landing__directory-link"
-                          to={itemPath}
+                          href={itemPath} prefetch={false}
                         >
                           <span>{itemName}</span>
                           <span aria-hidden="true">
@@ -229,7 +231,7 @@ function SearchableDirectorySection({
                             )}
                           </a>
                         ) : (
-                          <Link to={itemPath}>
+                          <Link href={itemPath} prefetch={false}>
                             <span>{itemName}</span>
                             {isSimpleCard && (
                               <span

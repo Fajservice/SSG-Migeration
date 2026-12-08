@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect } from "react";
 import loadBackgroudImages from "../Common/loadBackgroudImages";
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';

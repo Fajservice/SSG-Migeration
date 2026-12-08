@@ -1,9 +1,11 @@
+"use client";
+
 
 import { useEffect, useRef, useState } from 'react';
 import CallNowButton from '../../Buttons/CallNowButton';
 import Testimonial1 from '../../Testimonial/Testimonial1';
 import Blog2 from '../../Blog/Blog2';
-import { Helmet, HelmetProvider } from 'react-helmet-async';
+
 import loadBackgroudImages from '../../Common/loadBackgroudImages';
 import WhatsappIconButton from '../../Buttons/WhatsappIconButton';
 
@@ -27,12 +29,12 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const CommercialDishwasherCatg = ({ subtitle, title, reviewsbg, titleSeo, description, Author, URL, Image }) => {
-  const metatitle = String(titleSeo || "Commercial Dishwasher Maintenance Service Company in Dubai");
-  const metadescription = String(description || "Book your home appliance repair today, and FAJ Service Center will arrange for an expert technician to fix your washing machine, fridge or dishwasher.");
-  const metaAuthor = String(Author || "FAJ Technical Services L.L.C");
-  const metaURL = String(URL || "https://www.fajservices.ae/services/commercial-dishwasher-repair/");
-  const metaImage = String(Image || "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public");
+const CommercialDishwasherCatg = ({ subtitle, title, reviewsbg }) => {
+
+
+
+
+
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -70,8 +72,8 @@ const CommercialDishwasherCatg = ({ subtitle, title, reviewsbg, titleSeo, descri
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/FAQs/DishwasherRepairFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/HomeAppData/Testmonials/DishwasherRepairTestimonial.json`)
+          fetch(`/data/HomeAppData/FAQs/DishwasherRepairFaqs.json`),
+          fetch(`/data/HomeAppData/Testmonials/DishwasherRepairTestimonial.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -91,27 +93,6 @@ const CommercialDishwasherCatg = ({ subtitle, title, reviewsbg, titleSeo, descri
 
   return (
     <>
-      <HelmetProvider>
-        <Helmet>
-          <title>{metatitle}</title>
-          <meta name="description" content="Best Commercial Dishwasher maintenance! FAJ offers installation and servicing for restaurant, hotel, schools in Dubai, including cooking ranges, fryers, ovens"></meta>
-          <meta name="author" content={metaAuthor} />
-          <meta name="robots" content="index, follow" />
-          <link rel="canonical" href={metaURL} />
-          <meta property="og:type" content="website" />
-          <meta property="og:locale" content="en_US" />
-          <meta property="og:title" content="Commercial Dishwasher Repair Service in Dubai - FAJ Technical Services L.L.C" />
-          <meta property="og:url" content={metaURL}></meta>
-          <meta property="og:description" content={metadescription} />
-          <meta property="og:image" content={metaImage} />
-          {/* Twitter Card */}
-          <meta name="twitter:card" content="summary_large_image" />
-          <meta name="twitter:title" content="Commercial Dishwasher Repair Service in Dubai - FAJ Technical Services L.L.C" />
-          <meta name="twitter:description" content="Commercial Dishwasher Repair and Maintenance Services in Dubai" />
-          <meta name="twitter:image" content={metaImage} />
-
-        </Helmet>
-      </HelmetProvider>
 
       <div className="cs_service_details">
         {/* Technical Services to Keep Your Coffee Flowing */}

@@ -1,5 +1,7 @@
+"use client";
+
 import { useState, useEffect, useMemo, memo } from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 
@@ -47,7 +49,7 @@ const ArrowRight = (
 const BlogCard = memo(({ item }) => (
   <div className="col-lg-4 col-md-6">
     <div className="cs_post cs_style_1 cs_type_1">
-      <Link to={`/blog/${item.slug}/`} className="cs_post_thumbnail cs_mb_16 position-relative">
+      <Link href={`/blog/${item.slug}/`} prefetch={false} className="cs_post_thumbnail cs_mb_16 position-relative">
         <img
           src={getImageSrc(item.img)}
           alt={item.title}
@@ -74,10 +76,10 @@ const BlogCard = memo(({ item }) => (
             </div>
           </div>
           <h3 className="cs_fs_20 cs_mb_5">
-            <Link to={`/blog/${item.slug}/`}>{item.title}</Link>
+            <Link href={`/blog/${item.slug}/`} prefetch={false}>{item.title}</Link>
           </h3>
           <p className="cs_mb_15">{item.shortdesc}</p>
-          <Link to={`/blog/${item.slug}/`} className="cs_text_btn cs_style_1 cs_logo_blue cs_white_color" aria-label={`Read article: ${item.title}`}>
+          <Link href={`/blog/${item.slug}/`} prefetch={false} className="cs_text_btn cs_style_1 cs_logo_blue cs_white_color" aria-label={`Read article: ${item.title}`}>
             {ArrowRight}
           </Link>
         </div>

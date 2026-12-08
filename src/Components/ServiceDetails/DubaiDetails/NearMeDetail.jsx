@@ -1,8 +1,10 @@
+"use client";
+
 
 
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
-import { HelmetProvider } from "react-helmet-async";
+import Link from "next/link";
+
 import Serviceappointemnt from '../../Contact/Serviceappointemnt';
 
 
@@ -36,11 +38,6 @@ const getImageSrc = (imgPath) => {
 const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
   // For SEO
-  const titleSeo = "Fast Repair Near Me, Home Appliances Service Center in Dubai";
-  const description = "Best Repair Near Me FAJ Company of AC, Fridge, Washing Machine, Dishwasher, Oven, Coffee Machine, Vacuum, Freezer, Spare Parts Shop";
-  const Author = "Faj Technical Servcies";
-  const Keyword = "AC repair and Maintenance Service Near me Dubai, Appliances repair Service Dubai";
-  const URL = "https://www.fajservices.ae/dubai/near-me/";
 
   subtitle = "Testimonial"
   title = "What our clients say About Us"
@@ -77,8 +74,8 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/DubaiData/FAQs/NearMeFaqs.json`),
-          fetch(`${import.meta.env.BASE_URL}data/DubaiData/Testmonials/NearMeTestimonial.json`)
+          fetch(`/data/DubaiData/FAQs/NearMeFaqs.json`),
+          fetch(`/data/DubaiData/Testmonials/NearMeTestimonial.json`)
         ]);
 
         const faqsData = await faqsResponse.json();
@@ -133,21 +130,7 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
   return (
     <>
-      <HelmetProvider>
-        <title>{titleSeo}</title>
-        <meta name="description" content={description}></meta>
-        <meta name="keywords" content={Keyword} />
-        <meta name="author" content={Author} />
-        <meta name="robots" content="index, follow" />
-        <Link rel="canonical" href={titleSeo} />
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:title" content={titleSeo} />
-        <meta property="og:description" content={description} />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={URL} />
 
-      </HelmetProvider>
       <HeaderForm />
 
       <div className="cs_service_details">
@@ -771,25 +754,25 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className="brand-near-me-service-title">Toshiba</div>
               </a>
               <a href="/services/home-appliances-repair/brands/unimac/" className="brand-near-me-service-box">
-                <div class="brand-near-me-service-title">Unimac</div>
+                <div className="brand-near-me-service-title">Unimac</div>
               </a>
               <a href="/services/home-appliances-repair/brands/viking/" className="brand-near-me-service-box">
-                <div class="brand-near-me-service-title">Viking</div>
+                <div className="brand-near-me-service-title">Viking</div>
               </a>
               <a href="/services/home-appliances-repair/brands/westpoint/" className="brand-near-me-service-box">
-                <div class="brand-near-me-service-title">Westpoint</div>
+                <div className="brand-near-me-service-title">Westpoint</div>
               </a>
               <a href="/services/home-appliances-repair/brands/whirlpool/" className="brand-near-me-service-box">
-                <div class="brand-near-me-service-title">Whirlpool</div>
+                <div className="brand-near-me-service-title">Whirlpool</div>
               </a>
               <a href="/services/home-appliances-repair/brands/white-westinghouse/" className="brand-near-me-service-box">
-                <div class="brand-near-me-service-title">White Westinghouse</div>
+                <div className="brand-near-me-service-title">White Westinghouse</div>
               </a>
               <a href="/services/home-appliances-repair/brands/wolf/" className="brand-near-me-service-box">
-                <div class="brand-near-me-service-title">Wolf</div>
+                <div className="brand-near-me-service-title">Wolf</div>
               </a>
               <a href="/services/home-appliances-repair/brands/zanussi/" className="brand-near-me-service-box">
-                <div class="brand-near-me-service-title">Zanussi</div>
+                <div className="brand-near-me-service-title">Zanussi</div>
               </a>
             </div>
             <WhatsappIconButton></WhatsappIconButton>
@@ -948,7 +931,7 @@ Call" />
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With a <Link to="/services/home-appliances-repair/appliances-amc-service/"> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
+                    <p>With a <Link href="/services/home-appliances-repair/appliances-amc-service/" prefetch={false}> maintenance contract</Link>, you get a full year of service, ensuring your appliance runs smoothly and providing peace of mind.</p>
                   </div>
                 </div>
 
