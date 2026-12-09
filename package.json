@@ -11,8 +11,10 @@
   "author": "FAJ Technical Services L.L.C",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/sync-service-paths.mjs",
     "dev": "next dev",
-    "build": "next build && node export-device-html.js && node package-release.js",
+    "build:next": "node scripts/sync-service-paths.mjs && next build",
+    "build": "npm run build:next && node export-device-html.js && node package-release.js",
     "start": "next start",
     "lint": "eslint .",
     "generate-sitemap": "node generate-sitemap.js",
