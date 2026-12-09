@@ -3,7 +3,7 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Commercial Cooking Appliances Repair and Services in Dubai",
+  title: "Commercial Cooking Appliances Repair and Services in Dubai",
   description:
     "Get same day commercial cooking appliances repair in Dubai, including cooking range, stove, deep fryer, hood & hot plate maintenance services near you",
   keywords:

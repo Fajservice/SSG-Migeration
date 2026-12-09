@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../../Common/ServiceImage";
+
+
 import { memo } from 'react';
 import Link from "next/link";
 import { getCloudflareImageUrl } from '../../../utils/cloudflareImages';
@@ -39,7 +42,7 @@ function ApplianceCategories() {
               className="appliance-pill-card"
             >
               <span className="appliance-pill-icon">
-                <img
+                <ServiceImage
                   src={getCloudflareImageUrl(category.icon, "mobile")}
                   alt={category.name}
                   width="26"

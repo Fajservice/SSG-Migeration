@@ -143,8 +143,7 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
             </h2>
 
             <p className="description">
-              Are you searching for a trustworthy home appliance repair service center nearby? We offer expert repair and support for all types of commercial and residential appliances, including air conditioners, laundry machines, washing machines, dryers, refrigerators, ovens, dishwashers, and more. Our skilled technicians provide fast and efficient repair services, ensuring your appliances are fixed affordably and effectively.
-            </p>
+              Are you looking for a reliable home appliance repair service near me? <br />We provide expert repair and support for a wide range of commercial and residential appliances, including air conditioners, laundry machines, washing machines, dryers, refrigerators, ovens, dishwashers, and more. <br />Our experienced technicians deliver fast and efficient repair services, ensuring your appliances are fixed effectively and affordably.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
@@ -1026,7 +1025,7 @@ Call" />
                   <div className="cs_accordian_head" onClick={() => handleItemClick(index)}>
                     <span className="cs_fs_16 cs_semibold mb-0">{item.title}</span>
                     <span className="cs_accordian_toggle">
-                       
+
                       <svg
                          width="20"
                         height="20"
@@ -1042,7 +1041,7 @@ Call" />
 </svg>
 
                       {/* Eye Slash */}
-                     
+
                        <svg
                        width="20"
                         height="20"
@@ -1070,7 +1069,7 @@ Call" />
           </div>
         </section>
 
-        
+
 
       </div >
     </>

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { memo } from "react";
+import { memo } from "react";
 import {
   ScrollSlide,
   ScrollZoomText,
@@ -15,6 +15,7 @@ function MaintenanceBenefits({
   eyebrow = "",
   title = "",
   description = "",
+  subtitle = "",
   stats = [],
   benefits = [],
   tone = "soft",
@@ -22,18 +23,22 @@ function MaintenanceBenefits({
   cta,
   contact,
   items = [],
+  cards = [],
   showPhone,
   showWhatsapp,
 }) {
+  const effectiveDescription = description || subtitle;
   const hasEyebrow = Boolean(eyebrow?.trim());
   const hasTitle = Boolean(title?.trim());
-  const hasDescription = Boolean(description?.trim());
+  const hasDescription = Boolean(effectiveDescription?.trim());
 
   const benefitsList =
     Array.isArray(benefits) && benefits.length > 0
       ? benefits
       : Array.isArray(items) && items.length > 0
       ? items
+      : Array.isArray(cards) && cards.length > 0
+      ? cards
       : [];
 
   const hasExplicitShowCta = typeof showCta === "boolean";
@@ -117,7 +122,7 @@ function MaintenanceBenefits({
             {hasDescription && (
               <ScrollZoomText as="div" delay={0.16}>
                 <p className="maintenance-benefits__description">
-                  {description}
+                  {effectiveDescription}
                 </p>
               </ScrollZoomText>
             )}

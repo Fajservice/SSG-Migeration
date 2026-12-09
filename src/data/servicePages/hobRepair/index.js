@@ -5,7 +5,7 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Gas Hob Repair and Cooktop Service Center in Dubai",
+  title: "Gas Hob Repair and Best Cooktop Service Center Near You, Dubai",
   description: "Get fast gas hob repair in Dubai. We fix burners, ignition, injectors & flame the same day. Expert technicians provide electric stove services at our center.",
   keywords: "Electric Hob Repair, Gas Hob Repair, Gas Hob Service",
   author: "FAJ Technical Services L.L.C",
@@ -227,29 +227,22 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Fast Hob Service Repair and Gas & Electric Stove Service in Dubai",
+  title: "Same-Day Hob Repair and Stove Service Near You, in Dubai",
   hideSubtitle: true,
   paragraphs: [
-    "Since 2010, we have been providing reliable electric hob repair services.",
     {
       parts: [
-        "We recognise that hobs can break down unexpectedly, so we provide high-quality and affordable ",
+        "Is the burner igniter making a clicking sound but not lighting? ",
         {
-          text: "cooker hob repair",
+          text: "FAJ Technical Services L.L.C",
           strong: true,
-          href: "https://www.instagram.com/reels/DUaI-CTCRpz/",
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
           external: true,
         },
-        ". Our trained technicians are available throughout Dubai and Sharjah to repair your electric or ",
-        {
-          text: "gas hob and stove service",
-          strong: true,
-          href: "https://pin.it/2NEMG9ZEG",
-          external: true,
-        },
-        " at your location.",
+        " is here to help. We offer hob repair service and stove repair in Dubai.",
       ],
     },
+    "Whether you need a gas or electric hob repair or a stove repair near you, our professional technicians can quickly fix most issues, often on the same day."
   ],
   highlights: [
     {

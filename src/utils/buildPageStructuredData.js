@@ -72,7 +72,7 @@ export default function buildPageStructuredData({
         name: item.question || item.title,
         acceptedAnswer: {
           "@type": "Answer",
-          text: formatAnswerText(item.answer || item.desc),
+          text: formatAnswerText(item.answer || item.desc || item.description),
         },
       })),
     });

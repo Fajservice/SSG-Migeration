@@ -1,5 +1,5 @@
 const seoData = {
-  "title": "Fast Commercial Refrigeration Maintenance Services in Dubai",
+  "title": "Commercial Refrigeration Maintenance Services in Dubai",
   "description": "Top-rated commercial refrigeration maintenance, food chiller repair in Dubai. Get walk-in cooler, cold room, blast freezer, restaurants, hotels, pharmacy ref",
   "keywords": "commercial refrigeration maintenance Dubai, freezer repair Dubai, chiller repair service, cold room maintenance, walk in freezer repair, display refrigerator service",
   "author": "FAJ Technical Services L.L.C.",

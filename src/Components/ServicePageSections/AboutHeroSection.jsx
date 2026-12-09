@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo, useState } from "react";
 
 import Link from "next/link";
@@ -419,6 +422,13 @@ function AboutHeroSection({
     }
   }
 
+  const imageFraction = (imgPercent ?? 50) / 100;
+  const imageSizes = image.sizes ||
+    `(max-width: 681px) calc(100vw - 32px), (max-width: 768px) 650px, ` +
+    `(max-width: 991px) min(650px, calc(100vw - 64px)), ` +
+    `(max-width: 1422px) calc((95.5vw - 64px) * ${imageFraction}), ` +
+    `${Math.round(1312 * imageFraction)}px`;
+
   return (
     <section
       className={`service-landing__section service-about-hero is-${effectiveTone}`}
@@ -511,11 +521,11 @@ function AboutHeroSection({
               className="service-about-hero__media"
               style={image.bg ? { background: image.bg } : undefined}
             >
-              <img
+              <ServiceImage
                 className="service-about-hero__image"
                 src={imageSrc}
                 srcSet={imageSrcSet}
-                sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 991px) calc(100vw - 48px), 58vw"
+                sizes={imageSizes}
                 alt={image.alt || ""}
                 width={image.width || 800}
                 height={image.height || 600}

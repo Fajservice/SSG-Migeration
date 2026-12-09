@@ -6,7 +6,7 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Get Refrigeration Annual Maintenance Contract Services in Dubai",
+  title: "Refrigeration Annual Maintenance Contract Services in Dubai",
   description:
     "FAJ offers best commercial refrigeration annual maintenance contract services in Dubai including restaurant hotel, hospital freezer, chiller cold room - AMC",
   keywords:

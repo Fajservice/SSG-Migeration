@@ -22,7 +22,7 @@
     linear-gradient(90deg, rgba(222, 233, 239, 0.62) 1px, transparent 1px),
     radial-gradient(circle at 50% 45%, rgba(79, 195, 216, 0.08), transparent 48%);
   background-size: 64px 64px, 64px 64px, auto;
-  font-family: "Archivo", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--font-archivo), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 .faj-premium-services::before,

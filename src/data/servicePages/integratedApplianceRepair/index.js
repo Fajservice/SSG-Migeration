@@ -4,8 +4,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Fast Built in Appliances Repair and Service Center in Dubai",
-  description: "FAJ provide the best built-in appliance repair in Dubai, with expert technicians of the integrated appliances service center & maintenance contract (AMC)",
+  title: "Built in Appliances Repair and Service Center Near You, Dubai",
+  description: "FAJ provide the best built-in appliance repair in Dubai, with expert technicians for integrated appliances service center & maintenance contract (AMC)",
   keywords: "Built-in appliances repair Dubai, Built-in refrigerator service, Built-in washing machine repair, Built-in dishwasher fix, Built-in stove cooktop oven service, Built-in appliance repair near me",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",
@@ -255,10 +255,10 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Fast, Reliable Built in Home Appliances Repair and Service Center",
+  title: "Same-Day Built in Home Appliances Repair and Service Center Near You",
   subtitle: "Installation, Repair and Maintenance for Integrated Appliances",
   paragraphs: [
-    "FAJ Technical Services L.L.C has been providing reliable and quality services, including installation, repair, and maintenance of built-in appliances, since 2010. We have completed projects in Dubai, Sharjah, and Abu Dhabi."
+    "Is a broken built-in appliance disrupting your daily routine?","We are here to help when things go wrong. We understand that your home and built-in appliances are essential for daily life, keeping your clothes and dishes clean, your food fresh, and your meals cooked.","We understand how frustrating it is when an appliance stops working properly.","We offer built-in appliance repair service in Dubai with easy booking and flexible time slots. Enjoy peace of mind with our guarantee on parts and labor."
   ],
   primaryAction: "Book Built-In Appliance Repair",
   secondaryAction: "WhatsApp Now",

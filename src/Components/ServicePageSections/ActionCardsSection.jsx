@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { Fragment, memo, useCallback, useEffect, useRef } from "react";
 import Link from "next/link";
 import {
@@ -311,7 +314,7 @@ function ActionCardsSection({
                   className="service-landing__action-media-link"
                   aria-label={`Read ${item.title}`}
                 >
-                  <img
+                  <ServiceImage
                     src={imageSrc}
                     srcSet={imageSrcSet}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -343,7 +346,7 @@ function ActionCardsSection({
                   className="service-landing__action-media-link"
                   aria-label={`Read ${item.title}`}
                 >
-                  <img
+                  <ServiceImage
                     src={imageSrc}
                     srcSet={imageSrcSet}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -372,7 +375,7 @@ function ActionCardsSection({
               )
             ) : (
               <div className="service-landing__action-media-link">
-                <img
+                <ServiceImage
                   src={imageSrc}
                   srcSet={imageSrcSet}
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

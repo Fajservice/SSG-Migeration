@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo, useState } from "react";
 import {
   getCloudflareImageSrcSet,
@@ -116,7 +119,7 @@ function ProcessCardsSection({ content }) {
                 aria-expanded={isActive}
               >
                 {imageSrc && (
-                  <img
+                  <ServiceImage
                     className="coverage-process__image"
                     src={imageSrc}
                     srcSet={imageSrcSet}

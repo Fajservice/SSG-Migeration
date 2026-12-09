@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo } from "react";
 import {
   getCloudflareImageSrcSet,
@@ -69,7 +72,7 @@ function FeatureDetailSection({ content }) {
 
                 {src && (
                   <div className="coverage-feature__media">
-                    <img
+                    <ServiceImage
                       src={src}
                       srcSet={srcSet}
                       sizes="(max-width: 1023px) 100vw, 42vw"

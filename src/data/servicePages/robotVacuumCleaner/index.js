@@ -5,8 +5,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Robot Vacuum Cleaner Repair and Service Center in Dubai",
-  description: "Fast, reliable robot vacuum cleaner repair in Dubai. Call FAJ for upright, canister & wet / dry vacuum fix & service center near you تصليح وخدمات مكنسة كهربائية",
+  title: "Robot Vacuum Cleaner Repair - Vacuum Cleaner Service Center",
+  description: "Fast, reliable robot vacuum cleaner repair in Dubai. FAJ expert in upright, canister, wet / dry vacuum fix & best services near you تصليح وخدمات مكنسة كهربائية",
   keywords: "Robot vacuum cleaner repair, vacuum cleaner service, Xiaomi vacuum repair, Roomba vacuum service, TP-Link vacuum cleaner repair, Eufy vacuum cleaner service, Anker vacuum repair",
   author: "FAJ Technical Services L.L.C",
   businessName: "Robot Vacuum Cleaner Repair & Vacuum Cleaner Service Center Dubai - FAJ Technical Services L.L.C",
@@ -248,22 +248,23 @@ const contactData = {
 
 // Section 1: Hero (Figma 248:9210)
 const heroData = {
-  title: "Fast Robot Vacuum Cleaner Repair And Service Center in Dubai, UAE",
+  title: "Robot Vacuum Cleaner Repair And Service Center Near You, in Dubai - UAE",
   hideSubtitle: true,
   paragraphs: [
-    "At FAJ, we are committed to your right to repair your robotic vacuum cleaner by offering affordable repair and servicing options.",
+    "Is your robot vacuum cleaner not functioning properly? Is it getting stuck or stopping mid-clean? Are you experiencing issues with navigation, charging, battery, mopping, or Wi-Fi? Let us help you fix it!",
     {
       parts: [
-        "We aim to help you avoid costly replacements and reduce waste. We provide comprehensive error fixing, repair, and servicing for robot vacuum cleaners, along with the necessary parts and products throughout Dubai, Abu Dhabi, and Sharjah. FAJ offers all your ",
+        "FAJ Technical Services L.L.C. ",
         {
           text: "robot vacuum cleaner repair",
           strong: true,
-          href: "https://www.facebook.com/reel/947263921164922",
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
           external: true,
         },
-        " and maintenance needs under one roof.",
+        " Our certified technicians are fully trained and know how to ensure that your robot vacuum repair in Dubai, Sharjah, and Abu Dhabi is done right the first time. ",
       ],
     },
+    "Simply bring your vacuum to our service center, and we'll take care of everything else. We offer up to a 6-month warranty on vacuum spare parts and labor."
   ],
   highlights: [
     {

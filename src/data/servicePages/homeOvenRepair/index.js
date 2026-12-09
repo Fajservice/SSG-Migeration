@@ -6,8 +6,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Oven Repair & Service | Gas - Electric Oven Maintenance in Dubai",
-  description: "Trusted oven repair and service in Dubai. FAJ provides top-quality maintenance for all brands/types of gas and electric ovens, along with a fixed warranty",
+  title: "Oven Repair in Dubai - Gas & Electric Oven Maintenance Service",
+  description: "Same-day oven repair and service in Dubai. FAJ provides affordable maintenance for all types of gas oven & electric ovens, along with a fixed warranty.",
   keywords: "Gas Oven Repair Dubai, Electric Oven Service Near Me, Oven Repair Service Dubai, Oven Maintenance Dubai, Steam Oven Repair Dubai, Conventional Oven Repair Dubai, Oven Service Near Me, Best Oven Repair Dubai",
   author: "FAJ Technical Services L.L.C",
   businessName: "Oven Repair & Service | Gas - Electric Oven Maintenance in Dubai - FAJ Technical Services L.L.C",
@@ -237,29 +237,12 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Best Oven Repair & Gas & Electric Oven Service Center in Dubai",
+  title: "Gas and Electric Oven Repair & Service Center in Dubai - Fast & Reliable",
   hideSubtitle: true,
   paragraphs: [
-    {
-      parts: [
-        "If you're having issues with your oven, it's important to locate a trustworthy and high-quality ",
-        {
-          text: "oven repair",
-          strong: true,
-          href: "https://www.facebook.com/reel/2001762090551322",
-          external: true,
-        },
-        " service. Our company in Dubai is focused on providing quick, effective, and affordable repairs for all your ",
-        {
-          text: "oven repair",
-          strong: true,
-          href: "https://pin.it/47lcfpY4x",
-          external: true,
-        },
-        " requirements.",
-      ],
-    },
-    "With over a decade of experience since 2010 in maintenance of ovens of various types and brands, our skilled team employs the latest tools and techniques to diagnose and fix problems efficiently. This ensures you can return to your busy life in Dubai and Sharjah without much delay.",
+    "If your oven won’t heat, heats unevenly, or won’t turn on at all, it is likely due to a faulty heating element, thermostat, or control board.",
+    "Whether you require oven repair in Dubai, our certified technicians can quickly fix most issues, often on the same day. We offer suitable booking options for our oven servicing to fit your schedule.",
+    "Our certified technicians built-in, freestanding, gas, and electric oven repair near you."
   ],
   highlights: [
     {

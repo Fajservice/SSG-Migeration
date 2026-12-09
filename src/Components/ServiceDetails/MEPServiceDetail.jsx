@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
@@ -18,21 +21,7 @@ const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 const getImageSrc = (imgPath) => {
   if (!imgPath) return '';
   if (imgPath.startsWith('https')) return imgPath;
-  let variant = 'mobile';
-  if (typeof window !== 'undefined') {
-    const width = window.innerWidth;
-    const realWidth = width;
-    if (realWidth > 1200) {
-      variant = 'large';
-    } else if (realWidth > 768) {
-      variant = 'desktop';
-    } else if (realWidth > 480) {
-      variant = 'tablet';
-    } else {
-      variant = 'mobile';
-    }
-  }
-  return `${CDN}/${imgPath}/${variant}`;
+  return `${CDN}/${imgPath}/public`;
 };
 const EyeIcon = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -96,7 +85,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
         const faqsData = await faqsResponse.json();
         const testimonialsData = await testimonialsResponse.json();
-        
+
 
         setData(faqsData);
         setTestimonialData(testimonialsData);
@@ -145,7 +134,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
               </div>
 
               <div className="col-md-6 ">
-                <img className="bordered-img w-100" src={getImageSrc('technicians-adjusting-water-pressure-pump')} alt="FAJ Technical Services L.L.C" />
+                <ServiceImage className="bordered-img w-100" src={getImageSrc('technicians-adjusting-water-pressure-pump')} alt="FAJ Technical Services L.L.C" />
               </div>
             </div>
 
@@ -303,7 +292,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="uspcol col-1">
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/fast-reliable')} alt="Fast, Reliable Service" />
+                    <ServiceImage src={getImageSrc('icon/fast-reliable')} alt="Fast, Reliable Service" />
 
                   </div>
                   <div className="usptext">
@@ -314,7 +303,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/experts')} alt="We Are Experts" />
+                    <ServiceImage src={getImageSrc('icon/experts')} alt="We Are Experts" />
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
@@ -325,7 +314,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
                 <div className="uspitem mb-0">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
                     <h3>You Are in Control</h3>
@@ -337,14 +326,14 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
               {/* <!-- Delimit Section --> */}
               <div className="uspdelimit col-2 d-none d-xl-block">
-                <img className="blue-border-2 w-100 why-choose-img" src={getImageSrc('fajteam-1-new')} alt="FAJ icon service" />
+                <ServiceImage className="blue-border-2 w-100 why-choose-img" src={getImageSrc('fajteam-1-new')} alt="FAJ icon service" />
               </div>
 
               {/* <!-- Second Column --> */}
               <div className="uspcol col-3">
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/value')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/value')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
                     <h3>We Are Experts</h3>
@@ -353,7 +342,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
                 </div>
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/confidence-guarantee')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/confidence-guarantee')} alt="FAJ icon service" />
 
                   </div>
                   <div className="usptext">
@@ -363,7 +352,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
                 </div>
                 <div className="uspitem mb-0">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/trustworthy')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/trustworthy')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
                     <h3>Trustworthy</h3>
@@ -374,13 +363,13 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
               {/* <!-- Delimit mobile --> */}
               <div className="col-12 uspdelimit w-100 text-center d-block d-md-none">
-                <img src={getImageSrc('fajteam')} alt="FAJ icon service" />
+                <ServiceImage src={getImageSrc('fajteam')} alt="FAJ icon service" />
               </div>
             </div>
           </div>
         </section>
 
-        
+
         {/* Maintenance Contract */}
         <MaintenanceContract />
 
@@ -414,7 +403,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
                   <div className="cs_accordian_head" onClick={() => handleItemClick(index)}>
                     <span className="cs_fs_16 cs_semibold mb-0">{item.title}</span>
                     <span className="cs_accordian_toggle">
-                      
+
                       <svg
                          width="20"
                         height="20"
@@ -430,7 +419,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
 </svg>
 
                       {/* Eye Slash */}
-                     
+
                        <svg
                        width="20"
                         height="20"

@@ -1,4 +1,5 @@
 import Script from "next/script";
+import { Archivo } from "next/font/google";
 import "bootstrap/dist/css/bootstrap-grid.min.css";
 import "bootstrap/dist/css/bootstrap-utilities.min.css";
 import "../assets/main.css";
@@ -10,6 +11,12 @@ import organization from "../site/organization.json";
 import { siteOrigin } from "../site/metadata";
 import { serializeJsonLd } from "../utils/serializeJsonLd";
 
+const archivo = Archivo({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-archivo",
+});
+
 export const metadata = {
   metadataBase: new URL(siteOrigin),
   verification: { google: "QZS_szvkl-FWmcT3kcPPBEm0lWzxzU9u4Tu9ZS42nZI" },
@@ -18,15 +25,9 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={archivo.variable}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://imagedelivery.net" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap"
-        />
       </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(organization) }} />

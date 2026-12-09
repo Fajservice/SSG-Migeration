@@ -2,18 +2,8 @@ import applianceCoverageLocations from "../../../applianceCoverageLocations.js";
 
 // Section 1: Hero Data
 export const heroData = {
-  title: "Fast Roborock Vacuum Cleaner Repair & Service Center in Dubai, UAE",
-  intro: {
-    parts: [
-      {
-        text: "FAJ Technical Services L.L.C",
-        strong: true,
-        href: "https://maps.app.goo.gl/soNMACLuaHwdCzKx7",
-        external: true
-      },
-      ", founded in 2010, has established itself as a trusted authority in robotic vacuum maintenance. We specialize in Roborock robot vacuum cleaner repair, Roborock wet dry vacuum maintenance, and Roborock cordless vacuum cleaner deep cleaning service & repair center near you in Dubai, Sharjah, and Abu Dhabi. Our comprehensive services include error diagnosis, repairs, and necessary parts for robot vacuum cleaning service, all conveniently available near your location in Dubai. Dealing with a Roborock vacuum cleaner breakdown can be challenging, but we’re here to help! Our skilled technicians offer prompt service for Roborock, including the Roborock Saros Series, Saros Z70, Saros 10R, and Qrevo models. Visit our vacuum cleaner service center in Dubai for quick solutions to get your Roborock vacuum back in working order."
-    ]
-  },
+  title: "Roborock Vacuum Cleaner Repair & Service Center in Dubai, UAE - Fast & Reliable",
+
   badge: "AUTHORIZED APPLIANCE CARE",
   contentWidth: "50%",
   stats: [
@@ -22,6 +12,23 @@ export const heroData = {
   ],
   brandName: "ROBOROCK",
   brandTag: "Robot Vacuum Repair & Care Specialists",
+
+  paragraphs: [
+    "Are you facing issues with your Roborock vacuum cleaner, like docking, mopping difficulties, weak suction, tangled brushes, or navigation problems? Let us support you fix them!",
+    {
+      parts: [
+        "Book an appointment with ",
+        {
+          text: "FAJ Technical Services L.L.C.",
+          strong: true,
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
+          external: true,
+        },
+        " Our certified technicians are fully trained and will ensure that your Roborock vacuum cleaner repair and services are done correctly the first time, right here at our center",
+      ],
+    },
+    "Bring your Roborock vacuum cleaner to our service center, and we will take care of everything. We also offer a 6-month warranty on spare parts and labor.",
+  ]
 };
 
 // Section 1.5: Home Appliances Pricing Cards (Inspection, Cleaning, Installation)
@@ -456,7 +463,7 @@ export const contactData = {
 
 // SEO Metadata
 export const seoData = {
-  title: "Best Roborock Vacuum Cleaner Repair & Service Center in Dubai",
+  title: "Roborock Vacuum Cleaner Repair & Service Center in Dubai ",
   description: "Get fast Roborock robot vacuum repair in Dubai. Affordable price service for S8 MaxV, Qrevo, Q7, Dyad Pro, RockDock station, LiDAR errors, & battery fix",
   keywords: "roborock vacuum repair dubai, roborock service center dubai, roborock s8 repair, roborock battery replacement, roborock lidar repair, robot vacuum service dubai",
   canonical: "https://www.fajservices.ae/services/home-appliances-repair/roborock-vacuum-cleaner-repair-service-in-dubai/",

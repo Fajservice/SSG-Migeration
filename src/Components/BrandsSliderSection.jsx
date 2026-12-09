@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "./Common/ServiceImage";
+
+
 import React, { useState, useEffect, useRef, useCallback, memo } from "react";
 
 const BrandsSliderSection = ({ 
@@ -170,7 +173,7 @@ const BrandsSliderSection = ({
                         }}
                       >
                         <div className="brandlogo">
-                          <img 
+                          <ServiceImage
                             src={item.logo} 
                             alt={item.alt || `Brand ${index + 1}`} 
                             loading="lazy"

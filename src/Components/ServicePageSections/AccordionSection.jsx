@@ -108,12 +108,12 @@ function AnswerContent({ answer }) {
 			}
 			currentListType = "ul";
 			currentBullets.push(line.replace(/^[-*•]\s+/, ""));
-		} else if (/^\d+[\.)]\s+/.test(line)) {
+		} else if (/^\d+[.)]\s+/.test(line)) {
 			if (currentBullets.length > 0 && currentListType !== "ol") {
 				flushBullets();
 			}
 			currentListType = "ol";
-			currentBullets.push(line.replace(/^\d+[\.)]\s+/, ""));
+			currentBullets.push(line.replace(/^\d+[.)]\s+/, ""));
 		} else if (hasColonIntro && line.length < 200) {
 			// Lines following an introductory colon (e.g. "Servicing Includes:\nCleaning AC...")
 			if (currentBullets.length > 0 && currentListType !== "ul") {
@@ -252,7 +252,7 @@ function AccordionSection({ content, contact, tone = "soft" }) {
 						{faqList.map((item, index) => {
 							const isOpen = activeIndex === index;
 							const question = item.question || item.title;
-							const answer = item.answer || item.desc;
+							const answer = item.answer || item.desc || item.description;
 
 							return (
 								<article

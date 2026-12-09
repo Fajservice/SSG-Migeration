@@ -115,10 +115,12 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Fast, Reliable Repair Service Near Me of Air Conditioning System</h1>
-            <p>As one of Dubai's leading air conditioning companies, we possess the skills and experience necessary to support your air conditioning system. Our team of AC technicians provides comprehensive coverage across Dubai for AC installation, AC servicing, and AC repair.
+            <h1 className="cs_fs_30">Fast, Reliable Repair Service Near Me of Air Conditioner Systems in Dubai</h1>
+            <p>Is your air conditioner blowing warm air, making strange noises, or just not working at all? Don’t worry—FAJ Technical Services L.L.C is here to help!
               <br />
-              We provide services for all types of air conditioning systems in Dubai and Sharjah, ensuring high quality.
+              We are Dubai’s trusted choice for AC repair near me, providing real solutions that go beyond just promises.
+              <br />
+              Our certified HVAC technicians are ready to visit your home or office and get your cooling system back on track—same day, every day.
             </p>
 
             <div id="get-quote" className=" mt-3">
@@ -388,7 +390,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                   <div className="cs_accordian_head" onClick={() => handleItemClick(index)}>
                     <span className="cs_fs_16 cs_semibold mb-0">{item.title}</span>
                     <span className="cs_accordian_toggle">
-                       
+
                       <svg
                          width="20"
                         height="20"
@@ -404,7 +406,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 </svg>
 
                       {/* Eye Slash */}
-                     
+
                        <svg
                        width="20"
                         height="20"
@@ -432,7 +434,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
           </div>
         </section>
 
-        
+
 
       </div >
     </>

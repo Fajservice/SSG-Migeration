@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo, useState } from "react";
 import Link from "next/link";
 
@@ -311,7 +314,7 @@ function SplitMediaSection({
             isSticky ? (
               <div className="service-landing__media-animation is-sticky">
                 <div className="service-landing__media-image">
-                  <img
+                  <ServiceImage
                     src={imageSrc}
                     srcSet={imageSrcSet}
                     sizes="(max-width: 900px) 100vw, 46vw"
@@ -338,7 +341,7 @@ function SplitMediaSection({
                 direction={imageSide === "left" ? "left" : "right"}
               >
                 <div className="service-landing__media-image">
-                  <img
+                  <ServiceImage
                     src={imageSrc}
                     srcSet={imageSrcSet}
                     sizes="(max-width: 900px) 100vw, 46vw"

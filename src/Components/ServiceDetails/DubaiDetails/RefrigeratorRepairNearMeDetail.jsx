@@ -125,12 +125,15 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Fast, Reliable Repair Near Me of Refrigerator & Fridge Repair & Service Center in Dubai</h1>
+            <h1 className="cs_fs_30">Same-Day and Repair Near Me Refrigerator and Fridge Service Center in Duba</h1>
             <p>
-              Having issues with your fridge, freezer, or cross units can be incredibly frustrating. These problems can lead to spoiled food and unpleasant odors in a matter of hours. Therefore, it’s essential to have your domestic or commercial fridge / freezer repaired as quickly as possible when it malfunctions or stops cooling.
+              Are you having problems with your refrigerator losing its cool? Don't worry! Get affordable refrigerator repair near me with our expert team.
             </p>
             <p>
-              Our specially trained and insured fridge technicians are equipped to handle repairs for all models from leading brands, including Beko, Samsung fridge, Gaggenau refrigerator, Electrolux fridge, Bosch fridge, LG fridge, Daewoo fridge, Siemens fridge and many more. They can address any of the following types of refrigerators with guaranteed results:
+              Whether you need a fridge freezer repair, have a leaking freezer, or a freezing fridge, our specialists are ready to help you get everything back on track.
+            </p>
+            <p>
+              We service most refrigerator brands and offer easy booking with flexible slots. Enjoy peace of mind with our parts and labor guarantee.
             </p><ul>
               <li>  Freestanding and integrated (built-in) refrigerators </li>
               <li>  American-style fridge freezers </li>
@@ -661,7 +664,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                   <div className="cs_accordian_head" onClick={() => handleItemClick(index)}>
                     <span className="cs_fs_16 cs_semibold mb-0">{item.title}</span>
                     <span className="cs_accordian_toggle">
-                       
+
                       <svg
                          width="20"
                         height="20"
@@ -677,7 +680,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 </svg>
 
                       {/* Eye Slash */}
-                     
+
                        <svg
                        width="20"
                         height="20"

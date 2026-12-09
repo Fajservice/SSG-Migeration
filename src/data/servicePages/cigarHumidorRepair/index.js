@@ -4,8 +4,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Cigar Humidor Repair - Cigar Cabinet Service Center in Dubai",
-  description: "FAJ experts in cigar humidor repair. Get fast for built-in cabinet humidor, cigar fridge cooler & electric cigar cabinet maintenance and service in UAE",
+  title: "Cigar Humidor Repair - Fast Cigar Cabinet Service Center in Dubai",
+  description: "FAJ experts in cigar humidor repair. Get best for built-in cabinet humidor, cigar fridge cooler & electric cigar cabinet maintenance and service in UAE",
   keywords: "Cigar Cabinet Humidifier Repair, Dehumidifier Service, Cigar Fridge Repair, Cigar Cooler Service, Electric Humidor Maintenance Dubai, cigar cabinet repair near me",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",
@@ -211,10 +211,23 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Best Cigar Humidor Repair & Humidor Service Center Near You, UAE",
+  title: "Cigar Humidor Repair - Humidor Service Center Near You, Dubai",
   subtitle: "Cigar Cabinet Humidifier Repair and Maintenance",
   paragraphs: [
-    "Since 2010, FAJ has been providing expert repair and maintenance for top cigar humidors and professional cigar storage. If your cigar cabinet humidor is not working, don't buy a new one!."
+    "Are you having problems with your electric cigar humidor, such as low humidity levels, temperature fluctuations, control board and display issues, or a failing cooling fan?",
+    {
+      parts: [
+        "Contact ",
+        {
+          text: "FAJ Technical Services L.L.C.",
+          strong: true,
+          href: "https://maps.app.goo.gl/1Rnp9qVVimmUSLv79",
+          external: true,
+        },
+        " Our certified technicians are fully trained and committed to ensuring your electric cigar humidor repair in Dubai, UAE, is done correctly the first time.",
+      ],
+    },
+    "Get reliable electric humidor service, and we will handle everything else. We also offer a warranty on vacuum spare parts and labor.",
   ],
   primaryAction: "Book Inspection",
   secondaryAction: "WhatsApp Now",

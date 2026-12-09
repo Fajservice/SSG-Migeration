@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo, useCallback, useEffect, useRef, useState } from "react";
 import { getCloudflareImageUrl } from "../../utils/cloudflareImages";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
@@ -94,7 +97,7 @@ function BeforeAfterSection({ content, tone = "soft" }) {
             >
               {/* After image (base layer) */}
               <div className="service-landing__before-after-image is-after">
-                <img
+                <ServiceImage
                   src={afterImageSrc}
                   alt={content.afterAlt || "After service"}
                   loading="lazy"
@@ -111,7 +114,7 @@ function BeforeAfterSection({ content, tone = "soft" }) {
                 className="service-landing__before-after-image is-before"
                 style={{ clipPath: `inset(0 ${100 - sliderPosition}% 0 0)` }}
               >
-                <img
+                <ServiceImage
                   src={beforeImageSrc}
                   alt={content.beforeAlt || "Before service"}
                   loading="lazy"

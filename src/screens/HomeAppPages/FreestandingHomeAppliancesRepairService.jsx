@@ -63,7 +63,7 @@ export default function FreestandingHomeAppliancesRepairService() {
       <main className="service-landing">
         {/* Section 1: Hero */}
         <AboutHeroSection
-          content={pageData.hero}
+          content={{ ...pageData.hero, paragraphs: pageData.hero.description }}
           contact={pageData.contact}
           buttonStyle="classic"
           contentWidth={pageData.hero.contentWidth || "50%"}

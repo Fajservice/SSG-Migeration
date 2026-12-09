@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo, useState } from "react";
 import {
   getCloudflareImageSrcSet,
@@ -21,7 +24,7 @@ function GalleryImage({ image }) {
   if (!imageSrc) return null;
 
   return (
-    <img
+    <ServiceImage
       src={imageSrc}
       srcSet={
         cloudflareSrc && !cloudflareFailed

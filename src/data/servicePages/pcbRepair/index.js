@@ -3,7 +3,7 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Fast Electronic PCB Repair | Printed Circuit Board Services Dubai",
+  title: "Electronic PCB Repair | Printed Circuit Board Services Dubai",
   description:
     "Get fast electronic PCB repair in Dubai, including for appliances, industrial equipment, AC / DC drives. Call us for PCB board fix service near you",
   keywords:

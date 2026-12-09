@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Components/Common/ServiceImage";
+
+
 import BreadCumb from "../Components/Common/BreadCumb";
 import { ScrollSlide } from "../Components/Animations/ScrollAnimation";
 import SectionHeader from "../Components/ServicePageSections/SectionHeader";
@@ -46,7 +49,7 @@ function PcbSpecialistsSection({ content, tone = "soft" }) {
                   }`}
                 >
                   <div className="service-landing__pcb-card-media">
-                    <img
+                    <ServiceImage
                       src={imageSrc}
                       srcSet={imageSrcSet}
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

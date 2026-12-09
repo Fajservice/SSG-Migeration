@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
@@ -18,21 +21,7 @@ const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 const getImageSrc = (imgPath) => {
   if (!imgPath) return '';
   if (imgPath.startsWith('https')) return imgPath;
-  let variant = 'mobile';
-  if (typeof window !== 'undefined') {
-    const width = window.innerWidth;
-    const realWidth = width;
-    if (realWidth > 1200) {
-      variant = 'large';
-    } else if (realWidth > 768) {
-      variant = 'desktop';
-    } else if (realWidth > 480) {
-      variant = 'tablet';
-    } else {
-      variant = 'mobile';
-    }
-  }
-  return `${CDN}/${imgPath}/${variant}`;
+  return `${CDN}/${imgPath}/public`;
 };
 const EyeIcon = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -96,7 +85,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
         const faqsData = await faqsResponse.json();
         const testimonialsData = await testimonialsResponse.json();
-        
+
 
         setData(faqsData);
         setTestimonialData(testimonialsData);
@@ -119,8 +108,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
         <section className="section cs_py_30">
           <div className="container">
             <h1 className="cs_fs_30">Best Plumbing Services & Water Pump Repair Near You in Dubai</h1>
-            <h2 className="cs_fs_24">Fast, Affordable, and Expert Plumber</h2>
-            <p>We all depend on having hot and cold running water readily available, which is why plumbing issues can quickly disrupt our daily routines. <br /> Finding an efficient and <a href="https://www.google.com/search?q=faj+technical+services+llc&num=10&sca_esv=11b517be6cd30da4&authuser=2&sxsrf=ANbL-n6H7y6_YeayVdY9KQn7LrKLmNm3dw%3A1775559210000&source=hp&ei=KeLUacWVOs7I1sQPtoawmAY&iflsig=AFdpzrgAAAAAadTwOuqxN88WumrS3mR2Ct-RzMS1zp_6&gs_ssp=eJwFwUEOQDAQAMC4SnzAqRdnW7SyfYJfrLWoNo0gUr83U1bt1mp9hoQh4geFayD3YlaLSBaAWGR2kMnqTs-dWYwZiXCY6pUO9QjvyTNFdcv1epZbxcg_6LMZjQ&oq=&gs_lp=Egdnd3Mtd2l6IgAqAggAMg0QLhjHARgnGOoCGK8BMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMg0QIxjwBRgnGOoCGJ4GMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCSJELUABYAHACeACQAQCYAQCgAQCqAQC4AQHIAQCYAgKgAhCoAgqYAwvxBbkrwqiUHvHAkgcBMqAHALIHALgHAMIHBTItMS4xyAcNgAgA&sclient=gws-wiz#lpstate=pid:1489398280092926303">professional plumbing service</a> is important, as your water system is important not only for your home comfort but also for your health and safety.<br />While plumbing rules in Dubai are generally strict, they are not always followed. To avoid costly plumbing repairs, delays, and potentially unsafe situations, it is essential to ensure that only fully cost-effective and the <a href="https://www.fajservices.ae/our-portfolio/">best expert plumbers</a> in Dubai are charged with any plumbing work in your home or property.</p>
+            <p className="cs_fs_24">Plumbing problems need quick clarity: what is leaking, what can be fixed now, and which actions should be prioritised for further breakdown? <br /> To prevent costly repair and delays, it's important to hire only the most skilled and cost-effective plumbers in Dubai for any plumbing work in your home or property.<br />Book now for <a href="https://www.google.com/search?q=faj+technical+services+llc&num=10&sca_esv=11b517be6cd30da4&authuser=2&sxsrf=ANbL-n6H7y6_YeayVdY9KQn7LrKLmNm3dw%3A1775559210000&source=hp&ei=KeLUacWVOs7I1sQPtoawmAY&iflsig=AFdpzrgAAAAAadTwOuqxN88WumrS3mR2Ct-RzMS1zp_6&gs_ssp=eJwFwUEOQDAQAMC4SnzAqRdnW7SyfYJfrLWoNo0gUr83U1bt1mp9hoQh4geFayD3YlaLSBaAWGR2kMnqTs-dWYwZiXCY6pUO9QjvyTNFdcv1epZbxcg_6LMZjQ&oq=&gs_lp=Egdnd3Mtd2l6IgAqAggAMg0QLhjHARgnGOoCGK8BMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMg0QIxjwBRgnGOoCGJ4GMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCSJELUABYAHACeACQAQCYAQCgAQCqAQC4AQHIAQCYAgKgAhCoAgqYAwvxBbkrwqiUHvHAkgcBMqAHALIHALgHAMIHBTItMS4xyAcNgAgA&sclient=gws-wiz#lpstate=pid:1489398280092926303">emergency plumbing service</a> today. It's essential for ensuring both your home or property comfort and your health.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
@@ -147,7 +135,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
               <div className="col-md-6 ">
 
-                <img className="bordered-img w-100" src={getImageSrc('technicians-adjusting-water-pressure-pump')} alt="FAJ Technical Services L.L.C" />
+                <ServiceImage className="bordered-img w-100" src={getImageSrc('technicians-adjusting-water-pressure-pump')} alt="FAJ Technical Services L.L.C" />
 
               </div>
             </div>
@@ -306,7 +294,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="uspcol col-1">
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/fast-reliable')} alt="Fast, Reliable Service" />
+                    <ServiceImage src={getImageSrc('icon/fast-reliable')} alt="Fast, Reliable Service" />
 
                   </div>
                   <div className="usptext">
@@ -317,7 +305,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/experts')} alt="We Are Experts" />
+                    <ServiceImage src={getImageSrc('icon/experts')} alt="We Are Experts" />
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
@@ -328,7 +316,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
                 <div className="uspitem mb-0">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
                     <h3>You Are in Control</h3>
@@ -340,14 +328,14 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
               {/* <!-- Delimit Section --> */}
               <div className="uspdelimit col-2 d-none d-xl-block">
-                <img className="blue-border-2 w-100 why-choose-img" src={getImageSrc('fajteam-1-new')} alt="FAJ icon service" />
+                <ServiceImage className="blue-border-2 w-100 why-choose-img" src={getImageSrc('fajteam-1-new')} alt="FAJ icon service" />
               </div>
 
               {/* <!-- Second Column --> */}
               <div className="uspcol col-3">
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/value')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/value')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
                     <h3>We Are Experts</h3>
@@ -356,7 +344,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
                 </div>
                 <div className="uspitem">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/confidence-guarantee')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/confidence-guarantee')} alt="FAJ icon service" />
 
                   </div>
                   <div className="usptext">
@@ -366,7 +354,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
                 </div>
                 <div className="uspitem mb-0">
                   <div className="uspicon">
-                    <img src={getImageSrc('icon/trustworthy')} alt="FAJ icon service" />
+                    <ServiceImage src={getImageSrc('icon/trustworthy')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
                     <h3>Trustworthy</h3>
@@ -377,13 +365,13 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
               {/* <!-- Delimit mobile --> */}
               <div className="col-12 uspdelimit w-100 text-center d-block d-md-none">
-                <img src={getImageSrc('fajteam')} alt="FAJ icon service" />
+                <ServiceImage src={getImageSrc('fajteam')} alt="FAJ icon service" />
               </div>
             </div>
           </div>
         </section>
 
-        
+
         {/* Maintenance Contract */}
         <MaintenanceContract />
 
@@ -417,7 +405,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
                   <div className="cs_accordian_head" onClick={() => handleItemClick(index)}>
                     <span className="cs_fs_16 cs_semibold mb-0">{item.title}</span>
                     <span className="cs_accordian_toggle">
-                      
+
                       <svg
                          width="20"
                         height="20"
@@ -433,7 +421,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 </svg>
 
                       {/* Eye Slash */}
-                     
+
                        <svg
                        width="20"
                         height="20"
@@ -461,7 +449,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
           </div>
         </section>
 
-       
+
 
       </div >
     </>

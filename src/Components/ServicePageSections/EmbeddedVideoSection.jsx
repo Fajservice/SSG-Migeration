@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { Fragment, memo, useMemo, useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import {
@@ -420,7 +423,7 @@ function EmbeddedVideoSection({ content, tone = "dark", showCta, cta, contact, v
                       onFocus={handleWarmup}
                       aria-label={`Play video: ${content?.title || "Service video"}`}
                     >
-                      <img
+                      <ServiceImage
                         src={posterSrc}
                         srcSet={posterSrcSet}
                         sizes="(max-width: 900px) 100vw, 46vw"

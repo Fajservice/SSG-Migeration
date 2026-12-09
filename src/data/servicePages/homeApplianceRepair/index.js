@@ -1,6 +1,6 @@
 const seoData = {
-  title: "Best Home Appliances Repair and Service Center Near You",
-  description: "Affordable home appliance repair and service in Dubai, UAE. Get FAJ experts for tumble dryer, stove, dishwasher, fridge & oven service center nearby",
+  title: " Home Appliances Repair and Services with Affordable Prices",
+  description: "Get same-day home appliance repair and service in Dubai. FAJ experts in installation & maintenance services for all brands & types of appliances in UAE",
   keywords: "Appliances Repair Dubai, Appliance Service Dubai, Appliance Repair Near Me, Home Appliances Repair Dubai, Washing Machine Repair Dubai, Refrigerator Repair Dubai, Dishwasher Repair Dubai, Oven Repair Dubai, Dryer Repair Dubai",
   author: "FAJ Technical Services L.L.C.",
   businessName: "Best Home Appliances Repair and Maintenance Service in Dubai - FAJ Technical Services L.L.C",
@@ -224,9 +224,9 @@ const contactData = {
 
 const heroData = {
   eyebrow: "EXPERT APPLIANCE SERVICE",
-  title: "Best Home Appliance & Household Appliance Service Center & Repair",
+  title: "Home Appliances Repair and Service Center Near You, in Dubai",
   subtitle: "Freestanding Appliance Specialists Since 2010",
-  description: "When your daily household appliances fail, FAJ Technical Services provides prompt, reliable same-day repair and diagnostic solutions across Dubai. Our certified technicians service refrigerators, washing machines, dryers, dishwashers, cooking ranges, and ovens with genuine spare parts and up to 3 months warranty.",
+  description: ["Are you looking for fast and reliable home appliance repair or installation? ","Since 2010, we have provided home appliance repair and maintenance services in Dubai. Our expert technicians can quickly and conveniently fix your kitchen appliances.", "Whether your refrigerator, freezer, washer-dryer, or dishwasher is not working, we understand how disruptive it can be to your home life. We proudly serve both Dubai and Sharjah, and our goal is to service or install your appliances as quickly as possible so you can get back to your routine."],
   badge: "Since 2010",
   warrantyBadge: "Up to 3-Month Warranty",
   supportBadge: "7-Day Service Support",

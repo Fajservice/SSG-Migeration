@@ -6,8 +6,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Home Appliances AMC Services | Maintenance Contract UAE",
-  description: "Fast, reliable home appliance AMC services in Dubai. FAJ provides expert annual maintenance contracts for both built-in and freestanding appliances",
+  title: "Annual Home Appliances Maintenance Contract - AMC Services",
+  description: "Fast, reliable home appliance AMC services in Dubai. FAJ provides expert annual maintenance contracts for both built-in and freestanding appliancesTop-quality annual home appliance maintenance agreement services in  UAE. FAJ provides best AMC contracts for both built-in & freestanding appliances.",
   keywords: "Home appliances, Appliances AMC, Appliances Maintenance Contract, Kitchen Equipment AMC, Kitchen Appliances AMC, Dubai Appliances Service, Appliance Repair Dubai, Appliance Service Dubai",
   author: "FAJ Technical Services L.L.C",
   businessName: "Home Appliances AMC Services with Best Maintenance Contract in Dubai",
@@ -135,11 +135,12 @@ const contactData = {
 
 // Section 1: Hero
 const heroData = {
-  title: "Best Home Appliances AMC Services - Annual Maintenance Contract",
+  title: "Reliable Annual Home Appliances Maintenance Contract - AMC Services",
   hideSubtitle: true,
   paragraphs: [
-    "FAJ has been providing commercial kitchen equipment and appliance maintenance contract services in Dubai, Sharjah, and Abu Dhabi since 2010.",
-    "Regular Planned Preventive Maintenance (PPM) is essential for keeping appliances efficient and minimising unexpected failures. As appliances age, they become more prone to breakdowns, often at inconvenient times."
+    "Why You Need an Annual Appliances Maintenance Contract in Dubai?",
+    "Don’t wait for your appliances to break down. An AMC ensures that each appliance is regularly serviced and provides you with priority same-day call-outs, genuine parts, and special member pricing.",
+    "In Dubai, an annual appliance maintenance contract converts unpredictable repair costs into a fixed annual expense.","FAJ Technical Services L.L.C offers three appliance AMC service plans—Basic, Value, and Premium—for villas, apartments, townhouses, and offices in the UAE. Each plan includes scheduled preventive maintenance (PPM) and inspections, keeping your appliances in top condition."
   ],
   highlights: [
     {

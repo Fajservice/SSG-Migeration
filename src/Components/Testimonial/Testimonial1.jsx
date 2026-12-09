@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import React, { useState, useEffect, useRef, useCallback, memo } from "react";
 import "./Testimonial1.css";
 import parse from "html-react-parser";
@@ -266,7 +269,7 @@ const TestimonialCard = memo(({ item }) => (
     <div className="card-body">
       <div className="d-flex align-items-center mb-2">
         <div className="cs_testimonial_thumbnail me-3">
-          <img
+          <ServiceImage
             src={getImageSrc(item.img1)}
             alt={item.title}
             className="rounded-circle"

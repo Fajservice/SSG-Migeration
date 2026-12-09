@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 
@@ -18,21 +21,7 @@ const CDN = 'https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA';
 const getImageSrc = (imgPath) => {
   if (!imgPath) return '';
   if (imgPath.startsWith('https')) return imgPath;
-  let variant = 'mobile';
-  if (typeof window !== 'undefined') {
-    const width = window.innerWidth;
-    const realWidth = width;
-    if (realWidth > 1200) {
-      variant = 'large';
-    } else if (realWidth > 768) {
-      variant = 'desktop';
-    } else if (realWidth > 480) {
-      variant = 'tablet';
-    } else {
-      variant = 'mobile';
-    }
-  }
-  return `${CDN}/${imgPath}/${variant}`;
+  return `${CDN}/${imgPath}/public`;
 };
 
 const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
@@ -153,7 +142,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
               </div>
 
               <div className="col-md-6 ">
-                <img className="bordered-img w-100" src={`${CDN}/Experts-AC-Service-and-Maintenance/public`} alt="Experts AC Service and Maintenance" />
+                <ServiceImage className="bordered-img w-100" src={`${CDN}/Experts-AC-Service-and-Maintenance/public`} alt="Experts AC Service and Maintenance" />
 
               </div>
             </div>
@@ -193,7 +182,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
 
             <div className="row align-items-center">
               <div className="col-md-6">
-                <img className="blue-border" src={`${CDN}/What-is-covered-in-an-AC-Maintenance-Contract/public`} alt="Ac Maintenance in dubai" />
+                <ServiceImage className="blue-border" src={`${CDN}/What-is-covered-in-an-AC-Maintenance-Contract/public`} alt="Ac Maintenance in dubai" />
               </div>
               <div className="col-md-6">
                 <ul className="mb-0">
@@ -366,7 +355,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="col-md-4 mb-2">
                         <div className="d-flex flex-column align-items-center px-2">
                             <div className="mb-3" style={{ width: "80px", height: "80px" }}>
-                                <img src={`${CDN}/icons/cooling1.jpg`} alt="كفاءة التبريد" className="img-fluid rounded-circle border border-4 border-info" />
+                                <ServiceImage src={`${CDN}/icons/cooling1.jpg`} alt="كفاءة التبريد" className="img-fluid rounded-circle border border-4 border-info" />
                             </div>
                             <h3 className="text-uppercase mb-2 fs-6 text-white">كفاءة التبريد</h3>
                             <p className="small">نقوم بإجراء تقييم كامل لكفاءة التبريد باستخدام مسدس قياس الحرارة.</p>
@@ -376,7 +365,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="col-md-4 mb-2">
                         <div className="d-flex flex-column align-items-center px-2">
                             <div className="mb-3" style={{ width: "80px", height: "80px" }}>
-                                <img src={`${CDN}/icons/disinfection.jpg`} alt="تعقيم المكونات" className="img-fluid rounded-circle border border-4 border-warning" />
+                                <ServiceImage src={`${CDN}/icons/disinfection.jpg`} alt="تعقيم المكونات" className="img-fluid rounded-circle border border-4 border-warning" />
                             </div>
                             <h3 className="text-uppercase mb-2 fs-6 text-white">تعقيم المكونات</h3>
                             <p className="small">يتم اختبار وتعقيم جميع المكونات المادية بما في ذلك الفلاتر وفتحات التهوية.</p>
@@ -386,7 +375,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="col-md-4 mb-2">
                         <div className="d-flex flex-column align-items-center px-2">
                             <div className="mb-3" style={{ width: "80px", height: "80px" }}>
-                                <img src={`${CDN}/icons/fan.jpg`} alt="تقييم المروحة" className="img-fluid rounded-circle border border-4 border-success" />
+                                <ServiceImage src={`${CDN}/icons/fan.jpg`} alt="تقييم المروحة" className="img-fluid rounded-circle border border-4 border-success" />
                             </div>
                             <h3 className="text-uppercase mb-2 fs-6 text-white">تقييم المروحة</h3>
                             <p className="small">نتأكد من عمل المروحة بشكل صحيح دون أي انسدادات في ملف المبخر.</p>
@@ -396,7 +385,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="col-md-4 mb-2">
                         <div className="d-flex flex-column align-items-center px-2">
                             <div className="mb-3" style={{ width: "80px", height: "80px" }}>
-                                <img src={`${CDN}/icons/thermo.jpg`} alt="فحص الترموستات" className="img-fluid rounded-circle border border-4 border-primary" />
+                                <ServiceImage src={`${CDN}/icons/thermo.jpg`} alt="فحص الترموستات" className="img-fluid rounded-circle border border-4 border-primary" />
                             </div>
                             <h3 className="text-uppercase mb-2 fs-6 text-white">فحص الترموستات</h3>
                             <p className="small">نستخدم مقياس حرارة ليزري للتأكد من عمل الترموستات بشكل صحيح.</p>
@@ -406,7 +395,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="col-md-4 mb-2">
                         <div className="d-flex flex-column align-items-center px-2">
                             <div className="mb-3" style={{ width: "80px", height: "80px" }}>
-                                <img src={`${CDN}/icons/airflow.jpg`} alt="توازن تدفق الهواء" className="img-fluid rounded-circle border border-4 border-danger" />
+                                <ServiceImage src={`${CDN}/icons/airflow.jpg`} alt="توازن تدفق الهواء" className="img-fluid rounded-circle border border-4 border-danger" />
                             </div>
                             <h3 className="text-uppercase mb-2 fs-6 text-white">توازن تدفق الهواء</h3>
                             <p className="small">نضمن لك الحصول على تدفق هواء مثالي في كل غرفة حسب الحاجة.</p>
@@ -416,7 +405,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="col-md-4 mb-2">
                         <div className="d-flex flex-column align-items-center px-2">
                             <div className="mb-3" style={{ width: "80px", height: "80px" }}>
-                                <img src={`${CDN}/icons/customer.jpg`} alt="ملاحظات العملاء" className="img-fluid rounded-circle border border-4 border-secondary" />
+                                <ServiceImage src={`${CDN}/icons/customer.jpg`} alt="ملاحظات العملاء" className="img-fluid rounded-circle border border-4 border-secondary" />
                             </div>
                             <h3 className="text-uppercase mb-2 fs-6 text-white">ملاحظات العملاء</h3>
                             <p className="small">يقدم فريقنا ملاحظات مهمة عن حالة التكييف وأي إصلاحات مطلوبة.</p>
@@ -440,7 +429,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="uspcol col-1">
             <div className="uspitem">
               <div className="uspicon">
-                <img src={`${CDN}/icons/fast-reliable.png`} alt="خدمة سريعة وموثوقة" />
+                <ServiceImage src={`${CDN}/icons/fast-reliable.png`} alt="خدمة سريعة وموثوقة" />
               </div>
               <div className="usptext">
                 <h3>موثوقة، أولوية، وسريعة</h3>
@@ -450,7 +439,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
 
             <div className="uspitem">
               <div className="uspicon">
-                <img src={`${CDN}/icons/experts.png`} alt="نحن خبراء" />
+                <ServiceImage src={`${CDN}/icons/experts.png`} alt="نحن خبراء" />
               </div>
               <div className="usptext">
                 <h3>شعور بالطمأنينة</h3>
@@ -461,7 +450,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
 
             <div className="uspitem mb-0">
               <div className="uspicon">
-                <img src={`${CDN}/icons/full-control.webp`} alt="خدمة أيقونة FAJ" />
+                <ServiceImage src={`${CDN}/icons/full-control.webp`} alt="خدمة أيقونة FAJ" />
               </div>
               <div className="usptext">
                 <h3>أنت تحت السيطرة</h3>
@@ -473,14 +462,14 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
 
           {/* <!-- قسم الفاصل --> */}
           <div className="uspdelimit col-2 d-none d-xl-block">
-            <img className="blue-border-2 w-100 why-choose-img" src={`${CDN}/ACServicescomponent-New/public`} alt="خدمات صيانة التكييف" />
+            <ServiceImage className="blue-border-2 w-100 why-choose-img" src={`${CDN}/ACServicescomponent-New/public`} alt="خدمات صيانة التكييف" />
           </div>
 
           {/* <!-- العمود الثاني --> */}
           <div className="uspcol col-3">
             <div className="uspitem">
               <div className="uspicon">
-                <img src={`${CDN}/icons/value.png`} alt="خدمة أيقونة FAJ" />
+                <ServiceImage src={`${CDN}/icons/value.png`} alt="خدمة أيقونة FAJ" />
               </div>
               <div className="usptext">
                 <h3>نحن خبراء</h3>
@@ -489,7 +478,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
             </div>
             <div className="uspitem">
               <div className="uspicon">
-                <img src={`${CDN}/icons/confidence-guarantee.png`} alt="خدمة أيقونة FAJ" />
+                <ServiceImage src={`${CDN}/icons/confidence-guarantee.png`} alt="خدمة أيقونة FAJ" />
               </div>
               <div className="usptext">
                 <h3>قيمة رائعة</h3>
@@ -498,7 +487,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
             </div>
             <div className="uspitem mb-0">
               <div className="uspicon">
-                <img src={`${CDN}/icons/trustworthy.png`} alt="خدمة أيقونة FAJ" />
+                <ServiceImage src={`${CDN}/icons/trustworthy.png`} alt="خدمة أيقونة FAJ" />
               </div>
               <div className="usptext">
                 <h3>جدير بالثقة</h3>
@@ -510,7 +499,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
         </div>
         {/* <!-- فاصل للجوال --> */}
         <div className="col-12 uspdelimit w-100 text-center d-block d-none-1199 Xd-xl-none">
-          <img className="blue-border-2 w-100" src={`${CDN}/ACServicescomponent-New/public`} alt="خدمات صيانة التكييف" />
+          <ServiceImage className="blue-border-2 w-100" src={`${CDN}/ACServicescomponent-New/public`} alt="خدمات صيانة التكييف" />
         </div>
       </div>
     </section>
@@ -625,7 +614,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
             </div>
             <div className="col-lg-4">
                 <div className="acsvs-sec-prefoot-sec-ctwo">
-                    <img src={`${CDN}/benafit-acimg.jpg`} alt="خدمة التكييف" />
+                    <ServiceImage src={`${CDN}/benafit-acimg.jpg`} alt="خدمة التكييف" />
                 </div>
             </div>
             <div className="col-lg-4">

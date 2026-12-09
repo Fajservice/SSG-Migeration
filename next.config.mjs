@@ -29,6 +29,16 @@ const config = {
   trailingSlash: true,
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "imagedelivery.net",
+        pathname: "/7jVKF8FS0aEmjeSSRZqLyA/**",
+        search: "",
+      },
+    ],
+  },
   output: process.env.NEXT_STANDALONE === "1" ? "standalone" : undefined,
   env: {
     NEXT_PUBLIC_SUPABASE_URL: supabaseUrl || "",

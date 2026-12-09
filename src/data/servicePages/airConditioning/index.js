@@ -4,9 +4,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Air Conditioning Service and Maintenance خدمات صيانة وتصليح المكيفات",
+  title: "Air Conditioning Maintenance Services خدمات صيانة وتصليح المكيفات",
   description:
-    "FAJ offering best Air Conditioning repair service in Dubai since 2010. Get fast HVAC maintenance, servicing & cleaning from an expert technician near you",
+    "Our expert technicians provide air conditioning maintenance services for both commercial & residential properties. Get fast response for an emergency fix",
   keywords:
     "AC repair Dubai, air conditioning maintenance Dubai, AC cleaning Dubai, AC gas refill, HVAC service Dubai, AC maintenance contract UAE",
   author: "FAJ Technical Services L.L.C",
@@ -46,9 +46,9 @@ const contactData = {
 
 const heroData = {
   title:
-    "Top-Rated Air Conditioning Maintenance Company & Repair Services",
+    "Same-Day and Reliable Air Conditioning Maintenance Services in Dubai",
   paragraphs: [
-    "FAJ Technical Services L.L.C. is a leading provider of air conditioning installation, repair, and maintenance services in Dubai. We offer comprehensive solutions to keep your facility cool in the summer and warm in the winter. With experience since 2010, we ensure your Air Conditioning systems operate at optimum energy efficiency. Our services help reduce the possibility of breakdowns, ultimately saving you money and time.",
+    "If you're looking for air conditioning repair in your area, FAJ Technical Services L.L.C. provides professional assistance in Dubai. We ensure that your air conditioning system functions optimally for the comfort of your home or business.","Breakdowns and faults can happen when units run for long periods without proper maintenance, so they need immediate attention.", "Since 2010, we have ensured your air conditioning runs efficiently, minimizing breakdowns and saving you time and money."
   ],
   primaryAction: "Schedule Appointment",
   secondaryAction: "WhatsApp Now",

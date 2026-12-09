@@ -1,6 +1,7 @@
 "use client";
 
 import React, { memo } from "react";
+import { getImageProps } from "next/image";
 import { getCloudflareImageUrl } from "../../utils/cloudflareImages";
 import "./ServicesGrid.css";
 
@@ -13,19 +14,32 @@ function ServicesHeroBanner({
   const mobileUrl = mobileBgImage
     ? getCloudflareImageUrl(mobileBgImage, "large") || mobileBgImage
     : desktopUrl;
+  const { props: desktopImage } = getImageProps({
+    src: desktopUrl,
+    alt: title || "Services Hero",
+    width: 1600,
+    height: 500,
+    sizes: "100vw",
+    loading: "eager",
+    fetchPriority: "high",
+  });
+  const { props: mobileImage } = getImageProps({
+    src: mobileUrl,
+    alt: title || "Services Hero",
+    width: 800,
+    height: 1000,
+    sizes: "100vw",
+  });
 
   return (
     <section className="services-hero-banner" aria-label="Services Header">
       <picture className="services-hero-banner__picture">
         {mobileUrl && mobileUrl !== desktopUrl && (
-          <source media="(max-width: 768px)" srcSet={mobileUrl} />
+          <source media="(max-width: 768px)" srcSet={mobileImage.srcSet} sizes={mobileImage.sizes} width={800} height={1000} />
         )}
         <img
+          {...desktopImage}
           className="services-hero-banner__image"
-          src={desktopUrl}
-          alt={title || "Services Hero"}
-          loading="eager"
-          fetchPriority="high"
         />
       </picture>
       <div className="services-hero-banner__overlay">

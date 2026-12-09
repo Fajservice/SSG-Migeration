@@ -203,29 +203,10 @@ const IconSlot = ({ icon }) => {
     const onActivate = () => setReady(true);
     navIconListeners.add(onActivate);
 
-    // On mobile screens, do NOT auto-load nav icons while the menu is closed;
-    // only activate on explicit user interaction (touch/click/open).
-    const isSmallScreen = typeof window !== 'undefined' && window.innerWidth < 1200;
-    if (isSmallScreen) {
-      return () => {
-        navIconListeners.delete(onActivate);
-      };
-    }
-
-    let idleId;
-    if ('requestIdleCallback' in window) {
-      idleId = window.requestIdleCallback(activateNavIcons, { timeout: 7000 });
-    } else {
-      idleId = window.setTimeout(activateNavIcons, 7000);
-    }
-
+    // Closed menus do not need icon downloads on desktop or mobile. The
+    // existing pointer, focus and menu-open handlers activate them on demand.
     return () => {
       navIconListeners.delete(onActivate);
-      if ('cancelIdleCallback' in window && typeof idleId === 'number') {
-        window.cancelIdleCallback(idleId);
-      } else {
-        window.clearTimeout(idleId);
-      }
     };
   }, []);
 

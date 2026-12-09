@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Home Appliances Repair & Service Center Near You in Dubai",
-  description: "Get fast home appliance repair today with FAJ Service Center. We have an expert technician to fix your washing machine, fridge, dishwasher or oven fix",
+  title: "Home Appliances Repair & Service Center Near You in Dubai - FAJ",
+  description: "Get fast home appliance repair today with FAJ expert technicians for installation, replacement parts, & maintenance services at affordable prices.",
   keywords: "home appliance repair Dubai, appliance service center near me, washing machine repair, refrigerator repair, oven repair, dishwasher service Dubai",
   author: "FAJ Technical Services L.L.C.",
   businessName: "FAJ Home Appliance Repair and Service Center",
@@ -51,12 +51,12 @@ const contactData = {
 
 // Section 1: Hero Section
 const heroData = {
-  title: "Fast, Reliable Home Appliances Repair And Service Center Near You",
+  title: "Home Appliances Repair And Service Center Near You, in Dubai",
   subtitle: "",
   contentWidth: "50%",
   paragraphs: [
-    "Reliable Home Appliance Repair Services – Fast & Affordable. Are you searching for a reliable home appliance repair service center near you? We provide expert repair and support for all major home appliances, including washing machines, refrigerators, ovens, stoves, dishwashers, and more.",
-    "Our appliance technicians provide quick and efficient repair services, ensuring your appliances are fixed promptly and affordably."
+    "Are you in need of same-day home appliance repair? With years of experience in home appliance repair and white goods service in Dubai, our expert technicians can quickly and conveniently fix your kitchen appliances.",
+    "Whether your washing machine, fridge, or dishwasher is faulty, we understand how disruptive it can be to your home life. We proudly serve Dubai and Sharjah, and we aim to service or install your appliances as fast as possible so you can return to your routine."
   ],
   highlights: [
     {

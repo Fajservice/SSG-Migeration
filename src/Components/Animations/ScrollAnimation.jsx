@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import React, { useEffect, useRef, useState } from "react";
 import "./ScrollAnimation.css";
 
@@ -115,7 +118,7 @@ export function ShutterImage({
       data-visible={visible ? "true" : "false"}
       style={{ "--scroll-animation-delay": `${delay}s` }}
     >
-      <img
+      <ServiceImage
         src={src}
         srcSet={srcSet}
         sizes={sizes}

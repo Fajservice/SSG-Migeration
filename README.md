@@ -18,6 +18,12 @@ The original sitemap lives in public/sitemap.xml. Run npm run generate-sitemap a
 
 For LAN development, set `NEXT_DEV_ALLOWED_ORIGINS` in `.env.development.local` to your computer's LAN hostname or IP address and restart the development server. Use comma-separated hostnames or IP addresses if you need more than one.
 
+## Service-page performance
+
+Service routes render their selected screen through a client dynamic import so the initial HTML does not request unrelated screens and styles. Content, metadata and the selected screen's styles are still prerendered. Keep route additions in `src/site/page-loaders.js`; run `node scripts/sync-service-paths.mjs` before development or builds to synchronize `src/site/service-paths.json` and `src/site/CatalogScreen.jsx`. Vercel runs this synchronization before `next build` and retains the staging `noindex` response header.
+
+Archivo is self-hosted through `next/font`, removing Google Fonts requests from visitors' page loads. Its files are downloaded during the build. The header booking form and navigation icons load when needed.
+
 ## Desktop and mobile HTML
 
 `npm run build` writes two static HTML files for each prerendered public route under `dist/device-html/`. For example, the homepage produces `desktop.html` and `mobile.html` in that directory. The contact page produces `contact-us/desktop.html` and `contact-us/mobile.html`.

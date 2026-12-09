@@ -4,7 +4,7 @@ import { pageLoaders } from "./page-loaders";
 
 export function catalogParams(prefix) {
   return Object.keys(pageLoaders)
-    .filter(path => path !== "/" && (
+    .filter(path => path !== "/" && path !== "/services/" && (
       prefix ? path.startsWith(prefix + "/") && path !== prefix + "/" :
         !path.startsWith("/services/") || path === "/services/"
     ))

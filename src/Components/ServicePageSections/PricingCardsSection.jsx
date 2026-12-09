@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo, useCallback, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import {
@@ -96,7 +99,7 @@ function PricingCardsSection({ content, onAction, tone = "white" }) {
 									<article className={`service-landing__price-card ${item.image ? "has-image" : ""}`}>
 										{item.image && (
 											<div className="service-landing__price-card-image">
-												<img
+												<ServiceImage
 													src={imgSrc}
 													srcSet={imgSrcSet}
 													sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

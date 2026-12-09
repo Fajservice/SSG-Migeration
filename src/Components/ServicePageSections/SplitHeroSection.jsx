@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import { memo, useState } from "react";
 import {
   getCloudflareImageSrcSet,
@@ -160,7 +163,7 @@ function SplitHeroSection({
 
       {imageSrc && (
         <div className="service-landing__hero-media">
-          <img
+          <ServiceImage
             src={imageSrc}
             srcSet={imageSrcSet}
             sizes="(max-width: 900px) 100vw, 50vw"

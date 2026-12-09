@@ -4,7 +4,7 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Fast Commercial Kitchen Equipment Maintenance Service in Dubai",
+  title: "Commercial Kitchen Equipment Maintenance Service in Dubai",
   description:
     "FAJ expert in commercial kitchen equipment maintenance services of restaurant, hotels & schools kitchen equipment installation HoReCa & repair in Dubai",
   keywords:

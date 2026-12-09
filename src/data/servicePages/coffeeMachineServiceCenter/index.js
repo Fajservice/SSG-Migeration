@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  "title": "Coffee Machine Service Center | Coffee Machine Repair in Dubai",
-  "description": "Best coffee machine repair in Dubai. Get affordable prices for espresso machine service centre & coffee maker maintenance near you. خدمات وإصلاح آلات القهو",
+  "title": "Coffee Machine Repair in Dubai - Coffee Machine Service Center",
+  "description": "Best coffee machine repair in Dubai. Get affordable prices for an espresso machine maintenance, cleaning & service center near you. خدمات وإصلاح آلات القهو",
   "keywords": "Coffee Machine Repair, Coffee Machine Service, Coffee Machine Descaling, Coffee Machine Service Center",
   "author": "FAJ Technical Services L.L.C.",
   "businessName": "FAJ Coffee Machine Service Center",
@@ -53,11 +53,11 @@ const contactData = {
 };
 
 const heroData = {
-  "title": "Best Coffee Machine Service Center | Coffee Machine Repair UAE",
+  "title": "Same-Day Coffee Machine Repair & Service Center Near You, Dubai UAE",
   "subtitle": "",
   "paragraphs": [
-    "Since 2010, FAJ has been providing reliable and trusted expertise in installation, best coffee machine service and maintenance, specialising in coffee machine repair in Dubai, serving home coffee machine service, office coffee machine repair, restaurant coffee machine maintenance, and cafes.",
-    "We work with a variety of coffee equipment, including tea & coffee vending machine repair, espresso machine maintenance, coffee grinders cleaning service, descaling professional coffee machine and automatic coffee machine error fix."
+    "Is your coffee machine having issues? We can assist! Our coffee machine repair and service center in Dubai addresses problems such as brewing failures, leaks, unusual noises, and heating issues.",
+    "Our certified technicians are professionals in both domestic & commercial coffee machines, automatic coffee machine and coffee grinders. We offer cleaning, diagnostics, maintenance services, and same-day coffee machine repair in Dubai, Sharjah and Abu Dhabi, including for espresso machines and coffee makers, to keep your equipment in top condition at affordable prices."
   ],
   "highlights": [
     {

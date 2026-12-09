@@ -1,5 +1,8 @@
 "use client";
 
+import ServiceImage from "../Common/ServiceImage";
+
+
 import React, { memo } from "react";
 import Link from "next/link";
 import KitchenServiceIcon from "../../icons/KitchenServiceIcon";
@@ -27,7 +30,7 @@ function ServiceCard({ item }) {
     <article className="service-feature-card">
       <div className="service-feature-card__thumbnail">
         <div className="service-feature-card__img-container">
-          <img
+          <ServiceImage
             src={imageSrc}
             srcSet={imageSrcSet}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

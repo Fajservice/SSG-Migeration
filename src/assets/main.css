@@ -15,8 +15,8 @@
     --bg-light-gray: #dddddd63;
     --bg-dark-blue: #00334e;
     --sky-blue-font: #76DCEB;
-    --heading-font: "Archivo", sans-serif;
-    --body-font: "Archivo", sans-serif;
+    --heading-font: var(--font-archivo), sans-serif;
+    --body-font: var(--font-archivo), sans-serif;
   }
   *, :after, :before {
       box-sizing: border-box;

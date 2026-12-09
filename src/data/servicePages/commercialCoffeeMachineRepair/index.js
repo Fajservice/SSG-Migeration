@@ -3,9 +3,9 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Coffee Machine Repairs & Espresso Machine Maintenance",
+  title: "Espresso Machine Maintenance - Coffee Maker Repairs Near You",
   description:
-    "Fast coffee machine repairs in Dubai. Get affordable coffee equipment, vending, grinder & automatic coffee machine maintenance servicing near you",
+    "Same-day coffee maker repairs in Dubai. Get affordable coffee equipment, vending, coffee grinder & automatic machine maintenance servicing near you",
   keywords: "Commercial COffee Machine repair, 3 Group Coffee Machine Repair",
   author: "FAJ Technical Services L.L.C",
   businessName: "Commercial Coffee Machine Repairs and Maintenance Servicing Dubai",
@@ -152,7 +152,7 @@ const contactData = {
 
 const heroData = {
   title:
-    "Fast Coffee Machine Service - Espresso Machine Repair & Maintenance",
+    "Espresso Machine Repair - Coffee Maker Maintenance Services in UAE",
   subtitle: "",
   paragraphs: [
     "FAJ Company, established in 2010, offers international standard services for the installation and repair of commercial appliances and coffee machines. We provide planned maintenance contracts (AMC) for coffee machines, espresso machines, and vending machines used in cafes, restaurants, and catering services.",

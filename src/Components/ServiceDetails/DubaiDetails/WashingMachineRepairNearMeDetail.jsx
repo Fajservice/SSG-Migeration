@@ -125,8 +125,10 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container text-center">
-            <h1 className="cs_fs_30">Fast,  Reliable Repair Near Me of Washing Machine & Service Center in Dubai</h1>
-            <p>Our expert washing machine repair specialists are ready to fix any malfunctions with your laundry machine!</p>
+            <h1 className="cs_fs_30">Same-Day and Repair Near Me Washing Machine & Dryer Service Center in Dubai</h1>
+            <p>Do you have any problem with your washing machine not spinning, door locks, motor faults, drain pump, drainage, door seal leaks, or PCB errors? A broken washing machine can be a major inconvenience. <br />
+            Our qualified technicians are available in your area for washing machine repair near me. We service most brands and provide a straightforward booking process. <br />
+            Enjoy flexible time slots that fit your schedule, along with a guarantee on parts and labor for your peace of mind.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
@@ -528,7 +530,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                   <div className="cs_accordian_head" onClick={() => handleItemClick(index)}>
                     <span className="cs_fs_16 cs_semibold mb-0">{item.title}</span>
                     <span className="cs_accordian_toggle">
-                       
+
                       <svg
                          width="20"
                         height="20"
@@ -544,7 +546,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 </svg>
 
                       {/* Eye Slash */}
-                     
+
                        <svg
                        width="20"
                         height="20"

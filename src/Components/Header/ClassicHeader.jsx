@@ -1,13 +1,15 @@
 "use client";
 
-import { useEffect, useState, useCallback, useMemo } from 'react';
+import { lazy, Suspense, useEffect, useState, useCallback, useMemo } from 'react';
 import Link from "next/link";
 import Nav, { activateNavIcons } from './Nav';
-import BookingFormModal from '../BookingFormModal';
 import PhoneIcon from '../../icons/PhoneIcon';
 import WhatsappIcon from '../../icons/WhatsappIcon';
 import LocationIcon from '../../icons/LocationIcon';
 import LogoSvg from '../../icons/LogoSvg';
+
+const loadBookingForm = () => import('../BookingFormModal');
+const BookingFormModal = lazy(loadBookingForm);
 
 const contactItems = [
   {
@@ -122,7 +124,7 @@ export default function ClassicHeader({ variant = '' }) {
 
               <div className="cs_main_header_right">
                 <div className="solutek-btn2">
-                  <button onClick={openModal} className="cs_btn cs_style_1" aria-label="Book Now">
+                  <button onClick={openModal} onPointerEnter={loadBookingForm} onFocus={loadBookingForm} className="cs_btn cs_style_1" aria-label="Book Now">
                     <span>Book Now</span>
                     <svg
                       width="20"
@@ -143,7 +145,11 @@ export default function ClassicHeader({ variant = '' }) {
         </div>
       </header>
 
-      <BookingFormModal isOpen={isModalOpen} onClose={closeModal} />
+      {isModalOpen && (
+        <Suspense fallback={null}>
+          <BookingFormModal isOpen onClose={closeModal} />
+        </Suspense>
+      )}
     </>
   );
 }

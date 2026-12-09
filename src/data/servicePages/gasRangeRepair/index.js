@@ -4,8 +4,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Best Gas Cooker Repair | Cooking Range Service Near You, Dubai",
-  description: "Need gas cooker repair in Dubai? Book your electric stove, hood & chimney, hood service. Get fast fixes for cooking range and induction cookers.",
+  title: "Gas Cooker Repair - Fast Cooking Range Service Near You, Dubai",
+  description: "Need the best gas cooker repair in Dubai? Book your electric stove, hood & chimney, hood service. Get fast fixes for cooking range and induction cookers.",
   keywords: "Gas Cooker Repair, Gas Stove Repair, Cooking Range Service, Induction Repair, Dubai, Sharjah, electric stove repair, gas burner fix",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Technical Services L.L.C",
@@ -282,11 +282,12 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Best Gas Cooker Repair and Cooking Range Service Center in Dubai",
+  title: "Gas Cooker Repair & Cooking Range Service Center in Dubai",
   hideSubtitle: true,
   paragraphs: [
-    "Since 2010, F A J has supported you when things go wrong. We understand that your cooking appliances are essential for daily life. The induction cooktop, stove, or range is often key to an enjoyable cooking experience in a modern kitchen. After all, home-cooked meals are an excellent way to bring family and friends together. When your cooker breaks down, it can be both inconvenient and frustrating.",
-    "Let F A J technicians in your area help you get those quality meals back on the table with our reliable repair services."
+    "A faulty cooker can completely disrupt your kitchen activities.",
+    "Whether you're dealing with a gas burner that won’t light or a cooking range with insufficient flame, you need a quick and reliable solution.",
+    "Contact us for best gas cooker repair and service in Dubai, provided by certified technicians. We’ll get your cooking back on track with same-day service and guaranteed workmanship."
   ],
   highlights: [
     {

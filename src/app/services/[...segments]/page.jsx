@@ -1,9 +1,9 @@
-import { catalogPage, catalogParams, catalogMetadata } from "@/site/catalog";
+import { servicePage, serviceParams, serviceMetadata } from "@/site/service-catalog";
 
 export const dynamicParams = false;
-export const generateStaticParams = () => catalogParams("/services");
-export const generateMetadata = ({ params }) => catalogMetadata(params, "/services");
+export const generateStaticParams = serviceParams;
+export const generateMetadata = ({ params }) => serviceMetadata(params);
 
 export default function Page({ params }) {
-  return catalogPage(params, "/services");
+  return servicePage(params);
 }
