@@ -192,7 +192,7 @@ const heroData = {
   image: {
     id: "Barbeque-Repair",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Barbeque-Repair/public",
-    alt: "Fast Barbeque Repair and BBQ Grill Cleaning Service in Dubai",
+    alt: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliabe",
     width: 853,
     height: 853,
   },

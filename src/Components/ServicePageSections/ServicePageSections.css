@@ -3476,7 +3476,7 @@
 .service-about-hero__media {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--hero-media-aspect-ratio, 4 / 3);
   overflow: hidden;
   border-radius: 16px;
   background: #dfe9ed;
@@ -3513,7 +3513,7 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--hero-media-aspect-ratio, 4 / 3);
   border-radius: 16px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -3688,7 +3688,7 @@
 
   .service-about-hero__media {
     border-radius: 12px;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: var(--hero-media-aspect-ratio, 4 / 3);
   }
 }
 
@@ -4429,6 +4429,46 @@
 .service-landing__testimonials-dot.is-active {
   width: 26px;
   background: var(--sl-accent, #007fa3);
+}
+
+@media (max-width: 680px) {
+  .service-landing__testimonials-dots {
+    flex-wrap: wrap;
+    gap: 0;
+    max-width: 100%;
+  }
+
+  .service-landing__testimonials-dot,
+  .service-landing__testimonials-dot.is-active {
+    position: relative;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    background: transparent;
+  }
+
+  .service-landing__testimonials-dot::before {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: #cbd5e1;
+    content: "";
+    transform: translate(-50%, -50%);
+    transition: width 0.25s ease, background-color 0.25s ease;
+  }
+
+  .service-landing__testimonials-dot.is-active::before {
+    width: 26px;
+    background: var(--sl-accent, #007fa3);
+  }
+
+  .service-landing__testimonials-dot:focus-visible {
+    outline: 2px solid var(--sl-accent, #007fa3);
+    outline-offset: -2px;
+  }
 }
 
 /* Testimonial Cards Always Remain Clean White */

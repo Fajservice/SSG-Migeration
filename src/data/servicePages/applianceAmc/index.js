@@ -168,7 +168,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/home-appliance-amc-service-top",
     src: "/img/home-appliances-repair-new-design-images/home-appliance-amc-service-top.webp",
-    alt: "Best Home Appliances AMC Services - Annual Maintenance Contract in Dubai, UAE",
+    alt: "Reliable Annual Home Appliances Maintenance Contract - AMC Services in Dubai, UAE",
     width: 853,
     height: 853
   }

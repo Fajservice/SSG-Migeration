@@ -54,6 +54,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/fagor",
+    src: "/img/brandslogo/Fagor.avif",
     alt: "Fagor Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

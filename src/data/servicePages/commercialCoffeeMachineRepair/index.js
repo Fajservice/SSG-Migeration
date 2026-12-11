@@ -187,7 +187,7 @@ const heroData = {
   image: {
     id: "coffee-machine-service-page-new-design-images/coffee-machine-service-top-image",
     src: "/img/coffee-machine-service-page-new-design-images/coffee-machine-service-top-image.webp",
-    alt: "Fast Coffee Machine Service - Espresso Machine Repair & Maintenance",
+    alt: "Espresso Machine Repair - Coffee Maker Maintenance Services in UAE",
     width: 1024,
     height: 1024,
   },

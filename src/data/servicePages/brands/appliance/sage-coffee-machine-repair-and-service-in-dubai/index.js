@@ -40,6 +40,7 @@ export const heroData = {
   ],
   image: {
     id: "coffeemachineservicebrands/sage",
+    src: "/img/brandslogo/Sage.avif",
     alt: "Sage Coffee Machine Repair and Service in Dubai",
     width: 600,
     height: 400,

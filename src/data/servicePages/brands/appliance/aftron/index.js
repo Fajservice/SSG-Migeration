@@ -110,6 +110,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/AFTRON",
+    src: "/img/brandslogo/Aftron.avif",
     alt: "Aftron Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

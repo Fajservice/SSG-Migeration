@@ -107,6 +107,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/Smeg",
+    src: "/img/brandslogo/Smeg.avif",
     alt: "Smeg Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

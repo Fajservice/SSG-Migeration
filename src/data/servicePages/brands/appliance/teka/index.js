@@ -54,6 +54,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/Teka",
+    src: "/img/brandslogo/Teka.avif",
     alt: "Teka Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

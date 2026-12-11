@@ -79,7 +79,7 @@ const MEPServiceDetail = ({ subtitle, title, reviewsbg }) => {
     const fetchData = async () => {
       try {
         const [faqsResponse, testimonialsResponse] = await Promise.all([
-          fetch(`/data/MEPServiceFAQs.json`),
+          fetch(`/data/MepServiceFAQs.json`),
            fetch(`/data/MEPServicesTestimonials.json`),
         ]);
 

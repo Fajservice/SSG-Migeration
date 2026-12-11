@@ -54,6 +54,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/Neff",
+    src: "/img/brandslogo/Neff.avif",
     alt: "Neff Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

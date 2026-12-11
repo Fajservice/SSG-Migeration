@@ -1,11 +1,7 @@
 "use client";
 
-import React, { memo, useState } from "react";
+import { memo, useState } from "react";
 import Link from "next/link";
-import {
-  getCloudflareImageSrcSet,
-  getCloudflareImageUrl,
-} from "../../utils/cloudflareImages";
 import "./HomeHero.css";
 
 const defaultTitleLines = [
@@ -71,19 +67,6 @@ function HomeHero({
 }) {
   const [useFallback, setUseFallback] = useState(false);
 
-  const cloudflareSrc = image.id
-    ? getCloudflareImageUrl(image.id, "public")
-    : "";
-
-  const cloudflareSrcSet = image.id
-    ? getCloudflareImageSrcSet(image.id)
-    : undefined;
-
-  const imageSrc = image.src || (useFallback ? image.src : cloudflareSrc) || "";
-
-  const imageSrcSet =
-    image.srcSet || (useFallback ? image.srcSet : cloudflareSrcSet) || undefined;
-
   return (
 		<section className="faj-home-hero" aria-labelledby="faj-home-hero-title">
 			<div className="faj-home-hero__media">
@@ -127,7 +110,11 @@ function HomeHero({
 						))}
 					</h1>
 
-					<p className="faj-home-hero__description">{description}</p>
+					<div className="faj-home-hero__description">
+						{(Array.isArray(description) ? description : [description]).map(
+							(paragraph, index) => <p key={index}>{paragraph}</p>
+						)}
+					</div>
 
 					<ul className="faj-home-hero__features" aria-label="Service benefits">
 						{features.map((feature) => (

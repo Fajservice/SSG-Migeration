@@ -102,7 +102,7 @@ function PricingCardsSection({ content, onAction, tone = "white" }) {
 												<ServiceImage
 													src={imgSrc}
 													srcSet={imgSrcSet}
-													sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+													sizes="(max-width: 680px) calc(100vw - 32px), (max-width: 1050px) calc((100vw - 80px) / 2), (max-width: 1440px) calc((100vw - 96px) / 3), 448px"
 													alt={item.title}
 													loading="lazy"
 													fetchPriority="low"

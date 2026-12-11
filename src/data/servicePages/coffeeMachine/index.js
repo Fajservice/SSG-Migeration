@@ -97,7 +97,7 @@ const heroData = {
   image: {
     id: "coffee-machine-service-page-new-design-images/coffee-machine-service-top-image",
     src: "/img/coffee-machine-service-page-new-design-images/coffee-machine-service-top-image.webp",
-    alt: "Best Coffee Machine Maintenance & Repair Services in Dubai, UAE",
+    alt: "Annual Espresso Machine & Coffee Machine Maintenance Contract - AMC Services",
     width: 1024,
     height: 1024,
   },

@@ -35,4 +35,6 @@ const screens = [
   '',
 ].join("\n");
 await updateFile("../src/site/CatalogScreen.jsx", screens);
+// Inventory the regenerated screen imports, including newly added routes.
+await import("./sync-style-inventory.mjs");
 console.log(`Service route manifest: ${paths.length} pages.`);

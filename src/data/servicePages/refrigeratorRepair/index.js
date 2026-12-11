@@ -220,7 +220,7 @@ const heroData = {
   image: {
     id: "fridgerepair",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/fridgerepair/public",
-    alt: "Fast Refrigerator & Fridge Repair and Maintenance Service in Dubai",
+    alt: "Same-Day Refrigerator & Fridge Repair & Maintenance Service in Dubai ",
     width: 853,
     height: 853,
   },

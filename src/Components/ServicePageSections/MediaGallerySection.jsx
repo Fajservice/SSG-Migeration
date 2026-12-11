@@ -43,7 +43,7 @@ function GalleryImage({ image }) {
   );
 }
 
-function MediaGallerySection({ content, tone = "white" }) {
+function MediaGallerySection({ content, tone = "white", showCaptions = true }) {
   const items =
     content?.items && content.items.length > 0
       ? content.items
@@ -62,6 +62,7 @@ function MediaGallerySection({ content, tone = "white" }) {
       : [];
 
   if (!items.length) return null;
+  const shouldShowCaptions = showCaptions && content?.showCaptions !== false;
 
   return (
     <section className={`service-landing__section is-${tone}`} id={content.id}>
@@ -76,10 +77,12 @@ function MediaGallerySection({ content, tone = "white" }) {
             >
               <figure className="service-landing__media-gallery-item">
                 <GalleryImage image={item} />
-                <figcaption>
-                  <span>{item.eyebrow || content.itemEyebrow}</span>
-                  <strong>{item.title}</strong>
-                </figcaption>
+                {shouldShowCaptions && (item.eyebrow || content.itemEyebrow || item.title) && (
+                  <figcaption>
+                    <span>{item.eyebrow || content.itemEyebrow}</span>
+                    <strong>{item.title}</strong>
+                  </figcaption>
+                )}
               </figure>
             </ScrollSlide>
           ))}

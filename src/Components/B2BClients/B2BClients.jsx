@@ -5,7 +5,8 @@ import b2bClientsData from "../../data/b2bClientsData";
 import "./B2BClients.css";
 
 const CDN = "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA";
-const LOGO_VARIANT = "w=360,h=180,fit=scale-down,quality=90,format=auto";
+// Use the existing public variant; this account rejects flexible variants.
+const LOGO_VARIANT = "public";
 const defaultImageResolver = (id) => `${CDN}/${id}/${LOGO_VARIANT}`;
 
 function B2BClientLogoGrid({ clients, resolveImage = defaultImageResolver }) {

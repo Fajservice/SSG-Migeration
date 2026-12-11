@@ -22,7 +22,11 @@ function lazySection(factory) {
 export const AccordionSection = lazySection(() => import("./AccordionSection"));
 export const ActionCardsSection = lazySection(() => import("./ActionCardsSection"));
 export const BeforeAfterSection = lazySection(() => import("./BeforeAfterSection"));
-export const BookingModal = lazySection(() => import("./BookingModal"));
+const LazyBookingModal = lazySection(() => import("./BookingModal"));
+// A closed dialog should not fetch its component or booking form during hydration.
+export const BookingModal = memo(function BookingModal(props) {
+  return props.open ? React.createElement(LazyBookingModal, props) : null;
+});
 export const BookingSection = lazySection(() => import("./BookingSection"));
 export const ModernBookingSection = lazySection(() => import("./ModernBookingSection"));
 export const ChecklistSection = lazySection(() => import("./ChecklistSection"));

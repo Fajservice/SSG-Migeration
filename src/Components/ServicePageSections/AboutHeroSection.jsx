@@ -296,6 +296,8 @@ function AboutHeroSection({
   contentWidth,
   imageWidth,
   textWidth,
+  aspectRatio,
+  imageAspectRatio,
   showPhone,
   showCall,
   showWhatsapp,
@@ -329,6 +331,7 @@ function AboutHeroSection({
   const imageSrcSet = imageSrc === cloudflareSrc ? cloudflareSrcSet : undefined;
 
   const effectiveTone = content.tone || tone || "white";
+  const effectiveAspectRatio = aspectRatio ?? imageAspectRatio ?? content.aspectRatio ?? image.aspectRatio;
 
   const buttonStyle = content.buttonStyle || "classic"; // "classic" (old SVG buttons) | "modern" (pill buttons)
 
@@ -519,7 +522,10 @@ function AboutHeroSection({
           <div className="service-about-hero__media-wrapper">
             <div
               className="service-about-hero__media"
-              style={image.bg ? { background: image.bg } : undefined}
+              style={image.bg || effectiveAspectRatio ? {
+                ...(image.bg ? { background: image.bg } : {}),
+                ...(effectiveAspectRatio ? { "--hero-media-aspect-ratio": String(effectiveAspectRatio) } : {}),
+              } : undefined}
             >
               <ServiceImage
                 className="service-about-hero__image"
@@ -555,7 +561,8 @@ function AboutHeroSection({
           </div>
         ) : (content.brandName || image.brandName) ? (
           <div className="service-about-hero__media-wrapper">
-            <div className="service-about-hero__brand-placeholder">
+            <div className="service-about-hero__brand-placeholder"
+              style={effectiveAspectRatio ? { "--hero-media-aspect-ratio": String(effectiveAspectRatio) } : undefined}>
               <div className="service-about-hero__brand-badge">
                 <span className="service-about-hero__brand-title">
                   {content.brandName || image.brandName}

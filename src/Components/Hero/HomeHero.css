@@ -124,6 +124,14 @@
   line-height: 1.7;
 }
 
+.faj-home-hero__description p {
+  margin: 0;
+}
+
+.faj-home-hero__description p + p {
+  margin-top: 10px;
+}
+
 .faj-home-hero__features {
   display: flex;
   flex-wrap: wrap;

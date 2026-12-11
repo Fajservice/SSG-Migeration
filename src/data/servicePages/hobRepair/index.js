@@ -270,7 +270,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/hob-repair-service-top",
     src: "/img/home-appliances-repair-new-design-images/hob-repair-service-top.webp",
-    alt: "Fast Hob Service Repair and Gas & Electric Stove Service in Dubai",
+    alt: "Same-Day Hob Repair and Stove Service Near You, in Dubai",
     width: 853,
     height: 853,
   },

@@ -11,6 +11,7 @@ const BlogPage = () => {
         title="Blog & Updates"
         minHeight="clamp(300px, 31vw, 400px)"
         backgroundImage={{
+          id: "blog/blog-hero-top",
           src: "/img/blog/blog-hero-top.webp",
           alt: "",
           width: 1920,

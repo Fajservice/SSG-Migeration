@@ -5,8 +5,17 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { CLOUDFLARE_IMAGE_DELIVERY_URL } from "../../utils/cloudflareImages";
 
+// These opaque Cloudflare IDs return SVG, which must bypass the raster optimizer.
+const cloudflareSvgIds = new Set([
+  "icon/whatsapp-now", "washingmachinerepair", "gasrangerepaircat",
+  "hobrepaircat", "ovenrepaircat", "fridgecat", "dishwasherrepaircat",
+  "bbqrepairrcat", "cigarhumidorcat", "integratedappliancesrepair",
+  "smallappliancesrepair", "freestandingappliancesrepair", "amccontractcat",
+  "vacuumcleanercat", "d3f0da32-12dc-4f35-d69e-2c3e627f4100",
+]);
+
 // Keep shared components unchanged outside the service catalog. SVGs and
-// third-party embeds retain their original delivery paths.
+// video embeds retain their original delivery paths.
 export default function ServiceImage({
   src,
   srcSet,
@@ -23,15 +32,20 @@ export default function ServiceImage({
   const pathname = usePathname();
   const [failedOptimization, setFailedOptimization] = useState(null);
   const isServicePage = pathname === "/services" || pathname?.startsWith("/services/");
+  const cloudflareId = typeof src === "string" && src.startsWith(`${CLOUDFLARE_IMAGE_DELIVERY_URL}/`)
+    ? src.slice(CLOUDFLARE_IMAGE_DELIVERY_URL.length + 1).replace(/\/(public|mobile|tablet|full|large)$/, "")
+    : null;
   const isSupportedSource = typeof src === "string" && (
     (src.startsWith("/") && !src.startsWith("//")) ||
-    src.startsWith(`${CLOUDFLARE_IMAGE_DELIVERY_URL}/`)
+    src.startsWith(`${CLOUDFLARE_IMAGE_DELIVERY_URL}/`) ||
+    /^https:\/\/i\.ytimg\.com\/vi(?:_webp)?\/[A-Za-z0-9_-]+\/hqdefault\.(?:webp|jpg)$/.test(src)
   );
 
-  if (!isServicePage || !isSupportedSource || /\.svg(?:[?#]|$)/i.test(src)) {
+  if (!isServicePage || !isSupportedSource || cloudflareSvgIds.has(cloudflareId) || /\.svg(?:[?#]|$)/i.test(src)) {
     return (
       <img {...props} src={src} srcSet={srcSet} sizes={sizes} alt={alt}
-        width={width} height={height} loading={loading}
+        width={width || (isServicePage && isSupportedSource ? 1200 : undefined)}
+        height={height || (isServicePage && isSupportedSource ? 900 : undefined)} loading={loading}
         fetchPriority={fetchPriority} onError={onError} />
     );
   }

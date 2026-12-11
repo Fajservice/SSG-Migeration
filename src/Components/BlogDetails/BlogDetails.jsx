@@ -224,60 +224,32 @@ const BlogDetails = ({ blogPost, allPosts }) => {
 
   const renderMixedContent = (content) => {
     try {
-      let processedContent = content;
       const linkMap = new Map();
       let linkCounter = 0;
-
-      const linkRegex = /<Link url="([^"]*)"\s*>(.*?)<\/Link>/g;
-      let linkMatch;
-      while ((linkMatch = linkRegex.exec(content)) !== null) {
-        const [fullMatch, linkUrl, linkText] = linkMatch;
-        const token = `__LINK_${linkCounter}__`;
-        linkMap.set(token, { url: linkUrl, text: linkText });
-        processedContent = processedContent.replace(fullMatch, token);
-        linkCounter++;
-        linkRegex.lastIndex = 0;
-        processedContent = content.replace(linkRegex, (match, url, text) => {
-          const token = `__LINK_${linkCounter}__`;
-          linkMap.set(token, { url, text });
-          linkCounter++;
-          return token;
-        });
-        break;
-      }
+      const processedContent = content.replace(/<Link\s+url="([^"]*)"\s*>([\s\S]*?)<\/Link>/gi, (_match, url, text) => {
+        const token = `__LINK_${linkCounter++}__`;
+        linkMap.set(token, { url, text });
+        return token;
+      });
 
       const nodes = htmlToDOM(processedContent);
 
       const convertNodeToReact = (node, index = 0) => {
         if (node.type === "text") {
-          const text = node.data;
-          for (const [token, linkData] of linkMap) {
-            if (text.includes(token)) {
-              const parts = text.split(token);
-              if (parts.length > 1) {
-                const result = [];
-                for (let i = 0; i < parts.length; i++) {
-                  if (parts[i]) result.push(parts[i]);
-                  if (i < parts.length - 1) {
-                    const isFullUrl = linkData.url.startsWith('https://') || linkData.url.startsWith('http://') || linkData.url.startsWith('www.');
-                    const isAbsolutePath = linkData.url.startsWith('/');
-                    if (isFullUrl) {
-                      let finalUrl = linkData.url;
-                      if (linkData.url.startsWith('http://')) finalUrl = linkData.url.replace('http://', 'https://');
-                      else if (linkData.url.startsWith('www.')) finalUrl = 'https://' + linkData.url;
-                      result.push(<a key={`mixed-link-${index}-${i}`} href={finalUrl} target="_blank" rel="noopener noreferrer">{linkData.text}</a>);
-                    } else if (isAbsolutePath) {
-                      result.push(<a key={`mixed-link-${index}-${i}`} href={`https://www.fajservices.ae${linkData.url}`} target="_blank" rel="noopener noreferrer">{linkData.text}</a>);
-                    } else {
-                      result.push(<Link key={`mixed-router-link-${index}-${i}`} href={linkData.url} prefetch={false}>{linkData.text}</Link>);
-                    }
-                  }
-                }
-                return result;
-              }
+          return node.data.split(/(__LINK_\d+__)/g).map((part, partIndex) => {
+            const linkData = linkMap.get(part);
+            if (!linkData) return part;
+            const label = /<[a-z]/i.test(linkData.text) ? renderMixedContent(linkData.text) : linkData.text;
+            const key = `mixed-link-${index}-${partIndex}`;
+            if (/^(?:https?:\/\/|www\.)/.test(linkData.url)) {
+              const href = linkData.url.replace(/^http:\/\//, 'https://').replace(/^www\./, 'https://www.');
+              return <a key={key} href={href} target="_blank" rel="noopener noreferrer">{label}</a>;
             }
-          }
-          return text;
+            if (linkData.url.startsWith('/')) {
+              return <a key={key} href={`https://www.fajservices.ae${linkData.url}`} target="_blank" rel="noopener noreferrer">{label}</a>;
+            }
+            return <Link key={key} href={linkData.url} prefetch={false}>{label}</Link>;
+          });
         } else if (node.type === "tag") {
           const children = Array.from(node.children).map((child, childIndex) =>
             convertNodeToReact(child, childIndex)

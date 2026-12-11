@@ -290,11 +290,12 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    id: "home-appliances-repair-new-design-images/vacuum-cleaner-services-top",
-    src: "/img/home-appliances-repair-new-design-images/vacuum-cleaner-services-top.webp",
-    alt: "Fast Robot Vacuum Cleaner Repair And Service Center in Dubai, UAE",
+    id: "home-appliances-repair/vaccuum-cleaner-repair/vaccuum-cleaner-repair-and-service",
+    src: "/img/home-appliances-repair/vaccuum-cleaner-repair/vaccuum-cleaner-repair-and-service.webp",
+    alt: "Robot Vacuum Cleaner Repair And Service Center Near You, in Dubai - UAE",
     width: 853,
     height: 853,
+    aspectRatio: "4 / 4.5",
   },
 };
 
@@ -458,7 +459,8 @@ const servicesOfferedData = {
   headerAbove: true,
   columns: 1,
   image: {
-    id: "inspection-robot-vacuum-cleaner",
+    id: "home-appliances-repair/vaccuum-cleaner-repair/vaccuum-cleaner-service",
+    src: "/img/home-appliances-repair/vaccuum-cleaner-repair/vaccuum-cleaner-service.webp",
     alt: "Here are the services we offer for the vacuum cleaner in Dubai",
     width: 660,
     height: 480
@@ -762,6 +764,7 @@ const galleryData = {
   eyebrow: "OUR GALLERY",
   title: "Vacuum Cleaner Service & Repair Gallery",
   description: "A glimpse into our professional vacuum cleaner maintenance, repair, and cleaning services delivered across Dubai.",
+  showCaptions: false,
   items: [
     {
       id: "vacuum-cleaners/inspection-robot-vacuum-celaner",

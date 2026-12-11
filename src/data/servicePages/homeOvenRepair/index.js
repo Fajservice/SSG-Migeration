@@ -270,7 +270,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/oven-repair-top-hero",
     src: "/img/home-appliances-repair-new-design-images/oven-repair-top-hero.webp",
-    alt: "Best Oven Repair & Gas & Electric Oven Service Center in Dubai",
+    alt: "Gas and Electric Oven Repair & Service Center in Dubai - Fast & Reliable in Dubai",
     width: 853,
     height: 853,
   },

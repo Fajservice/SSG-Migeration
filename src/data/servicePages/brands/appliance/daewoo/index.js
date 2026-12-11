@@ -106,6 +106,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/daewoo",
+    src: "/img/brandslogo/Daewoo.avif",
     alt: "Daewoo Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

@@ -110,6 +110,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/bompani",
+    src: "/img/brandslogo/Bompani.avif",
     alt: "Bompani Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

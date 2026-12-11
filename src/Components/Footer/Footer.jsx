@@ -1,9 +1,9 @@
 "use client";
 
-import React, { memo, useId } from "react";
+import { memo, useId } from "react";
 import Link from "next/link";
 
-import FAJLogoSVG from "../../icons/FAJLogoSVG";
+import ServiceImage from "../Common/ServiceImage";
 import {
 	Icons
 } from "./FooterAssets";
@@ -226,7 +226,14 @@ const Footer = ({
 							href="/" prefetch={false}
 							aria-label="FAJ Technical Services home"
 						>
-							<img src="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/6f6a67bf-cd1a-4aff-bc10-6ed4b5017700/full" alt="FAJ LOGO" />
+							<ServiceImage
+								src="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/6f6a67bf-cd1a-4aff-bc10-6ed4b5017700/full"
+								alt="FAJ LOGO"
+								width={577}
+								height={433}
+								sizes="135px"
+								loading="lazy"
+							/>
 						</Link>
 
 						<p className="site-footer__description">

@@ -80,7 +80,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/appliances-repair-service-top",
     src: "/img/home-appliances-repair-new-design-images/appliances-repair-service-top.webp",
-    alt: "Fast, Reliable Home Appliances Repair And Service Center Near You in Dubai",
+    alt: "Home Appliances Repair And Service Center Near You, in Dubai",
     width: 853,
     height: 853
   }

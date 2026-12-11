@@ -107,6 +107,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/electrolux",
+    src: "/img/brandslogo/Electrolux.avif",
     alt: "Fast, Reliable Electrolux Home Appliances Repair & Service Near You, Dubai",
     width: 600,
     height: 400,

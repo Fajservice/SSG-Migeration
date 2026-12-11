@@ -54,6 +54,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/Sharp",
+    src: "/img/brandslogo/Sharp.avif",
     alt: "Sharp Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

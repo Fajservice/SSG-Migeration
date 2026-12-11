@@ -107,6 +107,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/AEG",
+    src: "/img/brandslogo/Aeg.avif",
     alt: "AEG Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

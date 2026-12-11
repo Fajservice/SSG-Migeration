@@ -53,6 +53,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/hoover",
+    src: "/img/brandslogo/Hoover.avif",
     alt: "Hoover Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

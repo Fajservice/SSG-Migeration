@@ -153,7 +153,7 @@ const heroData = {
   bookingLabel: "Washing Machine Diagnostics",
   image: {
     id: "washing-machine-repair",
-    alt: "Fast, Reliable Washing Machine Repair and Service Center in Dubai",
+    alt: "Same-Day Washing Machine Repair and Service Center in Dubai",
     width: 600,
     height: 400,
   },

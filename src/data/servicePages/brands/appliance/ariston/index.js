@@ -107,6 +107,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/Ariston",
+    src: "/img/brandslogo/Ariston.avif",
     alt: "Ariston Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

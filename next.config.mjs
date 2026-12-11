@@ -30,7 +30,11 @@ const config = {
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
   images: {
+    // Image IDs are stable; replace/version the source URL when artwork changes.
+    minimumCacheTTL: 2678400,
     remotePatterns: [
+      { protocol: "https", hostname: "i.ytimg.com", pathname: "/vi_webp/**", search: "" },
+      { protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**", search: "" },
       {
         protocol: "https",
         hostname: "imagedelivery.net",

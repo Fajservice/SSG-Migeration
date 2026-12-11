@@ -54,6 +54,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/faber",
+    src: "/img/brandslogo/Faber.avif",
     alt: "Faber Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

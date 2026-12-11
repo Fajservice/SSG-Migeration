@@ -315,7 +315,7 @@ const heroData = {
   image: {
     id: "home-appliances-repair-new-design-images/gas-range-repair-top-hero",
     src: "/img/home-appliances-repair-new-design-images/gas-range-repair-top-hero.webp",
-    alt: "Best Gas Cooker Repair and Cooking Range Service Center in Dubai",
+    alt: "Gas Cooker Repair & Cooking Range Service Center in Dubai",
     width: 853,
     height: 853
   }

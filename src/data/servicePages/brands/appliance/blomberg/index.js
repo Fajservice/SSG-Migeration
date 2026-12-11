@@ -110,6 +110,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/Blomberg",
+    src: "/img/brandslogo/Blomberg.avif",
     alt: "Blomberg Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

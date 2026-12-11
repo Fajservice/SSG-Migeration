@@ -71,6 +71,14 @@
   padding-inline: 32px;
 }
 
+/* First-screen copy must be visible before hydration and intersection observers. */
+.service-landing__hero .scroll-animation {
+  opacity: 1;
+  transform: none;
+  transition: none;
+  will-change: auto;
+}
+
 .service-landing__narrow {
   position: relative;
   z-index: 1;

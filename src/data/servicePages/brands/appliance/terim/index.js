@@ -54,6 +54,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/Terim",
+    src: "/img/brandslogo/Terim.avif",
     alt: "Terim Home Appliance Repair and Service in Dubai",
     width: 600,
     height: 400,

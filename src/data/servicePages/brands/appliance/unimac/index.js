@@ -54,6 +54,7 @@ export const heroData = {
   ],
   image: {
     id: "brandslogo/unimac",
+    src: "/img/brandslogo/Unimac.avif",
     alt: "UniMac Laundry Equipment Repair and Service in Dubai",
     width: 600,
     height: 400,

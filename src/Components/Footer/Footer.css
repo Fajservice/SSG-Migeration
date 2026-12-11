@@ -60,7 +60,8 @@
 	text-decoration: none;
 }
 
-.site-footer__logo svg {
+.site-footer__logo svg,
+.site-footer__logo img {
 	display: block;
 	width: 100%;
 	height: auto;

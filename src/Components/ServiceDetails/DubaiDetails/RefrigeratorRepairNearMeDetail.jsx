@@ -134,16 +134,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
             </p>
             <p>
               We service most refrigerator brands and offer easy booking with flexible slots. Enjoy peace of mind with our parts and labor guarantee.
-            </p><ul>
-              <li>  Freestanding and integrated (built-in) refrigerators </li>
-              <li>  American-style fridge freezers </li>
-              <li>  Compact and counter-depth machines </li>
-              <li>  Top or bottom freezer refrigerators </li>
-              <li>  Side-by-side or French door refrigerators </li>
-              <li>  Mini fridges, ice machines, and wine coolers </li>
-              <li>  Traditional and Wi-Fi-enabled models
-                <br />And many more.</li>
-            </ul>
+            </p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
