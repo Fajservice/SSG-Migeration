@@ -109,6 +109,7 @@ const navItems = [
       },
       { path: '/services/pcb-repair-services/', label: 'PCB Repair Services', icon: <NavIcons.PcbBoardIcon/> },
       {
+        path: '/services/refrigeration-equipment/',
         label: 'Refrigeration Equipment', 
         icon: <NavIcons.CommercialRefrigerationIco/>,
         children: [
@@ -145,6 +146,7 @@ const navItems = [
     ]
   },
   {
+    path: '/about-us/',
     label: 'About Us',
     children: [
       { path: '/who-we-are/', label: 'Who We Are' },

@@ -30,6 +30,9 @@ const config = {
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
   images: {
+    deviceSizes: [384, 480, 640, 750, 828, 1080, 1200, 1920, 2048, 3840],
+    imageSizes: [32, 48, 64, 96, 128, 256],
+    qualities: [60, 75],
     // Image IDs are stable; replace/version the source URL when artwork changes.
     minimumCacheTTL: 2678400,
     remotePatterns: [

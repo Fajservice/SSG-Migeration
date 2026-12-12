@@ -1,0 +1,57 @@
+/* Keep the existing appearance while avoiding paint-heavy hover transitions. */
+.service-landing--ac-service .maintenance-benefits__card,
+.service-landing--ac-service .maintenance-benefits__icon {
+  transition: transform 300ms ease;
+}
+.service-landing--ac-service .maintenance-benefits__number,
+.service-landing--ac-service .maintenance-benefits__card h3 {
+  transition: none;
+}
+
+.service-landing--ac-service .breadcrumb-link,
+.service-landing--ac-service .breadcrumb-link:hover {
+  color: #24768d;
+}
+.service-landing--ac-service .service-landing__testimonial-verified {
+  color: #08776e;
+}
+.service-landing--ac-service #amc-packages .service-landing__section-heading p {
+  color: #475569;
+}
+.contact-sidebar--ac-service .contact-sidebar__trigger:not(:hover) {
+  background: #007c9f;
+}
+
+/* Full-size hit areas with the existing small pagination marks inside them. */
+@media (min-width: 681px) {
+  .service-landing--ac-service .service-landing__testimonials-dots {
+    margin-top: 14px;
+    margin-bottom: -8px;
+  }
+  .service-landing--ac-service .service-landing__testimonials-dot {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    background: transparent;
+    transition: none;
+  }
+  .service-landing--ac-service .service-landing__testimonials-dot.is-active {
+    width: 26px;
+    background: transparent;
+  }
+  .service-landing--ac-service .service-landing__testimonials-dot::before {
+    position: absolute;
+    content: "";
+    top: 50%;
+    left: 50%;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: #cbd5e1;
+    transform: translate(-50%, -50%);
+  }
+  .service-landing--ac-service .service-landing__testimonials-dot.is-active::before {
+    width: 26px;
+    background: var(--sl-accent, #007fa3);
+  }
+}

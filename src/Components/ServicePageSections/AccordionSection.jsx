@@ -180,7 +180,7 @@ function AccordionSection({ content, contact, tone = "soft" }) {
 								<span className="service-landing__faq-cta-eyebrow">
 									{cta.eyebrow}
 								</span>
-								<h4 className="service-landing__faq-cta-title">{toTitleCase(cta.title)}</h4>
+								<div role="heading" aria-level="3" className="service-landing__faq-cta-title">{toTitleCase(cta.title)}</div>
 
 								<div className="service-landing__faq-cta-contacts">
 									<a

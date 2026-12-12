@@ -6,7 +6,9 @@ import { getPageMetadata } from "./metadata";
 const servicePaths = new Set(paths);
 
 export function serviceParams() {
-  return paths.map(path => ({ segments: path.slice("/services/".length, -1).split("/") }));
+  // This frequently visited page has a direct route, avoiding the catalog bundle.
+  return paths.filter(path => path !== "/services/air-conditioning-repair/ac-service/")
+    .map(path => ({ segments: path.slice("/services/".length, -1).split("/") }));
 }
 
 async function servicePath(params) {

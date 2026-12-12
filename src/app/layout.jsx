@@ -11,6 +11,7 @@ import { analytics } from "../site/analytics";
 import organization from "../site/organization.json";
 import { siteOrigin } from "../site/metadata";
 import { serializeJsonLd } from "../utils/serializeJsonLd";
+import ImageConnectionHint from "../Components/Common/ImageConnectionHint";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -28,7 +29,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={archivo.variable}>
       <head>
-        <link rel="preconnect" href="https://imagedelivery.net" crossOrigin="anonymous" />
+        <ImageConnectionHint />
       </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(organization) }} />

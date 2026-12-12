@@ -17,8 +17,6 @@ import {
   ActionCardsSection,
   BeforeAfterSection,
   BookingModal,
-  BookingSection,
-  ChecklistSection,
   DetailColumnsSection,
   EmbeddedVideoSection,
   MediaGallerySection,
@@ -31,10 +29,10 @@ import {
   SearchableDirectorySection,
   SplitMediaSection,
   TestimonialsSection,
-  TwoColumnInfoSection,
   useBookingRequest,
-} from "../Components/ServicePageSections";
-import "../Components/ServicePageSections/ServicePageSections.css";
+} from "../Components/ServicePageSections/AcServiceSections";
+import "../../.generated/ac-service.css";
+import "./ac-service.css";
 import pageData from "../data/servicePages/acService/acServiceData";
 
 export default function AcServiceInDubai() {
@@ -49,7 +47,7 @@ export default function AcServiceInDubai() {
   return (
     <>
       <PageMetadata seo={pageData.seo} contact={pageData.contact} faqItems={pageData.faqs.items} />
-      <main className="service-landing">
+      <main className="service-landing service-landing--ac-service">
         <AboutHeroSection
           content={pageData.hero}
           contact={pageData.contact}
@@ -59,7 +57,7 @@ export default function AcServiceInDubai() {
         />
         <BreadCumb />
         {/* <TwoColumnInfoSection content={pageData.overview} tone="soft" /> */}
-        <PricingCardsSection content={pageData.pricing} onAction={openBooking} tone="soft" />
+        <PricingCardsSection content={pageData.pricing} onAction={openBooking} tone="soft" imageQuality={60} />
         {/* <SplitMediaSection
           content={pageData.serviceOverview}
           contact={pageData.contact}

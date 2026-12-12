@@ -1,7 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-function collectCssUsage(projectRoot) {
+function collectCssUsage(projectRoot, { entries, includePublicData = true } = {}) {
   const tokens = new Set();
   // Legacy AC pricing rows derive these classes from tonnage labels.
   const prefixes = new Set(["Ton-"]);
@@ -46,9 +46,10 @@ function collectCssUsage(projectRoot) {
       else callback(file);
     }
   }
-  walk(path.join(projectRoot, "src/app"), file => { if (/\.(jsx?|tsx?)$/.test(file)) visit(file); });
+  if (entries) entries.forEach(file => visit(path.resolve(projectRoot, file)));
+  else walk(path.join(projectRoot, "src/app"), file => { if (/\.(jsx?|tsx?)$/.test(file)) visit(file); });
   // Content fetched as JSON can contain HTML classes too.
-  walk(path.join(projectRoot, "public/data"), file => { if (file.endsWith(".json")) addSource(fs.readFileSync(file, "utf8")); });
+  if (includePublicData) walk(path.join(projectRoot, "public/data"), file => { if (file.endsWith(".json")) addSource(fs.readFileSync(file, "utf8")); });
   return { tokens: [...tokens].sort(), prefixes: [...prefixes].sort(), suffixes: [...suffixes].sort(), sourceFiles: visited.size, files: [...visited] };
 }
 

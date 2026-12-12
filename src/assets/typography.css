@@ -1,6 +1,6 @@
 :root {
-  --site-h1-size: clamp(1.75rem, calc(1.25rem + 1.25vw), 2.25rem);
-  --site-h2-size: clamp(1.5rem, calc(1.125rem + 0.9375vw), 1.875rem);
+  --site-h1-size: clamp(1.625rem, calc(1.125rem + 1.25vw), 1.875rem);
+  --site-h2-size: clamp(1.5rem, calc(1.125rem + 0.9375vw), 1.75rem);
   --site-h3-size: 1.25rem;
   --site-body-size: 1rem;
   --site-body-line-height: 1.65;

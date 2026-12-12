@@ -52,7 +52,7 @@ export default function ServiceImage({
 
   const imageWidth = Number(width) > 0 ? Number(width) : 1200;
   const imageHeight = Number(height) > 0 ? Number(height) : 900;
-  const shouldPreload = preload || fetchPriority === "high";
+  const shouldPreload = preload && !fetchPriority;
   const unoptimized = failedOptimization === src;
 
   return (
@@ -64,7 +64,8 @@ export default function ServiceImage({
       height={imageHeight}
       sizes={sizes || (imageWidth <= 256 ? `${imageWidth}px` : "(max-width: 767px) calc(100vw - 32px), (max-width: 1199px) 50vw, 600px")}
       preload={shouldPreload}
-      loading={shouldPreload ? undefined : (loading || "lazy")}
+      fetchPriority={fetchPriority}
+      loading={shouldPreload ? undefined : (loading || (fetchPriority === "high" ? "eager" : "lazy"))}
       unoptimized={unoptimized}
       onError={(event) => {
         // If the optimizer cannot fetch an image, try its original public URL

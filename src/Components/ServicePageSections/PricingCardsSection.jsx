@@ -24,7 +24,7 @@ function renderSafeText(val) {
 	return val.text || String(val);
 }
 
-function PricingCardsSection({ content, onAction, tone = "white" }) {
+function PricingCardsSection({ content, onAction, tone = "white", imageQuality }) {
 	const [activeItem, setActiveItem] = useState(null);
 
 	const closePopup = useCallback(() => {
@@ -106,6 +106,7 @@ function PricingCardsSection({ content, onAction, tone = "white" }) {
 													srcSet={imgSrcSet}
 													sizes="(max-width: 680px) calc(100vw - 32px), (max-width: 1050px) calc((100vw - 80px) / 2), (max-width: 1440px) calc((100vw - 96px) / 3), 448px"
 													alt={item.title}
+													quality={imageQuality}
 													loading="lazy"
 													fetchPriority="low"
 													decoding="async"
