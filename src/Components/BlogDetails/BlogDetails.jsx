@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import Link from "next/link";
 import { htmlToDOM } from "html-react-parser";
@@ -400,7 +402,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
       <div key={sectionName}>
         {renderBannerImg(blogPost[bannerKey], blogPost.title)}
 
-        <h2>{blogPost[h2Key]}</h2>
+        <h2>{toTitleCase(blogPost[h2Key])}</h2>
         {blogPost[imgKey] && (
           <div className="col-md-8">
             <img src={getImageSrc(blogPost[imgKey])} alt={blogPost.title} decoding="async" width="100%" height="auto" />
@@ -434,7 +436,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
 
           return (
             <div key={`${sectionName}_h3_${i + 1}`}>
-              <h3 className="cs_fs_24 mb-2">{blogPost[h3Key]}</h3>
+              <h3 className="cs_fs_24 mb-2">{toTitleCase(blogPost[h3Key])}</h3>
 
               {blogPost[h3ImgKey] && (
                 <div className="col-md-8">
@@ -477,7 +479,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
 
           return (
             <div key={`${sectionName}_h4_${i + 1}`}>
-              <h4 className="cs_fs_20 mb-2">{blogPost[h4Key]}</h4>
+              <h4 className="cs_fs_20 mb-2">{toTitleCase(blogPost[h4Key])}</h4>
 
               {blogPost[h4ImgKey] && (
                 <div className="col-md-8">
@@ -538,7 +540,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
 
                 {blogPost.sec_faq_h2 && (
                   <div className="row mt-4">
-                    <h2>{blogPost.sec_faq_h2}</h2>
+                    <h2>{toTitleCase(blogPost.sec_faq_h2)}</h2>
                     {renderContent(blogPost.sec_faq_h2_p)}
                     {[...Array(10)].map((_, i) => {
                       const faqH3Key = `sec_faq_h3_${i + 1}`;
@@ -546,7 +548,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
                       if (!blogPost[faqH3Key]) return null;
                       return (
                         <div key={`faq_${i + 1}`}>
-                          <h3 className="cs_fs_24 mb-2">{blogPost[faqH3Key]}</h3>
+                          <h3 className="cs_fs_24 mb-2">{toTitleCase(blogPost[faqH3Key])}</h3>
                           {renderContent(blogPost[faqPKey])}
                         </div>
                       );
@@ -560,7 +562,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
                       <BookOpenIcon />
                     </span>
                     <div className="blog-article-conclusion__content">
-                      <h2>{blogPost.sec_concln_h2}</h2>
+                      <h2>{toTitleCase(blogPost.sec_concln_h2)}</h2>
                       <div className="blog-article-conclusion__content-text">
                       {renderContent(blogPost.sec_concln_h2_p)}
                       </div>
@@ -604,7 +606,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
 
               {/* Comment form */}
               <div className="cs_form_wrapper cs_style_1 cs_accent_bg_light">
-                <h3 className="cs_fs_30 cs_mb_13 mt-0">Leave a Reply</h3>
+                <h3 className="cs_fs_30 cs_mb_13 mt-0">Leave A Reply</h3>
                 <p className="cs_mb_22">Your email address will not be published. Required fields are marked *</p>
 
                 {submitStatus === "success" && (
@@ -646,7 +648,7 @@ const BlogDetails = ({ blogPost, allPosts }) => {
                 </form>
               </div>
               <div style={{ marginTop: "40px" }}>
-                {comments.length > 0 && <h3>Comments ({comments.length})</h3>}
+                {comments.length > 0 && <h3>Comments ({toTitleCase(comments.length)})</h3>}
 
                 {commentsLoading && <p>Loading comments...</p>}
 

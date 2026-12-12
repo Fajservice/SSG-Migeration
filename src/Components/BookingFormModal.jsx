@@ -177,7 +177,7 @@ const BookingFormModal = ({ isOpen, onClose }) => {
         <button onClick={onClose} className="booking-modal-close" aria-label="Close modal" type="button">×</button>
 
         <div className="booking-modal-header">
-          <h2>Make a Booking</h2>
+          <h2>Make A Booking</h2>
           <p>Simply call and we'll book you in now:</p>
           <a href="tel:+971507464712" className="booking-modal-phone">+971 50 746 4712</a>
         </div>

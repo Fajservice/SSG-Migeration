@@ -14,7 +14,7 @@ const OurTeamPage = () => {
 
             <section className="section cs_py_30">
                 <div className="container">
-                    <h1 className="cs_fs_30 text-center mb-0">Our TEAM</h1>
+                    <h1 className="cs_fs_30 text-center mb-0">Our Team</h1>
                 </div>
             </section>
             <Team1></Team1>

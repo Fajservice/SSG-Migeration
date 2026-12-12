@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useRef } from "react";
 import { ScrollSlide, ScrollZoomText } from "../Animations/ScrollAnimation";
@@ -76,7 +78,7 @@ function ModernBookingSection({
 
             <ScrollZoomText as="div" delay={0.08}>
               <h2 className="service-landing__modern-booking-title">
-                {content.title || "REQUEST AC SERVICE"}
+                {toTitleCase(content.title || "REQUEST AC SERVICE")}
               </h2>
             </ScrollZoomText>
 
@@ -124,7 +126,7 @@ function ModernBookingSection({
             >
               <div className="service-landing__modern-card-header">
                 <h3 className="service-landing__modern-card-title">
-                  {content.cardTitle || "IT'S QUICK & EASY"}
+                  {toTitleCase(content.cardTitle || "IT'S QUICK & EASY")}
                 </h3>
 
                 <p className="service-landing__modern-card-desc">

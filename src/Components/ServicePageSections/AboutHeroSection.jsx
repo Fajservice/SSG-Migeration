@@ -445,7 +445,7 @@ function AboutHeroSection({
 
           {content.subtitle && !content.hideSubtitle && (
             <h2 className="service-about-hero__subtitle">
-              {content.subtitle}
+              {toTitleCase(content.subtitle)}
             </h2>
           )}
 
@@ -581,7 +581,7 @@ function AboutHeroSection({
           <div className="service-about-hero__explore-container">
             <div className="service-about-hero__explore-divider" aria-hidden="true" />
             <h3 className="service-about-hero__explore-title">
-              {content.exploreServices.title || "Explore Our Services"}
+              {toTitleCase(content.exploreServices.title || "Explore Our Services")}
             </h3>
             <div className="service-about-hero__explore-grid">
               {content.exploreServices.items?.map((item, index) => {

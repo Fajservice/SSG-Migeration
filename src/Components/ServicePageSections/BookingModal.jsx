@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import BookingForm from "./BookingForm";
@@ -40,7 +42,7 @@ function BookingModal({
           </span>
         )}
         <h2 id="page-booking-modal-title">
-          {selectedItem || content.defaultService}
+          {toTitleCase(selectedItem || content.defaultService)}
         </h2>
         <p>{content.modal.description}</p>
         <BookingForm

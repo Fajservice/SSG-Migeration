@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
@@ -29,7 +31,7 @@ function SplitListSection({ content, tone = "soft" }) {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div>
-                  <h3>{item.title}</h3>
+                  <h3>{toTitleCase(item.title)}</h3>
                   <p>{item.description}</p>
                 </div>
               </article>

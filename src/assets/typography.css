@@ -1,0 +1,50 @@
+:root {
+  --site-h1-size: clamp(1.75rem, calc(1.25rem + 1.25vw), 2.25rem);
+  --site-h2-size: clamp(1.5rem, calc(1.125rem + 0.9375vw), 1.875rem);
+  --site-h3-size: 1.25rem;
+  --site-body-size: 1rem;
+  --site-body-line-height: 1.65;
+}
+
+/* The approved site scale takes precedence over legacy component sizes.
+   Important declarations in this layer also override unlayered utility rules. */
+@layer site-typography {
+  .main-page-area--type-system {
+    font-size: var(--site-body-size) !important;
+    line-height: var(--site-body-line-height) !important;
+  }
+
+  .main-page-area--type-system h1 {
+    font-size: var(--site-h1-size) !important;
+    line-height: 1.2 !important;
+  }
+
+  .main-page-area--type-system h2 {
+    font-size: var(--site-h2-size) !important;
+    line-height: 1.25 !important;
+  }
+
+  .main-page-area--type-system h3 {
+    font-size: var(--site-h3-size) !important;
+    line-height: 1.35 !important;
+  }
+
+  .main-page-area--type-system :is(h1, h2, h3, h4, h5, h6) {
+    text-transform: none !important;
+  }
+
+  .main-page-area--type-system :is(h1, h2, h3) :where(span, strong, b, em, i, a, small) {
+    font-size: inherit !important;
+    line-height: inherit !important;
+    text-transform: inherit !important;
+  }
+
+  .main-page-area--type-system :where(p, li, td, th, blockquote, dd, dt) {
+    font-size: var(--site-body-size) !important;
+    line-height: var(--site-body-line-height) !important;
+  }
+
+  .main-page-area--type-system :where(input:not([type="checkbox"]):not([type="radio"]), textarea, select) {
+    font-size: var(--site-body-size) !important;
+  }
+}

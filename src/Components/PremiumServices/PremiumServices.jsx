@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import React from "react";
 import Link from "next/link";
@@ -153,7 +155,7 @@ function ServiceCard({ service, delay = 0 }) {
 
       <div className="faj-premium-services__card-content">
         <div>
-          <h3>{service.title}</h3>
+          <h3>{toTitleCase(service.title)}</h3>
           <p>{service.description}</p>
         </div>
 
@@ -198,7 +200,7 @@ function UrgentServiceCard({ content }) {
             <PhoneIcon />
           </a>
 
-          <h3>{content.title}</h3>
+          <h3>{toTitleCase(content.title)}</h3>
 
           <p className="faj-premium-services__urgent-description">
             {content.description}
@@ -240,7 +242,7 @@ function PremiumServices({
           </ScrollSlide>
 
           <ScrollZoomText delay={0.12}>
-            <h2 id={`${sectionId}-title`}>{title}</h2>
+            <h2 id={`${sectionId}-title`}>{toTitleCase(title)}</h2>
           </ScrollZoomText>
 
           <ScrollSlide direction="up" delay={0.2}>

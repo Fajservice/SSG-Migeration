@@ -1,4 +1,6 @@
 
+import { toTitleCase } from "../../utils/titleCase";
+
 import Link from "next/link";
 import Breadcrumb from "../../Components/Common/BreadCumb";
 import PageHero from "../../Components/PageHero/PageHero";
@@ -66,7 +68,7 @@ const JobDetails = ({ job }) => {
           <header className="career-job-detail__summary career-reveal">
             <div>
               <p className="career-eyebrow">Current Opportunity</p>
-              <h2>{job.title}</h2>
+              <h2>{toTitleCase(job.title)}</h2>
             </div>
             <div className="career-job-detail__badges" aria-label="Job information">
               <span>{job.employmentType}</span>

@@ -114,7 +114,7 @@ function MaintenanceBenefits({
             {hasTitle && (
               <ScrollZoomText as="div" delay={0.08}>
                 <h2 id="maintenance-benefits-title">
-                  {title}
+                  {toTitleCase(title)}
                 </h2>
               </ScrollZoomText>
             )}
@@ -175,7 +175,7 @@ function MaintenanceBenefits({
                       </span>
                     </div>
 
-                    <h3>{benefit.title}</h3>
+                    <h3>{toTitleCase(benefit.title)}</h3>
 
                     <p>{benefit.description}</p>
 

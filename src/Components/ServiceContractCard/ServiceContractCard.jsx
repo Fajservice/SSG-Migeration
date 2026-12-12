@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import React, { memo, useId, useState } from "react";
 import Link from "next/link";
@@ -207,7 +209,7 @@ const ServiceContractCard = ({
 
             <ScrollZoomText delay={0.12}>
               <h2 className="service-contract-card__section-title">
-                {sectionTitle}
+                {toTitleCase(sectionTitle)}
               </h2>
             </ScrollZoomText>
 
@@ -248,7 +250,7 @@ const ServiceContractCard = ({
                 <span className="service-contract-card__title-icon">
                   <FeatureIcon name="shield" />
                 </span>
-                <span>{title}</span>
+                <span>{toTitleCase(title)}</span>
               </h3>
             </ScrollZoomText>
 

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import React, { memo, useId } from "react";
 import Link from "next/link";
@@ -160,10 +162,10 @@ const AboutCompany = ({
 
           <ScrollZoomText delay={0.12}>
             <h2 id={headingId} className="about-company__title">
-              <span>{title}</span>
+              <span>{toTitleCase(title)}</span>
 
               <span className="about-company__title-highlight">
-                {highlightedTitle}
+                {toTitleCase(highlightedTitle)}
               </span>
             </h2>
           </ScrollZoomText>

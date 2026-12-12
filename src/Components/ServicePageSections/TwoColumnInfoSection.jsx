@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import Link from "next/link";
@@ -270,7 +272,7 @@ function TwoColumnInfoSection({
                   <article
                     className={`service-landing__info-card ${toneClass} ${card.className || ""}`.trim()}
                   >
-                    {card.title && <h3>{card.title}</h3>}
+                    {card.title && <h3>{toTitleCase(card.title)}</h3>}
 
                     <Paragraphs paragraphs={card.paragraphs} />
 
@@ -286,7 +288,7 @@ function TwoColumnInfoSection({
                         }`.trim()}
                         key={`${section.title || "section"}-${sectionIndex}`}
                       >
-                        {section.title && <h4>{section.title}</h4>}
+                        {section.title && <h4>{toTitleCase(section.title)}</h4>}
 
                         <Paragraphs paragraphs={section.paragraphs} />
 

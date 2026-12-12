@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import ServiceImage from "../Common/ServiceImage";
 
@@ -95,11 +97,11 @@ function SplitHeroSection({
           as="div"
           delay={0.12}
         >
-          <h1>{content.title}</h1>
+          <h1>{toTitleCase(content.title)}</h1>
         </ScrollZoomText>
 
         {content.subtitle && (
-          <h2>{content.subtitle}</h2>
+          <h2>{toTitleCase(content.subtitle)}</h2>
         )}
 
         {content.paragraphs?.map(

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import ServiceImage from "../Common/ServiceImage";
 
@@ -120,7 +122,7 @@ function PricingCardsSection({ content, onAction, tone = "white" }) {
 											)}
 
 											<div className="service-landing__price-card-header">
-												<h3>{item.title}</h3>
+												<h3>{toTitleCase(item.title)}</h3>
 
 												{hasAnySubtitle ? (
 													<small className={!item.subtitle ? "is-placeholder" : ""}>
@@ -212,7 +214,7 @@ function PricingCardsSection({ content, onAction, tone = "white" }) {
 								{activeItem.badge || content.defaultBadge}
 							</span>
 
-							<h2 id="pricing-popup-title">{activeItem.popup.title}</h2>
+							<h2 id="pricing-popup-title">{toTitleCase(activeItem.popup.title)}</h2>
 
 							<div className="service-landing__pricing-modal-content">
 								{(activeItem.popup?.sections || []).map((section, sectionIndex) => (
@@ -220,7 +222,7 @@ function PricingCardsSection({ content, onAction, tone = "white" }) {
 										className="service-landing__pricing-modal-section"
 										key={`${activeItem.title}-${sectionIndex}`}
 									>
-										{section.heading && <h3>{section.heading}</h3>}
+										{section.heading && <h3>{toTitleCase(section.heading)}</h3>}
 
 										{section.items?.length > 0 && (
 											<ul>

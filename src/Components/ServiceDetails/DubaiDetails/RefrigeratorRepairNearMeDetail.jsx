@@ -125,7 +125,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Same-Day and Repair Near Me Refrigerator and Fridge Service Center in Duba</h1>
+            <h1 className="cs_fs_30">Same-Day And Repair Near Me Refrigerator And Fridge Service Center In Duba</h1>
             <p>
               Are you having problems with your refrigerator losing its cool? Don't worry! Get affordable refrigerator repair near me with our expert team.
             </p>
@@ -155,7 +155,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                   You can easily book online fridge repair and freezer repair in Dubai / Sharjah near me service with FAJ Experts.
                   We repair most major brands of refrigerators and freezers, offering same-day fridge service at affordable prices. Choose a time slot that works best for you!
                 </p>
-                <h2 className="cs_fs_24 mb-1 pt-3 border-small-top" style={{ fontSize: "24px" }}>Fast and Reliable Appliances Service
+                <h2 className="cs_fs_24 mb-1 pt-3 border-small-top" style={{ fontSize: "24px" }}>Fast And Reliable Appliances Service
                 </h2>
                 <p className="mb-2">At <a href="https://maps.app.goo.gl/soNMACLuaHwdCzKx7"><b>FAJ Technical Services L.L.C</b></a>, we understand that appliance breakdowns never happen at a convenient time. That’s why our trained and qualified technicians are here to provide you with reliable appliance repair services. With our help, you can avoid the expense of purchasing a new appliance and get your appliance up and running again before you even have a chance to stress about it.</p>
               </div>
@@ -172,7 +172,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h2 className="cs_fs_30">What to Expect from Local Fridge Repair Services in Dubai</h2>
+            <h2 className="cs_fs_30">What To Expect From Local Fridge Repair Services In Dubai</h2>
             <div className="row align-items-center">
               <div className="col-md-6">
                 <img className="blue-border" src={getImageSrc('techfridge')} alt="Fridge repair" />
@@ -196,7 +196,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30 bg-light-gray">
           <div className="container">
-            <h2 className="text-center">Fridge Technician can do for you</h2>
+            <h2 className="text-center">Fridge Technician Can Do For You</h2>
             <div className="row gx-2 gx-lg-3 gy-3 gy-lg-4 justify-content-center">
               <p>
                 Is your fridge too cold or too warm? Has it broken down altogether? Regardless of the issue or error code your refrigerator is displaying, our expertly trained refrigerator technicians are available to diagnose and fridge repair near me a wide range of fridge and freezer problems.
@@ -211,7 +211,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Leaking fridge seal repair
+                      Leaking Fridge Seal Repair
                     </h3>
                   </div>
                 </div>
@@ -221,7 +221,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      The appliance is icing up
+                      The Appliance Is Icing Up
                     </h3>
                   </div>
                 </div>
@@ -231,7 +231,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Fridge thermostat repair
+                      Fridge Thermostat Repair
                     </h3>
                   </div>
                 </div>
@@ -241,7 +241,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Fridge thermostat replacement
+                      Fridge Thermostat Replacement
                     </h3>
                   </div>
                 </div>
@@ -251,7 +251,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Fridge fan motor repair
+                      Fridge Fan Motor Repair
                     </h3>
                   </div>
                 </div>
@@ -261,7 +261,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Fridge fan motor replacement
+                      Fridge Fan Motor Replacement
                     </h3>
                   </div>
                 </div>
@@ -271,7 +271,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Refrigerator compressor not running
+                      Refrigerator Compressor Not Running
                     </h3>
                   </div>
                 </div>
@@ -281,7 +281,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Ice maker not filling with water or not making ice
+                      Ice Maker Not Filling With Water Or Not Making Ice
                     </h3>
                   </div>
                 </div>
@@ -291,7 +291,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Changing fridge water filter
+                      Changing Fridge Water Filter
                     </h3>
                   </div>
                 </div>
@@ -301,7 +301,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Walk-in fridge repairs
+                      Walk-In Fridge Repairs
                     </h3>
                   </div>
                 </div>
@@ -311,7 +311,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      The fridge makes loud, humming, clicking or another type of noise consistently
+                      The Fridge Makes Loud, Humming, Clicking Or Another Type Of Noise Consistently
                     </h3>
                   </div>
                 </div>
@@ -321,7 +321,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      The refrigerator runs constantly and is warm on touch
+                      The Refrigerator Runs Constantly And Is Warm On Touch
                     </h3>
                   </div>
                 </div>
@@ -331,7 +331,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      The Fridge Water dispenser is not working properly
+                      The Fridge Water Dispenser Is Not Working Properly
                     </h3>
                   </div>
                 </div>
@@ -343,7 +343,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                 <div className=" box-content-container rounded border shadow" style={{ minHeight: "0" }}>
                   <div className="text-center">
                     <h3 className="cs_fs_16 my-0 bg-dark-blue rounded-top text-light py-2 py-md-1 mt-0">
-                      Fridge freezer door reversal and broken hinges repairs, and more!
+                      Fridge Freezer Door Reversal And Broken Hinges Repairs, And More!
                     </h3>
                   </div>
                 </div>
@@ -364,7 +364,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* HERE ARE THE SERVICES */}
         <section className="section cs_py_30 ">
           <div className="container">
-            <h2 className="cs_fs_30 text-uppercase">HERE ARE THE SERVICES WE OFFER FOR THE REFRIGERATOR  </h2>
+            <h2 className="cs_fs_30 text-uppercase">Here Are The Services We Offer For The Refrigerator  </h2>
             <p></p>
 
             <div className="row align-items-center">
@@ -411,7 +411,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         <section className="section cs_py_30 appliances-benifit-sec bg-dark-blue">
           <div className="container">
             <div className="row justify-content-center">
-              <h2 className="cs_fs_30 mb-0 text-light">The Benefits of Refrigerator Service Dubai
+              <h2 className="cs_fs_30 mb-0 text-light">The Benefits Of Refrigerator Service Dubai
               </h2>
               <div className="row gx-3 gy-5 mt-0">
                 <div className="col-md-4 mb-2">
@@ -456,7 +456,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="icon-img-block">
                         <img src={getImageSrc('icon/Saving-Money-on-Repair')} alt="Cooling Efficiency" className="icon-img-block-icon" />
                       </div>
-                      <h3 className="text-uppercase mb-2 cs_fs_16">Saving Money on Repair</h3>
+                      <h3 className="text-uppercase mb-2 cs_fs_16">Saving Money On Repair</h3>
                       <p className="small">Preventive maintenance catches issues early, reducing the risk of major breakdowns and expensive repair costs.</p>
                     </div>
 
@@ -468,7 +468,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="icon-img-block">
                         <img src={getImageSrc('icon/extending')} alt="Cooling Efficiency" className="icon-img-block-icon" />
                       </div>
-                      <h3 className="text-uppercase mb-2 cs_fs_16">Extending refrigerator Lifespan</h3>
+                      <h3 className="text-uppercase mb-2 cs_fs_16">Extending Refrigerator Lifespan</h3>
                       <p className="small">Proper care and timely servicing can significantly increase life of your refrigerator, delaying the need for replacements.</p>
 
                     </div>
@@ -482,7 +482,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="icon-img-block">
                         <img src={getImageSrc('icon/Peace-of-Mind')} alt="Cooling Efficiency" className="icon-img-block-icon" />
                       </div>
-                      <h3 className="text-uppercase mb-2 cs_fs_16">Peace of Mind
+                      <h3 className="text-uppercase mb-2 cs_fs_16">Peace Of Mind
                       </h3>
                       <p className="small">Knowing your refrigerator are in top condition gives you confidence and removes the stress of unexpected failures.</p>
                     </div>
@@ -496,7 +496,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* CHOOSE US  */}
         <section className="section cs_py_30">
           <div className="container container-md container-sm">
-            <h2 className="my-3 why-choose-h2 text-center mb-3">CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!</h2>
+            <h2 className="my-3 why-choose-h2 text-center mb-3">Choose Us For Reliable, Exceptional Service Tailored To Your Needs!</h2>
 
             <div className="usps align-items-center	">
               {/* <!-- First Column --> */}
@@ -507,7 +507,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
                   </div>
                   <div className="usptext">
-                    <h3>Reliable, Priority, and Quick</h3>
+                    <h3>Reliable, Priority, And Quick</h3>
                     <p>	You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day repair or next-day service visits ensure that your needs are met quickly.</p>
                   </div>
                 </div>
@@ -528,7 +528,7 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                     <img src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
-                    <h3>You Are in Control</h3>
+                    <h3>You Are In Control</h3>
                     <p>Choose a day and time for your refrigerator repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
                   </div>
                 </div>
@@ -583,12 +583,12 @@ const RefrigeratorRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* We specialise  */}
         <section className="section cs_py_30 bg-light-gray">
           <div className="container">
-            <h3 className="mb-1 pt-3">EXPRESS & EMERGENCY REFRIGERATOR REPAIR SERVICE</h3>
+            <h3 className="mb-1 pt-3">Express & Emergency Refrigerator Repair Service</h3>
             <p className="mb-2"><b>Terms & Conditions:</b> There is a callout fee that applies, ranging from AED 157 to 280 depending on capacity, for each diagnosis. Same-day visits are available for bookings made before *12:00 PM. For bookings made after 12:00 PM, next-day visits may be arranged, subject to availability.</p>
             <p className="pt-3 border-small-top"><strong>CHOOSE FAJ FOR YOUR PEACE OF MIND</strong><br />
               <b>We provide 2-month repair warranty</b><br />
               and <small>3-month parts warranty</small> as standard.</p>
-            <h3>We specialise in Refrigerator services for the following brands</h3>
+            <h3>We Specialise In Refrigerator Services For The Following Brands</h3>
             <div className="row">
               <div className="col-12">
                 <ul className="mb-0">

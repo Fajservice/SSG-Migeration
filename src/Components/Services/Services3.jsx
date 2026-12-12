@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -61,7 +63,7 @@ const Services3 = () => {
                       <img src={getImageSrc(item.icon)} alt="Service Icon" />
                     </div>
                     <h2 className="cs_card_title cs_fs_24 cs_mb_8">
-                      <Link href={item.btnLink} prefetch={false}>{item.title}</Link>
+                      <Link href={item.btnLink} prefetch={false}>{toTitleCase(item.title)}</Link>
                     </h2>
                     <p className="cs_card_subtitle cs_mb_18">{item.desc}</p>
                     <Link href={item.btnLink} prefetch={false} className="cs_text_btn cs_style_1 cs_bold cs_heading_color">

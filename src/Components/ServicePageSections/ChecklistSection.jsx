@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import Link from "next/link";
@@ -218,7 +220,7 @@ function ChecklistSection({
           )}
 
           {content.listTitle && (
-            <h3>{content.listTitle}</h3>
+            <h3>{toTitleCase(content.listTitle)}</h3>
           )}
 
           <ul className="service-landing__highlights-grid">

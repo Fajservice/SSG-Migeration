@@ -17,7 +17,7 @@ const CMServicesLP = () => {
   return (
     <div className="CM-repair-service-container">
       <h1 className="main-title">
-        Choose Coffee Machine Repair Service – Find the Right Coffee Machine Commerical & Domestic
+        Choose Coffee Machine Repair Service – Find The Right Coffee Machine Commerical & Domestic
       </h1>
       
       <p className="description">

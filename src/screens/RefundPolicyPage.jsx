@@ -40,7 +40,7 @@ const PrivacyPolicyPage = ({}) => {
                             <p><strong>Terms and Conditions Acceptance:</strong></p>
                             <p className="my-2">By making the pre-payment, the customer acknowledges and accepts these pre-payment terms and conditions in their entirety.</p>
                             <p className="my-2">We believe these pre-payment terms and conditions are fair and reasonable for both parties. If you have any questions or concerns about these terms, please feel free to reach out at +97143300002.</p>
-                             <h3 className="cs_fs_14 my-2">Rescheduling and Cancellations</h3>
+                             <h3 className="cs_fs_14 my-2">Rescheduling And Cancellations</h3>
                             <ul className="mb-3">
                             <li>You can cancel or change your booking request by contacting us at least one working day in advance to avoid cancellation charges. If you do not provide adequate notice, charges will apply according to the company&rsquo;s policy. Please ensure that your notification is in written format and sent to info@fajservices.ae. FAJ Technical Services L.L.C reserves the right to impose cancellation fees to cover any related administrative expenses.</li>
                             <li>A cancellation fee will apply if amendments or cancellations are made less than 24 hours before the scheduled start time of the job.</li>
@@ -57,7 +57,7 @@ const PrivacyPolicyPage = ({}) => {
                             <li>You also agree to automatic invoicing and payment for the services booked on the website, when applicable.</li>
                             <li>Please note that once payment is made for the services rendered, it is non-refundable. If you encounter any issues or exceptional circumstances, please contact us at +97143300002 or email us at info@fajservices.ae.</li>
                             </ul>
-                             <h3 className="cs_fs_14 my-2">Service and VAT fees</h3>
+                             <h3 className="cs_fs_14 my-2">Service And Vat Fees</h3>
                             <p className="my-2">All service bookings are subject to a service fee and a 5% Value Added Tax (VAT) in accordance with UAE regulations.</p>
                              <h3 className="cs_fs_14 my-2">Refunds/Claims/Complaints</h3>
                             <p><strong>Satisfaction Guarantee:</strong></p>

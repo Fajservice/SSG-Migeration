@@ -31,7 +31,7 @@ const CMBannerCta = () => {
         <div className="banner-content-form">
           {/* Left Side - Text Content */}
           <div className="banner-text-section">
-            <h2 className="banner-title-form">NATIONWIDE<br />DELIVERY</h2>
+            <h2 className="banner-title-form">Nationwide<br />Delivery</h2>
             <p className="banner-description-form">
               From coast to coast in the UK.<br />
               Find everything you love,<br />
@@ -42,7 +42,7 @@ const CMBannerCta = () => {
 
           {/* Right Side - Contact Form */}
           <div className="banner-form-section">
-            <h3 className="form-heading">TELL US WHAT YOU NEED</h3>
+            <h3 className="form-heading">Tell Us What You Need</h3>
             
             <div className="contact-form">
               <input

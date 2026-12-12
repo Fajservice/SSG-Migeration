@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import React, { memo, useId } from "react";
 import { ScrollSlide, ScrollZoomText } from "../Animations/ScrollAnimation";
@@ -135,7 +137,7 @@ const CorePrinciples = ({
 										)}
 									</div>
 
-									<h3>{principle.title}</h3>
+									<h3>{toTitleCase(principle.title)}</h3>
 									<p>{principle.description}</p>
 								</article>
 

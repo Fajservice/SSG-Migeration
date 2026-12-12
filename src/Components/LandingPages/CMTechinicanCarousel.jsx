@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 ;
 import '../css/coffeemachinelandingpage.css';
@@ -37,7 +39,7 @@ const CMTechincianCarousel = () => {
 
   return (
     <div className="technicians-section">
-      <h2 className="section-title">OUR TECHNICIANS</h2>
+      <h2 className="section-title">Our Technicians</h2>
       
       <div className="services-cards-grid">
         {services.map((service) => (
@@ -45,7 +47,7 @@ const CMTechincianCarousel = () => {
             <div className="card-image-wrapper">
               <img src={service.image} alt={service.title} className="card-image" />
             </div>
-            <h3 className="card-title">{service.title}</h3>
+            <h3 className="card-title">{toTitleCase(service.title)}</h3>
             <p className="card-description">{service.description}</p>
             <button 
               className="quote-button"

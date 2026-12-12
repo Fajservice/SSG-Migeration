@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useMemo, useState } from "react";
 import { getCloudflareImageUrl } from "../../utils/cloudflareImages";
@@ -185,7 +187,7 @@ function LandmarkProjects({
 
 					{title && (
 						<ScrollZoomText delay={0.08}>
-							<h2 className="landmark-projects__title">{title}</h2>
+							<h2 className="landmark-projects__title">{toTitleCase(title)}</h2>
 						</ScrollZoomText>
 					)}
 

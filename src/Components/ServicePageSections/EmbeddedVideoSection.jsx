@@ -276,7 +276,7 @@ function EmbeddedVideoSection({ content, tone = "dark", showCta, cta, contact, v
             {content?.title && (
               <ScrollZoomText as="div" delay={0.08}>
                 <Heading className="service-landing__video-title">
-                  {content.title}
+                  {toTitleCase(content.title)}
                 </Heading>
               </ScrollZoomText>
             )}

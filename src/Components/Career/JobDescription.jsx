@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { CareerIcon } from "./CareerIcons";
@@ -12,7 +14,7 @@ function JobDescription({ sections = [] }) {
 					style={{ "--career-delay": `${Math.min(sectionIndex * 80, 320)}ms` }}
 					key={section.title}
 				>
-					<h2>{section.title}</h2>
+					<h2>{toTitleCase(section.title)}</h2>
 
 					{section.paragraphs?.map((paragraph) => (
 						<p key={paragraph}>{paragraph}</p>

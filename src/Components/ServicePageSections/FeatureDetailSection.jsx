@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import ServiceImage from "../Common/ServiceImage";
 
@@ -27,7 +29,7 @@ function FeatureDetailSection({ content }) {
     >
       <div className="service-landing__container">
         <header className="coverage-ai-heading coverage-ai-heading--feature">
-          <h2>{content.title}</h2>
+          <h2>{toTitleCase(content.title)}</h2>
 
           {content.description && (
             <p>{content.description}</p>
@@ -48,7 +50,7 @@ function FeatureDetailSection({ content }) {
               >
                 <div className="coverage-feature__content">
                   <div className="coverage-feature__content-inner">
-                    <h3>{item.title}</h3>
+                    <h3>{toTitleCase(item.title)}</h3>
 
                     {item.description && (
                       <p className="coverage-feature__description">
@@ -59,7 +61,7 @@ function FeatureDetailSection({ content }) {
                     {(item.detailTitle || item.detail) && (
                       <div className="coverage-feature__detail-card">
                         {item.detailTitle && (
-                          <h4>{item.detailTitle}</h4>
+                          <h4>{toTitleCase(item.detailTitle)}</h4>
                         )}
 
                         {item.detail && (

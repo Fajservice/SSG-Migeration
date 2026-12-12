@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import Link from "next/link";
@@ -16,7 +18,7 @@ function CareerOpenings({ jobs = [], content = {} }) {
 						<p className="career-eyebrow">{content.introEyebrow}</p>
 					)}
 					{content.introTitle && (
-						<h2 id="career-openings-title">{content.introTitle}</h2>
+						<h2 id="career-openings-title">{toTitleCase(content.introTitle)}</h2>
 					)}
 					{content.introDescription && <p>{content.introDescription}</p>}
 				</header>
@@ -37,7 +39,7 @@ function CareerOpenings({ jobs = [], content = {} }) {
 									</span>
 								</div>
 
-								<h3>{job.title}</h3>
+								<h3>{toTitleCase(job.title)}</h3>
 								<p>{job.summary}</p>
 
 								<div className="career-job-card__department">

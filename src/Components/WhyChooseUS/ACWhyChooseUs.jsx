@@ -8,7 +8,7 @@ const WhyChooseUS = () => (
   <section className="section cs_py_30">
     <div className="container container-md container-sm">
       <h2 className="my-3 why-choose-h2 text-center mb-3">
-        CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!
+        Choose Us For Reliable, Exceptional Service Tailored To Your Needs!
       </h2>
       <div className="usps align-items-center">
         <div className="uspcol col-1">
@@ -17,7 +17,7 @@ const WhyChooseUS = () => (
               <img src={`${CDN}/icon/fast-reliable/public`} alt="Fast, Reliable Service" loading="lazy" width="48" height="48" />
             </div>
             <div className="usptext">
-              <h3>Reliable, Priority, and Quick</h3>
+              <h3>Reliable, Priority, And Quick</h3>
               <p>You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day AC repair or next-day AC service visits ensure that your needs are met quickly.</p>
             </div>
           </div>
@@ -35,7 +35,7 @@ const WhyChooseUS = () => (
               <img src={`${CDN}/icon/full-control/public`} alt="FAJ icon service" loading="lazy" width="48" height="48" />
             </div>
             <div className="usptext">
-              <h3>You Are in Control</h3>
+              <h3>You Are In Control</h3>
               <p>Choose a day and time for your AC repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
             </div>
           </div>

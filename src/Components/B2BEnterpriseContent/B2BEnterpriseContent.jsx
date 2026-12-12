@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import b2bEnterpriseData from "../../data/b2bEnterpriseData";
@@ -27,7 +29,7 @@ function B2BEnterpriseContent({ data = b2bEnterpriseData }) {
           </header>
 
           <div className="b2b-enterprise__banner">
-            <h2 id="b2b-enterprise-title">{data.title}</h2>
+            <h2 id="b2b-enterprise-title">{toTitleCase(data.title)}</h2>
             <p>{data.banner}</p>
           </div>
 
@@ -36,7 +38,7 @@ function B2BEnterpriseContent({ data = b2bEnterpriseData }) {
           <div className="b2b-enterprise__sections">
             {data.sections?.map((section) => (
               <article className="b2b-enterprise__section" key={section.title}>
-                <h3>{section.title}</h3>
+                <h3>{toTitleCase(section.title)}</h3>
                 <p>{section.body}</p>
                 {section.callout && <div className="b2b-enterprise__callout">{section.callout}</div>}
                 {section.details && <div className="b2b-enterprise__details">{section.details.map((detail) => <p key={detail}>{detail}</p>)}</div>}

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useState } from "react";
 import b2bClientsData from "../../data/b2bClientsData";
@@ -50,7 +52,7 @@ function B2BClientLogoGrid({ clients, resolveImage = defaultImageResolver }) {
               </span>
             )}
           </div>
-          <h3>{name}</h3>
+          <h3>{toTitleCase(name)}</h3>
         </article>
       ))}
     </div>
@@ -62,7 +64,7 @@ function B2BClients({ data = b2bClientsData, resolveImage = defaultImageResolver
     <section className="b2b-clients" aria-labelledby="b2b-clients-title">
       <header className="b2b-clients__header">
         <h2 id="b2b-clients-title">
-          {data.sectionTitle || "Our Corporate Partners"}
+          {toTitleCase(data.sectionTitle || "Our Corporate Partners")}
         </h2>
         {data.countLabel && <p>{data.countLabel}</p>}
       </header>

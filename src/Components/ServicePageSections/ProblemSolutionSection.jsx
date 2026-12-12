@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 
@@ -49,7 +51,7 @@ function ProblemSolutionSection({ content }) {
     >
       <div className="service-landing__container">
         <header className="coverage-ai-heading">
-          <h2>{content.title}</h2>
+          <h2>{toTitleCase(content.title)}</h2>
 
           {content.description && (
             <p>{content.description}</p>
@@ -57,7 +59,7 @@ function ProblemSolutionSection({ content }) {
 
           {content.subText && (
             <h3 className="coverage-ai-heading__sub">
-              {content.subText}
+              {toTitleCase(content.subText)}
             </h3>
           )}
         </header>
@@ -78,7 +80,7 @@ function ProblemSolutionSection({ content }) {
                   </span>
 
                   <div className="coverage-issues__copy">
-                    <h3>{item.title}</h3>
+                    <h3>{toTitleCase(item.title)}</h3>
 
                     <p>{item.description}</p>
                   </div>
@@ -94,7 +96,7 @@ function ProblemSolutionSection({ content }) {
 
                   <div className="coverage-issues__copy">
                     {item.solutionTitle && (
-                      <h4>{item.solutionTitle}</h4>
+                      <h4>{toTitleCase(item.solutionTitle)}</h4>
                     )}
 
                     <p>{item.solution}</p>

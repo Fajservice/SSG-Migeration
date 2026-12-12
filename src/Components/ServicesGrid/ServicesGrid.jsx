@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import ServiceImage from "../Common/ServiceImage";
 
@@ -49,7 +51,7 @@ function ServiceCard({ item }) {
 
       <div className="service-feature-card__content">
         <h3 className="service-feature-card__title">
-          <Link href={item.btnLink} prefetch={false}>{item.title}</Link>
+          <Link href={item.btnLink} prefetch={false}>{toTitleCase(item.title)}</Link>
         </h3>
 
         <div className="service-feature-card__divider" />
@@ -81,7 +83,7 @@ function ServicesGrid({ intro, services }) {
           )}
 
           {intro.title && (
-            <h2 className="services-intro-title">{intro.title}</h2>
+            <h2 className="services-intro-title">{toTitleCase(intro.title)}</h2>
           )}
 
           {intro.description && (

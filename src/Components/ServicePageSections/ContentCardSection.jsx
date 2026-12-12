@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import Link from "next/link";
@@ -162,7 +164,7 @@ function ContentCardSection({
                   <div className="service-landing__action-card-content">
                     {card.title && (
                       <h3 style={{ fontSize: "1.25rem", fontWeight: 700, marginBottom: "0.75rem", color: "#111827" }}>
-                        {card.title}
+                        {toTitleCase(card.title)}
                       </h3>
                     )}
                     {card.description && (

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../utils/titleCase";
+
 
 import { useState } from "react";
 import "./tonnagecalculator.css";
@@ -65,7 +67,7 @@ export default function TonnageCalculator({ data }) {
   return (
     <div className="tc-wrapper">
       <div className="tc-card">
-        <h2 className="tc-title">{data.title || "Tonnage Calculator"}</h2>
+        <h2 className="tc-title">{toTitleCase(data.title || "Tonnage Calculator")}</h2>
         <div className="tc-field-group">
           <label className="tc-label">Room Size (ft.)<span>*</span></label>
           <div className="tc-row">

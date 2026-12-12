@@ -73,7 +73,7 @@ function WhatsAppApplicationForm({ job }) {
 
 			<div className="career-application__card">
 				<p className="career-eyebrow">WhatsApp Application</p>
-				<h2>Apply for this position</h2>
+				<h2>Apply For This Position</h2>
 				<p>
 					Complete your profile below. WhatsApp will open with your application
 					message; attach your CV there before pressing Send.

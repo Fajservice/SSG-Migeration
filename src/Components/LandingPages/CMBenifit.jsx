@@ -1,3 +1,5 @@
+
+import { toTitleCase } from "../../utils/titleCase";
 import "../css/coffeemachinelandingpage.css";
 
 /* ========= Inline SVG Icons ========= */
@@ -89,7 +91,7 @@ const CMBenefits = () => {
   return (
     <div className="benefits-section">
       <h2 className="benefits-title">
-        THE BENEFITS OF COFFEE MACHINES SERVICE DUBAI
+        The Benefits Of Coffee Machines Service Dubai
       </h2>
 
       <div className="benefits-grid">
@@ -98,7 +100,7 @@ const CMBenefits = () => {
             <div className="benefit-icon-wrapper">
               {benefit.icon}
             </div>
-            <h3 className="benefit-title">{benefit.title}</h3>
+            <h3 className="benefit-title">{toTitleCase(benefit.title)}</h3>
             <p className="benefit-description">{benefit.description}</p>
           </div>
         ))}

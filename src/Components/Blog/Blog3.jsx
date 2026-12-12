@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
@@ -110,7 +112,7 @@ const Blog3 = () => {
                         </div>
                       </div>
                       <h3 className="cs_fs_20 cs_mb_5">
-                        <Link href={`/blog/${item.slug}/`} prefetch={false}>{item.title}</Link>
+                        <Link href={`/blog/${item.slug}/`} prefetch={false}>{toTitleCase(item.title)}</Link>
                       </h3>
                       <p className="cs_mb_19">{item.desc}</p>
                       <Link href={`/blog/${item.slug}/`} prefetch={false} className="cs_text_btn cs_style_1 cs_heading_color">

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
@@ -27,14 +29,14 @@ function StackedServicesPanelSection({ content, onAction, tone = "soft" }) {
 
         <ScrollSlide direction="up">
           <article className="service-landing__stacked-services-panel">
-            {content.listTitle && <h3>{content.listTitle}</h3>}
+            {content.listTitle && <h3>{toTitleCase(content.listTitle)}</h3>}
 
             <div className="service-landing__stacked-services-list">
               {content.items.map((item) => (
                 <div key={item.title}>
                   <span aria-hidden="true">{"\u2713"}</span>
                   <div>
-                    <h4>{item.title}</h4>
+                    <h4>{toTitleCase(item.title)}</h4>
                     <p>{renderSafeText(item.description)}</p>
                   </div>
                 </div>

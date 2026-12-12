@@ -21,7 +21,7 @@ const TermsConditionsPage = ({}) => {
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="container">
-                            <h1 className="cs_fs_30 text-center mb-0 mt-4">Terms and Conditions</h1>
+                            <h1 className="cs_fs_30 text-center mb-0 mt-4">Terms And Conditions</h1>
                         </div>
                         <div className="col-md-12 cs_fs_12">
                             <p>By continuing to browse this website, you agree to the terms and conditions that govern the use of our services and website, and you are expected to follow our company policies.&nbsp;</p>
@@ -30,7 +30,7 @@ const TermsConditionsPage = ({}) => {
                                 <li>The terms &ldquo;You,&rdquo; &ldquo;User,&rdquo; or &ldquo;Your&rdquo; refer to the individual using this website or the customer of our services.</li>
                                 <li>The terms &ldquo;Document&rdquo; or &ldquo;Agreement&rdquo; in this text refer to the terms and conditions for using this website.</li>
                             </ul>
-                            <h2 className="cs_fs_14 my-2">Pre-Payment Terms and Conditions</h2>
+                            <h2 className="cs_fs_14 my-2">Pre-Payment Terms And Conditions</h2>
                             <p>We are pleased to offer you our technical services and would like to outline our pre-payment terms and conditions. These terms are designed to protect both parties and ensure that we can continue to deliver high-quality technical services.</p>
                             <p><strong>Pre-payment Requirement:</strong></p>
                             <p>Customers are required to make an advance pre-payment of the total service cost before any services can be rendered</p>
@@ -49,7 +49,7 @@ const TermsConditionsPage = ({}) => {
                             <p><strong>Terms and Conditions Acceptance:</strong></p>
                             <p>By making the pre-payment, the customer acknowledges and accepts these pre-payment terms and conditions in their entirety.</p>
                             <p>We believe these pre-payment terms and conditions are fair and reasonable for both parties. If you have any questions or concerns about these terms, please feel free to reach out at +97143300002.</p>
-                            <h2 className="cs_fs_14 my-2">Rescheduling and Cancellations</h2>
+                            <h2 className="cs_fs_14 my-2">Rescheduling And Cancellations</h2>
                             <ul>
                                 <li>You can cancel or change your booking request by contacting us at least one working day in advance to avoid cancellation charges. If you do not provide adequate notice, charges will apply according to the company&rsquo;s policy. Please ensure that your notification is in written format and sent to info@fajservices.ae. FAJ Technical Services L.L.C reserves the right to impose cancellation fees to cover any related administrative expenses.</li>
                                 <li>A cancellation fee will apply if amendments or cancellations are made less than 24 hours before the scheduled start time of the job.</li>
@@ -66,7 +66,7 @@ const TermsConditionsPage = ({}) => {
                                 <li>You also agree to automatic invoicing and payment for the services booked on the website, when applicable.</li>
                                 <li>Please note that once payment is made for the services rendered, it is non-refundable. If you encounter any issues or exceptional circumstances, please contact us at +97143300002 or email us at info@fajservices.ae.</li>
                             </ul>
-                            <h2 className="cs_fs_14 my-2">Service and VAT fees&nbsp;</h2>
+                            <h2 className="cs_fs_14 my-2">Service And VAT Fees&nbsp;</h2>
                             <p>All service bookings are subject to a service fee and a 5% Value Added Tax (VAT) in accordance with UAE regulations.</p>
                             <h3 className="cs_fs_14 my-2">Refunds/Claims/Complaints&nbsp;</h3>
                             <p><strong>Satisfaction Guarantee:</strong></p>

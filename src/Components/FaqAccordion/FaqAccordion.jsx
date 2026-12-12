@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useId, useState } from "react";
 import contactFaqData from "../../data/contactFaqData";
@@ -20,14 +22,14 @@ function FaqAccordion({ data = contactFaqData, defaultOpen = 0 }) {
       <div className="container faj-faq__grid">
         <aside className="faj-faq__support faj-faq__reveal faj-faq__reveal--left">
           {data.support?.eyebrow && <p className="faj-faq__support-eyebrow">{data.support.eyebrow}</p>}
-          <h3>{data.support?.title || "Need more help?"}</h3>
+          <h3>{toTitleCase(data.support?.title || "Need more help?")}</h3>
           {data.support?.phone && <a href={data.support.phoneHref}><FaqIcon type="phone" />{data.support.phone}</a>}
           {data.support?.email && <a href={data.support.emailHref}><FaqIcon type="email" />{data.support.email}</a>}
         </aside>
 
         <div className="faj-faq__content faj-faq__reveal faj-faq__reveal--right">
           {data.eyebrow && <p className="faj-faq__eyebrow">{data.eyebrow}</p>}
-          {data.title && <h2 id={`${baseId}-title`}>{data.title}</h2>}
+          {data.title && <h2 id={`${baseId}-title`}>{toTitleCase(data.title)}</h2>}
           {data.description && <p className="faj-faq__description">{data.description}</p>}
           <div className="faj-faq__list">
             {(data.questions || []).map((item, index) => {

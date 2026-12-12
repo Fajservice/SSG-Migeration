@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useState } from "react";
 import Link from "next/link";
@@ -98,14 +100,14 @@ function HomeHero({
 					)}
 
 					<h1 id="faj-home-hero-title" className="faj-home-hero__title">
-						{titleLines.map((line) => (
+						{titleLines.map((line, index) => (
 							<span
 								key={line.text}
 								className={
 									line.accent ? "faj-home-hero__title-accent" : undefined
 								}
 							>
-								{line.text}
+								{toTitleCase(line.text.trim())}{index < titleLines.length - 1 ? " " : null}
 							</span>
 						))}
 					</h1>

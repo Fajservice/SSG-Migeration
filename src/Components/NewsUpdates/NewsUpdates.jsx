@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import React, { memo, useId, useState } from "react";
 import Link from "next/link";
@@ -193,7 +195,7 @@ const FeaturedArticle = ({ article }) => (
       />
 
       <h3 className="news-updates__featured-title">
-        <Link href={article.to} prefetch={false}>{article.title}</Link>
+        <Link href={article.to} prefetch={false}>{toTitleCase(article.title)}</Link>
       </h3>
 
       {article.excerpt && (
@@ -243,7 +245,7 @@ const CompactArticle = ({ article, index }) => (
       />
 
       <h3 className="news-updates__compact-title">
-        <Link href={article.to} prefetch={false}>{article.title}</Link>
+        <Link href={article.to} prefetch={false}>{toTitleCase(article.title)}</Link>
       </h3>
 
       {article.excerpt && (

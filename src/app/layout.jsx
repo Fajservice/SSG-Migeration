@@ -4,6 +4,7 @@ import "bootstrap/dist/css/bootstrap-grid.min.css";
 import "bootstrap/dist/css/bootstrap-utilities.min.css";
 import "../assets/main.css";
 import "../assets/custom.css";
+import "../assets/typography.css";
 import Main from "../Layout/Main";
 import { PopupProvider } from "../Components/PopupContext";
 import { analytics } from "../site/analytics";

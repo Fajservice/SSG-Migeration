@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import {
@@ -121,7 +123,7 @@ function ValueCards({
 
           {title && (
             <ScrollZoomText delay={0.08}>
-              <h2 className="value-cards__title">{title}</h2>
+              <h2 className="value-cards__title">{toTitleCase(title)}</h2>
             </ScrollZoomText>
           )}
 
@@ -158,7 +160,7 @@ function ValueCards({
                   )}
                 </div>
 
-                <h3 className="value-cards__card-title">{card.title}</h3>
+                <h3 className="value-cards__card-title">{toTitleCase(card.title)}</h3>
                 <p className="value-cards__card-description">
                   {card.description}
                 </p>

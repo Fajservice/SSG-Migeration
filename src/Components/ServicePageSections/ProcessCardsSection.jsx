@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import ServiceImage from "../Common/ServiceImage";
 
@@ -24,7 +26,7 @@ function ProcessCardsSection({ content }) {
     >
       <div className="service-landing__container">
         <header className="coverage-ai-heading">
-          <h2>{content.title}</h2>
+          <h2>{toTitleCase(content.title)}</h2>
 
           {content.description && (
             <p>{content.description}</p>

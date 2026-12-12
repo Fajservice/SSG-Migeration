@@ -107,7 +107,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Fast & Professional Electrical Services | Electrician in Dubai</h1>
+            <h1 className="cs_fs_30">Fast & Professional Electrical Services | Electrician In Dubai</h1>
             <p>Finding suitable electrical services in Dubai can be challenging. Whether installation or electrical repair work it's important to book a qualified electrician for wiring, switchboard electrical wiring, electrical, switchboard, breaker upgrades, lighting solutions, and socket replace.<br />At <a href="https://maps.app.goo.gl/UFTqwSPQkRc58smU8">FAJ Technical Services L.L.C</a>, we use a exceptional process to electrical work in Dubai. Our experts diagnose issues during the initial call, ensuring our technicians arrive fully prepared for the job.</p>
 
             <div id="get-quote" className=" mt-3">
@@ -122,7 +122,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <div className="row gx-md-5 align-items-center">
               <div className="col-md-6">
-                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why choose FAJ Technical Services L.L.C for electrical services?</h2>
+                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why Choose FAJ Technical Services L.L.C For Electrical Services?</h2>
                 <p className="mb-1"><strong>You are in trustworthy hands.</strong></p>
                 <p className="mb-0">Our skilled <a href="https://www.facebook.com/FAJTechnicalServicesLLC/">technicians</a> are fully trained in Dubai circuitry to ensure compatibility with UAE systems, so your safety is never compromised.</p>
                <p className="mb-1"><strong>We provide a complete warranty on all services and parts.</strong></p>
@@ -144,12 +144,12 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
         <section className="section cs_py_30 appliances-benifit-sec bg-dark-blue">
           <div className="container">
             <div className="row justify-content-center">
-              <h2 className="cs_fs_30 mb-0 text-light">BENEFITS OF ELECTRICAL SERVICES</h2>
+              <h2 className="cs_fs_30 mb-0 text-light">Benefits Of Electrical Services</h2>
               <p className="mb-2 text-light">Our expert electrical <a href="https://www.fajservices.ae/">services</a> ensure that your home operates safely and efficiently.</p>
               <div className="row gx-3 gy-5 mt-0">
                 <div className="col-md-3 mb-2 mt-2">
                   <div className="benifit-box-container pt-2">
-                      <h3 className="text-uppercase mb-2 cs_fs_16">Health and Safety Compliance</h3>
+                      <h3 className="text-uppercase mb-2 cs_fs_16">Health And Safety Compliance</h3>
                       <p className="small">Electrical installation and repair performed by skilled, experienced technicians reduces the risk of injury or fire.</p>
                     </div>
                 </div>
@@ -195,7 +195,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className=" box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Faulty Outlets or Light Switches</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Faulty Outlets Or Light Switches</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">Non-working outlets, loose switches, or sparking can show internal wiring issues, wear and tear, or poor installation—all common problems that should be fixed promptly.</p>
@@ -206,7 +206,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className=" box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Frequent Light Bulb Burnouts or Flickering</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Frequent Light Bulb Burnouts Or Flickering</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">This may be caused by loose wiring, poor connections, defective transformers, or the use of incorrect bulbs. Continued flickering could also indicate more serious electrical issues that necessitate professional attention.</p>
@@ -218,7 +218,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className=" box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Power Outages in Specific Areas</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Power Outages In Specific Areas</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">When some areas of a home lose power while others remain functional, it often indicates wiring issues, damaged circuits, or faulty breakers.</p>
@@ -229,7 +229,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className=" box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Overloaded Power Strips and Extension Cords</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Overloaded Power Strips And Extension Cords</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">Excessive use of multi-plug adaptors can lead to overheating, fire hazards, and long-term damage to electrical circuits. Electricians are frequently called to install additional outlets or safely rewire existing ones.</p>
@@ -252,7 +252,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className=" box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Sounds of Buzzing Coming from Electrical Outlets or Fixtures.</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Sounds Of Buzzing Coming From Electrical Outlets Or Fixtures.</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">Buzzing or humming sounds are not normal. They can indicate loose wiring, poor connections, defective electrical components, or even arcing, which can pose a serious fire hazard.</p>
@@ -263,7 +263,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className="box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Warm or Discoloured Wall</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Warm Or Discoloured Wall</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">If an opening or switch plate feels warm to the touch or shows signs of discolouration, it may indicate overheating behind the scenes. This could be caused by overloaded circuits, faulty wiring, or poor connections. It's essential to have a professional inspect these issues before they lead to dangerous situations.</p>
@@ -283,7 +283,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
         {/* CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS! */}
         <section className="section cs_py_30 bg-light-gray mb-4">
           <div className="container container-md container-sm">
-            <h2 className="my-3 why-choose-h2 text-center mb-3">CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!</h2>
+            <h2 className="my-3 why-choose-h2 text-center mb-3">Choose Us For Reliable, Exceptional Service Tailored To Your Needs!</h2>
 
             <div className="usps align-items-center	">
               {/* <!-- First Column --> */}
@@ -294,7 +294,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
                   </div>
                   <div className="usptext">
-                    <h3>Reliable, Priority, and Quick</h3>
+                    <h3>Reliable, Priority, And Quick</h3>
                     <p>	You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day repair or next-day service visits ensure that your needs are met quickly.</p>
                   </div>
                 </div>
@@ -315,7 +315,7 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
                     <ServiceImage src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
-                    <h3>You Are in Control</h3>
+                    <h3>You Are In Control</h3>
                     <p>Choose a day and time for your appliance repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
                   </div>
                 </div>

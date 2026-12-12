@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useState } from "react";
 import SectionHeader from "./SectionHeader";
@@ -178,7 +180,7 @@ function AccordionSection({ content, contact, tone = "soft" }) {
 								<span className="service-landing__faq-cta-eyebrow">
 									{cta.eyebrow}
 								</span>
-								<h4 className="service-landing__faq-cta-title">{cta.title}</h4>
+								<h4 className="service-landing__faq-cta-title">{toTitleCase(cta.title)}</h4>
 
 								<div className="service-landing__faq-cta-contacts">
 									<a

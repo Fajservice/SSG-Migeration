@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import {
 	memo,
@@ -374,7 +376,7 @@ const ContactSidebar = ({
 							id={titleId}
 							className="contact-sidebar__title"
 						>
-							{title}
+							{toTitleCase(title)}
 						</h2>
 					</div>
 

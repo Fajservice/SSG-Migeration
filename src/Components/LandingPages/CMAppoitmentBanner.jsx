@@ -11,7 +11,7 @@ const CMAppointmentBanner = () => {
     <div className="appointment-banner">
       <div className="banner-content-wrapper">
         <h2 className="banner-heading">
-          Get Book Your Coffee Machine Repair Services in Dubai Today
+          Get Book Your Coffee Machine Repair Services In Dubai Today
         </h2>
         <button className="appointment-btn" onClick={handleGetAppointment}>
           <span className="phone-icon">📞</span>

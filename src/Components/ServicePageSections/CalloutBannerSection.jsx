@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import Link from "next/link";
@@ -89,7 +91,7 @@ function CalloutBannerSection({
               )}
 
               {content.title && (
-                <h2>{content.title}</h2>
+                <h2>{toTitleCase(content.title)}</h2>
               )}
 
               {content.description && (

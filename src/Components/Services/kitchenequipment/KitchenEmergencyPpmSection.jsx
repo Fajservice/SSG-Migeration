@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../../utils/titleCase";
+
 
 import { memo } from "react";
 import SectionHeader from "../../ServicePageSections/SectionHeader";
@@ -26,7 +28,7 @@ function KitchenEmergencyPpmSection({ tone = "soft", expressContent, ppmContent 
                 <>
                   <div className="kitchen-callout-card__divider" />
                   <h4 className="kitchen-callout-card__sublabel">
-                    {expressContent.subTitle}
+                    {toTitleCase(expressContent.subTitle)}
                   </h4>
                   <p className="kitchen-callout-card__subtext">
                     {expressContent.subText}

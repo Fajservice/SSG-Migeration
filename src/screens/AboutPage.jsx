@@ -47,7 +47,7 @@ const AboutPage = () => {
                     <div className="row align-items-center h-100">
                         <div className="col-md-12 d-flex justify-content-center align-items-center">
                             <h1 className="cs_section_title cs_fs_50 mb-0 text-white text-center">
-                                COMMITTED TO DELIVERING EXCELLENCE SINCE 2010
+                                Committed To Delivering Excellence Since 2010
                             </h1>
                         </div>
                     {/* Form section */}
@@ -57,7 +57,7 @@ const AboutPage = () => {
             </section>  
             <section className="section cs_py_30 bg-dark-blue">
                 <div className="container">
-                    <h2 className="text-light text-center" style={{fontSize: "30px"}}>Dedicated to Achieving Outstanding Results Across All Industries</h2>
+                    <h2 className="text-light text-center" style={{fontSize: "30px"}}>Dedicated To Achieving Outstanding Results Across All Industries</h2>
                     <p className="text-light text-center">In a world where technology seamlessly integrates into our daily lives, FAJ Technical Services L.L.C. has been at the forefront of innovation since 2010.<br /> What began as a modest operation focusing on air conditioning systems, domestic appliances, and commercial equipments installation, repair, and annual maintenance services in the UAE has transformed into a leading technical services solutions company.<br /> We serve and empower homes, businesses, and industries throughout Dubai, Sharjah, and Abu Dhabi.<br /> With a relentless pursuit of excellence, we have redefined the standards of technical services, earning the esteemed Trusted Trader endorsement in 2025.<br /> We aim to harmonise technology with everyday life, fostering our customers&apos; peace of mind, satisfaction, and happiness.<br /> Discover how our expert teams, cutting-edge solutions, and customer-centric approach can revolutionise your space and enhance your experience.</p>
                 </div>
             </section>
@@ -91,7 +91,7 @@ const AboutPage = () => {
                            <div className="cs_esperience_text position-absolute">
                              <h2 className="cs_experience_title mb-0">
                                <span className="cs_fs_100 cs_black cs_accent_color">FAJ</span>
-                               <span className="cs_fs_24">was established</span>
+                               <span className="cs_fs_24">Was Established</span>
                                <span className="cs_fs_24">Since</span>
                                <span className="cs_fs_24">2010</span>
                              </h2>
@@ -129,10 +129,10 @@ const AboutPage = () => {
                          <div className="cs_about_text">
                            <div className="cs_section_heading cs_style_1 cs_mb_20">
                              <h3 className="cs_section_subtitle cs_fs_18 text-uppercase cs_mb_12">
-                               The Journey of FAJ Group
+                               The Journey Of FAJ Group
                              </h3>
                              <h2 className="cs_section_title cs_fs_36 mb-0">
-                               From Humble Beginnings to Diversified Excellence
+                               From Humble Beginnings To Diversified Excellence
                              </h2>
                            </div>
            

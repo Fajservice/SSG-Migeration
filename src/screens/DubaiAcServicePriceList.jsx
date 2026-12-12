@@ -569,7 +569,7 @@ const ACServiceSection = ({
 					<div className="row text-light">
 						<div className="col-md-4 border-right">
 							<h2 className="mb-0 text-light">
-								Why AC Inspection is Necessary?
+								Why AC Inspection Is Necessary?
 							</h2>
 						</div>
 						<div className="col-md-8">
@@ -589,7 +589,7 @@ const ACServiceSection = ({
 			<section id="technical-inspection" className="py-4 bg-light-gray">
 				<div className="container">
 					<div className="terms-box">
-						<h6>TERMS AND CONDITIONS OF TECHNICAL INSPECTION</h6>
+						<h6>Terms And Conditions Of Technical Inspection</h6>
 						<p className="terms-text">
 							The AC technical inspection fee includes an on-site visit to
 							diagnose the air conditioner unit by the technical team, with
@@ -622,7 +622,7 @@ const ACServiceSection = ({
 				<div className="container">
 					<div className="row  text-light">
 						<div className="col-md-4 border-right">
-							<h2 className="mb-0 text-light">Why AC Service is Important?</h2>
+							<h2 className="mb-0 text-light">Why AC Service Is Important?</h2>
 						</div>
 						<div className="col-md-8">
 							<p>
@@ -640,7 +640,7 @@ const ACServiceSection = ({
 			<section id="cleaning-service" className="bg-light-gray py-4">
 				<div className="container">
 					<div className="terms-box">
-						<h6>TERMS AND CONDITIONS OF CLEANING SERVICE</h6>
+						<h6>Terms And Conditions Of Cleaning Service</h6>
 						<p className="terms-text">
 							The AC cleaning service fee includes an on-site visit to cleaning
 							service the air conditioner unit by the technical team, with

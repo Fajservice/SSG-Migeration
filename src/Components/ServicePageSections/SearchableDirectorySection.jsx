@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useMemo, useState } from "react";
 import Link from "next/link";
@@ -213,39 +215,39 @@ function SearchableDirectorySection({
                     }`}
                   >
                     <h3>
-                      {itemPath ? (
+                      {toTitleCase(itemPath ? (
                         isExternal ? (
                           <a
                             href={itemPath}
                             target="_blank"
                             rel="noopener noreferrer"
                           >
-                            <span>{itemName}</span>
-                            {isSimpleCard && (
+                            <span>{toTitleCase(itemName)}</span>
+                            {toTitleCase(isSimpleCard && (
                               <span
                                 className="service-landing__brand-card-arrow"
                                 aria-hidden="true"
                               >
-                                {"\u2192"}
+                                {toTitleCase("\u2192")}
                               </span>
-                            )}
+                            ))}
                           </a>
                         ) : (
                           <Link href={itemPath} prefetch={false}>
-                            <span>{itemName}</span>
-                            {isSimpleCard && (
+                            <span>{toTitleCase(itemName)}</span>
+                            {toTitleCase(isSimpleCard && (
                               <span
                                 className="service-landing__brand-card-arrow"
                                 aria-hidden="true"
                               >
-                                {"\u2192"}
+                                {toTitleCase("\u2192")}
                               </span>
-                            )}
+                            ))}
                           </Link>
                         )
                       ) : (
-                        <span>{itemName}</span>
-                      )}
+                        <span>{toTitleCase(itemName)}</span>
+                      ))}
                     </h3>
 
                     {hasDescription && (

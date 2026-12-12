@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
@@ -53,7 +55,7 @@ function PlanCardsSection({ content, onAction, tone = "soft", dark }) {
                 <div className="service-landing__contract-icon" aria-hidden="true">
                   {String(index + 1).padStart(2, "0")}
                 </div>
-                <h3>{formatPlanTitle(plan.title)}</h3>
+                <h3>{formatPlanTitle(toTitleCase(plan.title))}</h3>
                 <p>{plan.tagline}</p>
                 <ul>
                   {(plan.features || []).map((feature) => (

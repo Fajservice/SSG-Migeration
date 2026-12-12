@@ -1,16 +1,12 @@
 ﻿"use client";
 
-import { usePathname } from "next/navigation";
 import ClassicHeader from "../Components/Header/ClassicHeader";
 import Footer from "../Components/Footer/Footer";
 import ContactSidebar from "../Components/ContactSidebar/ContactSidebar";
 
 export default function Main({ children }) {
-  const pathname = usePathname();
-
-
   return (
-    <div className={"main-page-area main-page-area--standard-header" + (pathname === "/" ? "" : " main-page-area--title-case")}>
+    <div className="main-page-area main-page-area--standard-header main-page-area--title-case main-page-area--type-system">
       <ClassicHeader />
       <div className="page-content-loader" style={{ minHeight: "calc(100vh - 80px)" }}>
         {children}

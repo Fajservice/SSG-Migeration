@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import {
   memo,
@@ -423,7 +425,7 @@ function ContactBooking({ data = contactBookingData }) {
 
           {data.title && (
             <h2 id="contact-booking-title">
-              {data.title}
+              {toTitleCase(data.title)}
             </h2>
           )}
 
@@ -513,7 +515,7 @@ function ContactBooking({ data = contactBookingData }) {
           </p>
 
           <h2>
-            Book an Appointment
+            Book An Appointment
           </h2>
 
           <p className="contact-booking__card-note">

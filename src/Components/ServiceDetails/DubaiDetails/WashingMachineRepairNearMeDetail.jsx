@@ -125,7 +125,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container text-center">
-            <h1 className="cs_fs_30">Same-Day and Repair Near Me Washing Machine & Dryer Service Center in Dubai</h1>
+            <h1 className="cs_fs_30">Same-Day And Repair Near Me Washing Machine & Dryer Service Center In Dubai</h1>
             <p>Do you have any problem with your washing machine not spinning, door locks, motor faults, drain pump, drainage, door seal leaks, or PCB errors? A broken washing machine can be a major inconvenience. <br />
             Our qualified technicians are available in your area for washing machine repair near me. We service most brands and provide a straightforward booking process. <br />
             Enjoy flexible time slots that fit your schedule, along with a guarantee on parts and labor for your peace of mind.</p>
@@ -144,7 +144,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <div className="row gx-md-5">
               <div className="col-md-6">
-                <h2 className="cs_fs_20 mb-1 mt-0 text-align-left">Get Expert Washing Machine Repair in Dubai </h2>
+                <h2 className="cs_fs_20 mb-1 mt-0 text-align-left">Get Expert Washing Machine Repair In Dubai </h2>
 
                 <p className="mb-2">
                   If your washing machine is not draining properly or making strange noises, it’s time to book a washing machine repair service with Fantastic Services. The washing machine technician we work with are fully trained to handle a wide range of repair on all makes and models of washing machines, dryers, including Daewoo, LG, Electrolux, AEG, Beko, Bosch, Indesit, Miele, Samsung, GE, Maytag, Hoover, and many more. They can diagnose and troubleshoot any issue while adhering to all safety standards and codes.</p>
@@ -168,7 +168,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* Why is */}
         <section className="section cs_py_30">
           <div className="container">
-            <h2 className="cs_fs_30">A Range of Repairs Our Technicians Can Help You With</h2>
+            <h2 className="cs_fs_30">A Range Of Repairs Our Technicians Can Help You With</h2>
 
             <div className="row align-items-center">
               <div className="col-md-6">
@@ -201,7 +201,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30 bg-light-gray">
           <div className="container">
-            <h2 className="text-center"> Five Reasons to Contact a Washing Machine and Dryer Repair Specialist Near You
+            <h2 className="text-center"> Five Reasons To Contact A Washing Machine And Dryer Repair Specialist Near You
             </h2>
             <p>
               Your washing machine repair service will begin with a full diagnostic of the washing machine to identify the problem and any replacement parts needed. Our technicians come fully stocked with a wide range of common parts, allowing them to complete most repairs in just one visit. If additional parts need to be ordered, a second visit will be scheduled.
@@ -213,7 +213,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
               Our washing machine repair specialists are ready to fix any malfunctions with your appliance!
             </p>
 
-            <h2 className="cs_fs_24">Get Expert Washing Machine Repair in Dubai</h2>
+            <h2 className="cs_fs_24">Get Expert Washing Machine Repair In Dubai</h2>
             <p>
               If your washing machine is not draining properly or making strange noises, it’s time to book a repair service with Fantastic Services. The technicians we work with are fully trained to handle a wide range of repairs on all makes and models of washing machines, including Daewoo, LG, Electrolux, AEG, Beko, Bosch, Indesit, Miele, Samsung, Zanussi, and many more. They can diagnose and troubleshoot any issue while adhering to all safety standards and regulations.
               <br />
@@ -232,7 +232,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* HERE ARE */}
         <section className="section cs_py_30 ">
           <div className="container">
-            <h2 className="cs_fs_30 text-uppercase">HERE ARE THE SERVICES WE OFFER FOR WASHING MACHINES  </h2>
+            <h2 className="cs_fs_30 text-uppercase">Here Are The Services We Offer For Washing Machines  </h2>
             <p></p>
 
             <div className="row align-items-center">
@@ -281,7 +281,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         <section className="section cs_py_30 appliances-benifit-sec bg-dark-blue">
           <div className="container">
             <div className="row justify-content-center">
-              <h2 className="cs_fs_30 mb-0 text-light">The Benefits of washing machine Service Dubai
+              <h2 className="cs_fs_30 mb-0 text-light">The Benefits Of Washing Machine Service Dubai
               </h2>
               <div className="row gx-3 gy-5 mt-0">
                 <div className="col-md-4 mb-2">
@@ -326,7 +326,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="icon-img-block">
                         <img src={getImageSrc('icon/Saving-Money-on-Repair')} alt="Cooling Efficiency" className="icon-img-block-icon" />
                       </div>
-                      <h4 className="text-uppercase mb-2 cs_fs_16">Saving Money on Repair</h4>
+                      <h4 className="text-uppercase mb-2 cs_fs_16">Saving Money On Repair</h4>
                       <p className="small">Preventive maintenance catches issues early, reducing the risk of major breakdowns and expensive repair costs.</p>
                     </div>
 
@@ -338,7 +338,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="icon-img-block">
                         <img src={getImageSrc('icon/extending')} alt="Cooling Efficiency" className="icon-img-block-icon" />
                       </div>
-                      <h4 className="text-uppercase mb-2 cs_fs_16">Washing machine Lifespan</h4>
+                      <h4 className="text-uppercase mb-2 cs_fs_16">Washing Machine Lifespan</h4>
                       <p className="small">Proper care and timely servicing can significantly increase life of your home washing machine, delaying the need for replacements.</p>
 
                     </div>
@@ -352,7 +352,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="icon-img-block">
                         <img src={getImageSrc('icon/Peace-of-Mind')} alt="Cooling Efficiency" className="icon-img-block-icon" />
                       </div>
-                      <h4 className="text-uppercase mb-2 cs_fs_16">Peace of Mind
+                      <h4 className="text-uppercase mb-2 cs_fs_16">Peace Of Mind
                       </h4>
                       <p className="small">Knowing your washing machines are in top condition gives you confidence and removes the stress of unexpected failures.</p>
                     </div>
@@ -366,7 +366,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS! */}
         <section className="section cs_py_30">
           <div className="container container-md container-sm">
-            <h2 className="my-3 why-choose-h2 text-center mb-3">CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!</h2>
+            <h2 className="my-3 why-choose-h2 text-center mb-3">Choose Us For Reliable, Exceptional Service Tailored To Your Needs!</h2>
 
             <div className="usps align-items-center	">
               {/* <!-- First Column --> */}
@@ -377,7 +377,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
                   </div>
                   <div className="usptext">
-                    <h3>Reliable, Priority, and Quick</h3>
+                    <h3>Reliable, Priority, And Quick</h3>
                     <p>	You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day repair or next-day service visits ensure that your needs are met quickly.</p>
                   </div>
                 </div>
@@ -398,7 +398,7 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                     <img src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
-                    <h3>You Are in Control</h3>
+                    <h3>You Are In Control</h3>
                     <p>Choose a day and time for your washing machine repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
                   </div>
                 </div>
@@ -453,12 +453,12 @@ const WashingMachineRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* We specialise   */}
         <section className="section cs_py_30 bg-light-gray">
           <div className="container">
-            <h3 className="mb-1 pt-3">EXPRESS & EMERGENCY Washing Machine REPAIR SERVICE</h3>
+            <h3 className="mb-1 pt-3">Express & Emergency Washing Machine Repair Service</h3>
             <p className="mb-2"><b>Terms & Conditions:</b> There is a callout fee that applies, ranging from AED 157 to 280 depending on capacity, for each diagnosis. Same-day visits are available for bookings made before *12:00 PM. For bookings made after 12:00 PM, next-day visits may be arranged, subject to availability.</p>
             <p className="pt-3 border-small-top"><strong>CHOOSE FAJ FOR YOUR PEACE OF MIND</strong><br />
               <b>We provide 2-month repair warranty</b><br />
               and <small>3-month parts warranty</small> as standard.</p>
-            <h3>We specialise in Washing Machine Services for the following brands</h3>
+            <h3>We Specialise In Washing Machine Services For The Following Brands</h3>
             <div className="row">
               <div className="col-12">
                 <p className="mb-0"><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/lg/"><strong>LG Washing Machine Repair</strong></a><strong>: </strong>FAJ is here to help with your LG washing machine problems. We understand how important it is for your daily routine to keep your laundry fresh and clean. Whether you need express washing machine repair near me or thorough washing machine cleaning service nearby in Dubai, our expert team is ready to assist you. Contact us for reliable support and ensure your appliance runs smoothly.</p>

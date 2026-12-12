@@ -107,7 +107,7 @@ function BlogArticleSidebar({ currentPost = null, posts = [] }) {
     <div className="blog-article-sidebar__stack">
       <section className="blog-sidebar-consult" aria-labelledby="blog-consult-title">
         <p className="blog-sidebar-eyebrow"><ActivityIcon /> Immediate Assistance</p>
-        <h2 id="blog-consult-title">Consult an Expert</h2>
+        <h2 id="blog-consult-title">Consult An Expert</h2>
         <p>
           Have a technical appliance emergency? Send your contact details below,
           and our Dubai customer support agent will call you back shortly.

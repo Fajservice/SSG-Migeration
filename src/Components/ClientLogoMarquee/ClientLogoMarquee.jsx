@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { getCloudflareImageUrl } from "../../utils/cloudflareImages";
@@ -72,7 +74,7 @@ function ClientLogoMarquee({
 
           {title && (
             <ScrollZoomText delay={0.08}>
-              <h2 className="client-logo-marquee__title">{title}</h2>
+              <h2 className="client-logo-marquee__title">{toTitleCase(title)}</h2>
             </ScrollZoomText>
           )}
 

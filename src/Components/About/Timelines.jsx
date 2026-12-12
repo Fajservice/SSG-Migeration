@@ -1,3 +1,5 @@
+
+import { toTitleCase } from "../../utils/titleCase";
 import '../../assets/Timeline.css';
 
 const timelineData = [
@@ -30,10 +32,10 @@ export default function Timeline() {
         {timelineData.map((item, idx) => (
           <div key={idx} className={`timeline-marker ${idx % 2 === 0 ? 'top' : 'bottom'}`} >
             <div className="pin" style={{ borderColor: item.color }}>
-              <h3 className="pin-date">{item.date}</h3>
+              <h3 className="pin-date">{toTitleCase(item.date)}</h3>
             </div>
             <div className="pin-content">
-              <h4>{item.title}</h4>
+              <h4>{toTitleCase(item.title)}</h4>
             </div>
           </div>
         ))}

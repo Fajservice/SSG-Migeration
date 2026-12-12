@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useId } from "react";
 import Link from "next/link";
@@ -87,7 +89,7 @@ function BlogArticleHeader({ post = null, loading = false }) {
           <p className="blog-article-header__category">{category}</p>
         )}
 
-        <h1 id={titleId}>{title}</h1>
+        <h1 id={titleId}>{toTitleCase(title)}</h1>
 
         {post && (
           <div className="blog-article-header__meta" aria-label="Article details">

@@ -36,7 +36,7 @@ function SectionHeader({ content, light = false, headingLevel = 2 }) {
       )}
 
       <ScrollZoomText as="div" delay={0.08}>
-        <Heading>{renderSafeText(content.title)}</Heading>
+        <Heading>{toTitleCase(renderSafeText(content.title))}</Heading>
       </ScrollZoomText>
 
       {content.description && <p>{renderSafeText(content.description)}</p>}

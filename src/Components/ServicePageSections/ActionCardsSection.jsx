@@ -438,7 +438,7 @@ function ActionCardsSection({
           )}
 
           <h3>
-            {item.href ? (
+            {toTitleCase(item.href ? (
               item.external ? (
                 <a
                   href={item.href}
@@ -446,19 +446,19 @@ function ActionCardsSection({
                   rel="noopener noreferrer"
                   className="service-landing__action-title-link"
                 >
-                  {item.title}
+                  {toTitleCase(item.title)}
                 </a>
               ) : (
                 <Link
                   href={item.href} prefetch={false}
                   className="service-landing__action-title-link"
                 >
-                  {item.title}
+                  {toTitleCase(item.title)}
                 </Link>
               )
             ) : (
               item.title
-            )}
+            ))}
           </h3>
 
           {!hasImage && item.subtitle && <strong>{item.subtitle}</strong>}
@@ -622,7 +622,7 @@ function ActionCardsSection({
         {(content.bottomTitle || content.bottomDescription) && (
           <div className="service-landing__action-bottom-copy">
             {content.bottomTitle && (
-              <h3>{content.bottomTitle}</h3>
+              <h3>{toTitleCase(content.bottomTitle)}</h3>
             )}
 
             {content.bottomDescription && (
@@ -635,7 +635,7 @@ function ActionCardsSection({
           <ScrollSlide direction="up">
             <aside className="service-landing__action-footer-card">
               <div>
-                <h3>{content.footerCard.title}</h3>
+                <h3>{toTitleCase(content.footerCard.title)}</h3>
 
                 <RichText
                   value={content.footerCard.description}

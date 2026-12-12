@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../../utils/titleCase";
+
 
 import { memo } from "react";
 import SectionHeader from "../../ServicePageSections/SectionHeader";
@@ -18,14 +20,14 @@ function OvenEmergencyPpmSection({ tone = "soft", expressContent, ppmContent }) 
             />
             <div className="oven-callout-card">
               <h4 className="oven-callout-card__label">
-                {expressContent.termsLabel || "TERMS & CONDITIONS:"}
+                {toTitleCase(expressContent.termsLabel || "TERMS & CONDITIONS:")}
               </h4>
               <p className="oven-callout-card__text">
                 {expressContent.termsText}
               </p>
               <div className="oven-callout-card__divider" />
               <h4 className="oven-callout-card__sublabel">
-                {expressContent.peaceLabel || "CHOOSE FAJ FOR YOUR PEACE OF MIND"}
+                {toTitleCase(expressContent.peaceLabel || "CHOOSE FAJ FOR YOUR PEACE OF MIND")}
               </h4>
               <p className="oven-callout-card__subtext">
                 {expressContent.peaceText}

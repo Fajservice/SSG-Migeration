@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import Link from "next/link";
@@ -93,7 +95,7 @@ function ResourceCTASection({ content, tone, onAction }) {
               </span>
             )}
 
-            {content.title && <h2>{content.title}</h2>}
+            {content.title && <h2>{toTitleCase(content.title)}</h2>}
 
             {content.description && <p>{content.description}</p>}
 

@@ -110,7 +110,7 @@ const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg }) =>
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Commercial Washing Machine Repair & Maintenance Service in Dubai</h1>
+            <h1 className="cs_fs_30">Commercial Washing Machine Repair & Maintenance Service In Dubai</h1>
             <p>
               Since 2010, FAJ has been a trusted name in Commercial Washing Machine repair and service in Dubai and Sharjah. Our skilled professionals are ready to assist with any brand, using high-quality tools for effective service.
               <br /> We prioritise repairs over replacements, helping you save money and avoid the hassle of buying a new Commercial Washing Machine. Rely on our experienced experts for fast and reliable Commercial Washing Machine maintenance in Dubai!
@@ -127,7 +127,7 @@ const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg }) =>
         {/* CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS! */}
         <section className="section cs_py_30">
           <div className="container container-md container-sm">
-            <h2 className="my-3 why-choose-h2 text-center mb-3">CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!</h2>
+            <h2 className="my-3 why-choose-h2 text-center mb-3">Choose Us For Reliable, Exceptional Service Tailored To Your Needs!</h2>
 
             <div className="usps align-items-center	">
               {/* <!-- First Column --> */}
@@ -138,7 +138,7 @@ const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg }) =>
 
                   </div>
                   <div className="usptext">
-                    <h3 >Reliable, Priority, and Quick</h3>
+                    <h3 >Reliable, Priority, And Quick</h3>
                     <p>	You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day repair or next-day service visits ensure that your needs are met quickly.</p>
                   </div>
                 </div>
@@ -159,7 +159,7 @@ const CommercialWashingMachineRepairDetail = ({ subtitle, title, reviewsbg }) =>
                     <ServiceImage src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
-                    <h3 >You Are in Control</h3>
+                    <h3 >You Are In Control</h3>
                     <p>Choose a day and time for your appliance repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
                   </div>
                 </div>

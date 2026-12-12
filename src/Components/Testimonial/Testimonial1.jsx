@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import ServiceImage from "../Common/ServiceImage";
 
@@ -226,9 +228,9 @@ const TestimonialSection = ({
       <div className="container">
         <div className="cs_section_heading text-center mb-5">
           <h3 className="cs_section_subtitle text-uppercase cs_fs_18 mb-3">
-            <DiamondIcon size={16} /> {subtitle} <DiamondIcon size={16} />
+            <DiamondIcon size={16} /> {toTitleCase(subtitle)} <DiamondIcon size={16} />
           </h3>
-          <h2 className="cs_section_title">{parse(title)}</h2>
+          <h2 className="cs_section_title">{toTitleCase(parse(title))}</h2>
         </div>
 
         <div
@@ -282,7 +284,7 @@ const TestimonialCard = memo(({ item }) => (
         </div>
         <div>
           <StarRating />
-          <h3 className="mb-1 text-uppercase">{item.title}</h3>
+          <h3 className="mb-1 text-uppercase">{toTitleCase(item.title)}</h3>
           <p className="cs_fs_16 mb-0">{item.subTitle}</p>
         </div>
       </div>

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useState } from "react";
 import {
@@ -66,7 +68,7 @@ function ContentImageSplit({
 
 						{title && (
 							<ScrollZoomText delay={0.08}>
-								<h2 className="content-image-split__title">{title}</h2>
+								<h2 className="content-image-split__title">{toTitleCase(title)}</h2>
 							</ScrollZoomText>
 						)}
 

@@ -107,7 +107,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Best Plumbing Services & Water Pump Repair Near You in Dubai</h1>
+            <h1 className="cs_fs_30">Best Plumbing Services & Water Pump Repair Near You In Dubai</h1>
             <p className="cs_fs_24">Plumbing problems need quick clarity: what is leaking, what can be fixed now, and which actions should be prioritised for further breakdown? <br /> To prevent costly repair and delays, it's important to hire only the most skilled and cost-effective plumbers in Dubai for any plumbing work in your home or property.<br />Book now for <a href="https://www.google.com/search?q=faj+technical+services+llc&num=10&sca_esv=11b517be6cd30da4&authuser=2&sxsrf=ANbL-n6H7y6_YeayVdY9KQn7LrKLmNm3dw%3A1775559210000&source=hp&ei=KeLUacWVOs7I1sQPtoawmAY&iflsig=AFdpzrgAAAAAadTwOuqxN88WumrS3mR2Ct-RzMS1zp_6&gs_ssp=eJwFwUEOQDAQAMC4SnzAqRdnW7SyfYJfrLWoNo0gUr83U1bt1mp9hoQh4geFayD3YlaLSBaAWGR2kMnqTs-dWYwZiXCY6pUO9QjvyTNFdcv1epZbxcg_6LMZjQ&oq=&gs_lp=Egdnd3Mtd2l6IgAqAggAMg0QLhjHARgnGOoCGK8BMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMg0QIxjwBRgnGOoCGJ4GMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCSJELUABYAHACeACQAQCYAQCgAQCqAQC4AQHIAQCYAgKgAhCoAgqYAwvxBbkrwqiUHvHAkgcBMqAHALIHALgHAMIHBTItMS4xyAcNgAgA&sclient=gws-wiz#lpstate=pid:1489398280092926303">emergency plumbing service</a> today. It's essential for ensuring both your home or property comfort and your health.</p>
 
             <div id="get-quote" className=" mt-3">
@@ -122,7 +122,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <div className="row gx-md-5">
               <div className="col-md-6">
-                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why choose FAJ Technical Services L.L.C for plumbing services?</h2>
+                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why Choose FAJ Technical Services L.L.C For Plumbing Services?</h2>
                 <p className="mb-1"><strong>We possess in-depth knowledge of the plumbing systems in Dubai</strong></p>
                 <p className="mb-0"><a href="https://maps.app.goo.gl/3ErL8pKCJLLERkrG8">FAJ Technical Services L.L.C</a> was established in 2010 as a licensed company set to provide <a href="https://youtube.com/shorts/535QgUE72bk?feature=share">professional plumbing services</a> to local communities. This experience means we know what to expect before we reach you.</p>
                 <p className="mb-0">We also offer plumbing maintenance in Dubai, which we strongly recommend as a preventative action.</p>
@@ -146,7 +146,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
         <section className="section cs_py_30 appliances-benifit-sec bg-dark-blue">
           <div className="container">
             <div className="row justify-content-center">
-              <h2 className="cs_fs_30 mb-0 text-light">BENEFITS OF PROFESSIONAL PLUMBING SERVICES</h2>
+              <h2 className="cs_fs_30 mb-0 text-light">Benefits Of Professional Plumbing Services</h2>
               <p className="mb-2 text-light">Reliable plumbing services can help prevent your day from being a disaster. Choosing a <a href="https://www.instagram.com/fajtechnicalservicesllc/">low cost plumber</a> in Dubai often leads to a compromise on quality, resulting in the need for multiple follow-up visits without a proper solution. This is why you should choose to work with us instead:</p>
               <div className="row gx-3 gy-5 mt-0">
                 <div className="col-md-3 mb-2 mt-2">
@@ -157,7 +157,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
                 </div>
                 <div className="col-md-3 mb-2 mt-2">
                     <div className="benifit-box-container pt-2">
-                      <h3 className="text-uppercase mb-2 cs_fs_16">Identify the Root Cause</h3>
+                      <h3 className="text-uppercase mb-2 cs_fs_16">Identify The Root Cause</h3>
                       <p className="small">Some issues may be minor, while others indicate hidden factors that require attention. A skilled plumber understands the difference and will go the extra mile to prevent unseen problems.</p>
                   </div>
                 </div>
@@ -170,7 +170,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
                 <div className="col-md-3 mb-2 mt-2">
                     <div className="benifit-box-container pt-2">
-                      <h3 className="text-uppercase mb-2 cs_fs_16">All-Around Peace of Mind</h3>
+                      <h3 className="text-uppercase mb-2 cs_fs_16">All-Around Peace Of Mind</h3>
                       <p className="small">Whether it’s a dripping tap or a blast pipe, plumbing or water motor pump issues can be very disruptive, no matter their size. To relax in comfort and safety, make sure to have both minor and major problems resolved quickly by the best plumbers in Dubai.</p>
                     </div>
                 </div>
@@ -244,7 +244,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className=" box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Issues with the Water Heater</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Issues With The Water Heater</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">No hot water? It might be due to a faulty thermostat, a heating element issue, or sediment buildup in the tank.</p>
@@ -256,7 +256,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className=" box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Leaking and Dripping Pipes</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Leaking And Dripping Pipes</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">Leaks usually remain concealed behind walls or ceilings, leading to mold, water damage, and higher utility bills if not addressed promptly.</p>
@@ -267,7 +267,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-12 col-md-4 col-lg-3">
                 <div className="box-content-container rounded border shadow">
                   <div className="text-center">
-                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Clogged and Overflowing Toilets</h3>
+                    <h3 className="cs_fs_18 mt-0 mb-0 bg-dark-blue rounded-top text-light py-2 py-md-1">Clogged And Overflowing Toilets</h3>
                   </div>
                   <div className="inner-apcs-feat-desc">
                     <p className="p-2 mb-0">A necessary and urgent issue, often caused by blockages in the trap, offset toilet connector, or main sewer line.</p>
@@ -287,7 +287,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
         {/* CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS! */}
         <section className="section cs_py_30 bg-light-gray mb-4">
           <div className="container container-md container-sm">
-            <h2 className="my-3 why-choose-h2 text-center mb-3">CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!</h2>
+            <h2 className="my-3 why-choose-h2 text-center mb-3">Choose Us For Reliable, Exceptional Service Tailored To Your Needs!</h2>
 
             <div className="usps align-items-center	">
               {/* <!-- First Column --> */}
@@ -298,7 +298,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
                   </div>
                   <div className="usptext">
-                    <h3>Reliable, Priority, and Quick</h3>
+                    <h3>Reliable, Priority, And Quick</h3>
                     <p>	You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day repair or next-day service visits ensure that your needs are met quickly.</p>
                   </div>
                 </div>
@@ -319,7 +319,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
                     <ServiceImage src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
-                    <h3>You Are in Control</h3>
+                    <h3>You Are In Control</h3>
                     <p>Choose a day and time for your appliance repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
                   </div>
                 </div>

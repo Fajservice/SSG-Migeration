@@ -1,3 +1,5 @@
+
+import { toTitleCase } from "../../utils/titleCase";
 import "../css/coffeemachinelandingpage.css";
 
 
@@ -69,7 +71,7 @@ const CMWhyChooseUs = () => {
               {feature.icon}
             </div>
 
-            <h3 className="feature-title">{feature.title}</h3>
+            <h3 className="feature-title">{toTitleCase(feature.title)}</h3>
             <p className="feature-description">{feature.description}</p>
           </div>
         ))}

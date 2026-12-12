@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
@@ -29,7 +31,7 @@ function SpotlightSection({ content, tone = "white" }) {
               <span className="service-landing__spotlight-icon" aria-hidden="true">
                 <ServiceIcon name={content.spotlight.icon || "wind"} />
               </span>
-              <h3>{content.spotlight.title}</h3>
+              <h3>{toTitleCase(content.spotlight.title)}</h3>
               <p>{content.spotlight.description}</p>
               {content.spotlight.label && (
                 <strong>{content.spotlight.label}</strong>

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import ServiceImage from "../Common/ServiceImage";
 
@@ -191,7 +193,7 @@ function SplitMediaSection({
 
           {content.innerTitle && (
             <h3 className="service-landing__media-inner-title">
-              {content.innerTitle}
+              {toTitleCase(content.innerTitle)}
             </h3>
           )}
 
@@ -281,7 +283,7 @@ function SplitMediaSection({
                         {item.number || String(index + 1).padStart(2, "0")}
                       </span>
                     )}
-                    <h3>{item.title}</h3>
+                    <h3>{toTitleCase(item.title)}</h3>
                     <p>{renderParagraphContent(item.description, 'item-desc-' + index)}</p>
                     {item.actionLabel && (
                       <button

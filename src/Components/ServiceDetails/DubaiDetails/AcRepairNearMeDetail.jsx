@@ -115,7 +115,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Fast, Reliable Repair Service Near Me of Air Conditioner Systems in Dubai</h1>
+            <h1 className="cs_fs_30">Fast, Reliable Repair Service Near Me Of Air Conditioner Systems In Dubai</h1>
             <p>Is your air conditioner blowing warm air, making strange noises, or just not working at all? Don’t worry—FAJ Technical Services L.L.C is here to help!
               <br />
               We are Dubai’s trusted choice for AC repair near me, providing real solutions that go beyond just promises.
@@ -138,15 +138,15 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
             <div className="row gx-md-5">
               <div className="col-md-6">
 
-                <h2 className="cs_fs_24 mb-1" style={{ fontSize: "24px" }} >AC Repair and AC Servicing Near Me</h2>
+                <h2 className="cs_fs_24 mb-1" style={{ fontSize: "24px" }} >AC Repair And AC Servicing Near Me</h2>
 
                 <p className="mb-1">When you need air conditioning repair near you, it&apos;s important to select a skilled technician.<br />
                   Our dedicated team specialises in AC servicing and maintenance throughout Dubai and Sharjah. At FAJ, we are committed to providing reliable solutions that improve your indoor comfort year-round while ensuring your system operates efficiently.
                 </p>
 
-                <h2 className="cs_fs_24 mb-1 pt-3 border-small-top" style={{ fontSize: "24px" }}>EXPRESS & EMERGENCY AC REPAIR SERVICE</h2>
+                <h2 className="cs_fs_24 mb-1 pt-3 border-small-top" style={{ fontSize: "24px" }}>Express & Emergency AC Repair Service</h2>
                 <p className="mb-2"><b>Terms & Conditions:</b> There is a callout fee that applies, ranging from AED 195 to 320, depending on the capacity for each diagnosis. Same-day visits are available for bookings made before *12:00 PM. For bookings made after 12:00 PM, next-day visits may be arranged, subject to availability.</p>
-                <h3 className="cs_fs_24 mb-1 pt-3 border-small-top">CHOOSE FAJ FOR YOUR PEACE OF MIND</h3>
+                <h3 className="cs_fs_24 mb-1 pt-3 border-small-top">Choose FAJ For Your Peace Of Mind</h3>
                 <p><b>We provide 2-month service warranty</b><br />
                   and 3-month parts warranty as standard.
                 </p>
@@ -175,7 +175,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/*FAJ: Creating the Perfect Temperature All Year Round */}
         <section className="section cs_py_30 bg-light-gray">
           <div className="container">
-            <h2 className="cs_fs_30">Understanding AC Service in Dubai</h2>
+            <h2 className="cs_fs_30">Understanding AC Service In Dubai</h2>
             <p>Are you tired of searching for "AC Service near me" or "AC servicing"? Welcome to FAJ Company's AC Service in Dubai, where comfort meets convenience! Let's take a closer look at what we offer:</p>
             <div className="row align-items-center">
               <div className="col-md-6">
@@ -200,7 +200,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <div className="row justify-content-center">
               <div className="col-lg-10 text-center">
-                <h2 className="cs_fs_30 text-light">Benefits of FAJ Company's AC Service in Dubai</h2>
+                <h2 className="cs_fs_30 text-light">Benefits Of FAJ Company's AC Service In Dubai</h2>
                 <p>Are you considering FAJ Company's AC service in Dubai? Here are some compelling benefits to keep in mind</p>
                 <div className="row mt-4 gx-4 gy-4">
                   <div className="col-md-4 mb-2">
@@ -228,7 +228,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="mb-3" style={{ width: "80px", height: "80px" }}>
                         <img src={`${CDN}/icon/Fan-New/public`} alt="Fan Assessment" className="img-fluid rounded-circle border border-4 border-success" />
                       </div>
-                      <h3 className="text-uppercase mb-2 fs-6 text-white">FAN ASSESSMENT</h3>
+                      <h3 className="text-uppercase mb-2 fs-6 text-white">Fan Assessment</h3>
                       <p className="small">We ensure the fan works correctly with no blockages in the evaporator coil.</p>
                     </div>
                   </div>
@@ -258,7 +258,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                       <div className="mb-3" style={{ width: "80px", height: "80px" }}>
                         <img src={`${CDN}/icon/Customer-New/public`} alt="Customer Feedback" className="img-fluid rounded-circle border border-4 border-secondary" />
                       </div>
-                      <h3 className="text-uppercase mb-2 fs-6 text-white">Peace of Mind</h3>
+                      <h3 className="text-uppercase mb-2 fs-6 text-white">Peace Of Mind</h3>
                       <p className="small">With FAJ Company's AC Service in Dubai, you can enjoy peace of mind knowing your cooling needs are in expert hands.</p>
                     </div>
                   </div>
@@ -273,7 +273,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
         {/* CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS! */}
         <section className="section cs_py_30  bg-light-gray mb-4">
           <div className="container container-md container-sm">
-            <h2 className="my-3 why-choose-h2 text-center mb-3">CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!</h2>
+            <h2 className="my-3 why-choose-h2 text-center mb-3">Choose Us For Reliable, Exceptional Service Tailored To Your Needs!</h2>
 
             <div className="usps align-items-center	">
               {/* <!-- First Column --> */}
@@ -284,7 +284,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
                   </div>
                   <div className="usptext">
-                    <h3>Reliable, Priority, and Quick</h3>
+                    <h3>Reliable, Priority, And Quick</h3>
                     <p>	You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day repair or next-day service visits ensure that your needs are met quickly.</p>
                   </div>
                 </div>
@@ -305,7 +305,7 @@ const AcRepairNearMeDetail = ({ subtitle, title, reviewsbg }) => {
                     <img src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
-                    <h3>You Are in Control</h3>
+                    <h3>You Are In Control</h3>
                     <p>Choose a day and time for your appliance repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
                   </div>
                 </div>

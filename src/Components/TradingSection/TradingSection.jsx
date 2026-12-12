@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import React, { memo, useId } from "react";
 import Link from "next/link";
@@ -203,7 +205,7 @@ const TradingSection = ({
                   <TradingIcon name={feature.icon} />
                 </span>
 
-                <h3>{feature.title}</h3>
+                <h3>{toTitleCase(feature.title)}</h3>
                 <p>{feature.description}</p>
               </article>
             </ScrollSlide>

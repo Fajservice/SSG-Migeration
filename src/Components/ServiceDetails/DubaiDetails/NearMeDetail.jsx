@@ -137,9 +137,9 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_24">Repair Near Me in Dubai</h1>
+            <h1 className="cs_fs_24">Repair Near Me In Dubai</h1>
             <h2 className="cs_fs_20">
-              Reliable Home Appliance Repair Services – Quick and Affordable
+              Reliable Home Appliance Repair Services – Quick And Affordable
             </h2>
 
             <p className="description">
@@ -157,7 +157,7 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
         <section className="section cs_py_30 near-me-service-category-section">
           <div className=" near-me-content-wrapper container">
             <h2 className=" near-me-title cs_fs_24">
-              Choose Repair Service by Categories – Easily Find the Right Appliance Repair
+              Choose Repair Service By Categories – Easily Find The Right Appliance Repair
             </h2>
             <p className=" near-me-subtitle">
               At FAJ Technical Services L.L.C, we simplify the process of selecting the right repair service for your commercial, small, and large appliances. Whether you need washing machine repair, refrigerator service, AC maintenance, or any other appliance repair, our categorized services make it easy for you to quickly find the best solution.
@@ -240,7 +240,7 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-md-6">
 
                 <div className="p-3 border rounded h-100">
-                  <h3 className="cs_fs_20">We are Home Appliance Repair Service Centers</h3>
+                  <h3 className="cs_fs_20">We Are Home Appliance Repair Service Centers</h3>
                   <p>We repair All brands and models of Home appliances including; washing machines, fridge freezers, dishwashers, tumble dryers, washer dryers, cookers, ovens, hobs. All our repairs are performed by trained engineers .
 
                     <br />  We are the appliance repair experts and our engineers have already successfully repairing washing machines, fridge freezers, dishwashers, tumble dryers, washer dryers, cookers, ovens, hobs, Whether it is your Washing Machine, Fridge, freezer, Cooker, Dishwasher or Tumble Dryer that has developed a fault we will do all we can to fix it for you, fast! All our repairs are guaranteed and you can book online 24/7, 365 days a year .
@@ -908,7 +908,7 @@ Call" />
         {/* CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS! */}
         <section className="section cs_py_30">
           <div className="container container-md container-sm">
-            <h2 className="my-3 why-choose-h2 text-center mb-3">CHOOSE US FOR RELIABLE, EXCEPTIONAL SERVICE TAILORED TO YOUR NEEDS!</h2>
+            <h2 className="my-3 why-choose-h2 text-center mb-3">Choose Us For Reliable, Exceptional Service Tailored To Your Needs!</h2>
 
             <div className="usps align-items-center	">
               {/* <!-- First Column --> */}
@@ -919,7 +919,7 @@ Call" />
 
                   </div>
                   <div className="usptext">
-                    <h3>Reliable, Priority, and Quick</h3>
+                    <h3>Reliable, Priority, And Quick</h3>
                     <p>	You can count on <a href="https://www.instagram.com/fajtechnicalservicesllc/"><b>efficient service</b></a>! Our same-day repair or next-day service visits ensure that your needs are met quickly.</p>
                   </div>
                 </div>
@@ -940,7 +940,7 @@ Call" />
                     <img src={getImageSrc('icon/full-control')} alt="FAJ icon service" />
                   </div>
                   <div className="usptext">
-                    <h3>You Are in Control</h3>
+                    <h3>You Are In Control</h3>
                     <p>Choose a day and time for your appliance repair in Dubai or Sharjah. With a 3-4 hour window for when our technician will arrive.</p>
                   </div>
                 </div>

@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
@@ -97,7 +99,7 @@ const BlogCard = ({ post }) => {
         </div>
 
         <h2>
-          <Link href={postUrl} prefetch={false}>{post.title}</Link>
+          <Link href={postUrl} prefetch={false}>{toTitleCase(post.title)}</Link>
         </h2>
 
         {post.shortdesc && <p>{post.shortdesc}</p>}
@@ -222,7 +224,7 @@ const Blog1 = ({ posts }) => {
             <div className="blog-archive__heading">
               <div>
                 <p className="blog-archive__eyebrow">Expert Advice</p>
-                <h2>{selectedCategory === "All" ? "Latest Articles" : selectedCategory}</h2>
+                <h2>{toTitleCase(selectedCategory === "All" ? "Latest Articles" : selectedCategory)}</h2>
               </div>
                 <p className="blog-archive__result-count" aria-live="polite">
                   {filteredPosts.length} {filteredPosts.length === 1 ? "article" : "articles"}

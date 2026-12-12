@@ -16,7 +16,7 @@ function MetricCardsSection({ content, tone = "dark" }) {
             <span className="service-landing__eyebrow">
               {toTitleCase(content.eyebrow)}
             </span>
-            <h2>{content.title}</h2>
+            <h2>{toTitleCase(content.title)}</h2>
             <p>{content.description}</p>
             {content.metric && (
               <article className="service-landing__metric-readout">
@@ -37,7 +37,7 @@ function MetricCardsSection({ content, tone = "dark" }) {
                   <ServiceIcon name={item.icon} />
                   {item.badge && <span>{item.badge}</span>}
                 </div>
-                <h3>{item.title}</h3>
+                <h3>{toTitleCase(item.title)}</h3>
                 <p>{item.description}</p>
               </article>
             </ScrollSlide>

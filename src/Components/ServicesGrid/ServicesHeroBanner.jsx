@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import React, { memo } from "react";
 import { getImageProps } from "next/image";
@@ -44,7 +46,7 @@ function ServicesHeroBanner({
       </picture>
       <div className="services-hero-banner__overlay">
         <div className="services-hero-banner__band">
-          <h1 className="services-hero-banner__title">{title}</h1>
+          <h1 className="services-hero-banner__title">{toTitleCase(title)}</h1>
         </div>
       </div>
     </section>

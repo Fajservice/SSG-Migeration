@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 
@@ -47,7 +49,7 @@ function PricingTableSection({ content }) {
       <div className="service-landing__container">
         {(content.title || content.description) && (
           <header className="coverage-ai-heading coverage-ai-heading--pricing">
-            {content.title && <h2>{content.title}</h2>}
+            {content.title && <h2>{toTitleCase(content.title)}</h2>}
 
             {content.description && (
               <p>{content.description}</p>

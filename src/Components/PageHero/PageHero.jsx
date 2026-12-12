@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useId, useState } from "react";
 import {
@@ -89,7 +91,7 @@ function PageHero({
 
           {hasTitle && (
             <h1 id={titleId} className="faj-page-hero__title">
-              {title}
+              {toTitleCase(title)}
             </h1>
           )}
 

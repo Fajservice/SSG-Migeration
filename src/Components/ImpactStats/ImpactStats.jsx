@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
@@ -121,7 +123,7 @@ function ImpactStats({ cards = [], className = "" }) {
                 </div>
 
                 <strong className="impact-stats__value">{card.value}</strong>
-                <h2 className="impact-stats__label">{card.label}</h2>
+                <h2 className="impact-stats__label">{toTitleCase(card.label)}</h2>
                 <p className="impact-stats__description">{card.description}</p>
                 <span className="impact-stats__accent" aria-hidden="true" />
               </article>

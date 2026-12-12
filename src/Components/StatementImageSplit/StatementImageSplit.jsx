@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo, useState } from "react";
 import {
@@ -168,12 +170,12 @@ function StatementImageSplit({
                   {(title || highlightedTitle) && (
                     <ScrollZoomText delay={0.16}>
                       <h2 className="statement-image-split__title">
-                        {title && <span>{title}</span>}
-                        {highlightedTitle && (
+                        {toTitleCase(title && <span>{toTitleCase(title)}</span>)}
+                        {toTitleCase(highlightedTitle && (
                           <span className="statement-image-split__title-highlight">
-                            {highlightedTitle}
+                            {toTitleCase(highlightedTitle)}
                           </span>
-                        )}
+                        ))}
                       </h2>
                     </ScrollZoomText>
                   )}
@@ -204,7 +206,7 @@ function StatementImageSplit({
                             </span>
 
                             <div>
-                              <h3>{item.title}</h3>
+                              <h3>{toTitleCase(item.title)}</h3>
                               {item.description && (
                                 <p>{item.description}</p>
                               )}

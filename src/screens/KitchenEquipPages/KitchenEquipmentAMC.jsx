@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import BreadCumb from "../../Components/Common/BreadCumb";
 import MaintenanceBenefits from "../../Components/MaintenanceBenefits/MaintenanceBenefits";
@@ -31,7 +33,7 @@ function AmcStackedCardsSection({ content, tone = "soft" }) {
           {content.cards.map((card, idx) => (
             <div key={idx} className="service-landing__amc-stacked-block">
               <div className="service-landing__header service-landing__amc-stacked-header">
-                <h2 className="service-landing__title">{card.title}</h2>
+                <h2 className="service-landing__title">{toTitleCase(card.title)}</h2>
                 <div className="service-landing__divider" aria-hidden="true" />
               </div>
               <ScrollSlide direction="up" delay={idx * 0.1}>

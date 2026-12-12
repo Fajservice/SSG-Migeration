@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { useEffect, useState } from "react";
 import SectionTitle2 from "../Common/SectionTitle2";
@@ -76,7 +78,7 @@ const Process = () => {
                       alt={item.title}
                     />
                   </div>
-                  <h3 className="cs_fs_24 cs_semibold cs_mb_10">{item.title}</h3>
+                  <h3 className="cs_fs_24 cs_semibold cs_mb_10">{toTitleCase(item.title)}</h3>
                   <p className="mb-0">{item.desc}</p>
                 </div>
               </div>

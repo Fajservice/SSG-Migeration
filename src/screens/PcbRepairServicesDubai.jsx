@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../utils/titleCase";
+
 
 import ServiceImage from "../Components/Common/ServiceImage";
 
@@ -63,7 +65,7 @@ function PcbSpecialistsSection({ content, tone = "soft" }) {
 
                   <div className="service-landing__pcb-card-copy">
                     <h3 className="service-landing__pcb-card-title">
-                      {card.title}
+                      {toTitleCase(card.title)}
                     </h3>
                     {card.subtitle && (
                       <div className="service-landing__pcb-card-subtitle">

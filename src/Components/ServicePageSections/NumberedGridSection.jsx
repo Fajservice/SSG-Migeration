@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import Link from "next/link";
@@ -153,7 +155,7 @@ function NumberedGridSection({
 									{String(index + 1).padStart(2, "0")}
 								</span>
 
-								<h3>{item.title}</h3>
+								<h3>{toTitleCase(item.title)}</h3>
 
 								<Description value={item.description} />
 							</article>

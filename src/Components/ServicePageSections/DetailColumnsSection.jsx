@@ -1,4 +1,6 @@
 "use client";
+import { toTitleCase } from "../../utils/titleCase";
+
 
 import { memo } from "react";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
@@ -98,7 +100,7 @@ function DetailColumnsSection({
               key={column.title}
             >
               <article className="service-landing__detail-column">
-                {column.title && <h3>{column.title}</h3>}
+                {column.title && <h3>{toTitleCase(column.title)}</h3>}
 
                 {column.description && (
                   <p className="service-landing__detail-column-intro">
