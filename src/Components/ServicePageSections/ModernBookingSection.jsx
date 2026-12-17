@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 
 import { memo, useRef } from "react";
@@ -12,6 +12,7 @@ function ModernBookingSection({
   onOurServices,
   tone = "soft",
 }) {
+  const toTitleCase = usePageHeadingFormatter();
   const formCardRef = useRef(null);
 
   if (!content) return null;

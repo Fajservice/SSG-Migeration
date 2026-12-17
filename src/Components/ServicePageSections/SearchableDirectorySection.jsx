@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 
 import { memo, useMemo, useState } from "react";
@@ -20,6 +20,7 @@ function SearchableDirectorySection({
   cta,
   contact,
 }) {
+  const toTitleCase = usePageHeadingFormatter();
   const [query, setQuery] = useState("");
   const [showAll, setShowAll] = useState(false);
 

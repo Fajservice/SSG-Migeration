@@ -34,3 +34,5 @@ export const ComercialcoffeeIcon = lazy(() => import('./components/Comercialcoff
 export const CookingEquipmentServiceIcon = lazy(() => import('./components/CookingEquipmentServiceIcon.jsx').then(m => ({ default: m.CookingEquipmentServiceIcon })));
 export const IceMachineIcon = lazy(() => import('./components/IceMachineIcon.jsx').then(m => ({ default: m.IceMachineIcon })));
 export const AmcAcIcon = lazy(() => import('./components/AmcAcIcon.jsx').then(m => ({ default: m.AmcAcIcon })));
+
+export const AirPurifierIcon = lazy(() => import("./components/AirPurifierIcon.jsx").then(m => ({ default: m.AirPurifierIcon })));

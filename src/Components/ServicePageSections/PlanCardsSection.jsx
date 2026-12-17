@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 
 import { memo } from "react";
@@ -21,6 +21,7 @@ function formatPlanTitle(title) {
 }
 
 function PlanCardsSection({ content, onAction, tone = "soft", dark }) {
+  const toTitleCase = usePageHeadingFormatter();
   if (!content?.plans?.length) return null;
 
   const resolvedTone = dark !== undefined ? (dark ? "dark" : "white") : tone;
@@ -58,7 +59,7 @@ function PlanCardsSection({ content, onAction, tone = "soft", dark }) {
                 <h3>{formatPlanTitle(toTitleCase(plan.title))}</h3>
                 <p>{plan.tagline}</p>
                 <ul>
-                  {(plan.features || []).map((feature) => (
+                  {(plan.features || plan.items || []).map((feature) => (
                     <li key={feature}>
                       <span aria-hidden="true">{"\u2713"}</span>
                       {feature}

@@ -4,6 +4,8 @@
 import dynamic from "next/dynamic";
 
 const screens = {
+  "/services/home-appliances-repair/garment-steamer/": dynamic(() => import("../screens/HomeAppPages/GarmentSteamerRepair.jsx")),
+  "/services/home-appliances-repair/air-purifier-and-humidifier/": dynamic(() => import("../screens/HomeAppPages/AirPurifierHumidifierRepair.jsx")),
   "/services/air-conditioning-repair/ac-service/": dynamic(() => import("../screens/AcServiceInDubai.jsx")),
   "/services/pcb-repair-services/": dynamic(() => import("../screens/PcbRepairServicesDubai.jsx")),
   "/services/coffee-machine/": dynamic(() => import("../screens/CoffeeMachine.jsx")),

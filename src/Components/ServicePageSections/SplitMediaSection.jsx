@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 
 import ServiceImage from "../Common/ServiceImage";
@@ -60,6 +60,7 @@ function SplitMediaSection({
   headerAbove,
   checklistColumns,
 }) {
+  const toTitleCase = usePageHeadingFormatter();
   const [failedSources, setFailedSources] = useState(() => new Set());
 
   if (!content) return null;

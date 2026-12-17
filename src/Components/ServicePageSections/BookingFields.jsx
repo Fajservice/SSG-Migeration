@@ -3,6 +3,12 @@
 import { memo } from "react";
 
 function BookingFields({ content, form, setForm, prefix }) {
+  const fields = {
+    name: { label: "Full name", placeholder: "e.g. John Doe", ...content.fields?.name },
+    phone: { label: "Phone number (UAE)", placeholder: "e.g. +971 50 123 4567", ...content.fields?.phone },
+    location: { label: "Property location / city", ...content.fields?.location },
+    date: { label: "Preferred appointment date", ...content.fields?.date },
+  };
   const update = (field) => (event) =>
     setForm((current) => ({
       ...current,
@@ -12,20 +18,20 @@ function BookingFields({ content, form, setForm, prefix }) {
   return (
     <div className="service-landing__form-grid">
       <label htmlFor={`${prefix}-name`}>
-        <span>{content.fields.name.label}</span>
+        <span>{fields.name.label}</span>
         <input
           id={`${prefix}-name`}
           type="text"
           autoComplete="name"
           value={form.name}
           onChange={update("name")}
-          placeholder={content.fields.name.placeholder}
+          placeholder={fields.name.placeholder}
           required
         />
       </label>
 
       <label htmlFor={`${prefix}-phone`}>
-        <span>{content.fields.phone.label}</span>
+        <span>{fields.phone.label}</span>
         <input
           id={`${prefix}-phone`}
           type="tel"
@@ -33,13 +39,13 @@ function BookingFields({ content, form, setForm, prefix }) {
           autoComplete="tel"
           value={form.phone}
           onChange={update("phone")}
-          placeholder={content.fields.phone.placeholder}
+          placeholder={fields.phone.placeholder}
           required
         />
       </label>
 
       <label htmlFor={`${prefix}-location`}>
-        <span>{content.fields.location.label}</span>
+        <span>{fields.location.label}</span>
         <select
           id={`${prefix}-location`}
           autoComplete="address-level2"
@@ -60,7 +66,7 @@ function BookingFields({ content, form, setForm, prefix }) {
       </label>
 
       <label htmlFor={`${prefix}-date`}>
-        <span>{content.fields.date.label}</span>
+        <span>{fields.date.label}</span>
         <input
           id={`${prefix}-date`}
           type="date"

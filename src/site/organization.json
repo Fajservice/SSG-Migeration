@@ -1,89 +1,216 @@
-[
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": [
-          "HVACBusiness",
-          "LocalBusiness"
-        ],
-        "@id": "https://www.fajservices.ae/#organization",
-        "name": "FAJ Technical Services L.L.C",
-        "url": "https://www.fajservices.ae/",
-        "telephone": "+97143300002",
-        "priceRange": "$$",
-        "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/FajLogo1/public",
-        "logo": {
-          "@type": "ImageObject",
-          "@id": "https://www.fajservices.ae/#logo",
-          "url": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/FajLogo1/public",
-          "width": 250,
-          "height": 60
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HVACBusiness",
+      "@id": "https://www.fajservices.ae/#organization",
+      "name": "FAJ Technical Services L.L.C",
+      "legalName": "FAJ Technical Services L.L.C",
+      "alternateName": [
+        "FAJ Services",
+        "FAJ",
+        "F A J Technical Services"
+      ],
+      "description": "Dubai company established in 2010 that installs, repairs and maintains air conditioners, domestic appliances, commercial refrigeration, commercial kitchen equipment, laundry equipment and coffee machines for homes and businesses, including annual maintenance contracts (AMC).",
+      "url": "https://www.fajservices.ae/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.fajservices.ae/#logo",
+        "url": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/6f6a67bf-cd1a-4aff-bc10-6ed4b5017700/full",
+        "contentUrl": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/6f6a67bf-cd1a-4aff-bc10-6ed4b5017700/full",
+        "width": 577,
+        "height": 433,
+        "caption": "FAJ Technical Services L.L.C"
+      },
+      "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full",
+      "telephone": "+971 4 330 0002",
+      "email": "info@fajservices.ae",
+      "foundingDate": "2010",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Warehouse # S-02, Gate 35, Street 18B, Al Quoz Industrial Area 4",
+        "addressLocality": "Dubai",
+        "addressRegion": "Dubai",
+        "addressCountry": "AE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.1106747,
+        "longitude": 55.2275083
+      },
+      "hasMap": "https://www.google.com/maps?cid=11966657009183861396",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Monday",
+            "https://schema.org/Tuesday",
+            "https://schema.org/Wednesday",
+            "https://schema.org/Thursday",
+            "https://schema.org/Friday",
+            "https://schema.org/Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
         },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Warehouse # 2, Street 18b, Al Quoz Industrial Area 4",
-          "addressLocality": "Dubai",
-          "addressRegion": "Dubai",
-          "postalCode": "00000",
-          "addressCountry": "AE"
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "https://schema.org/Sunday",
+          "opens": "12:00",
+          "closes": "18:00"
+        }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+971 4 330 0002",
+          "email": "info@fajservices.ae",
+          "areaServed": "AE"
         },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 25.110703822323963,
-          "longitude": 55.22749756674561
+        {
+          "@type": "ContactPoint",
+          "contactType": "WhatsApp bookings",
+          "telephone": "+971 50 746 4712",
+          "url": "https://api.whatsapp.com/send?phone=971507464712",
+          "areaServed": "AE"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Dubai",
+          "sameAs": "https://en.wikipedia.org/wiki/Dubai"
         },
-        "openingHoursSpecification": [
+        {
+          "@type": "City",
+          "name": "Sharjah",
+          "sameAs": "https://en.wikipedia.org/wiki/Sharjah"
+        },
+        {
+          "@type": "City",
+          "name": "Abu Dhabi",
+          "sameAs": "https://en.wikipedia.org/wiki/Abu_Dhabi"
+        }
+      ],
+      "knowsAbout": [
+        "Air conditioning repair and maintenance",
+        "AC annual maintenance contracts",
+        "Home appliance repair",
+        "Washing machine repair",
+        "Refrigerator repair",
+        "Dishwasher repair",
+        "Oven and gas cooker repair",
+        "Commercial refrigeration maintenance",
+        "Ice maker repair",
+        "Commercial kitchen equipment maintenance",
+        "Commercial dishwasher repair",
+        "Laundry equipment repair",
+        "Coffee machine repair",
+        "PCB repair"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "FAJ repair and maintenance services",
+        "itemListElement": [
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Saturday"
-            ],
-            "opens": "08:00",
-            "closes": "18:30"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/air-conditioning-repair/#service",
+              "name": "Air Conditioning Repair and Maintenance",
+              "url": "https://www.fajservices.ae/services/air-conditioning-repair/"
+            }
           },
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "Friday",
-            "opens": "08:00",
-            "closes": "11:30"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/home-appliances-repair/#service",
+              "name": "Domestic Appliances Repair",
+              "url": "https://www.fajservices.ae/services/home-appliances-repair/"
+            }
           },
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "Friday",
-            "opens": "14:30",
-            "closes": "18:30"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/kitchen-equipment-maintenance/#service",
+              "name": "Commercial Kitchen Equipment Maintenance",
+              "url": "https://www.fajservices.ae/services/kitchen-equipment-maintenance/"
+            }
           },
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "Sunday",
-            "opens": "12:00",
-            "closes": "18:00"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/refrigeration-equipment/#service",
+              "name": "Commercial Refrigeration Maintenance",
+              "url": "https://www.fajservices.ae/services/refrigeration-equipment/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/laundry-equipment-repair/#service",
+              "name": "Laundry Equipment Repair",
+              "url": "https://www.fajservices.ae/services/laundry-equipment-repair/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/coffee-machine/#service",
+              "name": "Coffee Machine Repair and Service",
+              "url": "https://www.fajservices.ae/services/coffee-machine/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/commercial-dishwasher-repair/#service",
+              "name": "Commercial Dishwasher Repair",
+              "url": "https://www.fajservices.ae/services/commercial-dishwasher-repair/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://www.fajservices.ae/services/pcb-repair-services/#service",
+              "name": "PCB Repair",
+              "url": "https://www.fajservices.ae/services/pcb-repair-services/"
+            }
           }
-        ],
-        "sameAs": [
-          "https://www.facebook.com/FAJTechnicalServicesLLC",
-          "https://www.instagram.com/fajtechnicalservicesllc/",
-          "https://x.com/FAJTechnical/",
-          "https://ae.linkedin.com/company/faj-technical-services-llc",
-          "https://www.pinterest.com/fajtechnicalservices/"
         ]
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org/",
-    "@type": "CreativeWorkSeries",
-    "name": "Repair Maintenance Services in Dubai",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.2",
-      "bestRating": "5",
-      "ratingCount": "607"
+      },
+      "sameAs": [
+        "https://www.facebook.com/FAJTechnicalServicesLLC",
+        "https://www.instagram.com/fajtechnicalservicesllc/",
+        "https://x.com/FAJTechnical",
+        "https://www.linkedin.com/company/faj-technical-services-llc/",
+        "https://www.youtube.com/@fajtechnicalservicesllc",
+        "https://www.threads.com/@fajtechnicalservicesllc",
+        "https://www.tiktok.com/@fajtechnicalservicesllc",
+        "https://www.pinterest.com/fajtechnicalservices/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.fajservices.ae/#website",
+      "url": "https://www.fajservices.ae/",
+      "name": "FAJ Technical Services",
+      "alternateName": [
+        "FAJ Services",
+        "FAJ"
+      ],
+      "publisher": {
+        "@id": "https://www.fajservices.ae/#organization"
+      },
+      "inLanguage": "en"
     }
-  }
-]
+  ]
+}

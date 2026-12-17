@@ -1,4 +1,11 @@
 export const metadataLoaders = {
+  "/services/home-appliances-repair/garment-steamer/": () => import("../data/servicePages/garmentSteamer/index.js"),
+  "/services/home-appliances-repair/air-purifier-and-humidifier/": () => import("../data/servicePages/airPurifierHumidifier/index.js"),
+  "/dubai/near-me/": () => import("../data/servicePages/dubai/nearMe/index.js"),
+  "/dubai/ac-repair-near-me/": () => import("../data/servicePages/dubai/acRepairNearMe/index.js"),
+  "/dubai/refrigerator-repair-near-me/": () => import("../data/servicePages/dubai/refrigeratorRepairNearMe/index.js"),
+  "/dubai/washing-machine-repair-near-me/": () => import("../data/servicePages/dubai/washingMachineRepairNearMe/index.js"),
+
   "/services/air-conditioning-repair/ac-service/": () => import("../data/servicePages/acService/acServiceData.js"),
   "/services/pcb-repair-services/": () => import("../data/servicePages/pcbRepair/index.js"),
   "/services/coffee-machine/": () => import("../data/servicePages/coffeeMachine/index.js"),

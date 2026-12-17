@@ -9,7 +9,7 @@ import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
 } from "../../utils/cloudflareImages";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 import { ScrollSlide, ScrollZoomText } from "../Animations/ScrollAnimation";
 import WhatsAppIcon from "./WhatsAppIcon";
 import CallNowButton from "../Buttons/CallNowButton";
@@ -73,6 +73,7 @@ function RichText({ value, as: Tag = "p", className }) {
 }
 
 function EmbeddedVideoSection({ content, tone = "dark", showCta, cta, contact, videoSide }) {
+  const toTitleCase = usePageHeadingFormatter();
   const hasExplicitShowCta = typeof showCta === "boolean";
   const isCtaEnabled = hasExplicitShowCta
     ? showCta

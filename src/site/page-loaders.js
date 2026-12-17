@@ -1,4 +1,6 @@
 export const pageLoaders = {
+  "/services/home-appliances-repair/garment-steamer/": () => import("../screens/HomeAppPages/GarmentSteamerRepair.jsx"),
+  "/services/home-appliances-repair/air-purifier-and-humidifier/": () => import("../screens/HomeAppPages/AirPurifierHumidifierRepair.jsx"),
   "/": () => import("../screens/Home.jsx"),
   "/about-us/": () => import("../screens/AboutPage.jsx"),
   "/who-we-are/": () => import("../screens/WhoWeArePage.jsx"),

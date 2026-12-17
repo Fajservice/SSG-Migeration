@@ -9,7 +9,7 @@ import {
   getCloudflareImageSrcSet,
   getCloudflareImageUrl,
 } from "../../utils/cloudflareImages";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
 import ServiceIcon from "./ServiceIcon";
@@ -88,6 +88,7 @@ function ActionCardsSection({
   contact,
   align = "left",
 }) {
+  const toTitleCase = usePageHeadingFormatter();
   const hasExplicitShowCta = typeof showCta === "boolean";
   const isCtaEnabled = hasExplicitShowCta
     ? showCta

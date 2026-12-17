@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 
 import { memo } from "react";
@@ -8,6 +8,7 @@ import { ScrollSlide } from "../Animations/ScrollAnimation";
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
 
 function ResourceCTASection({ content, tone, onAction }) {
+  const toTitleCase = usePageHeadingFormatter();
   if (!content) return null;
 
   const actionLabel = content.actionLabel || content.cta?.label;

@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 
 import { memo } from "react";
@@ -91,6 +91,7 @@ function ContentCardSection({
   contact,
   plain = false,
 }) {
+  const toTitleCase = usePageHeadingFormatter();
   if (!content) return null;
 
   const isCtaEnabled = Boolean(

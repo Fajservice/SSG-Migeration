@@ -1,6 +1,7 @@
 "use client";
 
 import { memo } from "react";
+import { serializeJsonLd } from "../utils/serializeJsonLd";
 
 
 import HomeHero from "../Components/Hero/HomeHero";
@@ -24,149 +25,34 @@ import { clientTestimonialsData } from "../Components/ClientTestimonials/clientT
 import CalloutSection from "../Components/CalloutSection/CalloutSection";
 import { calloutSectionData } from "../Components/CalloutSection/calloutSectionData";
 
-const DEFAULT_SEO = {
-	title:
-		"FAJ | Installation, Repair and Maintenance Company in Dubai",
-	description:
-		"FAJ Established in 2010, / with experts Air Conditioner, Refrigeration, Kitchen Equipment, Appliances installation, Repair & Maintenance Services in Dubai.",
-	author: "FAJ Technical Services L.L.C",
-	keywords:
-		"AC repair Dubai, AC service Dubai, washing machine repair, refrigerator repair, freezer repair, appliance repair Dubai, appliance maintenance, appliance installation",
-	url: "https://www.fajservices.ae/",
-};
-
 const schemaData = {
 	"@context": "https://schema.org",
 	"@graph": [
 		{
-			"@type": "WebSite",
-			"@id":
-				"https://www.fajservices.ae/#website",
-			name: "FAJ Technical Services L.L.C",
-			url: "https://www.fajservices.ae/",
-			potentialAction: {
-				"@type": "SearchAction",
-				target: {
-					"@type": "EntryPoint",
-					urlTemplate:
-						"https://www.fajservices.ae/?s={search_term_string}",
-				},
-				"query-input":
-					"required name=search_term_string",
+			"@type": "WebPage",
+			"@id": "https://www.fajservices.ae/#webpage",
+			"url": "https://www.fajservices.ae/",
+			"name": "FAJ | Installation, Repair and Maintenance Company in Dubai",
+			"description":
+				"FAJ, established in 2010, with experts in air conditioner, refrigeration, kitchen equipment and appliance installation, repair and maintenance services in Dubai.",
+			"isPartOf": { "@id": "https://www.fajservices.ae/#website" },
+			"about": { "@id": "https://www.fajservices.ae/#organization" },
+			"primaryImageOfPage": {
+				"@type": "ImageObject",
+				"url": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full",
 			},
-		},
-		{
-			"@type": "Review",
-			"@id":
-				"https://www.fajservices.ae/#review1",
-			itemReviewed: {
-				"@id":
-					"https://www.fajservices.ae/#organization",
-			},
-			reviewRating: {
-				"@type": "Rating",
-				ratingValue: "5",
-				bestRating: "5",
-			},
-			author: {
-				"@type": "Person",
-				name: "Bassam Sh",
-			},
-			reviewBody:
-				"I am very satisfied with their prompt, efficient and cordial service. The technician was professional, on time, responsive and reasonably priced.",
-		},
-		{
-			"@type": "Review",
-			"@id":
-				"https://www.fajservices.ae/#review2",
-			itemReviewed: {
-				"@id":
-					"https://www.fajservices.ae/#organization",
-			},
-			reviewRating: {
-				"@type": "Rating",
-				ratingValue: "5",
-				bestRating: "5",
-			},
-			author: {
-				"@type": "Person",
-				name: "Laura Terrero González",
-			},
-			reviewBody:
-				"I am very satisfied with their services. They are professional, easy to communicate with, effective, clean and reasonably priced.",
-		},
-		{
-			"@type": "Review",
-			"@id":
-				"https://www.fajservices.ae/#review3",
-			itemReviewed: {
-				"@id":
-					"https://www.fajservices.ae/#organization",
-			},
-			reviewRating: {
-				"@type": "Rating",
-				ratingValue: "5",
-				bestRating: "5",
-			},
-			author: {
-				"@type": "Person",
-				name: "Abdullah Kiani",
-			},
-			reviewBody:
-				"My AC was not cooling properly. The FAJ technician provided clean, efficient and professional service.",
-		},
-		{
-			"@type": "Review",
-			"@id":
-				"https://www.fajservices.ae/#review4",
-			itemReviewed: {
-				"@id":
-					"https://www.fajservices.ae/#organization",
-			},
-			reviewRating: {
-				"@type": "Rating",
-				ratingValue: "5",
-				bestRating: "5",
-			},
-			author: {
-				"@type": "Person",
-				name: "Usman Ali",
-			},
-			reviewBody:
-				"FAJ did a great job fixing our fridge and washing machine. The technician arrived on time and completed the work professionally.",
-		},
-		{
-			"@type": "Review",
-			"@id":
-				"https://www.fajservices.ae/#review5",
-			itemReviewed: {
-				"@id":
-					"https://www.fajservices.ae/#organization",
-			},
-			reviewRating: {
-				"@type": "Rating",
-				ratingValue: "5",
-				bestRating: "5",
-			},
-			author: {
-				"@type": "Person",
-				name: "Dunja Lazović",
-			},
-			reviewBody:
-				"Fast and reliable service. Our washing machine was assessed, repaired and returned promptly.",
+			"inLanguage": "en",
 		},
 	],
 };
 
-const Home = ({}) => {
+const Home = () => {
 	
 
 	return (
 		<>
 			<>
-<script type="application/ld+json">
-					{JSON.stringify(schemaData)}
-				</script>
+<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(schemaData) }} />
 </>
 
 			<main className="homepage">

@@ -5,7 +5,7 @@ import {
   ScrollSlide,
   ScrollZoomText,
 } from "../Animations/ScrollAnimation";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 function renderSafeText(val) {
   if (val === null || val === undefined) return null;
@@ -17,6 +17,7 @@ function renderSafeText(val) {
 }
 
 function SectionHeader({ content, light = false, headingLevel = 2 }) {
+  const toTitleCase = usePageHeadingFormatter();
   if (!content?.title) return null;
 
   const Heading = `h${headingLevel}`;

@@ -1,8 +1,7 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
-
-import { memo } from "react";
+import { memo, useState } from "react";
 import Link from "next/link";
 import { ScrollSlide } from "../Animations/ScrollAnimation";
 import SectionHeader from "./SectionHeader";
@@ -146,11 +145,20 @@ function Paragraphs({ paragraphs }) {
 function TwoColumnInfoSection({
   content,
   tone = "white",
+  columns,
   showCta,
   cta,
   contact,
 }) {
+  const toTitleCase = usePageHeadingFormatter();
+  const [activeTab, setActiveTab] = useState(0);
+
   if (!content) return null;
+
+  const tabs = Array.isArray(content.tabs) ? content.tabs : [];
+  const activeCards = tabs.length
+    ? tabs[activeTab]?.cards || []
+    : content.cards || [];
 
   const hasExplicitShowCta = typeof showCta === "boolean";
   const isCtaEnabled = hasExplicitShowCta
@@ -214,9 +222,11 @@ function TwoColumnInfoSection({
   const showAnyCta = isCtaEnabled && (hasPhone || hasWhatsapp);
 
   const containerClass =
-    content.containerWidth === "wide" || content.wide === true || !content.cards?.length
+    content.containerWidth === "wide" || content.wide === true || !activeCards.length
       ? "service-landing__container"
       : "service-landing__narrow";
+
+  const gridCols = columns || content?.columns;
 
   return (
     <section className={`service-landing__section is-${tone}`}>
@@ -229,9 +239,37 @@ function TwoColumnInfoSection({
           </div>
         )}
 
-        {content.cards?.length > 0 && (
-          <div className="service-landing__info-grid">
-            {content.cards.map((card, index) => {
+        {tabs.length > 0 && (
+          <div className="service-landing__info-tabs" role="tablist">
+            {tabs.map((tab, tabIndex) => {
+              const isSelected = activeTab === tabIndex;
+              return (
+                <button
+                  key={tab.title || tabIndex}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  className={`service-landing__info-tab${isSelected ? " is-active" : ""}`}
+                  onClick={() => setActiveTab(tabIndex)}
+                >
+                  {tab.title}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {activeCards.length > 0 && (
+          <div
+            className={`service-landing__info-grid${
+              gridCols === "three" || gridCols === 3
+                ? " is-three-cols"
+                : gridCols === "one" || gridCols === 1
+                ? " is-single-col"
+                : ""
+            }`}
+          >
+            {activeCards.map((card, index) => {
               const isFeatured =
                 card.featured === true ||
                 card.variant === "featured" ||
@@ -280,6 +318,8 @@ function TwoColumnInfoSection({
                       bullets={card.bullets}
                       columns={card.bulletColumns}
                     />
+
+                    <Paragraphs paragraphs={card.footerParagraphs} />
 
                     {card.sections?.map((section, sectionIndex) => (
                       <div

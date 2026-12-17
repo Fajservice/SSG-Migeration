@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter, useReferenceHeadings } from "./PageHeadingContext";
 
 
 import { memo, useState } from "react";
@@ -141,6 +141,9 @@ function AnswerContent({ answer }) {
 }
 
 function AccordionSection({ content, contact, tone = "soft" }) {
+  const toTitleCase = usePageHeadingFormatter();
+  const referenceHeadings = useReferenceHeadings();
+  const CtaHeading = referenceHeadings ? "h4" : "div";
 	const [activeIndex, setActiveIndex] = useState(0);
 
 	const faqList = content?.items || content?.faqs || [];
@@ -180,7 +183,7 @@ function AccordionSection({ content, contact, tone = "soft" }) {
 								<span className="service-landing__faq-cta-eyebrow">
 									{cta.eyebrow}
 								</span>
-								<div role="heading" aria-level="3" className="service-landing__faq-cta-title">{toTitleCase(cta.title)}</div>
+								<CtaHeading role={referenceHeadings ? undefined : "heading"} aria-level={referenceHeadings ? undefined : "3"} className="service-landing__faq-cta-title">{toTitleCase(cta.title)}</CtaHeading>
 
 								<div className="service-landing__faq-cta-contacts">
 									<a
@@ -267,7 +270,7 @@ function AccordionSection({ content, contact, tone = "soft" }) {
 											aria-expanded={isOpen}
 											onClick={() => setActiveIndex(isOpen ? -1 : index)}
 										>
-											<span>{question}</span>
+											<span>{referenceHeadings ? toTitleCase(question) : question}</span>
 											<span aria-hidden="true">{isOpen ? "\u2212" : "+"}</span>
 										</button>
 									</h3>

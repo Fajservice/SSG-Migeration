@@ -14,7 +14,7 @@ import WhatsAppIcon from "./WhatsAppIcon";
 import CallNowButton from "../Buttons/CallNowButton";
 import WhatsappIconButton from "../Buttons/WhatsappIconButton";
 import ServiceIcon from "./ServiceIcon";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 function renderHighlightIcon(type) {
   switch (type) {
@@ -303,6 +303,7 @@ function AboutHeroSection({
   showWhatsapp,
   cta,
 }) {
+  const toTitleCase = usePageHeadingFormatter();
   const [failedSources, setFailedSources] = useState(() => new Set());
 
   if (!content) return null;

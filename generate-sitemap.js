@@ -37,6 +37,8 @@ const urls = [
   { loc: "/services/air-conditioning-repair/ac-service/", priority: "0.90" },
   { loc: "/services/air-conditioning-repair/ac-annual-maintenance-contract/" },
 
+  { loc: "/services/home-appliances-repair/air-purifier-and-humidifier/" },
+  { loc: "/services/home-appliances-repair/garment-steamer/" },
   { loc: "/services/home-appliances-repair/", priority: "0.90" },
   { loc: "/services/home-appliances-repair/appliances-repair-service/", priority: "0.90" },
   { loc: "/services/home-appliances-repair/appliances-amc-service/" },

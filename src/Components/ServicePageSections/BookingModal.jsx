@@ -1,5 +1,5 @@
 "use client";
-import { toTitleCase } from "../../utils/titleCase";
+import { usePageHeadingFormatter } from "./PageHeadingContext";
 
 
 import { memo } from "react";
@@ -12,6 +12,7 @@ function BookingModal({
   selectedItem,
   bookingState,
 }) {
+  const toTitleCase = usePageHeadingFormatter();
   if (!open) return null;
 
   return (
@@ -32,7 +33,7 @@ function BookingModal({
           type="button"
           className="service-landing__modal-close"
           onClick={onClose}
-          aria-label={content.modal.closeLabel}
+          aria-label={content.modal?.closeLabel || "Close booking form"}
         >
           {"\u00D7"}
         </button>
@@ -44,11 +45,11 @@ function BookingModal({
         <h2 id="page-booking-modal-title">
           {toTitleCase(selectedItem || content.defaultService)}
         </h2>
-        <p>{content.modal.description}</p>
+        <p>{content.modal?.description || content.description}</p>
         <BookingForm
           content={content}
           {...bookingState}
-          submitLabel={content.modal.submitLabel}
+          submitLabel={content.modal?.submitLabel || content.submitLabel}
           prefix="modal-booking"
         />
       </section>
