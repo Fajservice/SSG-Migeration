@@ -48,6 +48,7 @@ export function buildBreadcrumbNode(breadcrumbs = [], pageUrl) {
   return {
     "@type": "BreadcrumbList",
     "@id": `${normalizedPageUrl}#breadcrumb`,
+    name: safeCrumbs.at(-1)?.name ? `${formatSchemaText(safeCrumbs.at(-1).name)} Breadcrumb` : "Breadcrumb",
     itemListElement: safeCrumbs.map((crumb, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -190,21 +191,19 @@ export function buildServicesHubSchema({ seo, services = [] }) {
         isPartOf: { "@id": WEBSITE_ID },
         about: { "@id": ORG_ID },
         breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
-        mainEntity: { "@id": `${pageUrl}#services` },
+        mainEntity: { "@id": `${pageUrl}#catalog` },
         inLanguage: seo?.language || "en",
       },
       buildBreadcrumbNode(breadcrumbs, pageUrl),
       {
-        "@type": "ItemList",
-        "@id": `${pageUrl}#services`,
+        "@type": "OfferCatalog",
+        "@id": `${pageUrl}#catalog`,
         name: "FAJ repair and maintenance services in Dubai",
-        numberOfItems: validServices.length,
-        itemListElement: validServices.map((item, index) => {
+        itemListElement: validServices.map((item) => {
           const itemUrl = toAbsoluteUrl(item.btnLink);
           return {
-            "@type": "ListItem",
-            position: index + 1,
-            item: {
+            "@type": "Offer",
+            itemOffered: {
               "@type": "Service",
               "@id": `${itemUrl}#service`,
               name: item.title,
@@ -297,13 +296,17 @@ export function buildSubServiceSchema({
     "@id": `${pageUrl}#service`,
     name: service.name || seo?.title || "",
     serviceType: service.serviceType || service.name || "",
-    ...(service.category ? { category: service.category } : {}),
+    ...(parentServiceUrl
+      ? {
+          category: { "@id": `${toAbsoluteUrl(parentServiceUrl)}#service` },
+          isRelatedTo: { "@id": `${toAbsoluteUrl(parentServiceUrl)}#service` },
+        }
+      : service.category
+        ? { category: service.category }
+        : {}),
     description: service.description || seo?.description || "",
     url: pageUrl,
     provider: { "@id": ORG_ID },
-    ...(parentServiceUrl
-      ? { isRelatedTo: { "@id": `${toAbsoluteUrl(parentServiceUrl)}#service` } }
-      : {}),
     areaServed: { "@type": "City", name: "Dubai", sameAs: "https://en.wikipedia.org/wiki/Dubai" },
     providerMobility: "dynamic",
     availableChannel: {

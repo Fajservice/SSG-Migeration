@@ -25,6 +25,7 @@
       "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full",
       "telephone": "+971 4 330 0002",
       "email": "info@fajservices.ae",
+      "priceRange": "$$",
       "foundingDate": "2010",
       "address": {
         "@type": "PostalAddress",
