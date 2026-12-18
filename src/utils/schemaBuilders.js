@@ -286,6 +286,8 @@ export function buildSubServiceSchema({
   pricingItems = [],
   faqs = [],
   video,
+  areas = [],
+  brands = [],
   inLanguage = seo?.language || "en",
 }) {
   const pageUrl = toAbsoluteUrl(seo?.url);
@@ -307,7 +309,21 @@ export function buildSubServiceSchema({
     description: service.description || seo?.description || "",
     url: pageUrl,
     provider: { "@id": ORG_ID },
-    areaServed: { "@type": "City", name: "Dubai", sameAs: "https://en.wikipedia.org/wiki/Dubai" },
+    areaServed: Array.isArray(areas) && areas.length > 0
+      ? areas.map(area => ({
+          "@type": "Place",
+          name: area.name,
+          ...(area.url ? { "@id": `${toAbsoluteUrl(area.url)}#place`, url: toAbsoluteUrl(area.url) } : {}),
+          containedInPlace: { "@type": "City", name: "Dubai", sameAs: "https://en.wikipedia.org/wiki/Dubai" },
+        }))
+      : { "@type": "City", name: "Dubai", sameAs: "https://en.wikipedia.org/wiki/Dubai" },
+    ...(Array.isArray(brands) && brands.length > 0 ? {
+      brand: brands.map(brand => ({
+        "@type": "Brand",
+        name: typeof brand === "string" ? brand : brand.name,
+        ...(brand?.url ? { "@id": `${toAbsoluteUrl(brand.url)}#brand`, url: toAbsoluteUrl(brand.url) } : {}),
+      })),
+    } : {}),
     providerMobility: "dynamic",
     availableChannel: {
       "@type": "ServiceChannel",

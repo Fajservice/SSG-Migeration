@@ -20,7 +20,7 @@ const getImageSrc = (imgPath) => {
   }
   return `${CDN}/${imgPath}/${variant}`;
 };
-const Orphan = ({}) => {
+const Orphan = () => {
     // For SEO
     
     
@@ -352,7 +352,7 @@ const Orphan = ({}) => {
                             <li><a href="https://www.fajservices.ae/blog/dubai-heatwave-tips-ac-importance/">Dubai Heatwave Tips: The Importance of AC in the UAE</a></li>
                             <li><a href="https://www.fajservices.ae/blog/humidifier-vs-dehumidifier-what-do-you-need-for-better-air-quality/">Humidifier vs. Dehumidifier: What Do You Need for Better Air Quality?</a></li>
                             <li><a href="https://www.fajservices.ae/blog/the-ultimate-guide-to-refrigerator-temperature-for-food-medicines-safety/">The Ultimate Guide to Refrigerator Temperature for Food & Medicines Safety</a></li>
-                            <li><a href="https://www.fajservices.ae/blog/the-ultimate-guide-to-refrigerator-repair-protect-your-familys-health-with-proper-cooling/">The Ultimate Guide to Refrigerator Repair: Protect Your Family's Health with Proper Cooling</a></li>
+                            <li><a href="https://www.fajservices.ae/blog/the-ultimate-guide-to-refrigerator-repair-protect-your-familys-health-with-proper-cooling/">The Ultimate Guide to Refrigerator Repair: Protect Your Family&apos;s Health with Proper Cooling</a></li>
                             <li><a href="https://www.fajservices.ae/blog/best-temperature-setting-for-restaurants-display-fridges-and-chillers-understanding-restaurant-refrigeration-temperature/">Best Temperature Setting for Restaurants: Display Fridges and Chillers - Understanding Restaurant Refrigeration Temperature</a></li>
                             <li><a href="https://www.fajservices.ae/blog/the-ultimate-guide-to-data-center-temperature-best-temperature-setting-for-data-center-server-rooms/">The Ultimate Guide to Data Center Temperature: Best Temperature Setting for Data Center Server Rooms</a></li>
                             <li><a href="https://www.fajservices.ae/blog/cake-storage-temperature-guide-best-temperature-for-fresh-cakes/">Cake Storage Temperature Guide: Best Temperature for Fresh Cakes</a></li>
@@ -370,7 +370,7 @@ const Orphan = ({}) => {
                             <li><a href="https://www.fajservices.ae/blog/how-an-annual-ac-maintenance-contract-saves-you-money/">How an Annual AC Maintenance Contract Saves You Money</a></li>
                             <li><a href="https://www.fajservices.ae/blog/best-ac-maintenance-tips-for-the-hot-summer-in-dubai-2026/">Best AC Maintenance Tips for the Hot Summer in Dubai 2026</a></li>
                             <li><a href="https://www.fajservices.ae/blog/how-to-survive-the-hottest-summer-in-uae-dubai-2026/">How to Survive the Hottest Summer in UAE (Dubai) 2026</a></li>
-                            <li><a href="https://www.fajservices.ae/blog/ac-repair-maintenance-difference/">AC Repair vs. Maintenance: What's the Difference?</a></li>
+                            <li><a href="https://www.fajservices.ae/blog/ac-repair-maintenance-difference/">AC Repair vs. Maintenance: What&apos;s the Difference?</a></li>
                             <li><a href="https://www.fajservices.ae/blog/gree-ac-wifi-setup/">Gree AC WiFi Setup</a></li>
                             <li><a href="https://www.fajservices.ae/blog/how-to-clean-daikin-ac-indoor-unit/">How to Clean Daikin AC Indoor Unit</a></li><li><a href="https://www.fajservices.ae/blog/a-complete-guide-on-washing-machine-service/">A Complete Guide on Washing Machine Service</a></li>
                             <li><a href="https://www.fajservices.ae/blog/what-is-an-ac-filter-a-complete-guide-2026/">What is an AC Filter? A Complete Guide 2026</a></li>
@@ -393,12 +393,12 @@ const Orphan = ({}) => {
                             <li><a href="https://www.fajservices.ae/blog/extend-ac-lifespan-tips/">Tips for Extending the Lifespan of Your AC Unit</a></li>
                             <li><a href="https://www.fajservices.ae/blog/how-to-set-ac-temperature-for-cooling/">Learn How To Set AC Temperature For Cooling: Stay Cool, Save Energy</a></li>
                             <li><a href="https://www.fajservices.ae/faqs/">FAQ | Frequently Asked Questions Services Home & Commercial</a></li>
-                            <li><a href="https://www.fajservices.ae/testimonials/">Testimonials: Our Client's Experiences | FAJ Technical Dubai</a></li>
+                            <li><a href="https://www.fajservices.ae/testimonials/">Testimonials: Our Client&apos;s Experiences | FAJ Technical Dubai</a></li>
                             <li><a href="https://www.fajservices.ae/blog/how-to-clean-ac-filter-for-all-types-a-step-by-step-guide/">How to Clean AC Filter for all Types: A Step-by-Step Guide</a></li>
                             <li><a href="https://www.fajservices.ae/blog/the-gas-cooker-a-reliable-appliance-for-modern-kitchens/">The Gas Cooker: A Reliable Appliance for Modern Kitchens</a></li>
                             <li><a href="https://www.fajservices.ae/orphan/">Trusted Home & Commercial Appliance Repair in Dubai</a></li>
                             <li><a href="https://www.fajservices.ae/blog/safe-successful-kitchen-appliance-installation/">How to Ensure a Safe, Successful Installation and Upgradation of Kitchen Appliances</a></li>
-                            <li><a href="https://www.fajservices.ae/blog/its-time-for-an-ac-cleaning/">Don't Ignore These Warning Signs! it's Time for an AC Cleaning</a></li>
+                            <li><a href="https://www.fajservices.ae/blog/its-time-for-an-ac-cleaning/">Don&apos;t Ignore These Warning Signs! it&apos;s Time for an AC Cleaning</a></li>
                             <li><a href="https://www.fajservices.ae/blog/how-to-choose-a-reliable-technical-service-provider-uae/">How to Choose a Reliable Technical Service Provider in the UAE</a></li>
                             <li><a href="https://www.fajservices.ae/about-us/">Our Story: About us | Who We Are | FAJ Technical Services L.L.C</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-beach-residence/">Best AC Maintenance & Repair in Jumeirah Beach Residence Near</a></li>
@@ -407,6 +407,7 @@ const Orphan = ({}) => {
                             <li><a href="https://www.fajservices.ae/blog/portable-air-conditioners-guide-2024/">The Ultimate Guide to Portable Air Conditioners</a></li>
                             <li><a href="https://www.fajservices.ae/blog/ac-maintenance-cost-guide-dubai/">AC Maintenance Cost Guide in Dubai: Everything You Need to Know</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/discovery-gardens/">Best AC Repair & AC Maintenance Servicing in Discovery Gardens</a></li>
+                            <li><a href="/services/home-appliances-repair/garment-steamer/">Garment Steamer Repair in Dubai</a></li>
                         </ul>
                     </div>
                 </div>

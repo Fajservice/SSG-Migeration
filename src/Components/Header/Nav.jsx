@@ -102,7 +102,6 @@ const navItems = [
           { path: '/services/home-appliances-repair/robot-vacuum-cleaner-repair/', label: 'Vacuum Cleaner Repair', icon: <NavIcons.VacuumIcon /> },
           { path: '/services/home-appliances-repair/small-home-appliances-service-center-in-dubai/', label: 'Small Appliances Repair', icon: <NavIcons.SmallApplianceIcon /> },
           { path: '/services/home-appliances-repair/air-purifier-and-humidifier/', label: 'Air Purifier & Humidifier Repair', icon: <NavIcons.AirPurifierIcon /> },
-          { path: '/services/home-appliances-repair/garment-steamer/', label: 'Garment Steamer Repair', icon: <NavIcons.SmallApplianceIcon /> },
           { path: '/services/home-appliances-repair/washing-machine-repair-service-dubai/', label: 'Washing Machine Repair', icon: <NavIcons.WashingMachineIcon /> },
           { path: '/services/home-appliances-repair/built-in-appliances-repair-service/', label: 'Integrated Appliance Repair', icon: <NavIcons.IntegeratedApplianceIcon /> },
           { path: '/services/home-appliances-repair/appliances-repair-service/', label: 'Free Standing Appliance Repair', icon: <NavIcons.FreestandApplianceIcon /> },

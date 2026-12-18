@@ -6,6 +6,7 @@ import homeSchema from "./home-schema.json";
 import schemaDetails from "./schema-details.json";
 import videoPaths from "./schema-video-paths.json";
 import { schemaDate } from "../utils/schemaDates";
+import { subServiceCoverage } from "./sub-service-coverage";
 import servicesPageData from "../data/servicesPageData";
 import { SERVICE_LINES, SERVICE_LINE_BY_PATH } from "../data/serviceHierarchy";
 import contactFaqData from "../data/contactFaqData";
@@ -135,6 +136,7 @@ export async function getPageStructuredData(path) {
   const pricingItems = data.pricing?.items || data.pricingData?.items || [];
   const shared = { seo, service, parentServiceUrl, pricingItems, faqs };
   const lineConfig = SERVICE_LINE_BY_PATH[path];
+  let hasSubServiceAreas = false;
   let schema;
   if (path.endsWith("/coverage-area/")) {
     const areas = linkedItems(data.serviceAreas || data.serviceAreasData || data.coverageDirectory || data.coverage);
@@ -154,11 +156,13 @@ export async function getPageStructuredData(path) {
     const lineService = lineConfig ? { ...service, name: lineConfig.name, serviceType: lineConfig.serviceType } : service;
     schema = buildServiceLineHubSchema({ seo, service: lineService, subServices, faqs });
   } else {
-    schema = buildSubServiceSchema(shared);
+    const coverage = subServiceCoverage(path);
+    hasSubServiceAreas = coverage.areas.length > 0;
+    schema = buildSubServiceSchema({ ...shared, ...coverage });
   }
   const serviceNode = schema["@graph"].find(node => node["@type"] === "Service");
   if (serviceNode) {
-    if (source.areaServed?.length) serviceNode.areaServed = source.areaServed.map(name => typeof name === "string" ? { "@type": "City", name } : name);
+    if (!hasSubServiceAreas && source.areaServed?.length) serviceNode.areaServed = source.areaServed.map(name => typeof name === "string" ? { "@type": "City", name } : name);
     const image = source.image || source.openGraph?.image;
     if (image && /^https?:\/\//.test(image)) {
       const url = new URL(image);
