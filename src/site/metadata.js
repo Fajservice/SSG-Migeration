@@ -45,7 +45,8 @@ export function toMetadata(tags) {
 export async function getPageMetadata(path) {
   const loadMetadata = metadataLoaders[path];
   if (loadMetadata) {
-    const { default: { seo } } = await loadMetadata();
+    const { default: data } = await loadMetadata();
+    const seo = data.seo || data.seoData;
 
     return toMetadata({
       title: seo.title,
@@ -57,12 +58,12 @@ export async function getPageMetadata(path) {
       "og:type": "website",
       "og:title": seo.title,
       "og:description": seo.description,
-      "og:url": seo.url,
-      "og:image": seo.image,
+      "og:url": seo.url || seo.canonical,
+      "og:image": seo.image || seo.openGraph?.image,
       "twitter:card": "summary_large_image",
       "twitter:title": seo.title,
       "twitter:description": seo.description,
-      "twitter:image": seo.image,
+      "twitter:image": seo.image || seo.openGraph?.image,
     });
   }
   return toMetadata(legacyMetadata[path] ?? {});

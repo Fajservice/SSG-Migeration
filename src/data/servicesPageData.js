@@ -3,17 +3,13 @@
 // ==========================================================================
 
 export const seoData = {
-  title: "Refrigeration, AIr Conditioning, Kitchen Equipment Maintenance Company",
+  title: "Refrigeration, Air Conditioning, Kitchen Equipment Maintenance Company",
   description:
     "FAJ offering the best maintenance services in Dubai since 2010. We provide services for HVAC, appliances, refrigeration, equipment, and AMC contracts.",
   author: "FAJ Technical Services L.L.C",
   keywords: "HVAC maintenance company Dubai, appliance repair Dubai, refrigeration repair Dubai",
   url: "https://www.fajservices.ae/services/",
   image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/services/hero-services/public",
-  rating: {
-    ratingValue: "4.9",
-    reviewCount: "3500",
-  },
   breadcrumbs: [
     { name: "Home", url: "https://www.fajservices.ae/" },
     { name: "Services", url: "https://www.fajservices.ae/services/" },

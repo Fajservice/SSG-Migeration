@@ -1,3 +1,4 @@
+import PageStructuredData from "./PageStructuredData";
 import { notFound } from "next/navigation";
 import { getPageMetadata } from "./metadata";
 import { pageLoaders } from "./page-loaders";
@@ -21,7 +22,7 @@ async function catalogPath(params, prefix = "") {
 export async function catalogPage(params, prefix) {
   const path = await catalogPath(params, prefix);
   const { default: Page } = await pageLoaders[path]();
-  return <Page />;
+  return <><PageStructuredData path={path} /><Page /></>;
 }
 
 export async function catalogMetadata(params, prefix) {

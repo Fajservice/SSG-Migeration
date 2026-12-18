@@ -1,7 +1,6 @@
 "use client";
 
 import { memo } from "react";
-import { serializeJsonLd } from "../utils/serializeJsonLd";
 
 
 import HomeHero from "../Components/Hero/HomeHero";
@@ -25,35 +24,13 @@ import { clientTestimonialsData } from "../Components/ClientTestimonials/clientT
 import CalloutSection from "../Components/CalloutSection/CalloutSection";
 import { calloutSectionData } from "../Components/CalloutSection/calloutSectionData";
 
-const schemaData = {
-	"@context": "https://schema.org",
-	"@graph": [
-		{
-			"@type": "WebPage",
-			"@id": "https://www.fajservices.ae/#webpage",
-			"url": "https://www.fajservices.ae/",
-			"name": "FAJ | Installation, Repair and Maintenance Company in Dubai",
-			"description":
-				"FAJ, established in 2010, with experts in air conditioner, refrigeration, kitchen equipment and appliance installation, repair and maintenance services in Dubai.",
-			"isPartOf": { "@id": "https://www.fajservices.ae/#website" },
-			"about": { "@id": "https://www.fajservices.ae/#organization" },
-			"primaryImageOfPage": {
-				"@type": "ImageObject",
-				"url": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full",
-			},
-			"inLanguage": "en",
-		},
-	],
-};
+
 
 const Home = () => {
 	
 
 	return (
 		<>
-			<>
-<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(schemaData) }} />
-</>
 
 			<main className="homepage">
 				<HomeHero />

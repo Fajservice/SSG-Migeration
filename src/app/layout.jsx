@@ -10,7 +10,7 @@ import { PopupProvider } from "../Components/PopupContext";
 import { analytics } from "../site/analytics";
 import organization from "../site/organization.json";
 import { siteOrigin } from "../site/metadata";
-import { serializeJsonLd } from "../utils/serializeJsonLd";
+import JsonLd from "../Components/Common/JsonLd";
 import ImageConnectionHint from "../Components/Common/ImageConnectionHint";
 
 const archivo = Archivo({
@@ -32,7 +32,7 @@ export default function RootLayout({ children }) {
         <ImageConnectionHint />
       </head>
       <body>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(organization) }} />
+        <JsonLd data={organization} />
         <Script id="faj-analytics" strategy="afterInteractive">{analytics}</Script>
         <PopupProvider>
           <Main>{children}</Main>

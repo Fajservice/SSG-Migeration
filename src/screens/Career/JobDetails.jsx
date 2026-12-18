@@ -1,5 +1,8 @@
 
 import { toTitleCase } from "../../utils/titleCase";
+import JsonLd from "../../Components/Common/JsonLd";
+import { buildSimplePageSchema } from "../../utils/schemaBuilders";
+import { getJobStructuredData } from "../../site/job-structured-data";
 
 import Link from "next/link";
 import Breadcrumb from "../../Components/Common/BreadCumb";
@@ -12,41 +15,27 @@ import "./css/career.css";
 const JobDetails = ({ job }) => {
   const canonical = `https://www.fajservices.ae/career/${job.slug}/`;
 
-  const jobPostingSchema = job.datePosted
-    ? {
-        "@context": "https://schema.org",
-        "@type": "JobPosting",
-        title: job.title,
-        description: job.summary,
-        datePosted: job.datePosted,
-        ...(job.validThrough ? { validThrough: job.validThrough } : {}),
-        employmentType: job.employmentType,
-        hiringOrganization: {
-          "@type": "Organization",
-          name: "FAJ Technical Services L.L.C",
-          sameAs: "https://www.fajservices.ae/",
-        },
-        jobLocation: {
-          "@type": "Place",
-          address: {
-            "@type": "PostalAddress",
-            addressLocality: "Dubai",
-            addressCountry: "AE",
-          },
-        },
-        url: canonical,
-      }
-    : null;
+  const jobPostingSchema = getJobStructuredData(job);
+  const schema = buildSimplePageSchema({
+    seo: {
+      title: job.title + " Job in Dubai | FAJ Careers",
+      description: job.summary,
+      url: canonical,
+      breadcrumbs: [
+        { name: "Home", url: "https://www.fajservices.ae/" },
+        { name: "Careers", url: "https://www.fajservices.ae/career/" },
+        { name: job.title, url: canonical },
+      ],
+    },
+  });
+  if (jobPostingSchema) {
+    schema["@graph"].push(jobPostingSchema);
+    schema["@graph"][0].mainEntity = { "@id": jobPostingSchema["@id"] };
+  }
 
   return (
     <>
-      <>
-{jobPostingSchema && (
-          <script type="application/ld+json">
-            {JSON.stringify(jobPostingSchema)}
-          </script>
-        )}
-</>
+      <JsonLd data={schema} />
 
       <PageHero
         eyebrow={job.department}

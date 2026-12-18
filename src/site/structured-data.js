@@ -1,0 +1,188 @@
+import { cache } from "react";
+import { metadataLoaders } from "./metadata-loaders";
+import legacyMetadata from "./legacy-metadata.json";
+import paths from "./service-paths.json";
+import homeSchema from "./home-schema.json";
+import schemaDetails from "./schema-details.json";
+import videoPaths from "./schema-video-paths.json";
+import { schemaDate } from "../utils/schemaDates";
+import servicesPageData from "../data/servicesPageData";
+import contactFaqData from "../data/contactFaqData";
+import { formatSchemaText } from "../utils/schemaText";
+import {
+  SITE_ORIGIN, buildAboutPageSchema, buildAreaPageSchema, buildBlogPostSchema,
+  buildBrandHubSchema, buildBrandPageSchema, buildContactPageSchema,
+  buildCoverageAreaHubSchema, buildServiceLineHubSchema, buildServicesHubSchema,
+  buildSimplePageSchema, buildStandaloneFaqPageSchema, buildSubServiceSchema, buildVideoNode,
+} from "../utils/schemaBuilders";
+import acFaqs from "../../public/data/AcData/AcFaqs/AcRepairFaqs.json";
+import washingFaqs from "../../public/data/HomeAppData/FAQs/WashingmachineRepairServiceFaqs.json";
+import refrigeratorFaqs from "../../public/data/HomeAppData/FAQs/HomeappRefrigeratorServicefaqs.json";
+import dishwasherFaqs from "../../public/data/HomeAppData/FAQs/DishwasherRepairFaqs.json";
+import vacuumFaqs from "../../public/data/HomeAppData/FAQs/VacuumCleanerHomeappFaqs.json";
+import coffeeFaqs from "../../public/data/coffeemachinesserviceFaqs.json";
+import plumbingFaqs from "../../public/data/PlumbingServiceFAQs.json";
+import electricalFaqs from "../../public/data/ElectricalServiceFAQs.json";
+import mepFaqs from "../../public/data/MepServiceFAQs.json";
+import commercialWasherFaqs from "../../public/data/CommercialLaundryEquipData/FAQs/CommercialWashingMachineRepairFaqs.json";
+import arabicAcFaqs from "../../public/data/AcData/AcFaqs/AcServiceInDubaiArabicDetailFaqs.json";
+import projects from "../../public/data/project2.json";
+
+const legacyFaqs = {
+  "/services/plumbing-services-in-dubai/": plumbingFaqs,
+  "/services/electrical-services-in-dubai/": electricalFaqs,
+  "/services/mep-services-in-dubai/": mepFaqs,
+  "/services/commercial-washing-machine-repair/": commercialWasherFaqs,
+  "/services/air-conditioning-repair/تصليح-مكيفات-الهواء-خدمة-وصيانة-دبي/": arabicAcFaqs,
+};
+
+function pageVideo(data, path) {
+  const video = data[videoPaths[path]];
+  if (!video) return null;
+  let videoId = video.videoId;
+  if (!videoId && video.videoUrl) {
+    try {
+      const url = new URL(video.videoUrl);
+      videoId = url.searchParams.get("v") || url.pathname.split("/").filter(Boolean).at(-1);
+    } catch { return null; }
+  }
+  if (!/^[\w-]{11}$/.test(videoId || "")) return null;
+  const verified = schemaDetails.videos[videoId] || {};
+  return buildVideoNode({
+    name: verified.name || video.title || video.frameTitle,
+    description: verified.description || video.description || video.paragraphs || video.lead,
+    uploadDate: schemaDate(verified.uploadDate || video.uploadDate),
+    thumbnailUrl: verified.thumbnailUrl || video.thumbnailUrl,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${videoId}`,
+  }, SITE_ORIGIN + path);
+}
+
+const abbreviations = new Set(["ac", "amc", "pcb", "mep", "jlt", "jbr", "jvc", "jvt", "dip", "difc", "lg", "aeg", "skm"]);
+function label(slug) {
+  return slug.split("-").map(word => abbreviations.has(word) ? word.toUpperCase() : word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+}
+
+export const getSchemaPageData = cache(async path => {
+  const module = metadataLoaders[path] ? await metadataLoaders[path]() : null;
+  return module?.default || {};
+});
+
+function breadcrumbs(path, seo) {
+  if (seo.breadcrumbs?.length) {
+    const seen = new Set();
+    // Older Near Me data repeats the current URL as both Dubai and the leaf.
+    return seo.breadcrumbs.filter((crumb, index, all) => {
+      const url = crumb.url || crumb.item;
+      if (all.slice(index + 1).some(next => (next.url || next.item) === url) || seen.has(url)) return false;
+      seen.add(url);
+      return true;
+    });
+  }
+  const segments = path.split("/").filter(Boolean);
+  const result = [{ name: "Home", url: `${SITE_ORIGIN}/` }];
+  segments.forEach((segment, index) => {
+    const parent = `/${segments.slice(0, index + 1).join("/")}/`;
+    if (parent === path || paths.includes(parent) || parent === "/services/") {
+      result.push({ name: index === segments.length - 1 ? seo.title : label(segment), url: SITE_ORIGIN + parent });
+    }
+  });
+  return result;
+}
+
+function linkedItems(section) {
+  const items = Array.isArray(section) ? section : section?.items || section?.cards || [];
+  return items.map(item => ({ name: item.name || item.title, url: item.href || item.url || item.btnLink || item.link }))
+    .filter(item => item.name && typeof item.url === "string" && !/^(#|tel:|javascript:)/.test(item.url));
+}
+
+export async function getPageStructuredData(path) {
+  if (path === "/") return homeSchema;
+  const data = await getSchemaPageData(path);
+  const legacy = legacyMetadata[path] || {};
+  const source = data.seo || data.seoData || legacy;
+  const seo = {
+    ...source,
+    title: source.title || data.hero?.title || label(path.split("/").filter(Boolean).at(-1)),
+    description: source.description || "",
+    url: SITE_ORIGIN + path,
+  };
+  seo.breadcrumbs = breadcrumbs(path, seo);
+  if (/[\u0600-\u06ff]/.test(path)) seo.language = "ar";
+  if (path === "/project/") seo.description = [...new Set(projects.map(item => formatSchemaText([item.title, item.desc])).filter(Boolean))].join(" ");
+  const sourceFaqs = legacyFaqs[path] || data.faqs?.items || data.faqs?.faqs || data.faqsData?.items || data.faqsData?.faqs || [];
+  // Keep visible content unchanged, but do not advertise unrelated pool FAQs
+  // as appliance/AC answers. Replacements can be added after editorial review.
+  const faqs = path.startsWith("/dubai/")
+    ? sourceFaqs.filter(item => !/\b(?:pool|pools|swimming)\b/i.test(formatSchemaText(item.answer || item.desc)))
+    : sourceFaqs;
+  if (path === "/services/") return buildServicesHubSchema({ seo: servicesPageData.seo, services: servicesPageData.services });
+  if (path === "/about-us/") return buildAboutPageSchema({ seo });
+  if (path === "/contact-us/") return buildContactPageSchema({ seo, faqs: contactFaqData.questions });
+  if (path === "/faqs/") return buildStandaloneFaqPageSchema({ seo, faqs: [...acFaqs, ...washingFaqs, ...refrigeratorFaqs, ...dishwasherFaqs, ...vacuumFaqs, ...coffeeFaqs] });
+  if (!path.startsWith("/services/") && !path.startsWith("/dubai/")) {
+    return buildSimplePageSchema({ seo, pageType: path === "/blogs/" ? "CollectionPage" : "WebPage" });
+  }
+
+  const segments = path.split("/").filter(Boolean);
+  const parentPath = path.startsWith("/services/") && segments.length > 2 ? `/${segments.slice(0, 2).join("/")}/` : null;
+  const parentServiceUrl = parentPath ? SITE_ORIGIN + parentPath : undefined;
+  const service = {
+    name: source.businessName || data.hero?.title || seo.title,
+    description: seo.description,
+    serviceType: source.serviceType || data.hero?.title || seo.title,
+  };
+  const pricingItems = data.pricing?.items || data.pricingData?.items || [];
+  const shared = { seo, service, parentServiceUrl, pricingItems, faqs };
+  let schema;
+  if (path.endsWith("/coverage-area/")) {
+    const areas = linkedItems(data.serviceAreas || data.serviceAreasData || data.coverageDirectory || data.coverage);
+    schema = buildCoverageAreaHubSchema({ seo, areas: areas.length ? areas : paths.filter(p => p.startsWith(path) && p !== path).map(p => ({ name: label(p.split("/").filter(Boolean).at(-1)), url: SITE_ORIGIN + p })), faqs });
+  } else if (path.includes("/coverage-area/")) {
+    schema = buildAreaPageSchema({ ...shared, area: source.area || { name: label(segments.at(-1)), city: "Dubai" } });
+  } else if (path.endsWith("/brands/")) {
+    schema = buildBrandHubSchema({ seo, brands: linkedItems(data.brandsDirectory || data.brands), faqs });
+  } else if (path.includes("/brands/")) {
+    // Long legacy brand slugs include the service; keep that out of Brand.name.
+    const slug = segments.at(-1).replace(/-(?:coffee-machine|washing-machine|home-appliance|repair|service).*$/, "");
+    schema = buildBrandPageSchema({ ...shared, brand: source.brand || { name: label(slug) } });
+  } else if (path.startsWith("/services/") && segments.length === 2 && paths.some(p => p.startsWith(path) && p !== path)) {
+    const subServices = [...linkedItems(data.primaryServices), ...linkedItems(data.services), ...linkedItems(data.specializedCategories)];
+    schema = buildServiceLineHubSchema({ seo, service, subServices, faqs });
+  } else {
+    schema = buildSubServiceSchema(shared);
+  }
+  const serviceNode = schema["@graph"].find(node => node["@type"] === "Service");
+  if (serviceNode) {
+    if (source.areaServed?.length) serviceNode.areaServed = source.areaServed.map(name => typeof name === "string" ? { "@type": "City", name } : name);
+    const image = source.image || source.openGraph?.image;
+    if (image && /^https?:\/\//.test(image)) {
+      const url = new URL(image);
+      // Some legacy metadata omits the Cloudflare account/image path.
+      if (url.hostname !== "imagedelivery.net" || url.pathname.split("/").filter(Boolean).length >= 3) serviceNode.image = url.href;
+    }
+  }
+  const videoNode = pageVideo(data, path);
+  if (videoNode) {
+    schema["@graph"].push(videoNode);
+    const pageNode = schema["@graph"].find(node => node["@id"] === `${new URL(seo.url).href}#webpage`);
+    if (pageNode) pageNode.video = { "@id": videoNode["@id"] };
+  }
+  return schema;
+}
+
+export function getBlogStructuredData(post, image) {
+  const url = `${SITE_ORIGIN}/blog/${post.slug}/`;
+  const faqs = [];
+  for (let i = 1; i <= 15; i += 1) {
+    if (post[`sec_faq_h3_${i}`] && post[`sec_faq_h3_p_${i}`]) faqs.push({ question: post[`sec_faq_h3_${i}`], answer: formatSchemaText(post[`sec_faq_h3_p_${i}`]) });
+  }
+  // The current blog data has dates like "2 Mar". Do not invent a publication year.
+  const verified = schemaDetails.blogDates[post.slug] || {};
+  const datePublished = schemaDate(verified.datePublished || post.datePublished);
+  const dateModified = schemaDate(verified.dateModified || post.dateModified);
+  return buildBlogPostSchema({
+    seo: { title: post.metatitle || post.title, description: post.metadesc || post.shortdesc, url, image, breadcrumbs: [{ name: "Home", url: `${SITE_ORIGIN}/` }, { name: "Blog", url: `${SITE_ORIGIN}/blogs/` }, { name: post.title, url }] },
+    post: { title: post.title, description: post.metadesc || post.shortdesc, image, url, datePublished, dateModified },
+    faqs,
+  });
+}

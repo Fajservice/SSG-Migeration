@@ -1,3 +1,4 @@
+import PageStructuredData from "./PageStructuredData";
 import { notFound } from "next/navigation";
 import CatalogScreen from "./CatalogScreen";
 import paths from "./service-paths.json";
@@ -19,7 +20,8 @@ async function servicePath(params) {
 }
 
 export async function servicePage(params) {
-  return <CatalogScreen path={await servicePath(params)} />;
+  const path = await servicePath(params);
+  return <><PageStructuredData path={path} /><CatalogScreen path={path} /></>;
 }
 
 export async function serviceMetadata(params) {

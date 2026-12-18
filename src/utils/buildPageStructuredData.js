@@ -1,97 +1,70 @@
-function formatAnswerText(ans) {
-  if (!ans) return "";
-  if (typeof ans === "string") {
-    return ans
-      .replace(/\\r\\n/g, "\n")
-      .replace(/\\n/g, "\n")
-      .replace(/<[^>]*>/g, "")
-      .trim();
-  }
-  if (Array.isArray(ans)) {
-    return ans
-      .map((block) => {
-        if (typeof block === "string") return block;
-        if (block?.type === "bullets" && Array.isArray(block.items)) {
-          return block.items.map((it) => `- ${it}`).join("\n");
-        }
-        if (block?.type === "numbered" && Array.isArray(block.items)) {
-          return block.items.map((it, i) => `${i + 1}. ${it}`).join("\n");
-        }
-        return block?.text || "";
-      })
-      .filter(Boolean)
-      .join("\n");
-  }
-  if (typeof ans === "object") {
-    if (ans.type === "bullets" && Array.isArray(ans.items)) {
-      return ans.items.map((it) => `- ${it}`).join("\n");
-    }
-    if (ans.type === "numbered" && Array.isArray(ans.items)) {
-      return ans.items.map((it, i) => `${i + 1}. ${it}`).join("\n");
-    }
-    return ans.text || "";
-  }
-  return String(ans);
-}
+import {
+  buildAreaPageSchema,
+  buildBrandPageSchema,
+  buildSubServiceSchema,
+  toAbsoluteUrl,
+} from "./schemaBuilders";
+
+export { formatSchemaText as formatAnswerText } from "./schemaText";
+import { formatSchemaText as formatAnswerText } from "./schemaText";
 
 export default function buildPageStructuredData({
   seo,
-  contact,
   faqItems = [],
+  pricingItems = [],
+  video,
 }) {
-  const graph = [
-    {
-      "@type": seo.schemaType || "LocalBusiness",
-      name: seo.businessName,
-      image: seo.image,
-      url: seo.url,
-      telephone: contact?.phoneDisplay || "+971 4 330 0002",
-      ...(seo.rating
-        ? {
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: String(seo.rating.ratingValue || "4.9"),
-              reviewCount: String(seo.rating.reviewCount || "3450"),
-              bestRating: String(seo.rating.bestRating || "5"),
-            },
-          }
-        : {}),
-      areaServed: seo.areaServed?.map((name) => ({
-        "@type": "City",
-        name,
-      })),
-      serviceType: seo.serviceType,
-    },
-  ];
+  if (!seo) return null;
 
-  if (faqItems.length) {
-    graph.push({
-      "@type": "FAQPage",
-      mainEntity: faqItems.map((item) => ({
-        "@type": "Question",
-        name: item.question || item.title,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: formatAnswerText(item.answer || item.desc || item.description),
-        },
-      })),
-    });
-  }
+  const pageUrl = toAbsoluteUrl(seo.url || seo.canonical || "/");
+  const normalizedFaqs = (Array.isArray(faqItems) ? faqItems : [])
+    .map((item) => ({
+      question: item?.question || item?.title || item?.name,
+      answer: formatAnswerText(item?.answer || item?.desc || item?.description || item?.text),
+    }))
+    .filter((item) => item.question && item.answer);
 
-  if (seo.breadcrumbs?.length) {
-    graph.push({
-      "@type": "BreadcrumbList",
-      itemListElement: seo.breadcrumbs.map((item, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        name: item.name,
-        item: item.url,
-      })),
-    });
-  }
+  const serviceType = Array.isArray(seo.serviceType)
+    ? seo.serviceType.join(", ")
+    : seo.serviceType || "";
 
-  return {
-    "@context": "https://schema.org",
-    "@graph": graph,
+  const baseService = {
+    name: seo.businessName || seo.title,
+    serviceType,
+    description: seo.description,
   };
+
+  if (seo.brand) {
+    return buildBrandPageSchema({
+      seo: { ...seo, url: pageUrl },
+      brand: typeof seo.brand === "string" ? { name: seo.brand } : seo.brand,
+      service: baseService,
+      parentServiceUrl: seo.parentServiceUrl,
+      catalogItems: seo.catalogItems || [],
+      pricingItems,
+      faqs: normalizedFaqs,
+    });
+  }
+
+  if (seo.area) {
+    return buildAreaPageSchema({
+      seo: { ...seo, url: pageUrl },
+      area: typeof seo.area === "string" ? { name: seo.area } : seo.area,
+      service: baseService,
+      parentServiceUrl: seo.parentServiceUrl,
+      catalogItems: seo.catalogItems || [],
+      pricingItems,
+      faqs: normalizedFaqs,
+    });
+  }
+
+  return buildSubServiceSchema({
+    seo: { ...seo, url: pageUrl },
+    service: baseService,
+    parentServiceUrl: seo.parentServiceUrl,
+    catalogItems: seo.catalogItems || [],
+    pricingItems,
+    faqs: normalizedFaqs,
+    video,
+  });
 }

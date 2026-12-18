@@ -1,3 +1,5 @@
+import JsonLd from "@/Components/Common/JsonLd";
+import { getBlogStructuredData } from "@/site/structured-data";
 import { notFound } from "next/navigation";
 import BlogDetailsPage from "@/screens/BlogDetailsPage";
 import { toMetadata, siteOrigin } from "@/site/metadata";
@@ -28,7 +30,7 @@ export async function generateMetadata({ params }) {
     title, description, canonical,
     author: "FAJ Technical Services L.L.C.",
     robots: "index, follow",
-    "og:type": "website",
+    "og:type": "article",
     "og:locale": "en_US",
     "og:title": title,
     "og:description": description,
@@ -43,5 +45,5 @@ export async function generateMetadata({ params }) {
 
 export default async function BlogPostPage({ params }) {
   const post = await postForParams(params);
-  return <BlogDetailsPage post={post} posts={blogPostSummaries.slice(0, 5)} />;
+  return <><JsonLd data={getBlogStructuredData(post, getCloudflareImageUrl(post.img, "large"))} /><BlogDetailsPage post={post} posts={blogPostSummaries.slice(0, 5)} /></>;
 }

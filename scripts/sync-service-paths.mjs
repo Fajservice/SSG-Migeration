@@ -35,6 +35,18 @@ const screens = [
   '',
 ].join("\n");
 await updateFile("../src/site/CatalogScreen.jsx", screens);
+// Only describe videos that the selected screen actually renders. Some page
+// data retains video sections that have been commented out in the screen.
+const videoPaths = {};
+for (const [path, load] of Object.entries(pageLoaders)) {
+  const screenPath = load.toString().match(/import\(["']([^"']+)["']\)/)?.[1];
+  if (!screenPath) continue;
+  const source = (await readFile(new URL(screenPath, new URL("../src/site/page-loaders.js", import.meta.url)), "utf8"))
+    .replace(/\{\/\*[\s\S]*?\*\/\}/g, "");
+  const field = source.match(/<EmbeddedVideoSection\b[^>]*\bcontent=\{pageData\.(video|videoData)\}/)?.[1];
+  if (field) videoPaths[path] = field;
+}
+await updateFile("../src/site/schema-video-paths.json", JSON.stringify(videoPaths, null, 2) + "\n");
 // Inventory the regenerated screen imports, including newly added routes.
 await import("./sync-style-inventory.mjs");
 await import("./sync-ac-service-styles.mjs");
