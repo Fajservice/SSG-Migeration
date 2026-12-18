@@ -7,6 +7,7 @@ import schemaDetails from "./schema-details.json";
 import videoPaths from "./schema-video-paths.json";
 import { schemaDate } from "../utils/schemaDates";
 import servicesPageData from "../data/servicesPageData";
+import { SERVICE_LINES, SERVICE_LINE_BY_PATH } from "../data/serviceHierarchy";
 import contactFaqData from "../data/contactFaqData";
 import { formatSchemaText } from "../utils/schemaText";
 import {
@@ -115,7 +116,7 @@ export async function getPageStructuredData(path) {
   const faqs = path.startsWith("/dubai/")
     ? sourceFaqs.filter(item => !/\b(?:pool|pools|swimming)\b/i.test(formatSchemaText(item.answer || item.desc)))
     : sourceFaqs;
-  if (path === "/services/") return buildServicesHubSchema({ seo: servicesPageData.seo, services: servicesPageData.services });
+  if (path === "/services/") return buildServicesHubSchema({ seo: servicesPageData.seo, services: SERVICE_LINES.map(line => ({ title: line.name, btnLink: line.path })) });
   if (path === "/about-us/") return buildAboutPageSchema({ seo });
   if (path === "/contact-us/") return buildContactPageSchema({ seo, faqs: contactFaqData.questions });
   if (path === "/faqs/") return buildStandaloneFaqPageSchema({ seo, faqs: [...acFaqs, ...washingFaqs, ...refrigeratorFaqs, ...dishwasherFaqs, ...vacuumFaqs, ...coffeeFaqs] });
@@ -133,6 +134,7 @@ export async function getPageStructuredData(path) {
   };
   const pricingItems = data.pricing?.items || data.pricingData?.items || [];
   const shared = { seo, service, parentServiceUrl, pricingItems, faqs };
+  const lineConfig = SERVICE_LINE_BY_PATH[path];
   let schema;
   if (path.endsWith("/coverage-area/")) {
     const areas = linkedItems(data.serviceAreas || data.serviceAreasData || data.coverageDirectory || data.coverage);
@@ -145,9 +147,12 @@ export async function getPageStructuredData(path) {
     // Long legacy brand slugs include the service; keep that out of Brand.name.
     const slug = segments.at(-1).replace(/-(?:coffee-machine|washing-machine|home-appliance|repair|service).*$/, "");
     schema = buildBrandPageSchema({ ...shared, brand: source.brand || { name: label(slug) } });
-  } else if (path.startsWith("/services/") && segments.length === 2 && paths.some(p => p.startsWith(path) && p !== path)) {
-    const subServices = [...linkedItems(data.primaryServices), ...linkedItems(data.services), ...linkedItems(data.specializedCategories)];
-    schema = buildServiceLineHubSchema({ seo, service, subServices, faqs });
+  } else if (lineConfig || (path.startsWith("/services/") && segments.length === 2 && paths.some(p => p.startsWith(path) && p !== path))) {
+    const subServices = lineConfig
+      ? lineConfig.subServices.map(sub => ({ name: sub.name, url: SITE_ORIGIN + sub.path }))
+      : [...linkedItems(data.primaryServices), ...linkedItems(data.services), ...linkedItems(data.specializedCategories)];
+    const lineService = lineConfig ? { ...service, name: lineConfig.name, serviceType: lineConfig.serviceType } : service;
+    schema = buildServiceLineHubSchema({ seo, service: lineService, subServices, faqs });
   } else {
     schema = buildSubServiceSchema(shared);
   }

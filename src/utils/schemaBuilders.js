@@ -60,7 +60,7 @@ export function buildBreadcrumbNode(breadcrumbs = [], pageUrl) {
 /**
  * Builds a FAQPage node from visible FAQ items.
  */
-export function buildFaqNode(faqItems = [], pageUrl, { standalone = false, seo } = {}) {
+export function buildFaqNode(faqItems = [], pageUrl, { standalone = false, seo, inLanguage } = {}) {
   const validFaqs = (Array.isArray(faqItems) ? faqItems : []).filter(
     (item) =>
       (item?.question || item?.title || item?.name) &&
@@ -102,6 +102,7 @@ export function buildFaqNode(faqItems = [], pageUrl, { standalone = false, seo }
 
   return {
     ...base,
+    ...(inLanguage ? { inLanguage } : {}),
     isPartOf: { "@id": `${normalizedPageUrl}#webpage` },
   };
 }
@@ -286,6 +287,7 @@ export function buildSubServiceSchema({
   pricingItems = [],
   faqs = [],
   video,
+  inLanguage = seo?.language || "en",
 }) {
   const pageUrl = toAbsoluteUrl(seo?.url);
   const offers = buildOffersFromPricing(pricingItems);
@@ -340,13 +342,13 @@ export function buildSubServiceSchema({
       isPartOf: { "@id": WEBSITE_ID },
       breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
       mainEntity: { "@id": `${pageUrl}#service` },
-      inLanguage: seo?.language || "en",
+      inLanguage,
     },
     buildBreadcrumbNode(seo?.breadcrumbs, pageUrl),
     serviceNode,
   ];
 
-  const faqNode = buildFaqNode(faqs, pageUrl);
+  const faqNode = buildFaqNode(faqs, pageUrl, { inLanguage });
   if (faqNode) graph.push(faqNode);
 
   const videoNode = buildVideoNode(video, pageUrl);
