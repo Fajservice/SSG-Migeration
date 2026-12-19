@@ -13,7 +13,7 @@ export const newsUpdatesData = {
       "/blogs/Refrigerator-Repair-Near-Me",
     imageSrcSet: "",
     imageSizes:
-      "(max-width: 767px) calc(100vw - 32px), (max-width: 1199px) calc(100vw - 48px), 58vw",
+      "(max-width: 600px) calc(100vw - 32px), (max-width: 1050px) calc((100vw - 80px) / 2), 33vw",
     imageAlt:
       "Modern kitchen refrigerator requiring professional repair service",
     imageWidth: 1200,
@@ -43,7 +43,7 @@ export const newsUpdatesData = {
         "/HVAC-Contractor",
       imageSrcSet: "",
       imageSizes:
-        "(max-width: 767px) calc(100vw - 32px), (max-width: 1199px) 45vw, 220px",
+        "(max-width: 600px) calc(100vw - 32px), (max-width: 1050px) calc((100vw - 80px) / 2), 33vw",
       imageAlt:
         "HVAC technician inspecting air-conditioning equipment in Dubai",
       imageWidth: 600,
@@ -71,7 +71,7 @@ export const newsUpdatesData = {
         "/blogs/Top-Load-Washing-Machine",
       imageSrcSet: "",
       imageSizes:
-        "(max-width: 767px) calc(100vw - 32px), (max-width: 1199px) 45vw, 220px",
+        "(max-width: 600px) calc(100vw - 32px), (max-width: 1050px) calc((100vw - 80px) / 2), 33vw",
       imageAlt:
         "Top-loading washing machine in a modern laundry room",
       imageWidth: 600,
