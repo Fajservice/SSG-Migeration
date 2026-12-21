@@ -25,7 +25,7 @@ const repairOptionsData = {
       "icon": "wrench",
       "badge": "Workshop",
       "actionLabel": "Get Workshop Location",
-      "href": "/contact/"
+      "href": "/contact-us/"
     }
   ]
 };

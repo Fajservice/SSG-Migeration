@@ -904,7 +904,7 @@ const energyTipsData = {
     "Learn easy and proven ways to save energy with your AC. Find tips to cut the cost and stay cool all summers!",
   actionLabel: "Click Here to Save on Energy Bills",
   actionHref:
-    "https://www.fajservices.ae/files/Practical%20Tips%20to%20Improve%20Energy%20Efficiency%20of%20Your%20Air%20Conditioner.pdf",
+    "https://www.fajservices.ae/files/Practical%20Tips%20to%20Improve%20Energy%20Efficiency%20of%20Your%20AC%20Infographic.pdf",
   openInNewTab: true
 };
 

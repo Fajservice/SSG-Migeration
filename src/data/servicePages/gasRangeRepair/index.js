@@ -962,7 +962,7 @@ const blogsData = {
   description: "Helpful advice, maintenance tips, and cooking appliance safety insights from our certified technical team.",
   button: {
     label: "VIEW ALL ARTICLES",
-    href: "/blog/"
+    href: "/blogs/"
   },
   items: [
     {

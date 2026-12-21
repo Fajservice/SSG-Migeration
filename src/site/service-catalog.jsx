@@ -1,3 +1,4 @@
+import GroupedInternalLinks from "../Components/Common/GroupedInternalLinks";
 import PageStructuredData from "./PageStructuredData";
 import { notFound } from "next/navigation";
 import CatalogScreen from "./CatalogScreen";
@@ -21,7 +22,7 @@ async function servicePath(params) {
 
 export async function servicePage(params) {
   const path = await servicePath(params);
-  return <><PageStructuredData path={path} /><CatalogScreen path={path} /></>;
+  return <><PageStructuredData path={path} /><CatalogScreen path={path} /><GroupedInternalLinks path={path} /></>;
 }
 
 export async function serviceMetadata(params) {

@@ -1165,7 +1165,7 @@ const newsData = {
       "Explore more expert tips, seasonal maintenance guides, and HVAC advice in our blog. ",
       {
         text: "Visit our blog",
-        href: "/blog/",
+        href: "/blogs/",
       },
     ],
   },

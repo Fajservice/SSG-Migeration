@@ -58,7 +58,7 @@ const coverageIntroData = {
         {
           text: "JAFZA",
           href:
-            "/services/air-conditioning-repair/coverage-area/jafza/",
+            "/services/air-conditioning-repair/coverage-area/jebel-ali-free-zone/",
         },
 
         ", ",
@@ -106,7 +106,7 @@ const coverageIntroData = {
         {
           text: "Sports City",
           href:
-            "/services/air-conditioning-repair/coverage-area/dubai-sports-city/",
+            "/services/air-conditioning-repair/coverage-area/dubai-sport-city/",
         },
 
         ", ",

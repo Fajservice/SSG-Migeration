@@ -113,7 +113,7 @@ const Orphan = () => {
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/motor-city/">Motor City</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/hudaiba/">Hudaiba</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/ifb/">Ifb</a></li>
-                            <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jafza/">Jafza</a></li>
+                            <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-free-zone/">Jafza</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/academy-city/">Academy City</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-furjan/">Al Furjan</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/ge-general-electric/">Ge General Electric</a></li>
@@ -222,7 +222,7 @@ const Orphan = () => {
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/arabian-ranches/">Arabian Ranches</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/thermador/">Thermador</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/foster/">Foster</a></li>
-                            <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-lake-towers/">Jumeirah Lake Towers</a></li>
+                            <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jlt/">Jumeirah Lake Towers</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/terim/">Terim</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/lg/">Lg</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-sport-city/">Dubai Sport City</a></li>
@@ -252,7 +252,7 @@ const Orphan = () => {
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-industrial-area/">Jebel Ali Industrial Area</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/downtown/">Downtown</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/ruud/">Ruud</a></li>
-                            <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dip/">Dip</a></li>
+                            <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jebel-ali-dip/">Dip</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/layan-community/">Layan Community</a></li>
                             <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-ritz-carlton-difc/">The Ritz Carlton Difc</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/brands/wolf/">Wolf</a></li>
@@ -415,7 +415,7 @@ const Orphan = () => {
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dubai-studio-city/">Top-Rated Appliances Service &amp; Fridge Repair in Dubai Studio City</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jumeirah-village-triangle/">Trusted Appliances Repair &amp; Services in Jumeirah Village Triangle</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dubai-production-city/">Get Appliances Service and Fridge Repair in Dubai Production City</a></li>
-                            <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dubai-investments-park/">Best Appliances Service and Fridge Fix in Dubai Investments Park</a></li>
+                            <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jebel-ali-dip/">Best Appliances Service and Fridge Fix in Dubai Investments Park</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/air-purifier-and-humidifier/">Air Purifier Repair and Humidifier Maintenance Service in Dubai</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jumeirah-beach-residence/">Fast Appliances Repair Services in Jumeirah Beach Residence</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jebel-ali-village/">Affordable Appliances Services &amp; Fridge Repair in Jebel Ali Village</a></li>

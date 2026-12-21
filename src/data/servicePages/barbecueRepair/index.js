@@ -793,7 +793,7 @@ const blogsData = {
   title: "Latest Barbecue Care Tips & Appliance Guides",
   description: "Helpful maintenance advice, cleaning tips, and safety insights from our certified technical team.",
   viewAll: {
-    href: "/blog/",
+    href: "/blogs/",
     label: "View all Articles",
   },
   items: [

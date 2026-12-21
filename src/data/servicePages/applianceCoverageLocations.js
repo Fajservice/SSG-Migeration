@@ -121,7 +121,7 @@ export const applianceCoverageLocations = [
   },
   {
     "name": "DIP (Dubai Investments Park)",
-    "href": "/services/home-appliances-repair/coverage-area/dip/"
+    "href": "/services/home-appliances-repair/coverage-area/jebel-ali-dip/"
   },
   {
     "name": "Discovery Gardens",
@@ -145,7 +145,7 @@ export const applianceCoverageLocations = [
   },
   {
     "name": "Dubai Investments Park",
-    "href": "/services/home-appliances-repair/coverage-area/dubai-investments-park/"
+    "href": "/services/home-appliances-repair/coverage-area/jebel-ali-dip/"
   },
   {
     "name": "Dubai Marina",

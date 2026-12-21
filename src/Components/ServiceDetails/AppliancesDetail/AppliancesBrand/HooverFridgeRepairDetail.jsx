@@ -666,10 +666,10 @@ We complete most Hoover kitchen appliance repair and services, including Hoover 
                   <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dubai-silicon-oasis/">Dubai Silicon Oasis</a>
                   <span>&nbsp;|&nbsp;</span>
 
-                  <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dubai-investments-park/">Dubai Investments Park</a>
+                  <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jebel-ali-dip/">Dubai Investments Park</a>
                   <span>&nbsp;|&nbsp;</span>
 
-                  <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dip/">DIP</a>
+                  <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/jebel-ali-dip/">DIP</a>
                   <span>&nbsp;|&nbsp;</span>
 
                   <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/dubai-production-city/">Dubai Production City</a>

@@ -112,7 +112,7 @@ videoSrc: "/img/new-homepage-design-images/home-refrigeration-services.mp4",
   imageSide: "left",
 
   ctaLabel: "View Plans & Pricing",
-  ctaTo: "/services/commercial-refrigeration-repair/",
+  ctaTo: "/services/refrigeration-equipment/commercial-refrigeration-maintenance/",
 };
 
 export const kitchenEquipmentData = {
@@ -167,7 +167,7 @@ videoSrc: "/img/new-homepage-design-images/home-kitchen-equipment-maintenance.mp
   imageSide: "right",
 
   ctaLabel: "View Plans & Pricing",
-  ctaTo: "/services/commercial-kitchen-equipment-repair/",
+  ctaTo: "/services/kitchen-equipment-maintenance/",
 };
 
 export const coffeeMachinesData = {

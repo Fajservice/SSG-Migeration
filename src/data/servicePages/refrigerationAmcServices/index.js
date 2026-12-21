@@ -651,7 +651,7 @@ const blogsData = {
     "Installation, repair, or maintenance service agreement for your home, office, or commercial needs in Dubai, Sharjah and Abu Dhabi, offers expert and affordable solutions.",
   button: {
     label: "View All Articles",
-    href: "/blog/"
+    href: "/blogs/"
   },
   items: [
     {

@@ -796,7 +796,7 @@ const blogsData = {
   description: "Helpful insights and maintenance recommendations from Dubai's trusted appliance specialists.",
   button: {
     label: "VIEW ALL ARTICLES",
-    href: "/blog/"
+    href: "/blogs/"
   },
   items: [
     {

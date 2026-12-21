@@ -111,7 +111,7 @@ const Breadcrumb = () => {
               <li key={crumb.path} className="breadcrumb-item">
                 {!isLast ? (
                   <>
-                    {crumb.path === "/services/coffee-machine/brands/" ? (
+                    {crumb.path === "/services/coffee-machine/brands/" || crumb.path === "/dubai/" ? (
                       <span className="breadcrumb-link">{crumb.label}</span>
                     ) : (
                       <Link href={crumb.path} prefetch={false} className="breadcrumb-link">

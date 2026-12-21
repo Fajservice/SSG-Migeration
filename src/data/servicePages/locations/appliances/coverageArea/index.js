@@ -219,7 +219,7 @@ export const coverageIntroData = {
         ", ",
         {
           text: "Dubai Investment Park (DIP)",
-          href: "/services/home-appliances-repair/coverage-area/dip/",
+          href: "/services/home-appliances-repair/coverage-area/jebel-ali-dip/",
         },
         ", ",
         {
@@ -790,7 +790,7 @@ export const newsData = {
     "Installation, repair, or maintenance service agreement for your home, office, or commercial needs in Dubai, Sharjah and Abu Dhabi, offers expert and affordable solutions.",
   action: {
     label: "VIEW ALL ARTICLES \u2192",
-    href: "/blog/",
+    href: "/blogs/",
   },
   items: [
     {
@@ -803,7 +803,7 @@ export const newsData = {
       },
       description:
         "Today, being energy-efficient and using advanced inverter technology is essential for home appliances, especially refrigerators...",
-      href: "/blog/what-is-refrigerator-inverter-technology/",
+      href: "/blog/refrigerator-inverter-technology/",
       actionLabel: "Read More",
     },
     {
@@ -819,7 +819,7 @@ export const newsData = {
       description:
         "You dream about crispy fried chicken and can't resist french fries. When you eat french fries, is an air fryer healthy?...",
       href:
-        "/blog/are-air-fryers-healthy-unpacking-the-truth-about-this-popular-kitchen-gadget/",
+        "/blog/is-air-fryer-healthy/",
       actionLabel: "Read More",
     },
     {

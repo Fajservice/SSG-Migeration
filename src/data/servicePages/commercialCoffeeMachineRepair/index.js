@@ -972,7 +972,7 @@ const blogsData = {
       },
       description:
         "Explore expert tips for selecting the right coffee machine for your café, restaurant, or home setup.",
-      href: "/blogs/delonghi-coffee-machine-faqs-answered/",
+      href: "/blog/delonghi-coffee-machine-faqs-answered/",
     },
   ],
 };

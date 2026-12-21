@@ -566,7 +566,7 @@ const newsData = {
   ],
   button: {
     label: "VIEW ALL ARTICLES",
-    href: "/blog/"
+    href: "/blogs/"
   }
 };
 

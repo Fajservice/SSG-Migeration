@@ -349,7 +349,7 @@ const articlesData = {
       description:
         "The gas cooker is well-known and dependable among kitchen appliances. Around the world, cookers have been a mainstay in homes since their modest origins...",
       actionLabel: "READ MORE",
-      href: "/blogs/the-gas-cooker-a-reliable-appliance-for-modern-kitchens/"
+      href: "/blog/the-gas-cooker-a-reliable-appliance-for-modern-kitchens/"
     },
     {
       title:
@@ -361,7 +361,7 @@ const articlesData = {
         "Discover essential guidelines for ensuring a safe and successful commercial kitchen installation, electrical compatibility, and long-term performance...",
       actionLabel: "READ MORE",
       href:
-        "/blogs/how-to-ensure-a-safe-successful-installation-and-upgradation-of-kitchen-appliances/"
+        "/blog/safe-successful-kitchen-appliance-installation/"
     },
     {
       title:
@@ -374,7 +374,7 @@ const articlesData = {
         "Learn how to select the right commercial kitchen maintenance and equipment repair contractor in Dubai and the UAE with certified expertise...",
       actionLabel: "READ MORE",
       href:
-        "/blogs/how-to-choose-a-reliable-technical-service-provider-in-the-uae/"
+        "/blog/how-to-choose-a-reliable-technical-service-provider-uae/"
     }
   ]
 };

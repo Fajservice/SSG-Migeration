@@ -871,7 +871,7 @@ const blogsData = {
   description: "Professional vacuum cleaner repair and maintenance services for cafés, restaurants, hotels, and commercial kitchens, ensuring safe, efficient, and reliable performance.",
   button: {
     label: "VIEW ALL ARTICLES",
-    href: "/blog/"
+    href: "/blogs/"
   },
   items: [
     {

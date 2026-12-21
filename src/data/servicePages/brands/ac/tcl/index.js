@@ -554,7 +554,7 @@ const repairPriceData = {
   description:
     "Transparent, competitive pricing for AC repairs and services in Dubai. Check our standard rates and book a certified technician.",
   actionLabel: "Get a Repair Quote",
-  actionHref: "/services/air-conditioning-repair/ac-repair-price-list/",
+  actionHref: "/dubai-ac-service-price-list/",
 };
 
 const serviceOverviewData = {
@@ -1176,7 +1176,7 @@ const newsData = {
       "Explore more expert tips, seasonal maintenance guides, and HVAC advice in our blog. ",
       {
         text: "Visit our blog",
-        href: "/blog/",
+        href: "/blogs/",
       },
     ],
   },

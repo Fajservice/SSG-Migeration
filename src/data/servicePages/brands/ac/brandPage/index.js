@@ -665,12 +665,6 @@ const brandsDirectoryData = {
       href: "/services/air-conditioning-repair/brands/trane/",
     },
     {
-      name: "Carrier AC",
-      description:
-        "Carrier AC, Regular and Servicing in Dubai. Since 1902, Carrier HVAC has pioneered a legacy of innovation in the heating, air conditioning and refrigeration industries.",
-      href: "/services/air-conditioning-repair/brands/carrier/",
-    },
-    {
       name: "Rheem AC",
       description:
         "Rheem AC was founded in 1925 in California, initially making steel drums. It rapidly transitioned to manufacturing water heaters and, in the 1940s and 1950s, expanded into furnaces, split, and central air conditioning systems to meet the growing demand for home comfort. Today, Rheem is a leading global HVAC provider known for its innovation and diverse heating and cooling solutions.",
@@ -899,7 +893,7 @@ const newsData = {
       subtitle: "03 Comments, Admin",
       description:
         "Summer in Dubai puts intense demand on cooling systems. Learn the top warning signs indicating your AC unit needs immediate professional servicing.",
-      href: "/blog/top-5-signs-you-need-ac-repair-in-dubai-before-summer-hits/",
+      href: "/blog/top-10-signs-you-need-ac-repair-in-dubai/",
       actionLabel: "Read More",
     },
     {

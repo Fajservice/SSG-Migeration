@@ -748,7 +748,7 @@ const blogsData = {
   description: "Helpful advice and guides from our appliance service engineers on keeping your home and kitchen equipment running smoothly with planned maintenance.",
   button: {
     label: "VIEW ALL ARTICLES",
-    href: "/blog/"
+    href: "/blogs/"
   },
   items: [
     {

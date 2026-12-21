@@ -889,11 +889,6 @@ const brandsData = {
       "description": "Trane Air Conditioning launched its first AC unit in 1931 & acquired General Electric's Central AC Division in 1982. This acquisition added key features, such as compressors & condensor coil, which are still in products today."
     },
     {
-      "name": "Carrier AC",
-      "href": "/services/air-conditioning-repair/brands/carrier/",
-      "description": "Carrier Air Conditioning has been leading the way in cooling & heating systems, central, split, package unit and VRF, Carrier Air Conditioning & Refrigeration since 1902, showcasing a long history of innovation & reliability."
-    },
-    {
       "name": "Rheem AC",
       "href": "/services/air-conditioning-repair/brands/rheem/",
       "description": "Rheem Air Conditioner, founded in 1925 in California, started with steel drums & later shifted to water heaters. In the 1940s & 1950s, the company expanded into AC systems. Now Rheem is leading global HVAC provider known for its innovative solutions."

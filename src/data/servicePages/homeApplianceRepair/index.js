@@ -858,7 +858,7 @@ const blogsData = {
   title: "NEWS & MAINTENANCE GUIDES",
   description: "Helpful advice and guides from our appliance service engineers on keeping your home equipment running at peak performance.",
   actionLabel: "View All Insights",
-  actionHref: "/blog/",
+  actionHref: "/blogs/",
   posts: [
     {
       image: "How-to-Ensure",

@@ -1176,7 +1176,7 @@ const blogsData = {
   description: "Professional cleaning appliance and dishwasher repair and maintenance services for homes and commercial kitchens, ensuring safe, efficient, and reliable performance.",
   button: {
     label: "VIEW ALL ARTICLES",
-    href: "/blog/",
+    href: "/blogs/",
   },
   items: [
     {

@@ -849,7 +849,7 @@ const blogsData = {
   title: "Latest Refrigerator Repair Tips & Industry Guides",
   description: "Explore helpful maintenance guides, troubleshooting advice, and appliance care insights from our certified technical team.",
   viewAll: {
-    href: "/blog/",
+    href: "/blogs/",
     label: "View all Articles",
   },
   items: [

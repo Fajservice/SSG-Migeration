@@ -35,7 +35,7 @@ const popularAreas = [
   },
   {
     name: "JLT (Jumeirah Lake Towers)",
-    href: "/services/air-conditioning-repair/coverage-area/jumeirah-lake-towers/",
+    href: "/services/air-conditioning-repair/coverage-area/jlt/",
   },
   {
     name: "Dubai Hills Estate",

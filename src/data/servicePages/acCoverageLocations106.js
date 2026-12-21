@@ -233,7 +233,7 @@ export const acCoverageLocations106 = [
   },
   {
     "name": "JAFZA",
-    "href": "/services/air-conditioning-repair/coverage-area/jafza/"
+    "href": "/services/air-conditioning-repair/coverage-area/jebel-ali-free-zone/"
   },
   {
     "name": "JBR",
@@ -289,7 +289,7 @@ export const acCoverageLocations106 = [
   },
   {
     "name": "Jumeirah Lake Towers",
-    "href": "/services/air-conditioning-repair/coverage-area/jumeirah-lake-towers/"
+    "href": "/services/air-conditioning-repair/coverage-area/jlt/"
   },
   {
     "name": "Jumeirah Park",
