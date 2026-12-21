@@ -46,7 +46,6 @@ const releaseFiles = [
   [".next/device-html", "device-html"],
   ["deploy", "deploy"],
   ["next.config.mjs", "next.config.mjs"],
-  ["src/site/redirects.json", "src/site/redirects.json"],
   ["package-lock.json", "package-lock.json"],
 ];
 
