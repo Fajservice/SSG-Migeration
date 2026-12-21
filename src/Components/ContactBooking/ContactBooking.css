@@ -329,7 +329,7 @@
 
 @keyframes contact-booking-fade-up {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(24px)
   }
 
@@ -341,7 +341,7 @@
 
 @keyframes contact-booking-slide-left {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateX(-28px)
   }
 
@@ -353,7 +353,7 @@
 
 @keyframes contact-booking-slide-right {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateX(28px)
   }
 

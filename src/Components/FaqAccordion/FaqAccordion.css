@@ -195,7 +195,7 @@
 
 @keyframes faj-faq-up {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(20px)
   }
 
@@ -207,7 +207,7 @@
 
 @keyframes faj-faq-left {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateX(-24px)
   }
 
@@ -219,7 +219,7 @@
 
 @keyframes faj-faq-right {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateX(24px)
   }
 

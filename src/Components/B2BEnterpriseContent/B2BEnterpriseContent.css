@@ -225,7 +225,7 @@
 
 @keyframes b2b-enterprise-reveal {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(24px)
   }
 

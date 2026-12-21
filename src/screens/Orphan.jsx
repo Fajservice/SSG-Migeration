@@ -425,6 +425,7 @@ const Orphan = () => {
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/al-safa/">Premium Appliances Service &amp; Washing Machine Repair in Al Safa</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/impz/">Trusted Appliances Service and Washing Machine Repair in IMPZ</a></li>
                             <li><a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/emirates-hills/">Expert Appliances Services and Fridge Repair in Emirates Hills</a></li>
+                            <li><a href="https://www.fajservices.ae/services/commercial-washing-machine-repair/">Commercial Washing Machine Repair &amp; Maintenance Service</a></li>
                         </ul>
                     </div>
                 </div>

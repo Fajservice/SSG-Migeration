@@ -127,7 +127,7 @@
 
 @keyframes contact-map-reveal {
   from {
-    opacity: 0;
+    opacity: 1;
     transform: translateY(20px)
   }
 
