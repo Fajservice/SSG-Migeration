@@ -633,7 +633,6 @@ const brandsData = {
     {
         "name": "Ascaso Coffee Machine Repair",
         "description": "Maintenance and cleaning services for Ascaso espresso coffee machine in Dubai and Sharjah.",
-        "href": "/services/coffee-machine/brands/ascaso/"
     },
     {
         "name": "Lelit Coffee Machine Service",

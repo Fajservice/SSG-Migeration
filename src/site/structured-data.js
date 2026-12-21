@@ -97,6 +97,26 @@ function linkedItems(section) {
     .filter(item => item.name && typeof item.url === "string" && !/^(#|tel:|javascript:)/.test(item.url));
 }
 
+const DEFAULT_PAGE_PUBLISHED = "2026-12-18T08:00:00+04:00";
+const DEFAULT_PAGE_MODIFIED = "2026-12-18T12:00:00+04:00";
+
+function withDubaiTime(value, time) {
+  if (!value) return undefined;
+  return /^\d{4}-\d{2}-\d{2}$/.test(value) ? `${value}T${time}` : value;
+}
+
+function attachPageDates(schema, source = {}) {
+  if (!schema?.["@graph"]) return schema;
+  const datePublished = withDubaiTime(schemaDate(source.datePublished), "08:00:00+04:00") || DEFAULT_PAGE_PUBLISHED;
+  const dateModified = withDubaiTime(schemaDate(source.dateModified), "12:00:00+04:00") || DEFAULT_PAGE_MODIFIED;
+  const pageNode = schema["@graph"].find(node => typeof node["@id"] === "string" && node["@id"].endsWith("#webpage"));
+  if (pageNode) {
+    if (!pageNode.datePublished) pageNode.datePublished = datePublished;
+    if (!pageNode.dateModified) pageNode.dateModified = dateModified;
+  }
+  return schema;
+}
+
 export async function getPageStructuredData(path) {
   if (path === "/") return homeSchema;
   const data = await getSchemaPageData(path);
@@ -117,12 +137,12 @@ export async function getPageStructuredData(path) {
   const faqs = path.startsWith("/dubai/")
     ? sourceFaqs.filter(item => !/\b(?:pool|pools|swimming)\b/i.test(formatSchemaText(item.answer || item.desc)))
     : sourceFaqs;
-  if (path === "/services/") return buildServicesHubSchema({ seo: servicesPageData.seo, services: SERVICE_LINES.map(line => ({ title: line.name, btnLink: line.path })) });
-  if (path === "/about-us/") return buildAboutPageSchema({ seo });
-  if (path === "/contact-us/") return buildContactPageSchema({ seo, faqs: contactFaqData.questions });
-  if (path === "/faqs/") return buildStandaloneFaqPageSchema({ seo, faqs: [...acFaqs, ...washingFaqs, ...refrigeratorFaqs, ...dishwasherFaqs, ...vacuumFaqs, ...coffeeFaqs] });
+  if (path === "/services/") return attachPageDates(buildServicesHubSchema({ seo: servicesPageData.seo, services: SERVICE_LINES.map(line => ({ title: line.name, btnLink: line.path })) }), source);
+  if (path === "/about-us/") return attachPageDates(buildAboutPageSchema({ seo }), source);
+  if (path === "/contact-us/") return attachPageDates(buildContactPageSchema({ seo, faqs: contactFaqData.questions }), source);
+  if (path === "/faqs/") return attachPageDates(buildStandaloneFaqPageSchema({ seo, faqs: [...acFaqs, ...washingFaqs, ...refrigeratorFaqs, ...dishwasherFaqs, ...vacuumFaqs, ...coffeeFaqs] }), source);
   if (!path.startsWith("/services/") && !path.startsWith("/dubai/")) {
-    return buildSimplePageSchema({ seo, pageType: path === "/blogs/" ? "CollectionPage" : "WebPage" });
+    return attachPageDates(buildSimplePageSchema({ seo, pageType: path === "/blogs/" ? "CollectionPage" : "WebPage" }), source);
   }
 
   const segments = path.split("/").filter(Boolean);
@@ -176,7 +196,7 @@ export async function getPageStructuredData(path) {
     const pageNode = schema["@graph"].find(node => node["@id"] === `${new URL(seo.url).href}#webpage`);
     if (pageNode) pageNode.video = { "@id": videoNode["@id"] };
   }
-  return schema;
+  return attachPageDates(schema, source);
 }
 
 export function getBlogStructuredData(post, image) {
@@ -187,8 +207,10 @@ export function getBlogStructuredData(post, image) {
   }
   // The current blog data has dates like "2 Mar". Do not invent a publication year.
   const verified = schemaDetails.blogDates[post.slug] || {};
-  const datePublished = schemaDate(verified.datePublished || post.datePublished);
-  const dateModified = schemaDate(verified.dateModified || post.dateModified);
+  const rawPublished = schemaDate(verified.datePublished || post.datePublished);
+  const rawModified = schemaDate(verified.dateModified || post.dateModified);
+  const datePublished = withDubaiTime(rawPublished, "08:00:00+04:00");
+  const dateModified = withDubaiTime(rawModified || rawPublished, "12:00:00+04:00");
   return buildBlogPostSchema({
     seo: { title: post.metatitle || post.title, description: post.metadesc || post.shortdesc, url, image, breadcrumbs: [{ name: "Home", url: `${SITE_ORIGIN}/` }, { name: "Blog", url: `${SITE_ORIGIN}/blogs/` }, { name: post.title, url }] },
     post: { title: post.title, description: post.metadesc || post.shortdesc, image, url, datePublished, dateModified },

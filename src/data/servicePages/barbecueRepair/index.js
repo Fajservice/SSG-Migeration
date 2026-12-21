@@ -148,7 +148,7 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliabe",
+  title: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliable",
   hideSubtitle: true,
   paragraphs: [
     "Is your BBQ grill heating unevenly? Is it not lighting, producing a low flame, showing yellow or orange flames, creating black smoke, or showing rust or mold?",
@@ -192,7 +192,7 @@ const heroData = {
   image: {
     id: "Barbeque-Repair",
     src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Barbeque-Repair/public",
-    alt: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliabe",
+    alt: "Barbeque Repair - BBQ Grill Cleaning Service in Dubai. Fast & Reliable",
     width: 853,
     height: 853,
   },

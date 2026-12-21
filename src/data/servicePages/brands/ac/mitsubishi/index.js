@@ -661,7 +661,6 @@ const servicesOfferedCardsData = {
       description:
         "Professional installation of different Mitsubishi air conditioning systems to guarantee optimal performance.",
       linkText: "REQUEST AC INSTALLATION",
-      linkUrl: "/services/air-conditioning-repair/ac-installation/",
     },
     {
       title: "AC CLEANING SERVICES",

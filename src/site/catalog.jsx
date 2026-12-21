@@ -3,9 +3,11 @@ import { notFound } from "next/navigation";
 import { getPageMetadata } from "./metadata";
 import { pageLoaders } from "./page-loaders";
 
+const ARABIC_SERVICE_PATH = "/services/air-conditioning-repair/تصليح-مكيفات-الهواء-خدمة-وصيانة-دبي/";
+
 export function catalogParams(prefix) {
   return Object.keys(pageLoaders)
-    .filter(path => path !== "/" && path !== "/services/" && (
+    .filter(path => path !== "/" && path !== "/services/" && path !== ARABIC_SERVICE_PATH && (
       prefix ? path.startsWith(prefix + "/") && path !== prefix + "/" :
         !path.startsWith("/services/") || path === "/services/"
     ))
@@ -15,7 +17,7 @@ export function catalogParams(prefix) {
 async function catalogPath(params, prefix = "") {
   const { segments } = await params;
   const path = prefix + "/" + segments.map(decodeURIComponent).join("/") + "/";
-  if (!Object.hasOwn(pageLoaders, path)) notFound();
+  if (path === ARABIC_SERVICE_PATH || !Object.hasOwn(pageLoaders, path)) notFound();
   return path;
 }
 

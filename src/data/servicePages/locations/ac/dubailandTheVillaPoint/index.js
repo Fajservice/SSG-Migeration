@@ -89,7 +89,6 @@ const overviewData = {
         ", AC maintenance, AC repair near me Dubailand The Villa Point, and ",
         {
           text: "AC installation",
-          href: "/services/air-conditioning-repair/ac-installation/"
         },
         " of various residential and commercial air conditioning units in Dubai and Sharjah."
       ]

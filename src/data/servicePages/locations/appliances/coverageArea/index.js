@@ -576,7 +576,7 @@ const popularCoverageAreaItems = [
   },
   {
     name: "Downtown Dubai",
-    href: "/services/home-appliances-repair/coverage-area/downtown/",
+    showArrow: true,
   },
   {
     name: "Business Bay",

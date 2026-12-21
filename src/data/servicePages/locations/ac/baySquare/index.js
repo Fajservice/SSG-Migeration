@@ -89,7 +89,6 @@ const overviewData = {
         ", AC maintenance, AC repair near me Bay Square, and ",
         {
           text: "AC installation",
-          href: "/services/air-conditioning-repair/ac-installation/"
         },
         " of various residential and commercial air conditioning units in Dubai and Sharjah."
       ]

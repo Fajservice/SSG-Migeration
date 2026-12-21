@@ -701,6 +701,8 @@ export function buildBlogPostSchema({ seo, post = {}, faqs = [], video }) {
       isPartOf: { "@id": WEBSITE_ID },
       breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
       mainEntity: { "@id": `${pageUrl}#article` },
+      ...(post.datePublished ? { datePublished: post.datePublished } : {}),
+      ...(post.dateModified ? { dateModified: post.dateModified } : {}),
       inLanguage: seo?.language || "en",
     },
     buildBreadcrumbNode(seo?.breadcrumbs, pageUrl),

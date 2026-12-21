@@ -28,11 +28,12 @@ export function toMetadata(tags) {
     "twitter:image:alt": twitterImageAlt,
   } = tags;
   const pageLanguage = language === "ar" || /[\u0600-\u06ff]/.test(decodeURI(canonical || url || "")) ? "ar" : "en";
+  const hreflang = pageLanguage === "ar" ? "ar-AE" : "en-AE";
 
   return {
     title, description, keywords, robots,
     authors: author ? [{ name: author }] : undefined,
-    alternates: canonical ? { canonical, languages: { [pageLanguage]: canonical, "x-default": canonical } } : undefined,
+    alternates: canonical ? { canonical, languages: { [hreflang]: canonical, "x-default": canonical } } : undefined,
     openGraph: {
       type: type || "website", locale: pageLanguage === "ar" ? "ar_AE" : locale || "en_US", siteName,
       title: ogTitle || title, description: ogDescription || description, url: url || canonical,

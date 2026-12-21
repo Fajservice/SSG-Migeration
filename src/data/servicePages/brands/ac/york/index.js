@@ -569,7 +569,6 @@ const servicesOfferedCardsData = {
       description:
         "The professional installation of different York air conditioning systems guarantees optimal performance.",
       linkText: "REQUEST AC INSTALLATION",
-      linkUrl: "/services/air-conditioning-repair/ac-installation/",
     },
     {
       title: "AC CLEANING SERVICES",

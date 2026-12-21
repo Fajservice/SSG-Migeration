@@ -554,7 +554,6 @@ const servicesOfferedCardsData = {
       description:
         "Expert installation for all Aftron models, including split AC, ducted systems, and package units, adhering strictly to factory specifications.",
       linkText: "REQUEST AC INSTALLATION",
-      linkUrl: "/services/air-conditioning-repair/ac-installation/",
     },
     {
       title: "AC CLEANING SERVICES",

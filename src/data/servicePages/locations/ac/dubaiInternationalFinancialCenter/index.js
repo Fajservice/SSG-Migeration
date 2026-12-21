@@ -89,7 +89,6 @@ const overviewData = {
         ", AC maintenance, AC repair near me Dubai International Financial Centre, and ",
         {
           text: "AC installation",
-          href: "/services/air-conditioning-repair/ac-installation/"
         },
         " of various residential and commercial air conditioning units in Dubai and Sharjah."
       ]

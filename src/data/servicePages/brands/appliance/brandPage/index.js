@@ -45,7 +45,7 @@ export const heroData = {
         ", ",
         { text: "Sanyo", href: "/services/home-appliances-repair/brands/sanyo/" },
         ", ",
-        { text: "Midea", href: "/services/home-appliances-repair/brands/midea/" },
+        { text: "Midea" },
         ", ",
         { text: "Aftron", href: "/services/home-appliances-repair/brands/aftron/" },
         ", ",

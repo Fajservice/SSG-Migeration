@@ -206,6 +206,7 @@ function SearchableDirectorySection({
                     ) : (
                       <div className="service-landing__directory-link is-static">
                         <span>{itemName}</span>
+                        {item.showArrow && <span aria-hidden="true">{"\u2192"}</span>}
                       </div>
                     )}
                   </div>

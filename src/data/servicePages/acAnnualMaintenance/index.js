@@ -203,7 +203,6 @@ const servicesOfferedData = {
       title: "INSTALLATION:",
       description: "Expert installation of various types and brands of central AC cooling systems, ensuring optimal performance and efficiency.",
       actionLabel: "REQUEST INSTALLATION",
-      href: "/services/air-conditioning-repair/ac-installation/"
     },
     {
       icon: "diagnostics",

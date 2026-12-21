@@ -7,9 +7,9 @@ import "../assets/custom.css";
 import "../assets/typography.css";
 import Main from "../Layout/Main";
 import { PopupProvider } from "../Components/PopupContext";
-import { analytics } from "../site/analytics";
-import organization from "../site/organization.json";
-import { siteOrigin } from "../site/metadata";
+import { analytics } from "./analytics";
+import organization from "./organization.json";
+import { siteOrigin } from "./metadata";
 import JsonLd from "../Components/Common/JsonLd";
 import ImageConnectionHint from "../Components/Common/ImageConnectionHint";
 
@@ -19,15 +19,15 @@ const archivo = Archivo({
   variable: "--font-archivo",
 });
 
-export const metadata = {
+export const rootMetadata = {
   metadataBase: new URL(siteOrigin),
   verification: { google: "QZS_szvkl-FWmcT3kcPPBEm0lWzxzU9u4Tu9ZS42nZI" },
   icons: { icon: { url: "/favicon.png", type: "image/png" } },
 };
 
-export default function RootLayout({ children }) {
+export default function RootShell({ lang = "en", children }) {
   return (
-    <html lang="en" className={archivo.variable}>
+    <html lang={lang} className={archivo.variable}>
       <head>
         <ImageConnectionHint />
       </head>

@@ -664,7 +664,6 @@ const servicesOfferedCardsData = {
       description:
         "The professional installation of various White Westinghouse air conditioning systems ensures optimal performance.",
       linkText: "REQUEST AC INSTALLATION",
-      linkUrl: "/services/air-conditioning-repair/ac-installation/",
     },
     {
       title: "AC CLEANING SERVICES",
