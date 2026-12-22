@@ -25,7 +25,7 @@ const heroData = {
   title: "AC Repair and Maintenance Services in Dubai, UAE - Fast & Reliable",
   subtitle: "",
   paragraphs: [
-    "If your AC unit is not cooling properly, leaking water, tripping the electric, bad smell, or making unusual noises, Don't worry—We are here to help! We are the leading AC service in Dubai, providing real solutions instead of just empty promises", "AJ Technical Services L.L.C. offers expert AC repair and maintenance services near you. Our certified technicians will assess your system and provide same-day service to fix its efficiency."
+    "If your AC unit is not cooling properly, leaking water, tripping the electric, bad smell, or making unusual noises, Don't worry—We are here to help! We are the leading AC service in Dubai, providing real solutions instead of just empty promises", "FAJ Technical Services L.L.C. offers expert AC repair and maintenance services near you. Our certified technicians will assess your system and provide same-day service to fix its efficiency."
   ],
   highlights: [
     {
