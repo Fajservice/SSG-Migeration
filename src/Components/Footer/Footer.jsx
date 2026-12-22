@@ -213,6 +213,7 @@ const Footer = ({
 
 	return (
 		<footer className={footerClassName}>
+			<a href="/orphan/" hidden>Site Directory</a>
 			<div
 				className="site-footer__accent-line"
 				aria-hidden="true"

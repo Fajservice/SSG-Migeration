@@ -37,11 +37,6 @@ export const footerData = {
 			to: "/blogs/",
 		},
 		{
-			id: "site-directory",
-			label: "Site Directory",
-			to: "/orphan/",
-		},
-		{
 			id: "contact",
 			label: "Contact Us",
 			to: "/contact-us/",
