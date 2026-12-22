@@ -1,6 +1,7 @@
 "use client";
 
 import { memo, useMemo, useState } from "react";
+import { openWhatsApp } from "../../utils/formSubmission";
 import { CareerIcon } from "./CareerIcons";
 
 const WHATSAPP_NUMBER = "971506097717";
@@ -48,13 +49,7 @@ function WhatsAppApplicationForm({ job }) {
 			.join("\n");
 
 		const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-		const whatsappWindow = window.open(
-			whatsappUrl,
-			"_blank",
-			"noopener,noreferrer",
-		);
-
-		if (whatsappWindow) whatsappWindow.opener = null;
+		openWhatsApp(whatsappUrl);
 		setApplicationPrepared(true);
 	};
 

@@ -2,22 +2,12 @@
 import { toTitleCase } from "../../utils/titleCase";
 
 
-import {
-  memo,
-  useCallback,
-  useEffect,
-  useRef,
-  useState,
-} from "react";
+import { memo, useRef, useState } from "react";
+import useFormRecaptcha from "../../hooks/useFormRecaptcha";
+import { submitEmail } from "../../utils/formSubmission";
 
 import contactBookingData from "../../data/contactBookingData";
 import "./ContactBooking.css";
-
-const RECAPTCHA_SITE_KEY =
-  "6Lc3iU4rAAAAAA0jw06XlEnCQsXoc_vxT8piZLLX";
-
-const FORM_ENDPOINT =
-  "https://formsubmit.co/ajax/info@fajservices.ae";
 
 const emptyForm = {
   name: "",
@@ -53,362 +43,46 @@ function Icon({ type }) {
 }
 
 function ContactBooking({ data = contactBookingData }) {
-  const recaptchaRef = useRef(null);
-  const recaptchaLoadingRef = useRef(null);
-  const submitRequestRef = useRef(null);
-  const fallbackTimerRef = useRef(null);
-  const submissionHandledRef = useRef(false);
-
+  const { containerRef, prepare: prepareRecaptcha, getToken } = useFormRecaptcha();
+  const submittingRef = useRef(false);
   const [form, setForm] = useState(emptyForm);
-
-  const [state, setState] = useState({
-    submitting: false,
-    message: "",
-    error: false,
-  });
-
-  const loadRecaptcha = useCallback(() => {
-    if (window.grecaptcha?.render) {
-      return Promise.resolve(window.grecaptcha);
-    }
-
-    if (recaptchaLoadingRef.current) {
-      return recaptchaLoadingRef.current;
-    }
-
-    recaptchaLoadingRef.current = new Promise(
-      (resolve, reject) => {
-        const callbackName = `fajRecaptcha_${Date.now()}`;
-
-        window[callbackName] = () => {
-          const grecaptcha = window.grecaptcha;
-
-          delete window[callbackName];
-
-          if (grecaptcha?.render) {
-            resolve(grecaptcha);
-          } else {
-            reject(
-              new Error("Google reCAPTCHA did not initialise.")
-            );
-          }
-        };
-
-        const existingScript = document.querySelector(
-          'script[src*="google.com/recaptcha/api.js"]'
-        );
-
-        if (existingScript) {
-          const waitForRecaptcha = window.setInterval(() => {
-            if (window.grecaptcha?.render) {
-              window.clearInterval(waitForRecaptcha);
-              delete window[callbackName];
-              resolve(window.grecaptcha);
-            }
-          }, 100);
-
-          window.setTimeout(() => {
-            window.clearInterval(waitForRecaptcha);
-
-            if (!window.grecaptcha?.render) {
-              delete window[callbackName];
-              reject(
-                new Error("Google reCAPTCHA failed to load.")
-              );
-            }
-          }, 5000);
-
-          return;
-        }
-
-        const script = document.createElement("script");
-
-        script.src =
-          `https://www.google.com/recaptcha/api.js` +
-          `?onload=${callbackName}&render=explicit`;
-
-        script.async = true;
-        script.defer = true;
-
-        script.onerror = () => {
-          delete window[callbackName];
-
-          reject(
-            new Error("Unable to load Google reCAPTCHA.")
-          );
-        };
-
-        document.head.appendChild(script);
-      }
-    );
-
-    return recaptchaLoadingRef.current;
-  }, []);
-
-  const prepareRecaptcha = useCallback(async () => {
-    if (recaptchaRef.current !== null) {
-      return;
-    }
-
-    const grecaptcha = await loadRecaptcha();
-
-    const node = document.getElementById(
-      "contact-recaptcha"
-    );
-
-    if (
-      node &&
-      recaptchaRef.current === null &&
-      grecaptcha?.render
-    ) {
-      recaptchaRef.current = grecaptcha.render(node, {
-        sitekey: RECAPTCHA_SITE_KEY,
-        size: "invisible",
-        badge: "bottomleft",
-
-        callback: (token) => {
-          submitRequestRef.current?.(token);
-        },
-
-        "error-callback": () => {
-          submitRequestRef.current?.("");
-        },
-      });
-    }
-  }, [loadRecaptcha]);
-
-  const submitRequest = useCallback(
-    async (token = "") => {
-      if (submissionHandledRef.current) {
-        return;
-      }
-
-      submissionHandledRef.current = true;
-
-      if (fallbackTimerRef.current) {
-        window.clearTimeout(fallbackTimerRef.current);
-        fallbackTimerRef.current = null;
-      }
-
-      const payload = new FormData();
-
-      payload.append("Name", form.name);
-      payload.append("Email", form.email);
-      payload.append("Phone", form.phone);
-      payload.append("Service", form.service);
-      payload.append("Message", form.message);
-
-      payload.append(
-        "_subject",
-        "New booking request - FAJ Technical Services"
-      );
-
-      // This was present in your old working form.
-      payload.append("_captcha", "false");
-
-      payload.append("_template", "table");
-
-      payload.append(
-        "_cc",
-        "faisaljuma.techservices@gmail.com"
-      );
-
-      payload.append(
-        "_from_name",
-        "FAJ Website Booking"
-      );
-
-      payload.append(
-        "page_url",
-        window.location.href
-      );
-
-      if (token) {
-        payload.append(
-          "g-recaptcha-response",
-          token
-        );
-      }
-
-      try {
-        const response = await fetch(FORM_ENDPOINT, {
-          method: "POST",
-          headers: {
-            Accept: "application/json",
-          },
-          body: payload,
-        });
-
-        let result = null;
-
-        try {
-          result = await response.json();
-        } catch {
-          // response.ok is still checked below
-        }
-
-        const successValue = result?.success;
-
-        const explicitlyFailed =
-          successValue === false ||
-          successValue === "false";
-
-        if (!response.ok || explicitlyFailed) {
-          throw new Error(
-            result?.message ||
-              "FormSubmit rejected the request."
-          );
-        }
-
-        setState({
-          submitting: false,
-          error: false,
-          message:
-            "Thank you. Your booking request has been sent.",
-        });
-
-        setForm(emptyForm);
-
-        if (
-          window.grecaptcha &&
-          recaptchaRef.current !== null
-        ) {
-          try {
-            window.grecaptcha.reset(
-              recaptchaRef.current
-            );
-          } catch {
-            // nothing to do
-          }
-        }
-      } catch (error) {
-        console.error(
-          "Booking form submission error:",
-          error
-        );
-
-        setState({
-          submitting: false,
-          error: true,
-          message:
-            "We could not send your request. Please try again or call us directly.",
-        });
-
-        // Allow another submission attempt.
-        submissionHandledRef.current = false;
-
-        if (
-          window.grecaptcha &&
-          recaptchaRef.current !== null
-        ) {
-          try {
-            window.grecaptcha.reset(
-              recaptchaRef.current
-            );
-          } catch {
-            // nothing to do
-          }
-        }
-      }
-    },
-    [form]
-  );
-
-  useEffect(() => {
-    submitRequestRef.current = submitRequest;
-  }, [submitRequest]);
-
-  const handleSubmit = async (event) => {
-    event.preventDefault();
-
-    if (state.submitting) {
-      return;
-    }
-
-    submissionHandledRef.current = false;
-
-    setState({
-      submitting: true,
-      error: false,
-      message: "",
-    });
-
-    try {
-      await prepareRecaptcha();
-
-      if (
-        window.grecaptcha &&
-        recaptchaRef.current !== null
-      ) {
-        // Fallback if reCAPTCHA callback never fires.
-        fallbackTimerRef.current =
-          window.setTimeout(() => {
-            submitRequestRef.current?.("");
-          }, 5000);
-
-        try {
-          window.grecaptcha.execute(
-            recaptchaRef.current
-          );
-        } catch (error) {
-          console.error(
-            "reCAPTCHA execution error:",
-            error
-          );
-
-          if (fallbackTimerRef.current) {
-            window.clearTimeout(
-              fallbackTimerRef.current
-            );
-            fallbackTimerRef.current = null;
-          }
-
-          await submitRequest("");
-        }
-      } else {
-        await submitRequest("");
-      }
-    } catch (error) {
-      console.error(
-        "reCAPTCHA preparation error:",
-        error
-      );
-
-      await submitRequest("");
-    }
-  };
+  const [state, setState] = useState({ submitting: false, message: "", error: false });
 
   const update = (event) => {
     const { name, value } = event.target;
-
-    setForm((current) => ({
-      ...current,
-      [name]: value,
-    }));
+    setForm((current) => ({ ...current, [name]: value }));
   };
 
-  useEffect(() => {
-    return () => {
-      if (fallbackTimerRef.current) {
-        window.clearTimeout(
-          fallbackTimerRef.current
-        );
-      }
-
-      if (
-        recaptchaRef.current !== null &&
-        window.grecaptcha
-      ) {
-        try {
-          window.grecaptcha.reset(
-            recaptchaRef.current
-          );
-        } catch {
-          // nothing to do
-        }
-      }
-    };
-  }, []);
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    if (submittingRef.current) return;
+    submittingRef.current = true;
+    const values = { ...form };
+    setState({ submitting: true, message: "", error: false });
+    try {
+      const token = await getToken();
+      const payload = new FormData();
+      payload.append("Name", values.name);
+      payload.append("Email", values.email);
+      payload.append("Phone", values.phone);
+      payload.append("Service", values.service);
+      payload.append("Message", values.message);
+      payload.append("_subject", "New booking request - FAJ Technical Services");
+      payload.append("_captcha", "false");
+      payload.append("_template", "table");
+      payload.append("_cc", "faisaljuma.techservices@gmail.com");
+      payload.append("_from_name", "FAJ Website Booking");
+      payload.append("page_url", window.location.href);
+      if (token) payload.append("g-recaptcha-response", token);
+      await submitEmail(payload);
+      setState({ submitting: false, error: false, message: "Thank you. Your booking request has been sent." });
+      setForm(emptyForm);
+    } catch {
+      setState({ submitting: false, error: true, message: "We could not send your request. Please try again or call us directly." });
+    } finally {
+      submittingRef.current = false;
+    }
+  };
 
   return (
     <section
@@ -619,7 +293,7 @@ function ContactBooking({ data = contactBookingData }) {
               />
             </label>
 
-            <div id="contact-recaptcha" />
+            <div id="contact-recaptcha" ref={containerRef} />
 
             <button
               type="submit"

@@ -1,6 +1,8 @@
 "use client";
 
 import { useRef, useState, useEffect, useCallback, memo } from 'react';
+import useFormRecaptcha from '../hooks/useFormRecaptcha';
+import { submitEmail } from '../utils/formSubmission';
 
 /* --------------------------- FORM CONSTANTS --------------------------- */
 const SERVICE_OPTIONS = [
@@ -41,7 +43,7 @@ const injectStyles = (() => {
       .form-grid { display:flex; flex-wrap:wrap; gap:20px; margin-bottom:20px; }
       .form-field-half { flex:1 1 45%; }
       .form-field-full { flex:1 1 100%; }
-      .form-label { display:block; margin-bottom:5px; font-weight:bold; }
+      .booking-modal .form-label { display:block; margin-bottom:5px; font-weight:bold; color:#000; }
       .required-star { color:#ed1c24; }
       .form-input { width:100%; padding:10px; border:1px solid #ddd; border-radius:4px; box-sizing:border-box; }
       .form-textarea { height:inherit; min-height:100px; resize:vertical; }
@@ -56,24 +58,8 @@ const injectStyles = (() => {
   };
 })();
 
-/* --------------------------- NATIVE RECAPTCHA --------------------------- */
-let recaptchaPromise;
-const loadRecaptcha = (siteKey) => {
-  if (recaptchaPromise) return recaptchaPromise;
-  recaptchaPromise = new Promise((resolve, reject) => {
-    window.__onRecaptchaLoaded = () => resolve(window.grecaptcha);
-    const script = document.createElement('script');
-    script.src = `https://www.google.com/recaptcha/api.js?render=${siteKey}&onload=__onRecaptchaLoaded`;
-    script.async = true;
-    script.defer = true;
-    script.onerror = reject;
-    document.head.appendChild(script);
-  });
-  return recaptchaPromise;
-};
-
 /* --------------------------- UI COMPONENTS --------------------------- */
-const FormInput = memo(({ label, required, inputStyle, ...props }) => (
+const FormInput = memo(({ label, required, ...props }) => (
   <div className={`form-field ${props.full ? 'form-field-full' : 'form-field-half'}`}>
     <label htmlFor={props.id} className="form-label">
       {label} {required && <span className="required-star">*</span>}
@@ -110,7 +96,8 @@ Alert.displayName = 'Alert';
 
 /* --------------------------- MAIN COMPONENT --------------------------- */
 const BookingFormModal = ({ isOpen, onClose }) => {
-  const timeoutRef = useRef(null);
+  const submittingRef = useRef(false);
+  const { containerRef, getToken } = useFormRecaptcha();
   const [status, setStatus] = useState({ submitted: false, submitting: false, info: { error: false, msg: null } });
   const [formData, setFormData] = useState(INITIAL_FORM_STATE);
 
@@ -148,24 +135,24 @@ const BookingFormModal = ({ isOpen, onClose }) => {
     return data;
   }, [formData]);
 
-  const submitForm = useCallback((data) => {
-    fetch('https://formsubmit.co/info@fajservices.ae', { method: 'POST', body: data, mode: 'no-cors' })
-      .then(() => { setStatus({ submitted: true, submitting: false, info: { error: false, msg: "Booking request submitted successfully!" } }); setFormData(INITIAL_FORM_STATE); })
-      .catch(() => { setStatus({ submitted: false, submitting: false, info: { error: true, msg: "There was a problem. Please try again later." } }); });
-  }, []);
-
   const handleSubmit = useCallback(async (e) => {
     e.preventDefault();
+    if (submittingRef.current) return;
+    submittingRef.current = true;
+    const data = createFormData();
     setStatus(prev => ({ ...prev, submitting: true }));
-
     try {
-      const grecaptcha = await loadRecaptcha('6Lc3iU4rAAAAAA0jw06XlEnCQsXoc_vxT8piZLLX');
-      const token = await grecaptcha.execute('6Lc3iU4rAAAAAA0jw06XlEnCQsXoc_vxT8piZLLX', { action: 'submit' });
-      submitForm(createFormData(token));
+      const token = await getToken();
+      if (token) data.append('g-recaptcha-response', token);
+      await submitEmail(data);
+      setStatus({ submitted: true, submitting: false, info: { error: false, msg: "Booking request submitted successfully!" } });
+      setFormData(INITIAL_FORM_STATE);
     } catch {
-      submitForm(createFormData());
+      setStatus({ submitted: false, submitting: false, info: { error: true, msg: "There was a problem. Please try again later." } });
+    } finally {
+      submittingRef.current = false;
     }
-  }, [createFormData, submitForm]);
+  }, [createFormData, getToken]);
 
   const handleOverlayClick = useCallback((e) => { if (e.target === e.currentTarget) onClose(); }, [onClose]);
 
@@ -178,7 +165,7 @@ const BookingFormModal = ({ isOpen, onClose }) => {
 
         <div className="booking-modal-header">
           <h2>Make A Booking</h2>
-          <p>Simply call and we'll book you in now:</p>
+          <p>Simply call and we&apos;ll book you in now:</p>
           <a href="tel:+971507464712" className="booking-modal-phone">+971 50 746 4712</a>
         </div>
 
@@ -187,7 +174,7 @@ const BookingFormModal = ({ isOpen, onClose }) => {
           {status.submitted && !status.info.error && <Alert type="success" message={status.info.msg} />}
 
           <p className="booking-intro">
-            <strong>Can't call us?</strong> You can still request a booking by filling out the form below:
+            <strong>Can&apos;t call us?</strong> You can still request a booking by filling out the form below:
           </p>
 
           <form onSubmit={handleSubmit}>
@@ -203,6 +190,7 @@ const BookingFormModal = ({ isOpen, onClose }) => {
             <button type="submit" disabled={status.submitting} className="booking-submit-btn">
               {status.submitting ? 'Submitting...' : 'Submit Booking'}
             </button>
+            <div ref={containerRef} />
           </form>
         </div>
       </div>

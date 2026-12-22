@@ -1,5 +1,7 @@
 "use client";
 
+import { openWhatsApp } from "../../utils/formSubmission";
+
 import { useCallback, useEffect, useMemo, useState } from "react";
 
 function createInitialForm(content) {
@@ -71,12 +73,8 @@ export default function useBookingRequest({ content = {}, contact = {} } = {}) {
         `${labels.page || "Page"}: ${window.location.href}`,
       ].join("\n");
 
-      const waNumber = safeContact.whatsapp || "971507464712";
-      window.open(
-        `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`,
-        "_blank",
-        "noopener,noreferrer"
-      );
+      const waNumber = String(safeContact.whatsapp || "971507464712").replace(/[^0-9]/g, "");
+      openWhatsApp(`https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`);
       setSubmitted(true);
     },
     [safeContact.whatsapp, safeContent, form, selectedItem]

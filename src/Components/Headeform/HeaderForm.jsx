@@ -1,14 +1,12 @@
 "use client";
 
-import { useRef, useState, useCallback } from 'react';
-
-// reCAPTCHA site key
-const RECAPTCHA_SITE_KEY = '6Lc3iU4rAAAAAA0jw06XlEnCQsXoc_vxT8piZLLX';
+import { useRef, useState } from 'react';
+import useFormRecaptcha from '../../hooks/useFormRecaptcha';
+import { submitEmail } from '../../utils/formSubmission';
 
 const HeaderForm = () => {
-  const recaptchaWidgetId = useRef(null);
-  const [recaptchaLoaded, setRecaptchaLoaded] = useState(false);
-  const [recaptchaLoading, setRecaptchaLoading] = useState(false);
+  const { containerRef, prepare: handleFormInteraction, getToken } = useFormRecaptcha();
+  const submittingRef = useRef(false);
 
   const [status, setStatus] = useState({
     submitted: false,
@@ -23,189 +21,39 @@ const HeaderForm = () => {
     message: ''
   });
 
-  // Load reCAPTCHA script dynamically
-  const loadRecaptchaScript = useCallback(() => {
-    return new Promise((resolve) => {
-      // Already loaded
-      if (window.grecaptcha && window.grecaptcha.render) {
-        resolve();
-        return;
-      }
-
-      // Already loading
-      if (recaptchaLoading) {
-        const checkLoaded = setInterval(() => {
-          if (window.grecaptcha && window.grecaptcha.render) {
-            clearInterval(checkLoaded);
-            resolve();
-          }
-        }, 100);
-        return;
-      }
-
-      setRecaptchaLoading(true);
-
-      // Create callback for when script loads
-      window.onRecaptchaLoad = () => {
-        setRecaptchaLoaded(true);
-        setRecaptchaLoading(false);
-        resolve();
-      };
-
-      // Check if script already exists (loaded by another form)
-      const existingScript = document.querySelector('script[src*="recaptcha/api.js"]');
-      if (existingScript) {
-        const checkLoaded = setInterval(() => {
-          if (window.grecaptcha && window.grecaptcha.render) {
-            clearInterval(checkLoaded);
-            setRecaptchaLoaded(true);
-            setRecaptchaLoading(false);
-            resolve();
-          }
-        }, 100);
-        return;
-      }
-
-      const script = document.createElement('script');
-      script.src = `https://www.google.com/recaptcha/api.js?onload=onRecaptchaLoad&render=explicit`;
-      script.async = true;
-      script.defer = true;
-      document.head.appendChild(script);
-    });
-  }, [recaptchaLoading]);
-
-  // Initialize reCAPTCHA widget
-  const initRecaptcha = useCallback(async () => {
-    if (recaptchaWidgetId.current !== null) return;
-
-    await loadRecaptchaScript();
-
-    // Wait for grecaptcha to be ready
-    if (window.grecaptcha && window.grecaptcha.render) {
-      const container = document.getElementById('header-recaptcha-container');
-      if (container && recaptchaWidgetId.current === null) {
-        recaptchaWidgetId.current = window.grecaptcha.render(container, {
-          sitekey: RECAPTCHA_SITE_KEY,
-          size: 'invisible',
-          badge: 'bottomleft',
-          callback: onReCAPTCHAChange
-        });
-      }
-    }
-  }, [loadRecaptchaScript]);
-
-  // Load reCAPTCHA when user interacts with form
-  const handleFormInteraction = useCallback(() => {
-    if (!recaptchaLoaded && !recaptchaLoading) {
-      initRecaptcha();
-    }
-  }, [recaptchaLoaded, recaptchaLoading, initRecaptcha]);
-
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setFormData(prevData => ({ ...prevData, [name]: value }));
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+    setFormData((current) => ({ ...current, [name]: value }));
   };
 
-  const handleDirectSubmit = () => {
-    const data = new FormData();
-    data.append('Name', formData.name);
-    data.append('Email', formData.email);
-    data.append('Phone', formData.phone);
-    data.append('Message', formData.message);
-    data.append('_subject', 'Inquiry & Fajservices');
-    data.append('_captcha', 'false');
-    data.append('_template', 'table');
-    data.append('_cc', 'faisaljuma.techservices@gmail.com');
-    data.append('_from_name', 'Inquire');
-    data.append('page_url', window.location.href);
-
-    fetch('https://formsubmit.co/info@fajservices.ae', {
-      method: 'POST',
-      body: data,
-      mode: 'no-cors'
-    })
-      .then(() => {
-        setStatus({
-          submitted: true,
-          submitting: false,
-          info: { error: false, msg: "Form submitted successfully! Thank you for your message." }
-        });
-        setFormData({ name: '', email: '', phone: '', message: '' });
-      })
-      .catch((error) => {
-        console.error('Direct submission error:', error);
-        setStatus({
-          submitted: false,
-          submitting: false,
-          info: { error: true, msg: "There was a problem sending your message. Please try again later." }
-        });
-      });
-  };
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setStatus(prevStatus => ({ ...prevStatus, submitting: true }));
-
-    if (window.grecaptcha && recaptchaWidgetId.current !== null) {
-      const recaptchaTimeout = setTimeout(() => handleDirectSubmit(), 5000);
-
-      try {
-        window.grecaptcha.execute(recaptchaWidgetId.current);
-      } catch (error) {
-        console.error('reCAPTCHA execution error:', error);
-        clearTimeout(recaptchaTimeout);
-        handleDirectSubmit();
-      }
-    } else {
-      handleDirectSubmit();
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    if (submittingRef.current) return;
+    submittingRef.current = true;
+    const values = { ...formData };
+    setStatus((current) => ({ ...current, submitting: true }));
+    try {
+      const token = await getToken();
+      const data = new FormData();
+      data.append('Name', values.name);
+      data.append('Email', values.email);
+      data.append('Phone', values.phone);
+      data.append('Message', values.message);
+      data.append('_subject', 'Inquiry & Fajservices');
+      data.append('_captcha', 'false');
+      data.append('_template', 'table');
+      data.append('_cc', 'faisaljuma.techservices@gmail.com');
+      data.append('_from_name', 'Inquire');
+      data.append('page_url', window.location.href);
+      if (token) data.append('g-recaptcha-response', token);
+      await submitEmail(data);
+      setStatus({ submitted: true, submitting: false, info: { error: false, msg: "Form submitted successfully! Thank you for your message." } });
+      setFormData({ name: '', email: '', phone: '', message: '' });
+    } catch {
+      setStatus({ submitted: false, submitting: false, info: { error: true, msg: "There was a problem sending your message. Please try again later." } });
+    } finally {
+      submittingRef.current = false;
     }
-  };
-
-  const onReCAPTCHAChange = (token) => {
-    if (!token) {
-      handleDirectSubmit();
-      return;
-    }
-
-    const data = new FormData();
-    data.append('Name', formData.name);
-    data.append('Email', formData.email);
-    data.append('Phone', formData.phone);
-    data.append('Message', formData.message);
-    data.append('_subject', 'Inquiry & Fajservices');
-    data.append('_captcha', 'false');
-    data.append('_template', 'table');
-    data.append('_cc', 'faisaljuma.techservices@gmail.com');
-    data.append('_from_name', 'Inquire');
-    data.append('page_url', window.location.href);
-    data.append('g-recaptcha-response', token);
-
-    fetch('https://formsubmit.co/info@fajservices.ae', {
-      method: 'POST',
-      body: data,
-      mode: 'no-cors'
-    })
-      .then(() => {
-        setStatus({
-          submitted: true,
-          submitting: false,
-          info: { error: false, msg: "Form submitted successfully! Thank you for your message." }
-        });
-        setFormData({ name: '', email: '', phone: '', message: '' });
-
-        // Reset reCAPTCHA
-        if (window.grecaptcha && recaptchaWidgetId.current !== null) {
-          window.grecaptcha.reset(recaptchaWidgetId.current);
-        }
-      })
-      .catch((error) => {
-        console.error('Submission error:', error);
-        setStatus({
-          submitted: false,
-          submitting: false,
-          info: { error: true, msg: "There was a problem sending your message. Please try again later." }
-        });
-      });
   };
 
   return (
@@ -281,7 +129,7 @@ const HeaderForm = () => {
                   required
                 />
               </div>
-              <div id="header-recaptcha-container"></div>
+              <div id="header-recaptcha-container" ref={containerRef}></div>
             </div>
           </div>
 

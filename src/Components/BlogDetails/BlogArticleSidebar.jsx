@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useEffect, useMemo, useState } from "react";
+import { memo, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   getCloudflareImageSrcSet,
@@ -8,7 +8,7 @@ import {
 } from "../../utils/cloudflareImages";
 import "./BlogArticleSidebar.css";
 
-const FORM_ENDPOINT = "https://formsubmit.co/info@fajservices.ae";
+import { submitEmail } from "../../utils/formSubmission";
 const EMPTY_FORM = { name: "", phone: "", service: "" };
 
 const ActivityIcon = () => (
@@ -66,8 +66,12 @@ function BlogArticleSidebar({ currentPost = null, posts = [] }) {
     setForm((current) => ({ ...current, [name]: value }));
   };
 
+  const submittingRef = useRef(false);
+
   const submitCallback = async (event) => {
     event.preventDefault();
+    if (submittingRef.current) return;
+    submittingRef.current = true;
     setStatus({ submitting: true, message: "", error: false });
 
     const payload = new FormData();
@@ -83,11 +87,7 @@ function BlogArticleSidebar({ currentPost = null, posts = [] }) {
     payload.append("page_url", window.location.href);
 
     try {
-      await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        body: payload,
-        mode: "no-cors",
-      });
+      await submitEmail(payload);
       setForm({ ...EMPTY_FORM, service: currentCategory });
       setStatus({
         submitting: false,
@@ -100,6 +100,8 @@ function BlogArticleSidebar({ currentPost = null, posts = [] }) {
         error: true,
         message: "We could not send your request. Please call us directly.",
       });
+    } finally {
+      submittingRef.current = false;
     }
   };
 
