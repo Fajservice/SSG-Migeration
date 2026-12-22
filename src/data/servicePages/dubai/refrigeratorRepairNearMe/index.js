@@ -41,7 +41,7 @@ const contactData = {
 
 const heroData = {
   "id": "fridge-near-me-hero",
-  "title": "Same-Day and Repair Near Me Refrigerator and Fridge Service Center in Duba",
+  "title": "Same-Day and Repair Near Me Refrigerator and Fridge Service Center in Dubai",
   "paragraphs": [
     "Are you having problems with your refrigerator losing its cool? Don't worry! Get affordable refrigerator repair near me with our expert team.",
     "Whether you need a fridge freezer repair, have a leaking freezer, or a freezing fridge, our specialists are ready to help you get everything back on track.",
