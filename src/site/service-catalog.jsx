@@ -8,8 +8,11 @@ import { getPageMetadata } from "./metadata";
 const servicePaths = new Set(paths);
 
 export function serviceParams() {
-  // This frequently visited page has a direct route, avoiding the catalog bundle.
-  return paths.filter(path => path !== "/services/air-conditioning-repair/ac-service/")
+  // These frequently visited pages have direct routes, avoiding the catalog bundle.
+  return paths.filter(path =>
+    path !== "/services/air-conditioning-repair/ac-service/" &&
+    path !== "/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+  )
     .map(path => ({ segments: path.slice("/services/".length, -1).split("/") }));
 }
 
