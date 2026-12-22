@@ -6,12 +6,14 @@ import paths from "./service-paths.json";
 import { getPageMetadata } from "./metadata";
 
 const servicePaths = new Set(paths);
+const arabicServicePath = "/services/air-conditioning-repair/تصليح-مكيفات-الهواء-خدمة-وصيانة-دبي/";
 
 export function serviceParams() {
-  // These frequently visited pages have direct routes, avoiding the catalog bundle.
+  // Dedicated routes avoid the catalog bundle and select the Arabic root layout.
   return paths.filter(path =>
     path !== "/services/air-conditioning-repair/ac-service/" &&
-    path !== "/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+    path !== "/services/air-conditioning-repair/ac-annual-maintenance-contract/" &&
+    path !== arabicServicePath
   )
     .map(path => ({ segments: path.slice("/services/".length, -1).split("/") }));
 }

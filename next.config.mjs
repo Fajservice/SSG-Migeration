@@ -446,8 +446,6 @@ const redirectList = [
   ["/services/home-appliances-repair/coverage-area/jumeirah-village-circle/", "/services/home-appliances-repair/coverage-area/jvc/"],
   ["/services/home-appliances-repair/coverage-area/jumeirah-village-triangle/", "/services/home-appliances-repair/coverage-area/jvt/"],
   ["/services/home-appliances-repair/coverage-area/the-villa/", "/services/home-appliances-repair/coverage-area/dubailand-the-villa/"],
-  // Duplicate page (1)
-  ["/orphan/", "/services/home-appliances-repair/"],
   // Indexed URLs that answered 404 (7)
   ["/blog/how-o-general-ac-error-codes-work/", "/services/air-conditioning-repair/brands/o-general/"],
   ["/dist/files/Practical Tips to Improve Energy Efficiency of Your AC Infographic.pdf", "/files/Practical Tips to Improve Energy Efficiency of Your AC Infographic.pdf"],
