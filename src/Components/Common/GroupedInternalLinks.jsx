@@ -23,6 +23,8 @@ function GroupGrid({ groups }) {
 }
 
 export default function GroupedInternalLinks({ path }) {
+  if (path === "/services/air-conditioning-repair/") return null;
+
   const data = getGroupedLinksForPath(path);
   if (!data) return null;
 
