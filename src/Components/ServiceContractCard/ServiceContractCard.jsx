@@ -1,19 +1,16 @@
-"use client";
 import { toTitleCase } from "../../utils/titleCase";
 
 
-import React, { memo, useId, useState } from "react";
+import { memo, useId } from "react";
 import Link from "next/link";
 
 import {
-  getCloudflareImageSrcSet,
   getCloudflareImageUrl,
 } from "../../utils/cloudflareImages";
 
 import {
   ScrollSlide,
   ScrollZoomText,
-  ShutterImage,
   ShutterVideo,
 } from "../Animations/ScrollAnimation";
 
@@ -146,9 +143,6 @@ const ServiceContractCard = ({
   imageId,
   imageSrc,
   videoSrc,
-  imageSrcSet,
-  imageSizes = "(max-width: 767px) calc(100vw - 32px), (max-width: 1199px) 45vw, 40vw",
-  imageAlt,
   imageWidth = 1200,
   imageHeight = 1000,
   imagePosition = "center center",
@@ -160,7 +154,6 @@ const ServiceContractCard = ({
   className = "",
 }) => {
   const headingId = useId();
-  const [useFallback, setUseFallback] = useState(false);
 
   const safeContentWidth = Math.min(
     70,
@@ -169,15 +162,7 @@ const ServiceContractCard = ({
 
   const imageColumnWidth = 100 - safeContentWidth;
 
-  const resolvedImageSrc = useFallback
-    ? imageSrc
-    : getCloudflareImageUrl(imageId, "public") || imageSrc;
-
-  const resolvedImageSrcSet = useFallback
-    ? imageSrcSet || undefined
-    : getCloudflareImageSrcSet(imageId) ||
-      imageSrcSet ||
-      undefined;
+  const resolvedImageSrc = getCloudflareImageUrl(imageId, "public") || imageSrc;
 
   const sectionClasses = [
     "service-contract-card",
@@ -303,6 +288,7 @@ const ServiceContractCard = ({
               }}
             >
               <ShutterVideo
+              lazyLoad
               className="service-contract-card__image-shutter"
               videoClassName="service-contract-card__image"
               src={videoSrc}

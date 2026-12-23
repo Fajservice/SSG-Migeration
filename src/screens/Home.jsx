@@ -1,6 +1,3 @@
-"use client";
-
-import { memo } from "react";
 
 
 import HomeHero from "../Components/Hero/HomeHero";
@@ -96,4 +93,4 @@ const Home = () => {
 	);
 };
 
-export default memo(Home);
+export default Home;

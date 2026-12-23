@@ -14,7 +14,7 @@ const cloudflareSvgIds = new Set([
   "vacuumcleanercat", "d3f0da32-12dc-4f35-d69e-2c3e627f4100",
 ]);
 
-// Keep shared components unchanged outside the service catalog. SVGs and
+// Keep shared components unchanged outside the service catalog and homepage. SVGs and
 // video embeds retain their original delivery paths.
 export default function ServiceImage({
   src,
@@ -26,12 +26,14 @@ export default function ServiceImage({
   loading,
   fetchPriority,
   preload = false,
+  quality,
   onError,
   ...props
 }) {
   const pathname = usePathname();
   const [failedOptimization, setFailedOptimization] = useState(null);
   const isServicePage = pathname === "/services" || pathname?.startsWith("/services/");
+  const shouldOptimize = isServicePage || pathname === "/";
   const cloudflareId = typeof src === "string" && src.startsWith(`${CLOUDFLARE_IMAGE_DELIVERY_URL}/`)
     ? src.slice(CLOUDFLARE_IMAGE_DELIVERY_URL.length + 1).replace(/\/(public|mobile|tablet|full|large)$/, "")
     : null;
@@ -41,7 +43,7 @@ export default function ServiceImage({
     /^https:\/\/i\.ytimg\.com\/vi(?:_webp)?\/[A-Za-z0-9_-]+\/hqdefault\.(?:webp|jpg)$/.test(src)
   );
 
-  if (!isServicePage || !isSupportedSource || cloudflareSvgIds.has(cloudflareId) || /\.svg(?:[?#]|$)/i.test(src)) {
+  if (!shouldOptimize || !isSupportedSource || cloudflareSvgIds.has(cloudflareId) || /\.svg(?:[?#]|$)/i.test(src)) {
     return (
       <img {...props} src={src} srcSet={srcSet} sizes={sizes} alt={alt}
         width={width || (isServicePage && isSupportedSource ? 1200 : undefined)}
@@ -52,16 +54,22 @@ export default function ServiceImage({
 
   const imageWidth = Number(width) > 0 ? Number(width) : 1200;
   const imageHeight = Number(height) > 0 ? Number(height) : 900;
+  // Homepage "public" variants can be only 410px wide. Optimize the same
+  // Cloudflare artwork from its full-resolution variant instead of upscaling it.
+  const imageSource = pathname === "/" && cloudflareId
+    ? `${CLOUDFLARE_IMAGE_DELIVERY_URL}/${cloudflareId}/full`
+    : src;
   const shouldPreload = preload && !fetchPriority;
-  const unoptimized = failedOptimization === src;
+  const unoptimized = failedOptimization === imageSource;
 
   return (
     <Image
       {...props}
-      src={src}
+      src={imageSource}
       alt={alt}
       width={imageWidth}
       height={imageHeight}
+      quality={quality ?? (pathname === "/" ? 60 : 75)}
       sizes={sizes || (imageWidth <= 256 ? `${imageWidth}px` : "(max-width: 767px) calc(100vw - 32px), (max-width: 1199px) 50vw, 600px")}
       preload={shouldPreload}
       fetchPriority={fetchPriority}
@@ -71,7 +79,7 @@ export default function ServiceImage({
         // If the optimizer cannot fetch an image, try its original public URL
         // before allowing the component's existing local fallback to run.
         if (!unoptimized) {
-          setFailedOptimization(src);
+          setFailedOptimization(imageSource);
         } else {
           onError?.(event);
         }

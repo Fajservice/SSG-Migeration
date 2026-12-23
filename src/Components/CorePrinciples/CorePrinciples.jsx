@@ -1,8 +1,7 @@
-"use client";
 import { toTitleCase } from "../../utils/titleCase";
 
 
-import React, { memo, useId } from "react";
+import { memo, useId } from "react";
 import { ScrollSlide, ScrollZoomText } from "../Animations/ScrollAnimation";
 import "./CorePrinciples.css";
 

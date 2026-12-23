@@ -3,7 +3,7 @@
 import ServiceImage from "../Common/ServiceImage";
 
 
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import "./ScrollAnimation.css";
 
 const directionClass = {
@@ -139,10 +139,6 @@ export function ShutterImage({
 }
 export function ShutterVideo({
   src,
-  videoSrc,
-  imageSrc,
-  imageWidth,
-  imageHeight,
   poster,
   className = "",
   videoClassName = "",
@@ -155,8 +151,58 @@ export function ShutterVideo({
   loop = true,
   playsInline = true,
   preload = "metadata",
+  lazyLoad = false,
 }) {
   const [ref, visible] = useScrollVisible({ rootMargin: "-8% 0px" });
+  const videoRef = useRef(null);
+  const [shouldLoad, setShouldLoad] = useState(!lazyLoad);
+
+  useEffect(() => {
+    if (!lazyLoad || shouldLoad) return undefined;
+    const element = ref.current;
+    if (!element) return undefined;
+
+    if (!("IntersectionObserver" in window)) {
+      setShouldLoad(true);
+      return undefined;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoad(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "600px 0px", threshold: 0 }
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [lazyLoad, shouldLoad, ref]);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!lazyLoad || !shouldLoad || !autoPlay || !video) return undefined;
+
+    const play = () => {
+      // Muted autoplay can still be declined by browser or device policies.
+      video.play()?.catch(() => {});
+    };
+    if (!("IntersectionObserver" in window)) {
+      play();
+      return () => video.pause();
+    }
+
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) play();
+      else video.pause();
+    }, { threshold: 0 });
+    observer.observe(video);
+    return () => {
+      observer.disconnect();
+      video.pause();
+    };
+  }, [lazyLoad, shouldLoad, autoPlay]);
 
   return (
     <div
@@ -166,15 +212,16 @@ export function ShutterVideo({
       style={{ "--scroll-animation-delay": `${delay}s` }}
     >
       <video
-        src={src}
+        ref={videoRef}
+        src={!lazyLoad || shouldLoad ? src : undefined}
         poster={poster}
         width={width}
         height={height}
-        autoPlay={autoPlay}
+        autoPlay={!lazyLoad && autoPlay}
         muted={muted}
         loop={loop}
         playsInline={playsInline}
-        preload={preload}
+        preload={lazyLoad ? (shouldLoad ? "auto" : "none") : preload}
         className={`scroll-animation__shutter-image ${videoClassName}`.trim()}
       />
 

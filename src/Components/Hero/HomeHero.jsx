@@ -4,6 +4,7 @@ import { toTitleCase } from "../../utils/titleCase";
 
 import { memo, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import "./HomeHero.css";
 
 const defaultTitleLines = [
@@ -72,18 +73,19 @@ function HomeHero({
   return (
 		<section className="faj-home-hero" aria-labelledby="faj-home-hero-title">
 			<div className="faj-home-hero__media">
-				<img
+				<Image
 					src="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full"
-					srcSet="https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/new-homepage-design-images/hero-image-desktop/full"
-					sizes="100vw"
+					sizes="(max-width: 1199px) max(1800px, 180svh), max(100vw, 180svh)"
 					alt={image.alt}
 					width={image.width}
 					height={image.height}
-					loading="eager"
+					preload
 					fetchPriority="high"
+					quality={75}
+					unoptimized={useFallback}
 					decoding="async"
 					onError={() => {
-						if (!useFallback && image.src) {
+						if (!useFallback) {
 							setUseFallback(true);
 						}
 					}}
