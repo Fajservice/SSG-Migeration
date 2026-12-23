@@ -4,6 +4,7 @@ import { Suspense, startTransition, useEffect, useRef, useCallback, useState } f
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import DropDown from './DropDown';
+import useMenuPrefetch from './useMenuPrefetch';
 import * as NavIcons from '../../icons/NavIcons';
 
 // SVG components
@@ -246,12 +247,17 @@ const DesktopItemLabel = ({ item, hasChildren, isHovered, level }) => (
 );
 
 // ====================== MAIN NAV COMPONENT ======================
-export default function Nav({ setMobileToggle }) {
+export default function Nav({ setMobileToggle, mobileOpen = false }) {
   const router = useRouter();
   const navRef = useRef(null);
   const [hoveredItems, setHoveredItems] = useState(new Set());
   const [openMobileSubmenus, setOpenMobileSubmenus] = useState(new Set());
   const isMobile = useMediaQuery('(max-width: 1199px)');
+  const { warmRoute, warmItems } = useMenuPrefetch();
+
+  useEffect(() => {
+    if (mobileOpen) warmItems(navItems, 3);
+  }, [mobileOpen, warmItems]);
 
   const closeMobileMenu = useCallback(() => {
     setMobileToggle(false);
@@ -275,8 +281,8 @@ export default function Nav({ setMobileToggle }) {
   }, []);
 
   const handleItemWarmup = useCallback((item) => {
-    if (item.path?.startsWith("/") && !item.path.startsWith("//")) router.prefetch(item.path);
-  }, [router]);
+    warmRoute(item.path);
+  }, [warmRoute]);
 
   const handleMouseLeave = useCallback((itemKey) => {
     setHoveredItems(prev => {
@@ -377,6 +383,7 @@ export default function Nav({ setMobileToggle }) {
       className: level > 0 ? 'px-3 mb-0' : '',
       onFocus: () => handleItemWarmup(item),
       onMouseEnter: () => handleItemWarmup(item),
+      onPointerDown: () => handleItemWarmup(item),
       style: desktopLinkStyle(level, hasChildren),
     };
 
@@ -424,6 +431,7 @@ export default function Nav({ setMobileToggle }) {
           onMouseEnter={() => {
             if (hasChildren) {
               handleMouseEnter(itemKey);
+              warmItems(item.children);
               setTimeout(adjustDropdownPositions, 100);
             }
           }}
@@ -449,6 +457,7 @@ export default function Nav({ setMobileToggle }) {
     adjustDropdownPositions,
     handleMouseEnter,
     handleMouseLeave,
+    warmItems,
     hoveredItems,
     renderDesktopLink,
   ]);
@@ -459,6 +468,7 @@ export default function Nav({ setMobileToggle }) {
       e.stopPropagation();
 
       if (hasChildren) {
+        if (!isOpen) warmItems(item.children);
         toggleMobileSubmenu(itemKey);
       } else if (item.path) {
         handleNavigation(item.path, isExternal);
@@ -471,6 +481,7 @@ export default function Nav({ setMobileToggle }) {
       onClick: handleClick,
       onFocus: () => handleItemWarmup(item),
       onMouseEnter: () => handleItemWarmup(item),
+      onPointerDown: () => handleItemWarmup(item),
       onMouseDown: (e) => e.stopPropagation(),
       style: mobileLinkStyle(level, hasChildren),
     };
@@ -490,7 +501,7 @@ export default function Nav({ setMobileToggle }) {
     }
 
     return <Link href={item.path} prefetch={false} {...commonProps}>{content}</Link>;
-  }, [closeMobileMenu, handleItemWarmup, handleNavigation, toggleMobileSubmenu]);
+  }, [closeMobileMenu, handleItemWarmup, handleNavigation, toggleMobileSubmenu, warmItems]);
 
   const renderMobileNavItems = useCallback((items, level = 0, parentKey = 'mobile') => {
     return items.map((item, index) => {
@@ -514,7 +525,10 @@ export default function Nav({ setMobileToggle }) {
   }, [openMobileSubmenus, renderMobileLink]);
 
   return (
-    <ul ref={navRef} className="cs_nav_list cs_medium" onMouseEnter={activateNavIcons} onTouchStart={activateNavIcons} onFocus={activateNavIcons}>
+    <ul ref={navRef} className="cs_nav_list cs_medium" onMouseEnter={() => {
+      activateNavIcons();
+      warmItems(navItems, 3);
+    }} onTouchStart={activateNavIcons} onFocus={activateNavIcons}>
       {isMobile ? renderMobileNavItems(navItems) : renderDesktopNavItems(navItems)}
     </ul>
   );

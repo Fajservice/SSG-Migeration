@@ -118,7 +118,7 @@ export default function ClassicHeader({ variant = '' }) {
                   >
                     <span></span>
                   </button>
-                  <Nav setMobileToggle={setMobileToggle} />
+                  <Nav setMobileToggle={setMobileToggle} mobileOpen={mobileToggle} />
                 </div>
               </div>
 
