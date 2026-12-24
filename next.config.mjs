@@ -486,7 +486,7 @@ const PAGE_NO_SLASH = "/:path((?!_next/|api/)(?:.*/)?[^/.]+(?!/))";
 /** @type {import('next').NextConfig} */
 const config = {
   agentRules: false,
-  experimental: { agentUpgrade: false },
+  experimental: { agentUpgrade: false, globalNotFound: true },
   allowedDevOrigins: process.env.NODE_ENV === "development" ? allowedDevOrigins : undefined,
   trailingSlash: true,
   // Next.js's own slash redirect is a 308 and runs before the old-URL list (two hops).
@@ -527,8 +527,9 @@ const config = {
       // 2. fajservices.ae to www, adding the final slash in the same hop for page URLs.
       { source: PAGE_NO_SLASH, has: APEX, destination: SITE + "/:path/", statusCode: 301 },
       { source: "/:path(.*)", has: APEX, destination: SITE + "/:path", statusCode: 301 },
-      // 3. No slash to slash on www (files like /robots.txt, /sitemap.xml and /_next/ are left alone).
-      { source: PAGE_NO_SLASH, destination: SITE + "/:path/", statusCode: 301 },
+      // 3. Add the slash on the current host, including localhost and previews.
+      // Apex-to-www is already handled above; files and /_next/ are left alone.
+      { source: PAGE_NO_SLASH, destination: "/:path/", statusCode: 301 },
     ];
   },
 };
