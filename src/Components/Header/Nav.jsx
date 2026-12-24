@@ -304,22 +304,30 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
     });
   }, []);
 
+  const adjustRafRef = useRef(null);
+
   const adjustDropdownPositions = useCallback(() => {
     if (!navRef.current) return;
+    if (adjustRafRef.current !== null) {
+      cancelAnimationFrame(adjustRafRef.current);
+    }
 
-    const dropdowns = navRef.current.querySelectorAll('.menu-item-has-children');
-    const viewportWidth = window.innerWidth;
-    const padding = 20;
+    adjustRafRef.current = requestAnimationFrame(() => {
+      adjustRafRef.current = null;
+      if (!navRef.current) return;
 
-    dropdowns.forEach((dropdown) => {
-      const dropdownMenu = dropdown.querySelector('ul');
-      if (!dropdownMenu) return;
+      const dropdowns = navRef.current.querySelectorAll('.menu-item-has-children');
+      const viewportWidth = window.innerWidth;
+      const padding = 20;
 
-      dropdownMenu.style.left = '';
-      dropdownMenu.style.right = '';
-      dropdownMenu.style.transform = '';
+      dropdowns.forEach((dropdown) => {
+        const dropdownMenu = dropdown.querySelector('ul');
+        if (!dropdownMenu) return;
 
-      setTimeout(() => {
+        dropdownMenu.style.left = '';
+        dropdownMenu.style.right = '';
+        dropdownMenu.style.transform = '';
+
         const rect = dropdownMenu.getBoundingClientRect();
         if (rect.right > (viewportWidth - padding)) {
           const overflow = rect.right - viewportWidth + padding;
@@ -347,14 +355,14 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
             nestedMenu.style.marginLeft = '5px';
           }
         });
-      }, 10);
+      });
     });
   }, []);
 
   useEffect(() => {
     const handleResize = () => adjustDropdownPositions();
     const observer = new ResizeObserver(() => {
-      setTimeout(adjustDropdownPositions, 100);
+      adjustDropdownPositions();
     });
 
     window.addEventListener('resize', handleResize);
@@ -367,6 +375,10 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
     return () => {
       window.removeEventListener('resize', handleResize);
       observer.disconnect();
+      if (adjustRafRef.current !== null) {
+        cancelAnimationFrame(adjustRafRef.current);
+        adjustRafRef.current = null;
+      }
     };
   }, [adjustDropdownPositions]);
 
@@ -429,10 +441,11 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
           key={itemKey}
           className={`${hasChildren ? 'menu-item-has-children' : ''}${level === 0 ? ' top-level-item' : ''}`}
           onMouseEnter={() => {
+            activateNavIcons();
             if (hasChildren) {
               handleMouseEnter(itemKey);
               warmItems(item.children);
-              setTimeout(adjustDropdownPositions, 100);
+              if (!isHovered) adjustDropdownPositions();
             }
           }}
           onMouseLeave={() => {
@@ -528,6 +541,8 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
     <ul ref={navRef} className="cs_nav_list cs_medium" onMouseEnter={() => {
       activateNavIcons();
       warmItems(navItems, 3);
+    }} onMouseMove={() => {
+      if (!navIconsActivated) activateNavIcons();
     }} onTouchStart={activateNavIcons} onFocus={activateNavIcons}>
       {isMobile ? renderMobileNavItems(navItems) : renderDesktopNavItems(navItems)}
     </ul>

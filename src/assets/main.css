@@ -8054,8 +8054,8 @@
       visibility: hidden;
       display: block !important;
       border-radius: 0 0 5px 5px;
-      -webkit-transition: all 0.4s ease;
-      transition: all 0.4s ease;
+      -webkit-transition: opacity 0.25s ease, visibility 0.25s ease;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
       color: var(--heading-color);
     }
 
@@ -8080,7 +8080,7 @@
     .cs_nav .cs_nav_list ul li:hover>ul {
       opacity: 1;
       visibility: visible;
-      transition: all 0.4s ease;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
     }
 
     .cs_nav .cs_nav_list ul a {
