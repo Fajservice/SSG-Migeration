@@ -81,7 +81,7 @@ function HomeHero({
 					height={image.height}
 					preload
 					fetchPriority="high"
-					quality={75}
+					quality={60}
 					unoptimized={useFallback}
 					decoding="async"
 					onError={() => {

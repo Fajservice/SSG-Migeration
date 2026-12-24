@@ -214,7 +214,7 @@ export function ShutterVideo({
       <video
         ref={videoRef}
         src={!lazyLoad || shouldLoad ? src : undefined}
-        poster={poster}
+        poster={!lazyLoad || shouldLoad ? poster : undefined}
         width={width}
         height={height}
         autoPlay={!lazyLoad && autoPlay}
