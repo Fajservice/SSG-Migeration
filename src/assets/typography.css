@@ -9,6 +9,12 @@
 /* The approved site scale takes precedence over legacy component sizes.
    Important declarations in this layer also override unlayered utility rules. */
 @layer site-typography {
+  /* Keep menu labels independent of each page's body typography settings.
+     Scope this to navigation so buttons, icons and page content stay unchanged. */
+  .cs_site_header .cs_nav .cs_nav_list :where(li, a, span) {
+    font-size: 16px !important;
+  }
+
   .main-page-area--type-system {
     font-size: var(--site-body-size) !important;
     line-height: var(--site-body-line-height) !important;
