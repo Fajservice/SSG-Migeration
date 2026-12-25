@@ -1,4 +1,3 @@
-import GroupedInternalLinks from "../Components/Common/GroupedInternalLinks";
 import PageStructuredData from "./PageStructuredData";
 import { notFound } from "next/navigation";
 import { getPageMetadata } from "./metadata";
@@ -25,7 +24,7 @@ async function catalogPath(params, prefix = "") {
 export async function catalogPage(params, prefix) {
   const path = await catalogPath(params, prefix);
   const { default: Page } = await pageLoaders[path]();
-  return <><PageStructuredData path={path} /><Page /><GroupedInternalLinks path={path} /></>;
+  return <><PageStructuredData path={path} /><Page /></>;
 }
 
 export async function catalogMetadata(params, prefix) {

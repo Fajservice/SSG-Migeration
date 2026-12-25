@@ -1121,14 +1121,14 @@
   text-transform: uppercase;
 }
 
-.service-landing__info-card.is-dark h3,
-.service-landing__info-card.is-featured h3 {
+.service-landing .service-landing__info-card.is-dark h3,
+.service-landing .service-landing__info-card.is-featured h3 {
   color: var(--sl-cyan);
 }
 
-.service-landing__info-card.is-dark p,
-.service-landing__info-card.is-featured p {
-  color: #c1cfd5;
+.service-landing .service-landing__info-card.is-dark p,
+.service-landing .service-landing__info-card.is-featured p {
+  color: #ffffff;
 }
 
 .service-landing__highlights-panel,
@@ -2188,7 +2188,7 @@
 
 .service-landing__info-card.is-dark .service-landing__info-card-bullets li,
 .service-landing__info-card.is-featured .service-landing__info-card-bullets li {
-  color: #c1cfd5;
+  color: #ffffff;
 }
 
 .service-landing__info-card.is-dark .service-landing__info-card-bullets li::before,

@@ -23,82 +23,16 @@ function GroupGrid({ groups }) {
 }
 
 export default function GroupedInternalLinks({ path }) {
-  if (path === "/services/air-conditioning-repair/") return null;
-
   const data = getGroupedLinksForPath(path);
-  if (!data) return null;
-
-  if (data.mode === "service-main") {
-    return (
-      <section className="faj-grouped-links" aria-label="Service areas and brands directory">
-        <div className="container">
-          {data.areaGroups.length > 0 && (
-            <div className="faj-grouped-links__section">
-              <div className="faj-grouped-links__header">
-                <h2 className="faj-grouped-links__title">Service Coverage Areas by Region</h2>
-                {data.areaHub && (
-                  <a href={data.areaHub.href} className="faj-grouped-links__hub-link">
-                    {data.areaHub.text}
-                  </a>
-                )}
-              </div>
-              <GroupGrid groups={data.areaGroups} />
-            </div>
-          )}
-
-          {data.brandGroups.length > 0 && (
-            <div className="faj-grouped-links__section">
-              <div className="faj-grouped-links__header">
-                <h2 className="faj-grouped-links__title">Brands We Repair by Category</h2>
-                {data.brandHub && data.brandHub.href !== path && (
-                  <a href={data.brandHub.href} className="faj-grouped-links__hub-link">
-                    {data.brandHub.text}
-                  </a>
-                )}
-              </div>
-              <GroupGrid groups={data.brandGroups} />
-            </div>
-          )}
-        </div>
-      </section>
-    );
-  }
-
-  if (data.mode === "hub") {
-    return (
-      <section className="faj-grouped-links" aria-label={data.heading}>
-        <div className="container">
-          <div className="faj-grouped-links__header">
-            <h2 className="faj-grouped-links__title">{data.heading}</h2>
-          </div>
-          <GroupGrid groups={data.groups} />
-        </div>
-      </section>
-    );
-  }
+  if (!data || data.mode !== "hub") return null;
 
   return (
     <section className="faj-grouped-links" aria-label={data.heading}>
       <div className="container">
         <div className="faj-grouped-links__header">
           <h2 className="faj-grouped-links__title">{data.heading}</h2>
-          {data.upLink && (
-            <a href={data.upLink.href} className="faj-grouped-links__hub-link">
-              {data.upLink.text}
-            </a>
-          )}
         </div>
-        {data.links.length > 0 && (
-          <ul className="faj-grouped-links__list">
-            {data.links.map((link) => (
-              <li key={link.href}>
-                <a href={link.href} className="faj-grouped-links__link">
-                  {link.text}
-                </a>
-              </li>
-            ))}
-          </ul>
-        )}
+        <GroupGrid groups={data.groups} />
       </div>
     </section>
   );
