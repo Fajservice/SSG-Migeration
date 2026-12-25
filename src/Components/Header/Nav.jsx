@@ -342,7 +342,7 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
         const nestedDropdowns = dropdown.querySelectorAll('.menu-item-has-children .menu-item-has-children');
         nestedDropdowns.forEach((nestedDropdown) => {
           const nestedMenu = nestedDropdown.querySelector('ul');
-          if (!nestedMenu) return;
+          if (!nestedMenu || nestedMenu.classList.contains('menu-level-2')) return;
 
           const nestedRect = nestedMenu.getBoundingClientRect();
           if (nestedRect.right > (viewportWidth - padding)) {
@@ -361,20 +361,11 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
 
   useEffect(() => {
     const handleResize = () => adjustDropdownPositions();
-    const observer = new ResizeObserver(() => {
-      adjustDropdownPositions();
-    });
-
     window.addEventListener('resize', handleResize);
-
-    if (navRef.current) {
-      observer.observe(navRef.current);
-      adjustDropdownPositions();
-    }
+    adjustDropdownPositions();
 
     return () => {
       window.removeEventListener('resize', handleResize);
-      observer.disconnect();
       if (adjustRafRef.current !== null) {
         cancelAnimationFrame(adjustRafRef.current);
         adjustRafRef.current = null;
@@ -445,7 +436,6 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
             if (hasChildren) {
               handleMouseEnter(itemKey);
               warmItems(item.children);
-              if (!isHovered) adjustDropdownPositions();
             }
           }}
           onMouseLeave={() => {
@@ -467,7 +457,6 @@ export default function Nav({ setMobileToggle, mobileOpen = false }) {
       );
     });
   }, [
-    adjustDropdownPositions,
     handleMouseEnter,
     handleMouseLeave,
     warmItems,
