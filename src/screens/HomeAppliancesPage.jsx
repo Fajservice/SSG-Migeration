@@ -57,21 +57,21 @@ export default function HomeAppliancesPage() {
         {/* Section 2: Breadcrumb */}
         <BreadCumb />
 
-        {/* Section 3: Explore Our Services (Pill Buttons) */}
-        <ApplianceCategories />
-
-        {/* Section 4: Primary Service Offerings */}
+        {/* Section 3: Primary Service Offerings */}
         <PricingCardsSection
           content={pageData.primaryServices}
           onAction={openBooking}
           tone="soft"
         />
 
+        {/* Section 4: Explore Our Services (Pill Buttons) */}
+        <ApplianceCategories />
+
         {/* Section 5: Specialized Repair Categories (Oven Technician Left, Copy Right) */}
         <SplitMediaSection
           content={pageData.specializedCategories}
           contact={pageData.contact}
-          tone="white"
+          tone="soft"
           imageSide="left"
           showWhatsapp={true}
           showPhone={false}
@@ -80,14 +80,14 @@ export default function HomeAppliancesPage() {
         {/* Section 6: Why Choose FAJ Appliance Repair Service? (White Left, Dark Navy Right) */}
         <TwoColumnInfoSection
           content={pageData.serviceOverview}
-          tone="soft"
+          tone="white"
         />
 
         {/* Section 7: Common Appliance Repair Issues We Fix (Numbered Grid 01-06) */}
         <NumberedGridSection
           content={pageData.commonProblems}
           contact={pageData.contact}
-          tone="white"
+          tone="soft"
           columns="three"
           showCta={true}
           cta={{
@@ -97,13 +97,13 @@ export default function HomeAppliancesPage() {
         />
 
         {/* Section 8: The Benefits Of Home Appliances Service Dubai (Stats Left, Cards Right) */}
-        <MaintenanceBenefits {...pageData.benefits} tone="soft" />
+        <MaintenanceBenefits {...pageData.benefits} tone="white" />
 
         {/* Section 9: FAJ Service Promise (6 Action Cards + CHAT NOW) */}
         <ActionCardsSection
           content={pageData.whyChooseUs}
           contact={pageData.contact}
-          tone="white"
+          tone="soft"
           columns="three"
           showCta={true}
           cta={{
@@ -115,7 +115,7 @@ export default function HomeAppliancesPage() {
         {/* Section 10: Approved Brand Partners */}
         <SearchableDirectorySection
           content={pageData.brands}
-          tone="soft"
+          tone="white"
           onAction={openBooking}
         />
 

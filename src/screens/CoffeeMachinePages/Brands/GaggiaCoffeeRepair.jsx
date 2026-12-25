@@ -38,7 +38,6 @@ export default function GaggiaCoffeeRepair() {
           tone="white"
         />
         <BreadCumb />
-        <TwoColumnInfoSection content={pageData.overview} contact={pageData.contact} tone="soft" />
         <PricingCardsSection content={pageData.pricing} onAction={openBooking} tone="white" />
         <TwoColumnInfoSection content={pageData.serviceOverview} contact={pageData.contact} tone="soft" />
         <EmbeddedVideoSection content={pageData.video} tone="white" />

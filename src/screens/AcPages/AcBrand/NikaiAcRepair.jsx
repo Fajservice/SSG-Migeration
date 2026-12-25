@@ -20,7 +20,6 @@ import {
   SearchableDirectorySection,
   SplitMediaSection,
   TestimonialsSection,
-  TwoColumnInfoSection,
   useBookingRequest,
 } from "../../../Components/ServicePageSections";
 import "../../../Components/ServicePageSections/ServicePageSections.css";
@@ -72,12 +71,6 @@ export default function NikaiAcRepair() {
         />
         <BreadCumb />
 
-        {/* 1. Paragraph Section under Breadcrumb */}
-        <TwoColumnInfoSection
-          content={pageData.overviewData}
-          tone="soft"
-          showCta={false}
-        />
 
         {/* 1. Transparent Pricing Section */}
         <PricingCardsSection

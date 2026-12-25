@@ -20,7 +20,6 @@ import {
   SearchableDirectorySection,
   SplitMediaSection,
   TestimonialsSection,
-  TwoColumnInfoSection,
   useBookingRequest,
 } from "../../../Components/ServicePageSections";
 import "../../../Components/ServicePageSections/ServicePageSections.css";
@@ -67,13 +66,6 @@ export default function AcRepairInArabianRanches() {
         />
         <BreadCumb />
 
-        {/* 1. Paragraph Section under Breadcrumb */}
-        <TwoColumnInfoSection
-          content={pageData.overview}
-          tone="soft"
-          showCta={false}
-          contact={pageData.contact}
-        />
 
         {/* 2. Transparent Pricing Section */}
         <PricingCardsSection
