@@ -572,10 +572,10 @@ function ActionCardsSection({
               ref={sliderRef}
               className={`service-landing__action-grid is-${resolvedColumns} is-slider`}
             >
-              {items.map((item) => (
+              {items.map((item, index) => (
                 <div
                   className="service-landing__action-slide"
-                  key={item.title}
+                  key={`${item.title || "item"}-${index}`}
                 >
                   {renderCard(item)}
                 </div>
@@ -605,7 +605,7 @@ function ActionCardsSection({
                 <ScrollSlide
                   direction="up"
                   delay={(index % 4) * 0.06}
-                  key={item.title}
+                  key={`${item.title || "item"}-${index}`}
                 >
                   {renderCard(item)}
                 </ScrollSlide>
