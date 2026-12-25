@@ -54,9 +54,6 @@ export default function CommercialCoffeeMachineRepair() {
 
         <BreadCumb />
 
-        {/* Section 2: Priority Overview (Screenshot 2) */}
-        <ContentCardSection content={pageData.overview} tone="soft" plain={true} />
-
         {/* Section 3: Transparent Pricing (Screenshot 3 - Retaining Upgraded Prices: AED 320, On request, AED 320) */}
         <PricingCardsSection
           content={pageData.pricing}

@@ -51,9 +51,6 @@ export default function CoffeeMachineServiceCenterInDubai() {
 
         <BreadCumb />
 
-        {/* Section 2: Priority Overview (Screenshot 2) */}
-        <ContentCardSection content={pageData.overview} tone="soft" plain={true} />
-
         {/* Section 3: Transparent Pricing (Screenshot 3 - Retaining Upgraded AED 187) */}
         <PricingCardsSection content={pageData.pricing} onAction={openBooking} tone="white" />
 
