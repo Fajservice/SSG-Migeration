@@ -86,9 +86,8 @@ const heroData = {
   primaryAction: "CHAT NOW",
   bookingLabel: "Commercial Oven Repair",
   image: {
-    id: "commercial-oven-repair/commercial-over-repair-top-hero",
-    src: "/img/commercial-oven-repair/commercial-over-repair-top-hero.webp",
-    alt: "|Best Commercial Oven Repair & Pizza Oven Maintenance Services ",
+    src: "/img/commercial-oven-services/commercial-oven-repair-dubai.jpeg",
+    alt: "Commercial Oven Repair Dubai",
     width: 1024,
     height: 1024
   },
@@ -482,40 +481,34 @@ const galleryData = {
     "A glimpse into our professional Oven maintenance, repair, and cleaning services delivered across Dubai.",
   items: [
     {
-      id: "oven-gallery/oven repair service",
       title: "Oven Repair Service Dubai",
-      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/oven-gallery/oven%20repair%20service/public",
-      alt: "Oven Repair Service Dubai"
+      src: "/img/commercial-oven-services/rational-combi-oven-service-near-me.jpeg",
+      alt: "Rational Combi Oven Service Near Me"
     },
     {
-      id: "oven-gallery/rational oven repairs",
       title: "Rational Oven Repairs",
-      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/oven-gallery/rational%20oven%20repairs/public",
-      alt: "Rational Oven Repairs"
+      src: "/img/commercial-oven-services/rational-oven-maintenance-dubai.jpeg",
+      alt: "Rational Oven Maintenance Dubai"
     },
     {
-      id: "oven-gallery/rational oven service",
       title: "Rational Oven Service",
-      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/oven-gallery/rational%20oven%20service/public",
-      alt: "Rational Oven Service"
+      src: "/img/commercial-oven-services/commercial-oven-cleaning-service-dubai.jpeg",
+      alt: "Commercial Oven Cleaning Service Dubai"
     },
     {
-      id: "oven-gallery/oven repair",
       title: "Oven Repair",
-      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/oven-gallery/oven%20repair/public",
-      alt: "Oven Repair"
+      src: "/img/commercial-oven-services/pizza-oven-repair-near-me.jpeg",
+      alt: "Pizza Oven Repair Near Me"
     },
     {
-      id: "oven-gallery/over repair maintenance",
       title: "Oven Repair Maintenance",
-      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/oven-gallery/over%20repair%20maintenance/public",
-      alt: "Oven Repair Maintenance"
+      src: "/img/commercial-oven-services/rational-oven-door-seal-repair-dubai.jpeg",
+      alt: "Rational Oven Door Seal Repair Dubai"
     },
     {
-      id: "oven-gallery/rational oven repair",
       title: "Rational Oven Repair",
-      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/oven-gallery/rational%20oven%20repair/public",
-      alt: "Rational Oven Repair"
+      src: "/img/commercial-oven-services/convotherm-oven-repair-near-me.jpeg",
+      alt: "Convotherm Oven Repair Near Me"
     }
   ]
 };

@@ -268,9 +268,8 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    id: "home-appliances-repair-new-design-images/hob-repair-service-top",
-    src: "/img/home-appliances-repair-new-design-images/hob-repair-service-top.webp",
-    alt: "Same-Day Hob Repair and Stove Service Near You, in Dubai",
+    src: "/img/hob-services/hob-repair-near-me.jpg",
+    alt: "Hob Repair Near Me",
     width: 853,
     height: 853,
   },
@@ -1003,10 +1002,10 @@ const galleryData = {
       height: 360
     },
     {
-      id: "hob-repair-service",
+      src: "/img/hob-services/gas-hob-service-dubai.jpg",
       title: "Gas Burner Calibration",
       eyebrow: "Component Level",
-      alt: "Gas Burner Calibration and Repair",
+      alt: "Gas Hob Service Dubai",
       width: 420,
       height: 360
     },

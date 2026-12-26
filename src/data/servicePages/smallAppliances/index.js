@@ -275,8 +275,8 @@ const heroData = {
     }
   ],
   image: {
-    id: "home-appliances-repair-new-design-images/small-appliances-services-top",
-    alt: "FAJ technicians servicing small home appliances in the Dubai workshop",
+    src: "/img/small-appliances-services/stand-mixer-repair-dubai.jpg",
+    alt: "Stand Mixer Repair Dubai",
     width: 853,
     height: 853
   }

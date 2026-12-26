@@ -148,9 +148,8 @@ const heroData = {
     "https://api.whatsapp.com/send?phone=+971507464712&text=Hello",
   phone: "",
   image: {
-    id: "refrigeration-equipment-service-page-new-design-images/refrigeration-amc-services-top-hero",
-    src: "/img/refrigeration-equipment-service-page-new-design-images/refrigeration-amc-services-top-hero.webp",
-    alt: "Commercial refrigeration annual maintenance contract services in Dubai",
+    src: "/img/refrigeration-services/refrigeration-amc-service-dubai.jpg",
+    alt: "Refrigeration AMC Service Dubai",
     width: 853,
     height: 853
   },
@@ -211,9 +210,8 @@ const peaceOfMindData = {
   title: "Peace of Mind with Maintenance Contract of Refrigeration",
   imageSide: "right",
   image: {
-    id: "techfridge",
-    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/techfridge/public",
-    alt: "Refrigeration Maintenance Services"
+    src: "/img/refrigeration-services/commercial-chiller-maintenance-near-me.jpg",
+    alt: "Commercial Chiller Maintenance Near Me"
   },
   checklist: [
     "Your commercial refrigeration system is vital for home and office comfort during hot summer months.",

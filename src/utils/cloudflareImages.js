@@ -8,8 +8,8 @@ export const DEFAULT_CLOUDFLARE_VARIANTS = {
   large: 1600,
 };
 
-const isAbsoluteUrl = (value) =>
-  /^https?:\/\//i.test(String(value || ""));
+const isAbsoluteOrLocalUrl = (value) =>
+  /^(https?:\/\/|\/)/i.test(String(value || ""));
 
 export const getCloudflareImageUrl = (
   imageId,
@@ -19,7 +19,7 @@ export const getCloudflareImageUrl = (
     return "";
   }
 
-  if (isAbsoluteUrl(imageId)) {
+  if (isAbsoluteOrLocalUrl(imageId)) {
     return imageId;
   }
 
@@ -30,7 +30,7 @@ export const getCloudflareImageSrcSet = (
   imageId,
   variants = DEFAULT_CLOUDFLARE_VARIANTS
 ) => {
-  if (!imageId || isAbsoluteUrl(imageId)) {
+  if (!imageId || isAbsoluteOrLocalUrl(imageId)) {
     return undefined;
   }
 

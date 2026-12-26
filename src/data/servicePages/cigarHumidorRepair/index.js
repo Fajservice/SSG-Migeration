@@ -251,8 +251,8 @@ const heroData = {
     }
   ],
   image: {
-    id: "home-appliances-repair-new-design-images/cigar-humidor-services-top",
-    alt: "FAJ technician inspecting an electric cigar humidor cabinet in Dubai",
+    src: "/img/cigar-humidor-services/cigar-humidor-repair-dubai.jpeg",
+    alt: "Cigar Humidor Repair Dubai",
     width: 853,
     height: 853
   }
@@ -677,33 +677,33 @@ const galleryData = {
   description: "A glimpse of electric cigar cabinets, walk-in humidors, and precision cooling units serviced by FAJ specialists across Dubai.",
   items: [
     {
-      image: "home-appliances-repair-new-design-images/cigar-humidor-services-top",
-      alt: "Technician inspecting electronic humidor controls",
+      src: "/img/cigar-humidor-services/cigar-cabinet-fan-repair-near-me.jpeg",
+      alt: "Cigar Cabinet Fan Repair Near Me",
       caption: "Electronic Humidor Diagnostics"
     },
     {
-      image: "cigarcabnitrepair",
-      alt: "Cigar humidor repair in Dubai workshop",
+      src: "/img/cigar-humidor-services/cigar-humidor-service-dubai.jpeg",
+      alt: "Cigar Humidor Service Dubai",
       caption: "Cigar Cabinet Service"
     },
     {
-      image: "cigarcabnitrepairservice",
-      alt: "Cigar cabinet humidifier repair and maintenance",
+      src: "/img/cigar-humidor-services/cigar-cabinet-humidity-repair-near-me.jpeg",
+      alt: "Cigar Cabinet Humidity Repair Near Me",
       caption: "Humidifier System Calibration"
     },
     {
-      image: "fajteam-1-new",
-      alt: "FAJ certified appliance technician",
+      src: "/img/cigar-humidor-services/electric-cigar-humidor-maintenance-dubai.jpeg",
+      alt: "Electric Cigar Humidor Maintenance Dubai",
       caption: "Certified Appliance Specialists"
     },
     {
-      image: "fajteam",
-      alt: "FAJ Technical Services team in Dubai",
+      src: "/img/cigar-humidor-services/cigar-humidor-thermostat-repair-near-me.jpeg",
+      alt: "Cigar Humidor Thermostat Repair Near Me",
       caption: "Expert Mobile Support"
     },
     {
-      image: "cigarcabnitrepair",
-      alt: "Cigar humidor repair and testing",
+      src: "/img/cigar-humidor-services/cigar-humidor-technician-dubai.jpeg",
+      alt: "Cigar Humidor Technician Dubai",
       caption: "Precision Humidity Testing"
     }
   ]

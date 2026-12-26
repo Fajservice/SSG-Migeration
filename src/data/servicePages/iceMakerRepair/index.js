@@ -188,9 +188,8 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    id: "refrigeration-equipment-service-page-new-design-images/ice-maker-services-top",
-    src: "/img/refrigeration-equipment-service-page-new-design-images/ice-maker-services-top.webp",
-    alt: "Trusted Commercial Ice Maker Repair and Maintenance Services in Dubai",
+    src: "/img/ice-maker-services/commercial-ice-maker-repair-dubai.jpeg",
+    alt: "Commercial Ice Maker Repair Dubai",
     width: 853,
     height: 853
   },

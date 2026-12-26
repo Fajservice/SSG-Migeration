@@ -1872,6 +1872,19 @@ img.ac-bordered-img{
     justify-content: center !important;
     border-radius: 5px;
 }
+@media (min-width: 1200px) {
+  /* Long submenu labels need more room than the legacy 103px card cap. */
+  .cs_nav .cs_nav_list .megamenu-wrapper-menu-level-2 ul.menu-level-2 {
+    align-items: stretch;
+  }
+  .cs_nav .cs_nav_list .megamenu-wrapper-menu-level-2 ul.menu-level-2 > li {
+    display: flex;
+  }
+  .cs_nav .cs_nav_list .megamenu-wrapper-menu-level-2 ul.menu-level-2 > li > a {
+    height: auto;
+    max-height: none;
+  }
+}
 .megamenu-wrapper-menu-level-1 ul.menu-level-2 li a:hover {
     background-color: #fff;
 }

@@ -213,9 +213,8 @@ const heroData = {
     "https://api.whatsapp.com/send?phone=+971507464712&text=Hello",
   phone: "",
   image: {
-    id: "refrigeration-equipment-service-page-new-design-images/commercial-refrigeration-maintainance-services-top-hero",
-    src: "/img/refrigeration-equipment-service-page-new-design-images/commercial-refrigeration-maintainance-services-top-hero.webp",
-    alt: "Commercial refrigeration maintenance and freezer repair in Dubai",
+    src: "/img/commercial-refrigeration-services/commercial-refrigeration-repair-dubai.jpeg",
+    alt: "Commercial Refrigeration Repair Dubai",
     width: 853,
     height: 853
   },

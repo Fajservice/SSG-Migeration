@@ -290,9 +290,8 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    id: "home-appliances-repair/vaccuum-cleaner-repair/vaccuum-cleaner-repair-and-service",
-    src: "/img/home-appliances-repair/vaccuum-cleaner-repair/vaccuum-cleaner-repair-and-service.webp",
-    alt: "Robot Vacuum Cleaner Repair And Service Center Near You, in Dubai - UAE",
+    src: "/img/vacuum-cleaner-services/robot-vacuum-cleaner-repair-dubai.jpg",
+    alt: "Robot Vacuum Cleaner Repair Dubai",
     width: 853,
     height: 853,
     aspectRatio: "4 / 4.5",
@@ -767,50 +766,50 @@ const galleryData = {
   showCaptions: false,
   items: [
     {
-      id: "vacuum-cleaners/inspection-robot-vacuum-celaner",
+      src: "/img/vacuum-cleaner-services/vacuum-cleaner-inspection-near-me.jpg",
       title: "Inspection & Diagnostics",
       eyebrow: "Workshop Service",
-      alt: "Inspection of robot vacuum cleaner in FAJ workshop",
+      alt: "Vacuum Cleaner Inspection Near Me",
       width: 420,
       height: 360
     },
     {
-      id: "vacuum-cleaners/robot-vacuum-celaner",
+      src: "/img/vacuum-cleaner-services/robot-vacuum-hardware-repair-dubai.jpg",
       title: "Hardware Troubleshooting",
       eyebrow: "Component Level",
-      alt: "Robot vacuum cleaner hardware repair",
+      alt: "Robot Vacuum Hardware Repair Dubai",
       width: 420,
       height: 360
     },
     {
-      id: "vacuum-cleaners/vacuum-cleaner-repair-service",
+      src: "/img/vacuum-cleaner-services/vacuum-cleaner-motor-service-near-me.jpg",
       title: "Motor & Suction Service",
       eyebrow: "Motor Calibration",
-      alt: "Vacuum cleaner suction and motor service",
+      alt: "Vacuum Cleaner Motor Service Near Me",
       width: 420,
       height: 360
     },
     {
-      id: "vacuum-cleaners/robot-vacuum-celaner-repair",
+      src: "/img/vacuum-cleaner-services/robot-vacuum-motherboard-repair-dubai.jpeg",
       title: "Sensor & Motherboard Repair",
       eyebrow: "Precision Electronics",
-      alt: "Sensor and motherboard repair for robot vacuum",
+      alt: "Robot Vacuum Motherboard Repair Dubai",
       width: 420,
       height: 360
     },
     {
-      id: "vacuum-cleaners/inspection-robot-vacuum-celaner-repair",
+      src: "/img/vacuum-cleaner-services/robot-vacuum-brush-filter-cleaning-near-me.jpg",
       title: "Brush & Filter Maintenance",
       eyebrow: "Cleaning & Care",
-      alt: "Deep cleaning of robot vacuum brushes and filters",
+      alt: "Robot Vacuum Brush Filter Cleaning Near Me",
       width: 420,
       height: 360
     },
     {
-      id: "vacuum-cleaners/vacuum-celaner-repair",
+      src: "/img/vacuum-cleaner-services/vacuum-cleaner-repair-service-dubai.jpg",
       title: "Final Testing & QA",
       eyebrow: "Quality Check",
-      alt: "Testing robot vacuum cleaner after repair",
+      alt: "Vacuum Cleaner Repair Service Dubai",
       width: 420,
       height: 360
     }

@@ -95,9 +95,8 @@ const heroData = {
   secondaryAction: "",
   bookingLabel: "Coffee Machine Technical Inspection",
   image: {
-    id: "coffee-machine-service-page-new-design-images/coffee-machine-service-top-image",
-    src: "/img/coffee-machine-service-page-new-design-images/coffee-machine-service-top-image.webp",
-    alt: "Annual Espresso Machine & Coffee Machine Maintenance Contract - AMC Services",
+    src: "/img/coffee-machine-services/coffee-machine-repair-near-me.webp",
+    alt: "Coffee Machine Repair Near Me",
     width: 1024,
     height: 1024,
   },
