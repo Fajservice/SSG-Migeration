@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Ice Maker Repair - Consolidated Page Data
 // Content strictly sourced from IceMakerRepairDetail.jsx,
 // AppliancesAppointmentCol.jsx, MaintenanceContract.jsx,
@@ -188,7 +188,7 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    src: "/img/ice-maker-services/commercial-ice-maker-repair-dubai.jpeg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ice-maker-services/commercial-ice-maker-repair-dubai/public",
     alt: "Commercial Ice Maker Repair Dubai",
     width: 853,
     height: 853

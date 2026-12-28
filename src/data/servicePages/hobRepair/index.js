@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Hob Repair Service - Consolidated Page Data
 // Content strictly extracted from HobRepairDetail.jsx
 // Structure & design aligned with VacuumCleanerRepair page
@@ -268,7 +268,7 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    src: "/img/hob-services/hob-repair-near-me.jpg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/hob-services/hob-repair-near-me/public",
     alt: "Hob Repair Near Me",
     width: 853,
     height: 853,
@@ -1002,7 +1002,7 @@ const galleryData = {
       height: 360
     },
     {
-      src: "/img/hob-services/gas-hob-service-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/hob-services/gas-hob-service-dubai/public",
       title: "Gas Burner Calibration",
       eyebrow: "Component Level",
       alt: "Gas Hob Service Dubai",

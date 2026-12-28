@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Washing Machine Repair Service Dubai - Consolidated Page Data
 // ==========================================================================
 
@@ -152,7 +152,7 @@ const heroData = {
   secondaryAction: "WhatsApp Now",
   bookingLabel: "Washing Machine Diagnostics",
   image: {
-    src: "/img/washing-machine-services/washing-machine-repair-dubai.jpeg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/washing-machine-services/washing-machine-repair-dubai/public",
     alt: "Washing Machine Repair Dubai",
     width: 600,
     height: 400,
@@ -714,37 +714,37 @@ const galleryData = {
   description: "Take a look at our certified technicians servicing, repairing motors, replacing seals, and descaling washing machines across Dubai communities.",
   items: [
     {
-      src: "/img/washing-machine-services/washing-machine-motor-drum-repair-near-me.png",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/washing-machine-services/washing-machine-motor-drum-repair-near-me/public",
       title: "Motor & Drum Diagnostic",
       category: "Inspection",
       alt: "Washing Machine Motor Drum Repair Near Me",
     },
     {
-      src: "/img/washing-machine-services/washer-dryer-maintenance-dubai.png",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/washing-machine-services/washer-dryer-maintenance-dubai/public",
       title: "Washer Dryer Maintenance",
       category: "Maintenance",
       alt: "Washer Dryer Maintenance Dubai",
     },
     {
-      src: "/img/washing-machine-services/washing-machine-installation-near-me.png",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/washing-machine-services/washing-machine-installation-near-me/public",
       title: "Plumbing & Line Connection",
       category: "Installation",
       alt: "Washing Machine Installation Near Me",
     },
     {
-      src: "/img/washing-machine-services/front-load-washing-machine-service-dubai.png",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/washing-machine-services/front-load-washing-machine-service-dubai/public",
       title: "Front-Load Washer Service",
       category: "Repair",
       alt: "Front Load Washing Machine Service Dubai",
     },
     {
-      src: "/img/washing-machine-services/washing-machine-pump-repair-near-me.jpeg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/washing-machine-services/washing-machine-pump-repair-near-me/public",
       title: "Drain Pump & Gasket Replacement",
       category: "Workshop Care",
       alt: "Washing Machine Pump Repair Near Me",
     },
     {
-      src: "/img/washing-machine-services/washing-machine-technicians-dubai.jpeg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/washing-machine-services/washing-machine-technicians-dubai/public",
       title: "FAJ On-Site Dispatch",
       category: "Emergency Care",
       alt: "Washing Machine Technicians Dubai",

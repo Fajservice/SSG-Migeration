@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Gas Cooker & Cooking Range Repair - Consolidated Page Data
 // Canonical Gold Standard matching HobRepair reference
 // ==========================================================================
@@ -313,7 +313,7 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    src: "/img/gas-range-services/gas-cooker-repair-near-me.jpg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/gas-range-services/gas-cooker-repair-near-me/public",
     alt: "Gas Cooker Repair Near Me",
     width: 853,
     height: 853
@@ -853,7 +853,7 @@ const galleryData = {
   description: "A glimpse into our professional cooking range maintenance, burner repair, and safety checks delivered across Dubai.",
   items: [
     {
-      src: "/img/gas-range-services/cooking-range-burner-repair-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/gas-range-services/cooking-range-burner-repair-dubai/public",
       title: "Burner Calibration & Diagnostics",
       eyebrow: "Inspection",
       alt: "Cooking Range Burner Repair Dubai",
@@ -861,7 +861,7 @@ const galleryData = {
       height: 360
     },
     {
-      src: "/img/gas-range-services/cooking-range-deep-cleaning-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/gas-range-services/cooking-range-deep-cleaning-dubai/public",
       title: "Cooking Range Deep Cleaning",
       eyebrow: "Maintenance",
       alt: "Cooking Range Deep Cleaning Dubai",
@@ -869,7 +869,7 @@ const galleryData = {
       height: 360
     },
     {
-      src: "/img/gas-range-services/gas-range-safety-valve-check-near-me.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/gas-range-services/gas-range-safety-valve-check-near-me/public",
       title: "Gas Safety Valve & Pipe Check",
       eyebrow: "Safety Testing",
       alt: "Gas Range Safety Valve Check Near Me",
@@ -877,7 +877,7 @@ const galleryData = {
       height: 360
     },
     {
-      src: "/img/gas-range-services/freestanding-gas-cooker-repair-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/gas-range-services/freestanding-gas-cooker-repair-dubai/public",
       title: "Freestanding Range Restoration",
       eyebrow: "Workshop Care",
       alt: "Freestanding Gas Cooker Repair Dubai",
@@ -885,7 +885,7 @@ const galleryData = {
       height: 360
     },
     {
-      src: "/img/gas-range-services/electric-cooking-range-service-near-me.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/gas-range-services/electric-cooking-range-service-near-me/public",
       title: "Dual-Fuel & Induction Service",
       eyebrow: "Electronics",
       alt: "Electric Cooking Range Service Near Me",
@@ -893,7 +893,7 @@ const galleryData = {
       height: 360
     },
     {
-      src: "/img/gas-range-services/gas-cooker-technician-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/gas-range-services/gas-cooker-technician-dubai/public",
       title: "Certified FAJ Dispatch Team",
       eyebrow: "Emergency Care",
       alt: "Gas Cooker Technician Dubai",

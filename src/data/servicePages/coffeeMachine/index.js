@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Coffee Machine Category Page - Consolidated Data
 // ==========================================================================
 
@@ -95,8 +95,8 @@ const heroData = {
   secondaryAction: "",
   bookingLabel: "Coffee Machine Technical Inspection",
   image: {
-    src: "/img/coffee-machine-services/coffee-machine-repair-near-me.webp",
-    alt: "Coffee Machine Repair Near Me",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-amc-maintenance-dubai/public",
+    alt: "Coffee Machine AMC Maintenance Dubai",
     width: 1024,
     height: 1024,
   },

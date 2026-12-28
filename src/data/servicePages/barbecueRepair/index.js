@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Barbecue Repair & Service - Consolidated Page Data
 // Extracted from BBQServiceDetail.jsx, BBQServiceFaqs.json, BBQServiceTestimonials.json
 // Gold standard layout matching HobRepair, OvenRepairService, DishwasherRepair, and RefrigeratorRepair
@@ -190,7 +190,7 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    src: "/img/bbq-grill-services/barbeque-repair-dubai.jpg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/barbeque-repair-dubai/public",
     alt: "Barbeque Repair Dubai",
     width: 853,
     height: 853,
@@ -274,7 +274,7 @@ const pricingData = {
       title: "Home Appliances Installation",
       price: "280",
       pricePrefix: "Starting from AED",
-      image: "/img/bbq-grill-services/built-in-bbq-grill-service-dubai.jpg",
+      image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/built-in-bbq-grill-service-dubai/public",
       icon: "installationcard",
       badge: "Installation",
       bookingLabel: "Home Appliances Installation",
@@ -706,37 +706,37 @@ const galleryData = {
   description: "Take a look at our certified technicians servicing, repairing burners, and deep-cleaning outdoor BBQ grills across Dubai and Sharjah communities.",
   items: [
     {
-      src: "/img/bbq-grill-services/gas-bbq-grill-repair-near-me.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/gas-bbq-grill-repair-near-me/public",
       alt: "Gas BBQ Grill Repair Near Me",
       title: "Gas Burner & Manifold Repair",
       description: "Precision burner port cleaning, venturi alignment, and flame calibration.",
     },
     {
-      src: "/img/bbq-grill-services/bbq-grill-cleaning-service-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/bbq-grill-cleaning-service-dubai/public",
       alt: "BBQ Grill Cleaning Service Dubai",
       title: "Deep Degreasing & Grill Sanitization",
       description: "Removing heavy carbon crust and grease from grates, firebox, and heat plates.",
     },
     {
-      src: "/img/bbq-grill-services/bbq-ignition-repair-near-me.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/bbq-ignition-repair-near-me/public",
       alt: "BBQ Ignition Repair Near Me",
       title: "Electronic Ignition System Overhaul",
       description: "Electrode replacement, wiring insulation, and battery spark module restoration.",
     },
     {
-      src: "/img/bbq-grill-services/built-in-bbq-grill-service-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/built-in-bbq-grill-service-dubai/public",
       alt: "Built-In BBQ Grill Service Dubai",
       title: "Built-In Outdoor Kitchen Grill Servicing",
       description: "Custom outdoor kitchen island inspection, leak testing, and regulator tuning.",
     },
     {
-      src: "/img/bbq-grill-services/barbeque-maintenance-near-me.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/barbeque-maintenance-near-me/public",
       alt: "Barbeque Maintenance Near Me",
       title: "Commercial & Freestanding Grill Maintenance",
       description: "High-heat testing, hood polishing, and safety valve verification.",
     },
     {
-      src: "/img/bbq-grill-services/bbq-repair-technicians-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/bbq-grill-services/bbq-repair-technicians-dubai/public",
       alt: "BBQ Repair Technicians Dubai",
       title: "Certified & Licensed FAJ Technical Team",
       description: "Over 15+ years of trusted appliance engineering throughout Dubai and Sharjah.",

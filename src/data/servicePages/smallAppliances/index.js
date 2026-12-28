@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Small Home Appliances Repair - Consolidated Page Data
 // Canonical Gold Standard matching HobRepair reference
 // ==========================================================================
@@ -275,7 +275,7 @@ const heroData = {
     }
   ],
   image: {
-    src: "/img/small-appliances-services/stand-mixer-repair-dubai.jpg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/small-appliances-services/stand-mixer-repair-dubai/public",
     alt: "Stand Mixer Repair Dubai",
     width: 853,
     height: 853

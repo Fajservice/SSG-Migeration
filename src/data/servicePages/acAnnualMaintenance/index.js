@@ -34,7 +34,7 @@ const contactData = {
 const heroData = {
   title: "Annual AC Maintenance Contracts | AMC Services - Top-Quality and Reliable",
   paragraphs: [
-    "Are you looking relaibel annual AC maintenance contract in Dubai? We offer professional AMC services (agreement) for all types of AC and HVAC systems, specifically tailored for property owners, landlords, and tenants.", "Our customized AMC packages include best preventive maintenance conducted by certified HVAC experts. This ensures that your cooling systems operate efficiently, reliably, and in an energy-saving manner throughout the year."
+    "Are you looking reliable annual AC maintenance contract in Dubai? We offer professional AMC services (agreement) for all types of AC and HVAC systems, specifically tailored for property owners, landlords, and tenants.", "Our customized AMC packages include best preventive maintenance conducted by certified HVAC experts. This ensures that your cooling systems operate efficiently, reliably, and in an energy-saving manner throughout the year."
   ],
   highlights: [
     {

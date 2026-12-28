@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Dishwasher Repair Service - Consolidated Page Data
 // Content strictly extracted from DishwasherRepairDetail.jsx,
 // DishwasherRepairFaqs.json, and DishwasherRepairTestimonial.json
@@ -319,7 +319,7 @@ const heroData = {
   whatsapp: "971507464712",
   phone: "",
   image: {
-    src: "/img/dishwasher-services/dishwasher-repair-near-me.jpg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-services/dishwasher-repair-near-me/public",
     alt: "Dishwasher Repair Near Me",
     width: 853,
     height: 853,
@@ -1071,7 +1071,7 @@ const galleryData = {
   description: "A glimpse into our professional dishwasher maintenance, repair, and cleaning services delivered across Dubai.",
   items: [
     {
-      src: "/img/dishwasher-services/dishwasher-inspection-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-services/dishwasher-inspection-dubai/public",
       title: "Inspection & Diagnostics",
       eyebrow: "Field Service",
       alt: "Dishwasher Inspection Dubai",
@@ -1079,7 +1079,7 @@ const galleryData = {
       height: 360,
     },
     {
-      src: "/img/dishwasher-services/dishwasher-pump-motor-repair-near-me.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-services/dishwasher-pump-motor-repair-near-me/public",
       title: "Pump & Motor Calibration",
       eyebrow: "Component Level",
       alt: "Dishwasher Pump Motor Repair Near Me",
@@ -1087,7 +1087,7 @@ const galleryData = {
       height: 360,
     },
     {
-      src: "/img/dishwasher-services/dishwasher-door-rack-repair-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-services/dishwasher-door-rack-repair-dubai/public",
       title: "Door Seal & Latch Care",
       eyebrow: "Surface Restoration",
       alt: "Dishwasher Door Rack Repair Dubai",
@@ -1095,7 +1095,7 @@ const galleryData = {
       height: 360,
     },
     {
-      src: "/img/dishwasher-services/dishwasher-maintenance-service-near-me.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-services/dishwasher-maintenance-service-near-me/public",
       title: "Electronic Board Repair",
       eyebrow: "PCB Troubleshooting",
       alt: "Dishwasher Maintenance Service Near Me",
@@ -1103,7 +1103,7 @@ const galleryData = {
       height: 360,
     },
     {
-      src: "/img/dishwasher-services/dishwasher-deep-cleaning-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-services/dishwasher-deep-cleaning-dubai/public",
       title: "Deep Sanitizing & Cleaning",
       eyebrow: "Cleaning & Care",
       alt: "Dishwasher Deep Cleaning Dubai",
@@ -1111,7 +1111,7 @@ const galleryData = {
       height: 360,
     },
     {
-      src: "/img/dishwasher-services/dishwasher-technician-dubai.jpg",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/dishwasher-services/dishwasher-technician-dubai/public",
       title: "Certified FAJ Technicians",
       eyebrow: "Quality Check",
       alt: "Dishwasher Technician Dubai",

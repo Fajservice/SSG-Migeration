@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Commercial Refrigeration AMC Services - Consolidated Page Data
 // Content strictly sourced from RefrigerationAMCServicesDetail.jsx,
 // RefrigerationAMCServicesFaqs.json, RefrigerationAMCServicesTestimonial.json,
@@ -148,7 +148,7 @@ const heroData = {
     "https://api.whatsapp.com/send?phone=+971507464712&text=Hello",
   phone: "",
   image: {
-    src: "/img/refrigeration-services/refrigeration-amc-service-dubai.jpg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/refrigeration-services/refrigeration-amc-service-dubai/public",
     alt: "Refrigeration AMC Service Dubai",
     width: 853,
     height: 853
@@ -210,7 +210,7 @@ const peaceOfMindData = {
   title: "Peace of Mind with Maintenance Contract of Refrigeration",
   imageSide: "right",
   image: {
-    src: "/img/refrigeration-services/commercial-chiller-maintenance-near-me.jpg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/refrigeration-services/commercial-chiller-maintenance-near-me/public",
     alt: "Commercial Chiller Maintenance Near Me"
   },
   checklist: [

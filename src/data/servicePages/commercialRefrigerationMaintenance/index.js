@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Commercial Refrigeration Maintenance - Consolidated Page Data
 // Content strictly sourced from CommercialRefrigerationMaintenceDetail.jsx,
 // AppliancesAppointmentCol.jsx, MaintenanceContract.jsx,
@@ -213,7 +213,7 @@ const heroData = {
     "https://api.whatsapp.com/send?phone=+971507464712&text=Hello",
   phone: "",
   image: {
-    src: "/img/commercial-refrigeration-services/commercial-refrigeration-repair-dubai.jpeg",
+    src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/commercial-refrigeration-services/commercial-refrigeration-repair-dubai/public",
     alt: "Commercial Refrigeration Repair Dubai",
     width: 853,
     height: 853

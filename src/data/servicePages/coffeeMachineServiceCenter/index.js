@@ -1,4 +1,4 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Coffee Machine Service Center In Dubai - Consolidated Page Data
 // ==========================================================================
 
@@ -87,7 +87,7 @@ const heroData = {
   "secondaryAction": "",
   "bookingLabel": "Coffee Machine Technical Inspection",
   "image": {
-    "src": "/img/coffee-machine-services/coffee-machine-service-center-near-me.webp",
+    "src": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-service-center-near-me/public",
     "alt": "Coffee Machine Service Center Near Me",
     "width": 1024,
     "height": 1024
@@ -143,7 +143,7 @@ const pricingData = {
       }
     },
     {
-      "image": "/img/coffee-machine-services/coffee-machine-service-dubai.webp",
+      "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-service-dubai/public",
       "title": "COFFEE MACHINE INSTALLATION",
       "badge": "Professional Setup",
       "pricePrefix": "Starting from",
@@ -868,43 +868,43 @@ const galleryData = {
   items: [
     {
       title: "Diagnostic Check",
-      src: "/img/coffee-machine-services/coffee-machine-repair-near-me.webp",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-repair-near-me/public",
       alt: "Coffee Machine Repair Near Me",
       width: 600,
       height: 450
     },
     {
       title: "Component Servicing",
-      src: "/img/coffee-machine-services/coffee-machine-descaling-cleaning-dubai.webp",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-descaling-cleaning-dubai/public",
       alt: "Coffee Machine Descaling Cleaning Dubai",
       width: 600,
       height: 450
     },
     {
       title: "Precision Workshop Repair",
-      src: "/img/coffee-machine-services/coffee-machine-repair-and-maintenance.webp",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-repair-and-maintenance/public",
       alt: "Coffee Machine Repair And Maintenance",
       width: 600,
       height: 450
     },
     {
       title: "Commercial & Domestic Maintenance",
-      src: "/img/coffee-machine-services/coffee-machine-service-dubai.webp",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-service-dubai/public",
       alt: "Coffee Machine Service Dubai",
       width: 600,
       height: 450
     },
     {
       title: "Grinder & Group Head Calibration",
-      src: "/img/coffee-machine-services/espresso-machine-repair-service-dubai.webp",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/espresso-machine-repair-service-dubai/public",
       alt: "Espresso Machine Repair Service Dubai",
       width: 600,
       height: 450
     },
     {
       title: "Final Testing & Quality Inspection",
-      src: "/img/coffee-machine-services/coffee-machine-technician-service-dubai.avif",
-      alt: "Coffee Machine Technician Service Dubai",
+      src: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/coffee-machine-services/coffee-machine-maintenance-near-me/public",
+      alt: "Coffee Machine Maintenance Near Me",
       width: 600,
       height: 450
     }
