@@ -588,9 +588,9 @@ p a {
   .usps .uspitem h3 {
     margin-left: -20px;
   }
-  .cs_site_header.cs_style_1 .cs_main_header_left .cs_site_branding svg{
+  /* .cs_site_header.cs_style_1 .cs_main_header_left .cs_site_branding svg{
     margin-top: 7px;
-  }
+  } */
 }
 
 /* Acc Benifit section */
@@ -829,9 +829,9 @@ p a {
     right: -35px;
   }
 
-  .cs_site_branding {
+  /* .cs_site_branding {
     max-width: 150px;
-  }
+  } */
 
   .cs_site_header.cs_style_1 .cs_main_header_right {
     padding-right: 40px;
