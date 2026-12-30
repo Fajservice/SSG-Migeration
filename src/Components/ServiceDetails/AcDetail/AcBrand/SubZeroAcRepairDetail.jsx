@@ -198,7 +198,7 @@ const SubZeroAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -293,7 +293,7 @@ const SubZeroAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Sub Zero AC Maintenance and Services</h2>
 
                 <p className="mb-2">
-                  If you&apos;re in Dubai and need Sub Zero <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">air conditioner repair</a>, FAJ is here for you!
+                  If you&apos;re in Dubai and need Sub Zero <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">air conditioner repair</a>, FAJ is here for you!
                   <br />Our expert team ensures your AC systems run smoothly in Dubai and Sharjah, providing reliable solutions for optimal indoor comfort year-round. Enjoy a cool, refreshing environment with our help!
 
                 </p>
@@ -334,7 +334,7 @@ const SubZeroAcRepair = ({ subtitle, title, reviewsbg }) => {
 
             <h2 className="cs_fs_30">Why is Sub Zero AC Maintenance Service Important in Dubai?</h2>
             <p className="mb-0">
-              To guarantee your Sub Zero central air conditioner functions efficiently in Dubai's intense heat, <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">regular AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system’s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.
+              To guarantee your Sub Zero central air conditioner functions efficiently in Dubai's intense heat, <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">regular AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system’s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.
 
             </p>
 
@@ -534,7 +534,7 @@ const SubZeroAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

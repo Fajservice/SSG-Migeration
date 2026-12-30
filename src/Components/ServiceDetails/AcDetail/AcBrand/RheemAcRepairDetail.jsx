@@ -198,7 +198,7 @@ const RheemAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -292,7 +292,7 @@ const RheemAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Rheem AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  When it comes to Rheem <a href="/services/air-conditioning-repair/ac-service/">AC repair</a>, hiring a professional and reliable Rheem AC technician for your home or office is essential.
+                  When it comes to Rheem <a href="/services/air-conditioning/ac-service/">AC repair</a>, hiring a professional and reliable Rheem AC technician for your home or office is essential.
                   <br />We specialize in Rheem air conditioner (AC) repair, service, and maintenance throughout Dubai and Sharjah.
                   The <a href="https://www.facebook.com/FAJTechnicalServicesLLC">FAJ team</a> is dedicated to ensuring a comfortable temperature for you all year round.
                 </p>
@@ -347,7 +347,7 @@ const RheemAcRepair = ({ subtitle, title, reviewsbg }) => {
                   <li> <strong> Extreme Weather: </strong>  In summer, temperatures can exceed 40°C (104°F). Routine maintenance ensures Rheem AC SYSTEMS operate efficiently under these conditions.</li>
                   <li> <strong> Energy Efficiency: </strong> A well-maintained Rheem AC unit operates more efficiently, saving energy and lowering electricity bills.</li>
                   <li> <strong> Longevity of Equipment: </strong> Regular maintenance of your Rheem air conditioner can extend its lifespan, decrease the need for expensive repairs and replacements, and ultimately save you money.</li>
-                  <li> <strong> Improved Air Quality: </strong>  Regular Rheem <a href="/services/air-conditioning-repair/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> of units prevents dust and allergens from accumulating, ensuring cleaner air.</li>
+                  <li> <strong> Improved Air Quality: </strong>  Regular Rheem <a href="/services/air-conditioning/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> of units prevents dust and allergens from accumulating, ensuring cleaner air.</li>
                   <li> <strong> Enhanced Comfort: </strong> Regular Rheem air conditioner maintenance in Dubai ensures daily comfort, efficiency, and consistent cooling.</li>
 
                 </ul>
@@ -536,7 +536,7 @@ const RheemAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

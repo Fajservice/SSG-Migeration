@@ -81,7 +81,7 @@ const overviewData = {
         " has been providing services to people with their AC problems in Dubai since 2010. Our company provides ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , AC cleaning, AC maintenance and AC installation services in Al Raffa. We have dealt with many AC units in this part of the city."
 ]

@@ -83,9 +83,10 @@ function breadcrumbs(path, seo) {
   const segments = path.split("/").filter(Boolean);
   const result = [{ name: "Home", url: `${SITE_ORIGIN}/` }];
   segments.forEach((segment, index) => {
-    const parent = `/${segments.slice(0, index + 1).join("/")}/`;
+    const originalParent = `/${segments.slice(0, index + 1).join("/")}/`;
+    const parent = originalParent === "/services/air-conditioning-repair/" ? "/services/air-conditioning/" : originalParent;
     if (parent === path || paths.includes(parent) || parent === "/services/") {
-      result.push({ name: index === segments.length - 1 ? seo.title : label(segment), url: SITE_ORIGIN + parent });
+      result.push({ name: index === segments.length - 1 ? seo.title : label(segment === "air-conditioning-repair" ? "air-conditioning" : segment), url: SITE_ORIGIN + parent });
     }
   });
   return result;
@@ -147,7 +148,7 @@ export async function getPageStructuredData(path) {
 
   const segments = path.split("/").filter(Boolean);
   const parentPath = path.startsWith("/services/") && segments.length > 2 ? `/${segments.slice(0, 2).join("/")}/` : null;
-  const parentServiceUrl = parentPath ? SITE_ORIGIN + parentPath : undefined;
+  const parentServiceUrl = parentPath ? SITE_ORIGIN + (parentPath === "/services/air-conditioning-repair/" ? "/services/air-conditioning/" : parentPath) : undefined;
   const service = {
     name: source.businessName || data.hero?.title || seo.title,
     description: seo.description,

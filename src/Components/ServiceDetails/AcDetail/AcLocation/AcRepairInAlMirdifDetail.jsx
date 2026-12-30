@@ -137,7 +137,7 @@ const AcRepairInAlMirdifDetail = ({
 							</Link>{" "}
 							has been repairing and maintaining air conditioners in Dubai since
 							2010. Our team provides{" "}
-							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="https://www.fajservices.ae/services/air-conditioning/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, air conditioning repair, AC service, AC maintenance, AC
@@ -367,7 +367,7 @@ const AcRepairInAlMirdifDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											With an{" "}
-											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
+											<Link href="/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract (AMC)
 											</Link>
 											, we visit your property regularly to service your AC and
@@ -680,7 +680,7 @@ const AcRepairInAlMirdifDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

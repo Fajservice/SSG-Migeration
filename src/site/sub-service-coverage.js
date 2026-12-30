@@ -38,7 +38,7 @@ const kitchenBrands = [
 
 // Match the React route-schema grouping using the Next.js route inventory.
 export function subServiceCoverage(path) {
-  if (path.startsWith("/services/air-conditioning-repair/")) return { areas: acAreas, brands: acBrands };
+  if (path.startsWith("/services/air-conditioning/") || path.startsWith("/services/air-conditioning-repair/")) return { areas: acAreas, brands: acBrands };
   if (path === "/services/home-appliances-repair/robot-vacuum-cleaner-repair/") return { areas: applianceAreas, brands: vacuumBrands };
   if (path.startsWith("/services/home-appliances-repair/")) return { areas: applianceAreas, brands: applianceBrands };
   if (path.startsWith("/services/coffee-machine/")) return { areas: [], brands: coffeeBrands };

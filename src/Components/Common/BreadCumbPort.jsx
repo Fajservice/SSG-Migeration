@@ -14,6 +14,7 @@ const Breadcrumb = () => {
 
     const formatLabel = (segment) => {
       const decoded = decodeURIComponent(segment);
+      if (decoded === "air-conditioning-repair") return "Air Conditioning";
 
       if (/[\u0600-\u06FF]/.test(decoded)) {
         return decoded.replace(/-/g, " ");

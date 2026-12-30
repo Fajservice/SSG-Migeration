@@ -84,7 +84,7 @@ export const footerData = {
 		{
 			id: "air-conditioning",
 			label: "Air Conditioning Services",
-			to: "/services/air-conditioning-repair/ac-service/",
+			to: "/services/air-conditioning/ac-service/",
 		},
 		{
 			id: "laundry-equipment",

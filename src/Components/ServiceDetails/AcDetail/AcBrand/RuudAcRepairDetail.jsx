@@ -208,7 +208,7 @@ const RuudAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -302,7 +302,7 @@ const RuudAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Ruud AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  In Dubai, hiring skilled AC technicians for Ruud <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a> is essential! Our expert team proudly specializes in servicing Ruud AC systems throughout Dubai and Sharjah.
+                  In Dubai, hiring skilled AC technicians for Ruud <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a> is essential! Our expert team proudly specializes in servicing Ruud AC systems throughout Dubai and Sharjah.
                   We’re dedicated to providing reliable solutions that ensure your indoor space stays comfortable year-round and your system operates at peak efficiency.
                 </p>
 
@@ -357,7 +357,7 @@ const RuudAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <ul className="mb-0">
                   <li> <strong> Extreme Weather: </strong> During excessively warm summer months, temperatures may exceed 40°C (104°F). It is essential to ensure that your Ruud air conditioning systems are operating effectively. </li>
                   <li> <strong> Energy Efficiency: </strong> A well-maintained Ruud air conditioner runs efficiently, leading to significant energy savings and lower DEWA electricity costs. </li>
-                  <li> <strong> Longevity of Equipment: </strong> Regular Ruud <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> is essential for optimal performance and efficiency, helping to reduce repair costs and save money for both residential and commercial properties. </li>
+                  <li> <strong> Longevity of Equipment: </strong> Regular Ruud <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> is essential for optimal performance and efficiency, helping to reduce repair costs and save money for both residential and commercial properties. </li>
                   <li> <strong> Improved Air Quality: </strong> Routine Ruud AC cleaning service not only prevents dust and allergens from entering our spaces, but also elevates the air quality we breathe and fosters a healthier environment. </li>
                   <li> <strong> Enhanced Comfort: </strong> <a href="https://www.linkedin.com/company/faj-technical-services-llc" className="fw-bold text-decoration-underline">Regular maintenance</a> of Ruud air conditioners in Dubai is essential for optimal comfort and efficiency, ensuring a pleasant indoor environment daily. </li>
                 </ul>
@@ -547,7 +547,7 @@ const RuudAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

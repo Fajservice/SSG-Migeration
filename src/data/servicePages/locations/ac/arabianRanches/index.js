@@ -83,7 +83,7 @@ const overviewData = {
         " has been serving customers all over Dubai. We offer ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , AC cleaning, AC maintenance and AC installation in Arabian Ranches. Our experts will be able to repair or service your system if you require it. We service residential and commercial air conditioning systems and offer solutions to ensure proper operation of your cooling system year-round."
 ]
@@ -561,7 +561,7 @@ const servicesOfferedData = {
           "Our ",
           {
             "text": "AMC plans",
-            "href": "/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+            "href": "/services/air-conditioning/ac-annual-maintenance-contract/"
           },
           " include scheduled inspections, preventive servicing, and priority technical support to help keep your AC running throughout the year."
         ]
@@ -603,7 +603,7 @@ const servicesOfferedCardsData = {
           "Our ",
           {
             "text": "AMC plans",
-            "href": "/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+            "href": "/services/air-conditioning/ac-annual-maintenance-contract/"
           },
           " include scheduled inspections, preventive servicing, and priority technical support to help keep your AC running throughout the year."
         ]
@@ -772,7 +772,7 @@ const whyChooseUsData = {
           "With ",
           {
             "text": "annual maintenance contract",
-            "href": "/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+            "href": "/services/air-conditioning/ac-annual-maintenance-contract/"
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind."
         ]

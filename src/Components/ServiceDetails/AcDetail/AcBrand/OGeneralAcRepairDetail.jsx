@@ -244,7 +244,7 @@ const OGeneralAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -585,7 +585,7 @@ const OGeneralAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -667,12 +667,12 @@ const OGeneralAcRepair = ({ subtitle, title, reviewsbg }) => {
             <h3 className="cs_fs_24 text-align-left">We specialise in O General AC services for the following types</h3>
             <div className="row">
               <div className="col-12">
-                <p className="mb-0"><strong> O General Split Air Conditioner Service: </strong> FAJ offers reliable repair and maintenance for O General split air conditioner in Dubai. Our expert team specialises in O General VRF and central AC, ensuring optimal performance and comfort. Count on us for both routine <a href="/services/air-conditioning-repair/ac-service/">AC maintenance</a> and urgent repairs. </p>
+                <p className="mb-0"><strong> O General Split Air Conditioner Service: </strong> FAJ offers reliable repair and maintenance for O General split air conditioner in Dubai. Our expert team specialises in O General VRF and central AC, ensuring optimal performance and comfort. Count on us for both routine <a href="/services/air-conditioning/ac-service/">AC maintenance</a> and urgent repairs. </p>
                 <p className="mb-0"><strong> O General Central Air Conditioner Repair and Service: </strong> FAJ is a leading aircon service provider in Dubai, specialising in the AC installation, repair, and maintenance of O General air conditioner. Known for its commitment to excellence, the company provides a wide range of AC services aimed at ensuring the optimal efficiency of air conditioning units. </p>
                 <p className="mb-0"><strong> O General AC Service and Repair: </strong> O General AC Service provides peace of mind with our skilled technicians. At FAJ, we specialise in efficient and reliable AC maintenance, repair, and installation. You can trust our expert team to keep your HVAC system running smoothly and ensure your comfort throughout the year! </p>
                 <p className="mb-0"><strong> O General Inverter Air Conditioner Maintenance: </strong> Count on our dedicated team to promptly resolve any concerns with your O General air conditioner maintenance and bring it back to peak performance! </p>
                 <p className="mb-0"><strong> O General HVAC Repair: </strong> We have extensive expertise in O General cassette and package unit AC systems, providing reliable repairs to ensure your unit operates efficiently. </p>
-                <p className="mb-0"><strong> O General Ceiling AC Service and Repair: </strong> Our specialists can quickly diagnose and resolve any issues with your O General ceiling <a href="/services/air-conditioning-repair/ac-service/">AC repair</a> and service. </p>
+                <p className="mb-0"><strong> O General Ceiling AC Service and Repair: </strong> Our specialists can quickly diagnose and resolve any issues with your O General ceiling <a href="/services/air-conditioning/ac-service/">AC repair</a> and service. </p>
                 <p className="mb-0"><strong> O General VRF (Variable Refrigerant Flow) System Service and Repair: </strong> FAJ's O General Variable Refrigerant Flow (VRF) repair and maintenance service provides reliable and efficient HVAC solutions customised to meet your needs. <br />
                   Our skilled team prioritises your comfort and satisfaction, delivering exceptional service and peace of mind. You can trust us to manage your climate control with expertise and care. </p>
                 <p className="mb-0"><strong> O General Ducted Split AC Service and Repair: </strong> For reliable O General ducted split air conditioner (AC) repair and maintenance in Dubai, our skilled technicians are here to help. With expertise in diagnosing a variety of AC issues, we ensure minimal disruption to your comfort. Trust us for quick and effective service that provides the cooling relief you need. </p>

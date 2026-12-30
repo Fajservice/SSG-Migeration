@@ -205,7 +205,7 @@ const NikaiAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -297,7 +297,7 @@ const NikaiAcRepair = ({ subtitle, title, reviewsbg }) => {
               <div className="col-md-6">
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Nikai AC Maintenance and Services</h2>
                 <p className="mb-2">
-                  If you are in Dubai and require Nikai <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/"> air conditioner repair</a> services, FAJ offers support.
+                  If you are in Dubai and require Nikai <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/"> air conditioner repair</a> services, FAJ offers support.
                   <br />The team specializes in air conditioner maintenance in Dubai and Sharjah, delivering reliable solutions aimed at ensuring optimal indoor comfort throughout the year. Their services are designed to help maintain a cool environment.
                 </p>
                 <h2 className="cs_fs_24 mb-1 pt-1 mt-0 text-align-left">Top Common Signs That You Need Nikai AC Maintenance</h2>
@@ -337,7 +337,7 @@ const NikaiAcRepair = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <h2 className="cs_fs_30">Why is Nikai AC Maintenance Service Important in Dubai?</h2>
             <p>
-              To guarantee your Nikai central air conditioner functions efficiently in Dubai's intense heat, regular <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system’s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.
+              To guarantee your Nikai central air conditioner functions efficiently in Dubai's intense heat, regular <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system’s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.
             </p>
             <div className="row align-items-center">
               <div className="col-md-6">
@@ -531,7 +531,7 @@ const NikaiAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

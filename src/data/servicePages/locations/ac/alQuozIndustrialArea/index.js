@@ -81,7 +81,7 @@ const overviewData = {
         " has been providing services to Dubai since 2010. In Al Quoz Industrial Area, we offer ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , AC maintenance, AC cleaning, AC installation, and air conditioning services. Our AC technicians work with residential and commercial cooling systems and help find problems before they become larger repairs."
 ]

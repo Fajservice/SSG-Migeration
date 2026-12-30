@@ -131,7 +131,7 @@ const AcRepairInBurDubaiDetail = ({ subtitle, title, reviewsbg }) => {
               <div className="col-md-6">
                 <h2 className="cs_fs_24 mb-1 text-align-left">Who provides the best AC repair services in Bur Dubai?</h2>
                 <p className="mb-2">Looking for air conditioner repair near you in Bur Dubai? FAJ Technical Services L.L.C provides AC solutions for homes, apartments, villas, offices, shops, restaurants and commercial properties in Dubai and the UAE. Our experienced technicians can fix all types of air conditioning systems from repairs to complete installations.</p>
-                <p>We provide our services with clear prices and good work in Bur Dubai and nearby areas. We are available to help you with your AC issues and fix ACs in places, including homes and offices. We provide both residential and <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">commercial AC maintenance</a> in Dubai.</p>
+                <p>We provide our services with clear prices and good work in Bur Dubai and nearby areas. We are available to help you with your AC issues and fix ACs in places, including homes and offices. We provide both residential and <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">commercial AC maintenance</a> in Dubai.</p>
                 <h2 className="cs_fs_24 text-align-left">Which signs show the AC needs service?</h2>
                 <p className="mb-2">If you notice any of these signs, you must contact an expert technician who can repair your AC professionally. We are here to assist your AC cooling system in achieving optimal efficiency.</p>
                 <div className="row">
@@ -470,7 +470,7 @@ const AcRepairInBurDubaiDetail = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

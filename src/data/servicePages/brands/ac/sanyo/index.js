@@ -853,7 +853,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

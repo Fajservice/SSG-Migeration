@@ -131,7 +131,7 @@ const AcRepairInDubaiSportCityDetail = ({ subtitle, title, reviewsbg }) => {
                         <div className="row gx-md-5 expert_section_wrapper">
                             <div className="col-md-6">
                                 <h2 className="cs_fs_24 mb-1 text-align-left">Best AC Repair in Dubai Sport City</h2>
-                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC repair</b></Link>  near me in Dubai Sport City, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
+                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning/ac-service/" prefetch={false}><b>AC repair</b></Link>  near me in Dubai Sport City, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
                                 <p>We specialise in air conditioner (AC) repair, service, and maintenance near me in Dubai Sport City. The <a href="https://www.facebook.com/FAJTechnicalServicesLLC">FAJ team</a> is dedicated to ensuring a comfortable temperature all year round.</p>
                                 <h2 className="cs_fs_24 text-align-left">Signs You Need An AC Service</h2>
                                 <p className="mb-2">If you notice any of these signs, please contact us via WhatsApp. We are here to assist your AC cooling system in achieving optimal efficiency.</p>
@@ -177,7 +177,7 @@ const AcRepairInDubaiSportCityDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="container">
                         <h2 className="cs_fs_30">Why is AC Maintenance Service Important in Dubai Sport City?</h2>
                         <p>
-                            Regular air conditioner (AC) maintenance service in Dubai Sport City is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>AC maintenance</Link> near you in Dubai Sport City, contact us.
+                            Regular air conditioner (AC) maintenance service in Dubai Sport City is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning/ac-service/" prefetch={false}>AC maintenance</Link> near you in Dubai Sport City, contact us.
                         </p>
 
                         <div className="row align-items-center">
@@ -371,7 +371,7 @@ const AcRepairInDubaiSportCityDetail = ({ subtitle, title, reviewsbg }) => {
                                     </div>
                                     <div className="usptext">
                                         <h3>Feeling Of Calm</h3>
-                                        <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                                        <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                                         </p>
                                     </div>
                                 </div>

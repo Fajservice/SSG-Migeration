@@ -115,7 +115,7 @@ export const servicesList = [
     title: "Air Conditioning Services",
     desc: "Stay cool this hot summer! Make your home or workplace a more comfortable place to live and work with FAJ's professional AC repair and maintenance contract services.",
     btnText: "READ MORE",
-    btnLink: "/services/air-conditioning-repair/ac-service/",
+    btnLink: "/services/air-conditioning/ac-service/",
     image: "services/air-conditioning",
     icon: "laundry",
     alt: "Air Conditioning Services in Dubai",

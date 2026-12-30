@@ -42,13 +42,26 @@ const contactData = {
 
 const heroData = {
   "id": "ac-near-me-hero",
-  "title": "Fast, Reliable Repair Service Near Me of Air Conditioner Systems in Dubai",
+  "title": "Fast, Reliable Repair Service Near Me of Air Conditioner Systems",
   "paragraphs": [
-    "Is your air conditioner blowing warm air, making strange noises, or just not working at all? Don’t worry—FAJ Technical Services L.L.C is here to help! We are Dubai’s trusted choice for AC repair near me, providing real solutions that go beyond just promises. Our certified HVAC technicians are ready to visit your home or office and get your cooling system back on track—same day, every day."
+    {
+      "parts": [
+        "Is your air conditioner blowing warm air, making strange noises, or just not working at all? Don’t worry—",
+        {
+          "text": "FAJ Technical Services L.L.C",
+          "strong": true,
+          "href": "https://maps.app.goo.gl/diZ7rAj5yytb28w16",
+          "external": true
+        },
+        " is here to help!"
+      ]
+    },
+    "We are Dubai’s trusted choice for AC repair near me, providing real solutions that go beyond just promises.",
+    "Our certified HVAC technicians are ready to visit and get your cooling system back on track—same day,"
   ],
   "image": {
     "id": "Experts-AC-Service-and-Maintenance",
-    "alt": "Fast, Reliable Repair Service Near Me of Air Conditioner Systems in Dubai"
+    "alt": "Fast, Reliable Repair Service Near Me of Air Conditioner Systems"
   },
   "contentWidth": "52%",
   "primaryActionLabel": "Book An Appointment"
@@ -56,16 +69,17 @@ const heroData = {
 
 const serviceOverviewData = {
   "id": "ac-repair-servicing-near-me",
-  "title": "AC Repair and AC Servicing Near Me",
+  "title": "HVAC Repair Service Near Me",
   "paragraphs": [
-    "When you need air conditioning repair near you, it's important to select a skilled technician. Our dedicated team specialises in AC servicing and maintenance throughout Dubai and Sharjah. At FAJ, we are committed to providing reliable solutions that improve your indoor comfort year-round while ensuring your system operates efficiently.",
+    "When you need AC repair services near me, it's important to select a qualified technician. Our reliable team specialises in AC cleaning and repairing compressors, motors, and more throughout Dubai and Sharjah.",
+    "At FAJ, we provide reliable solutions to enhance your year-round indoor comfort and ensure efficient system operation.",
     {
       "parts": [
         {
           "text": "EXPRESS & EMERGENCY AC REPAIR SERVICE: ",
           "strong": true
         },
-        "Terms & Conditions: There is a callout fee that applies, ranging from AED 195 to 320, depending on the capacity for each diagnosis. Same-day visits are available for bookings made before *12:00 PM. For bookings made after 12:00 PM, next-day visits may be arranged, subject to availability."
+        "EXPRESS & EMERGENCY AC REPAIR SERVICE: Terms & Conditions: There is a callout fee that applies, ranging from AED 195 to 320, depending on the capacity for each diagnosis. Same-day visits are available for bookings made before *12:00 PM. For bookings made after 12:00 PM, next-day visits may be arranged, subject to availability."
       ]
     }
   ],

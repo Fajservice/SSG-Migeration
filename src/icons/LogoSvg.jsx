@@ -1,6 +1,6 @@
 export default function LogoSvg() {
   return (
-    <svg width="206" height="84" viewBox="0 0 206 81" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg width="206" height="81" viewBox="0 0 206 81" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ display: "block" }}>
 <mask id="mask0_494_23373" maskType="luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="206" height="81">
 <path d="M206 0H0V81H206V0Z" fill="white"/>
 </mask>

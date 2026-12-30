@@ -71,12 +71,12 @@ const navItems = [
     label: 'Services',
     children: [
       {
-        path: '/services/air-conditioning-repair/',
+        path: '/services/air-conditioning/',
         label: 'Air Conditioning',
         icon: <NavIcons.ACIcon />,
         children: [
-          { path: '/services/air-conditioning-repair/ac-service/', label: 'AC Service', icon: <NavIcons.MACIcon /> },
-          { path: '/services/air-conditioning-repair/ac-annual-maintenance-contract/', label: 'AMC (Maintenance Contract)', icon: <NavIcons.AmcAcIcon /> }
+          { path: '/services/air-conditioning/ac-service/', label: 'AC Service', icon: <NavIcons.MACIcon /> },
+          { path: '/services/air-conditioning/ac-annual-maintenance-contract/', label: 'AMC (Maintenance Contract)', icon: <NavIcons.AmcAcIcon /> }
         ]
       },
       {

@@ -133,7 +133,7 @@ const AcRepairInAlBarshaDetail = ({
 							</Link>{" "}
 							has been serving the Dubai community with AC solutions since 2010.
 							Our skilled professionals can handle{" "}
-							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/" prefetch={false}>
+							<Link href="https://www.fajservices.ae/services/air-conditioning/" prefetch={false}>
 								AC repairs
 							</Link>
 							, deep cleaning and new installations for both homes and
@@ -675,7 +675,7 @@ const AcRepairInAlBarshaDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

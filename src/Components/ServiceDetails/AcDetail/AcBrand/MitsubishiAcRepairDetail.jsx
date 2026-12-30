@@ -125,7 +125,7 @@ const MitsubishiAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Mitsubishi AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  When addressing Mitsubishi <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a> needs, it’s important to choose a professional and trustworthy technician for the space.
+                  When addressing Mitsubishi <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a> needs, it’s important to choose a professional and trustworthy technician for the space.
                   <br />Our team specializes in the cleaning service Mitsubishi air conditioner across Dubai and Sharjah. At FAJ, we are committed to providing reliable fix that ensures your comfort throughout the year.
                 </p>
 
@@ -165,7 +165,7 @@ const MitsubishiAcRepair = ({ subtitle, title, reviewsbg }) => {
 
             <h2 className="cs_fs_30">Why is Mitsubishi AC Maintenance Service Important in Dubai?</h2>
             <p className="mb-0">
-              Maintaining your Mitsubishi AC regularly in Dubai is crucial to ensure it operates at peak efficiency and provides optimal cooling performance. At FAJ, we specialize in comprehensive <a href="/services/air-conditioning-repair/ac-service/">aircon maintenance</a> services tailored specifically for Mitsubishi AC units. Here to help keep your system running at its best!
+              Maintaining your Mitsubishi AC regularly in Dubai is crucial to ensure it operates at peak efficiency and provides optimal cooling performance. At FAJ, we specialize in comprehensive <a href="/services/air-conditioning/ac-service/">aircon maintenance</a> services tailored specifically for Mitsubishi AC units. Here to help keep your system running at its best!
             </p>
 
             <div className="row align-items-center">
@@ -374,7 +374,7 @@ const MitsubishiAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

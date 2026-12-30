@@ -4,14 +4,14 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Air Conditioning Maintenance Services خدمات صيانة وتصليح المكيفات",
+  title: "Top-Rated Air Conditioning Company in Dubai, UAE",
   description:
-    "Our expert technicians provide air conditioning maintenance services for both commercial & residential properties. Get fast response for an emergency fix",
+    "FAJ provides expert technicians for air conditioning in both commercial and residential properties, including split, chiller FCU, central, and VRF systems.",
   keywords:
     "AC repair Dubai, air conditioning maintenance Dubai, AC cleaning Dubai, AC gas refill, HVAC service Dubai, AC maintenance contract UAE",
   author: "FAJ Technical Services L.L.C",
   businessName: "FAJ Air Conditioning Repair and Maintenance Services",
-  url: "https://www.fajservices.ae/services/air-conditioning-repair/",
+  url: "https://www.fajservices.ae/services/air-conditioning/",
   image:
     "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
   rating: {
@@ -32,7 +32,7 @@ const seoData = {
     { name: "Services", url: "https://www.fajservices.ae/services/" },
     {
       name: "Air Conditioning Repair",
-      url: "https://www.fajservices.ae/services/air-conditioning-repair/",
+      url: "https://www.fajservices.ae/services/air-conditioning/",
     },
   ],
 };
@@ -46,9 +46,9 @@ const contactData = {
 
 const heroData = {
   title:
-    "Same-Day and Reliable Air Conditioning Maintenance Services in Dubai",
+    "Reliable and Efficient Air Conditioning Company in Dubai, UAE.",
   paragraphs: [
-    "If you're looking for air conditioning repair in your area, FAJ Technical Services L.L.C. provides professional assistance in Dubai. We ensure that your air conditioning system functions optimally for the comfort of your home or business.","Breakdowns and faults can happen when units run for long periods without proper maintenance, so they need immediate attention.", "Since 2010, we have ensured your air conditioning runs efficiently, minimizing breakdowns and saving you time and money."
+    "If you are in need of air conditioning company in your area. FAJ Technical Services L.L.C offers professional technicians in Dubai. We work to ensure that your air conditioning system operates optimally for the comfort of your home or business.","Since 2010, we have been committed to making your air conditioning run efficiently, reducing the likelihood of breakdowns and helping you save both time and money."
   ],
   primaryAction: "Schedule Appointment",
   secondaryAction: "WhatsApp Now",
@@ -83,14 +83,14 @@ const heroData = {
       {
         title: "AC",
         description: "Repair And Services",
-        href: "/services/air-conditioning-repair/ac-service/",
+        href: "/services/air-conditioning/ac-service/",
         icon: "ac",
         active: true,
       },
       {
         title: "AMC",
         description: "Maintenance Contract",
-        href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+        href: "/services/air-conditioning/ac-annual-maintenance-contract/",
         icon: "amc",
         active: false,
       },
@@ -101,11 +101,11 @@ const heroData = {
 const commercialMaintenanceData = {
   id: "commercial-ac-maintenance",
   eyebrow: "Commercial AC Maintenance",
-  title: "Best Commercial Air Conditioning Maintenance Services in Dubai",
+  title: "Why Is Air Conditioning Maintenance Important in Dubai?",
   paragraphs: [
-    "We offer tailored service and maintenance packages for businesses of all sizes, including small offices, large warehouses, hotels, entertainment venues, healthcare facilities, sports complexes, and religious institutions.",
-    "For any business with multiple air conditioning units or required systems, we recommend servicing twice a year. This helps ensure safety, improve air quality, and enhance cost-efficiency while reducing the risk of leaks and blockages.",
-    "We also provide a customised FAJ Technical Services L.L.C asset list for each customer.",
+    "For homes and businesses operating multiple units in Dubai's extreme heat, we typically recommend servicing air conditioning systems twice a year. ",
+    "Scheduled air conditioning maintenance improves indoor air quality, reduces energy bills, and helps prevent sudden breakdowns, leaks, and drain blockages. ",
+    "Additionally, each home or commercial client receives a customized support list from FAJ Technical Services L.L.C. to track the history and warranty status of their units.",
   ],
   plain: true,
   showCta: true,
@@ -119,9 +119,9 @@ const videoData = {
   eyebrow: "SERVICE VIDEO",
   title: "Professional Air Conditioning Maintenance Service in Dubai",
   paragraphs: [
-    "At FAJ Technical Services L.L.C, we provide cost-effective heating and cooling solutions to create the perfect temperature in your home all year round. You can trust us to deliver first-class, comprehensive, and professional service with no corners cut.",
-    "Our commitment ensures that the air in your home remains clean and filtered while keeping your system energy-efficient and free from bacteria.",
-    "Our air conditioning technicians take pride in delivering thorough, high-quality service. We are always happy to answer any questions you may have and guide you through the process. After the service, you will receive a detailed report outlining the work completed and the condition of your system.",
+    "Fast, reliable diagnostics, repairs, and preventive servicing for residential and commercial AC systems across Dubai since 2010.",
+    "At FAJ Technical Services L.L.C, our certified technicians repair and maintain all major HVAC systems—including split, central ducted, VRF, and package units—for homes and businesses across Dubai. ",
+    "Whether your unit isn't cooling, is leaking water, or needs a routine checkup before peak summer heat, we pinpoint the fault and fix it without unnecessary part replacements.",
   ],
   videoId: "prUR0-lZlzg",
   posterImage: {

@@ -199,7 +199,7 @@ const SamsungAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -294,7 +294,7 @@ const SamsungAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Samsung AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  In Dubai, professional Samsung <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a> services are available, and it is essential to hire a qualified technician.
+                  In Dubai, professional Samsung <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a> services are available, and it is essential to hire a qualified technician.
                   <br />Our specialized team focuses on servicing Samsung AC systems in Dubai and Sharjah. FAJ is committed to delivering reliable solutions that enhance indoor comfort year-round while ensuring optimal system efficiency.
 
                 </p>
@@ -336,7 +336,7 @@ const SamsungAcRepair = ({ subtitle, title, reviewsbg }) => {
 
             <h2 className="cs_fs_30">Why is Samsung AC Maintenance Service Important in Dubai?</h2>
             <p className="mb-0">
-              To ensure your Samsung central air conditioner runs smoothly in Dubai's heat, regular <a href="/services/air-conditioning-repair/ac-service/">aircon maintenance</a> is essential. At FAJ, we offer expert AC services to ensure optimal cooling and comfort year-round. We&apos;re here to help your system perform at its best!
+              To ensure your Samsung central air conditioner runs smoothly in Dubai's heat, regular <a href="/services/air-conditioning/ac-service/">aircon maintenance</a> is essential. At FAJ, we offer expert AC services to ensure optimal cooling and comfort year-round. We&apos;re here to help your system perform at its best!
 
             </p>
 
@@ -539,7 +539,7 @@ const SamsungAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

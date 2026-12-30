@@ -57,7 +57,7 @@ export const annualMaintenanceData = {
 
   ctaLabel: "View Plans & Pricing",
   ctaTo:
-    "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+    "/services/air-conditioning/ac-annual-maintenance-contract/",
 };
 
 export const refrigerationServicesData = {

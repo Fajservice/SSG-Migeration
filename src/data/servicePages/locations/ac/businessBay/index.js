@@ -84,7 +84,7 @@ const overviewData = {
         " has been an AC cleaning, ",
         {
           "text": "AC maintenance",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         ", installing air conditioners and AC repair near me in Business Bay since 2010. Our technicians work on both home and office air conditioning systems. They provide effective solutions for all kinds of cooling issues near me in Dubai and the UAE."
       ]
@@ -783,7 +783,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

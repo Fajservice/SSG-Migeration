@@ -166,7 +166,7 @@ const AcRepairInAlQusaisDetail = ({
 									get it fixed. Here, you need a professional who helps you at a
 									reasonable cost. FAJ Technical Services L.L.C offers its
 									premium services to fix your AC system. We provide{" "}
-									<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" prefetch={false}>
+									<Link href="https://www.fajservices.ae/services/air-conditioning/ac-service/" prefetch={false}>
 										AC repair
 									</Link>
 									, AC maintenance, AC service and AC cleaning for both
@@ -363,7 +363,7 @@ const AcRepairInAlQusaisDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											With an{" "}
-											<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
+											<Link href="https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}>
 												AMC
 											</Link>
 											, we visit your property regularly to service your AC and
@@ -673,7 +673,7 @@ const AcRepairInAlQusaisDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

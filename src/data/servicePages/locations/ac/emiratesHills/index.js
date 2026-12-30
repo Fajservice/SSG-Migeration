@@ -93,7 +93,7 @@ const overviewData = {
         " has been in operation since 2010. Our dedicated facilities team has extensive experience in ",
         {
           text: "AC service",
-          href: "/services/air-conditioning-repair/ac-service/"
+          href: "/services/air-conditioning/ac-service/"
         },
         ", AC maintenance, AC repair near me " + "Emirates Hills" + ", and AC installation of various residential and commercial air conditioning units in Dubai and Sharjah."
       ]

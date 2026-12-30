@@ -3,29 +3,29 @@
 // ==========================================================================
 
 const seoData = {
-  title: "AC Repair Dubai | Fast AC Maintenance & Servicing in Dubai",
-  description: "Best AC repair in Dubai. Reliable AC maintenance services to keep your AC system running efficiently. Get affordable prices for AC cleaning with expert",
+  title: "AC Repair Dubai | Fast AC Cleaning and Services",
+  description: "Looking for reliable AC repair in Dubai? FAJ expert technicians provide affordable cleaning and service to keep your system running efficiently. Book now!",
   keywords: "AC service Dubai, AC repair Dubai, air conditioning maintenance, AC cleaning Dubai, emergency AC repair, AC repair near me",
   author: "FAJ Technical Services L.L.C.", businessName: "FAJ Air Conditioning Services",
-  url: "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/",
+  url: "https://www.fajservices.ae/services/air-conditioning/ac-service/",
   image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-repair-new-design-images/ac-service-top-image/public",
   serviceType: ["AC Inspection", "AC Repair", "AC Cleaning", "AC Maintenance", "AC Installation"],
   areaServed: ["Dubai", "Sharjah", "Abu Dhabi"],
   breadcrumbs: [
     { name: "Home", url: "https://www.fajservices.ae/" },
     { name: "Services", url: "https://www.fajservices.ae/services/" },
-    { name: "Air Conditioning Repair", url: "https://www.fajservices.ae/services/air-conditioning-repair/" },
-    { name: "AC Service", url: "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" },
+    { name: "Air Conditioning", url: "https://www.fajservices.ae/services/air-conditioning/" },
+    { name: "AC Service", url: "https://www.fajservices.ae/services/air-conditioning/ac-service/" },
   ],
 };
 
 const contactData = { phone: "971507464712", phoneDisplay: "+971 50 746 4712", whatsapp: "971507464712", email: "info@fajservices.ae" };
 
 const heroData = {
-  title: "AC Repair and Maintenance Services in Dubai, UAE - Fast & Reliable",
+  title: "AC Repair and Cleaning Services in Dubai, UAE - Fast & Reliable",
   subtitle: "",
   paragraphs: [
-    "If your AC unit is not cooling properly, leaking water, tripping the electric, bad smell, or making unusual noises, Don't worry—We are here to help! We are the leading AC service in Dubai, providing real solutions instead of just empty promises", "FAJ Technical Services L.L.C. offers expert AC repair and maintenance services near you. Our certified technicians will assess your system and provide same-day service to fix its efficiency."
+    "If your AC unit is not cooling properly, is leaking, has an error, or is making strange noises, don’t worry—we’re here to help!", "FAJ Technical Services L.L.C. is the leading fast, reliable AC repair and cleaning services in Dubai. Our certified technicians provide same-day inspections and effective solutions to improve your system’s efficiency."
   ],
   highlights: [
     {
@@ -316,9 +316,9 @@ const commonSignsData = {
 const videoData = {
   id: "ac-service-video",
   eyebrow: "Same-Day Emergency Support",
-  title: "Our Express and Emergency AC Repair Service in Dubai",
-  description:
-    "If you are facing any problem in your air conditioning service at home or in your business, especially during the summer time, our same day and express AC repair service is here to help. Get the fastest best AC repair service in Dubai today. Contact us for a quote or to schedule your emergency AC repair appointment.",
+  title: "Our Express And Emergency AC Repair Service In Dubai",
+  paragraphs: [
+    "Get same-day AC repair and services across Dubai from certified technicians. We service split, central, ducted split, chilled water FCU units, and VRF units. ","Our team diagnoses cooling failures, gas leaks, and compressor issues, offering upfront pricing along with a warranty on parts and repairs. Enjoy the convenience of our 24/7 online booking service."],
   frameTitle: "Air-conditioning repair and maintenance service video",
   videoId: "prUR0-lZlzg",
   image: {
@@ -693,7 +693,7 @@ const linkedBrands = [
 ].map(([name, slug, description]) => ({
   name,
   href: slug === "carrier"
-    ? "/services/air-conditioning-repair/"
+    ? "/services/air-conditioning/"
     : `/services/air-conditioning-repair/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
@@ -784,7 +784,7 @@ const sparePartsRepairData = {
         {
           title: "Emergency AC Repair",
           text:
-            "Urgent 7-day AC repair and service for breakdowns is available from providers like FAJ Technical Services L.L.C and AC Repairman.",
+            "Urgent 7-day AC repair and service for breakdowns is available from providers like FAJ Technical Services L.L.C.",
         },
         {
           title: "AC (Gas) Refrigerant Issues",

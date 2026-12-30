@@ -84,7 +84,7 @@ const overviewData = {
         " has been serving Dubai since 2010. We provide trusted ",
         {
           "text": "AC service",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         ", AC cleaning service, and AC installation in Bur Dubai and nearby areas."
       ]
@@ -113,7 +113,7 @@ const areaOverviewData = {
         {
           strong: true,
           text: "commercial AC maintenance",
-          href: "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/",
+          href: "https://www.fajservices.ae/services/air-conditioning/ac-service/",
         },
         " in Dubai.",
       ],
@@ -710,7 +710,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

@@ -2,7 +2,7 @@ import PageStructuredData from "@/site/PageStructuredData";
 import AcAnnualMaintenanceContract from "@/screens/AcAnnualMaintenanceContract";
 import { getPageMetadata } from "@/site/metadata";
 
-const path = "/services/air-conditioning-repair/ac-annual-maintenance-contract/";
+const path = "/services/air-conditioning/ac-annual-maintenance-contract/";
 
 export const generateMetadata = () => getPageMetadata(path);
 

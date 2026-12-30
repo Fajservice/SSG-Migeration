@@ -183,15 +183,15 @@ const servicesShowcaseData = [
     tags: ["AC Repair", "Duct Cleaning"],
     description:
       "Professional AC repair, cleaning, installation, and maintenance contract services across Dubai.",
-    path: "/services/air-conditioning-repair/",
+    path: "/services/air-conditioning/",
     subpages: [
       {
         title: "AC Services",
-        path: "/services/air-conditioning-repair/ac-service/",
+        path: "/services/air-conditioning/ac-service/",
       },
       {
         title: "AMC Maintenance Contract",
-        path: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+        path: "/services/air-conditioning/ac-annual-maintenance-contract/",
       },
     ],
     icon: "fan",

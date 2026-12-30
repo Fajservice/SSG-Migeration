@@ -205,7 +205,7 @@ const TraneAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -298,7 +298,7 @@ const TraneAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Trane AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  In Dubai, selecting experienced technicians for Trane <a href="/services/air-conditioning-repair/ac-service/">AC repair</a> is important. Our team specializes in servicing Trane AC systems to maintain indoor comfort throughout the year. The focus is on ensuring system efficiency for optimal climate control.
+                  In Dubai, selecting experienced technicians for Trane <a href="/services/air-conditioning/ac-service/">AC repair</a> is important. Our team specializes in servicing Trane AC systems to maintain indoor comfort throughout the year. The focus is on ensuring system efficiency for optimal climate control.
 
                 </p>
 
@@ -537,7 +537,7 @@ const TraneAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -621,7 +621,7 @@ const TraneAcRepair = ({ subtitle, title, reviewsbg }) => {
             <h3 className="cs_fs_24 text-align-left">We specialise in Trane AC services for the following types</h3>
             <div className="row">
               <div className="col-12">
-                <p className="mb-0"><strong>  Trane Split Air Conditioner Service: </strong> FAJ is a reputable provider of Trane air conditioning cleaning services and maintenance in Dubai. Our team of skilled technicians specializes in Trane VRF central air conditioning units, ensuring they operate at optimal levels. Whether you require routine <a href="/services/air-conditioning-repair/ac-service/">AC maintenance</a> or immediate repairs, we are committed to delivering tailored services that prioritize your comfort.</p>
+                <p className="mb-0"><strong>  Trane Split Air Conditioner Service: </strong> FAJ is a reputable provider of Trane air conditioning cleaning services and maintenance in Dubai. Our team of skilled technicians specializes in Trane VRF central air conditioning units, ensuring they operate at optimal levels. Whether you require routine <a href="/services/air-conditioning/ac-service/">AC maintenance</a> or immediate repairs, we are committed to delivering tailored services that prioritize your comfort.</p>
                 <p className="mb-0"><strong>  Trane Central Air Conditioner Repair and Service: </strong> FAJ is a leading service provider for Trane air conditioner repair and maintenance in Dubai. Committed to excellence, the company meets the diverse needs of its clients through routine maintenance and urgent repairs. With skilled technicians and a focus on high-quality service, FAJ ensures customer satisfaction while enhancing the performance and longevity of Trane systems.</p>
                 <p className="mb-0"><strong>  Trane AC Service and Repair: </strong> At Trane AC Service, we’re dedicated to providing you with peace of mind through our skilled team of experienced technicians. At FAJ, we focus on delivering efficient and reliable maintenance, repair, and installation services for Trane AC systems. You can count on our knowledgeable team to keep your Trane HVAC system running smoothly, ensuring your comfort all year round!</p>
                 <p className="mb-0"><strong>  Trane Inverter Air Conditioner Maintenance: </strong> Trust our dedicated team to quickly address and resolve any issues with your Trane air conditioner maintenance, ensuring it is restored to optimal performance without delay!</p>

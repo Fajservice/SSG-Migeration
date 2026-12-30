@@ -107,8 +107,8 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Fast & Professional Electrical Services | Electrician In Dubai</h1>
-            <p>Finding suitable electrical services in Dubai can be challenging. Whether installation or electrical repair work it's important to book a qualified electrician for wiring, switchboard electrical wiring, electrical, switchboard, breaker upgrades, lighting solutions, and socket replace.<br />At <a href="https://maps.app.goo.gl/UFTqwSPQkRc58smU8">FAJ Technical Services L.L.C</a>, we use a exceptional process to electrical work in Dubai. Our experts diagnose issues during the initial call, ensuring our technicians arrive fully prepared for the job.</p>
+            <h1 className="cs_fs_30">Fast & Professional Electrical Services | Electrician in Dubai</h1>
+            <p>Finding a reliable electrician in Dubai shouldn't be a hassle. Whether you need emergency electrical repair or a new installation, our qualified technicians handle wiring, distribution board (DB) and breaker upgrades, lighting installation, and socket replacement across Dubai.<br />At <a href="https://maps.app.goo.gl/UFTqwSPQkRc58smU8">FAJ Technical Services L.L.C</a>, we diagnose likely faults during your initial call so our technicians arrive equipped with the right tools and replacement parts.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
@@ -122,13 +122,11 @@ const ElectricalServiceDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <div className="row gx-md-5 align-items-center">
               <div className="col-md-6">
-                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why Choose FAJ Technical Services L.L.C For Electrical Services?</h2>
-                <p className="mb-1"><strong>You are in trustworthy hands.</strong></p>
-                <p className="mb-0">Our skilled <a href="https://www.facebook.com/FAJTechnicalServicesLLC/">technicians</a> are fully trained in Dubai circuitry to ensure compatibility with UAE systems, so your safety is never compromised.</p>
-               <p className="mb-1"><strong>We provide a complete warranty on all services and parts.</strong></p>
-                <p className="mb-0">We have an outstanding <a href="https://www.fajservices.ae/our-portfolio/">track record</a> for our electrical services, backed by a warranty and a commitment to quality assurance.</p>
-                <p className="mb-1"><strong>We are one of the fastest in the area for booking and completing services.</strong></p>
-                <p className="mb-0">Our large teams and committed parts storage greatly reduce your wait time.</p>
+                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why Choose FAJ Technical Services L.L.C for Electrical Services in Dubai?</h2>
+                <p className="mb-1"><strong>Skilled Electricians:</strong> With expertise in residential and commercial electrical systems in Dubai, including circuitry and distribution boards.</p>
+                <p className="mb-0"><strong>Complete Service & Parts Warranty:</strong> Every electrical repair and replacement component is covered by workmanship and parts warranty.</p> <p><strong>Proven Track Record in Dubai:</strong> Serving villas, apartments, and commercial spaces across Dubai since 2010</p>
+               <p className="mb-1"><strong>Same-Day & Fast Dispatch:</strong> Dedicated teams positioned across Dubai allow us to book and reach most locations within </p>
+                <p className="mb-0"><strong>Stocked Parts for First-Visit Fixes:</strong> Our in-house stock of breakers, cabling, and switches minimizes wait times and repeat visits.</p>
               </div>
 
               <div className="col-md-6 ">

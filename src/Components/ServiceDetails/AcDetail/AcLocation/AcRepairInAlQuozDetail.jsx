@@ -132,7 +132,7 @@ const AcRepairInAlQuozDetail = ({
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							has been providing AC solutions across Dubai since 2010. We offer{" "}
-							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/" prefetch={false}>
+							<Link href="https://www.fajservices.ae/services/air-conditioning/" prefetch={false}>
 								AC repair
 							</Link>
 							, cleaning, maintenance, and installation services for residential
@@ -679,7 +679,7 @@ const AcRepairInAlQuozDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

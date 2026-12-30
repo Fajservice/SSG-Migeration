@@ -8,9 +8,8 @@ import Image from "next/image";
 import "./HomeHero.css";
 
 const defaultTitleLines = [
-  { text: "Fast, Reliable, Air Conditioning," },
-  { text: " Appliances and Commercial Equipment", accent: true },
-  { text: "Maintenance Services in Dubai" },
+  { text: "Fast, Reliable Commercial Equipment," },
+  { text: " HVAC & Appliances Maintenance Services", accent: true },
 ];
 
 const defaultFeatures = [
@@ -50,7 +49,7 @@ function PhoneIcon() {
 function HomeHero({
   eyebrow = "",
   titleLines = defaultTitleLines,
-  description = ["In a world where technology is seamlessly integrated into our daily lives, FAJ Technical Services L.L.C has been a leader in innovation since 2010.","Initially focused on air conditioning systems, refrigeration units, commercial kitchen equipment, and coffee machines installation and repair, we have since grown into a major technical services solutions provider.", "Today, we serve homes, businesses, and industries across Dubai, UAE, offering maintenance service agreements and more."],
+  description = ["FAJ Technical Services L.L.C. provides expert repair, installation, and preventive maintenance for cooling systems, kitchen equipment, and coffee machines across the UAE"],
   features = defaultFeatures,
   image = {
     id: "new-homepage-design-images/hero-image-desktop",

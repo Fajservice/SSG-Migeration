@@ -80,7 +80,7 @@ const overviewData = {
         " has been helping people in Dubai with their air conditioning services since 2010. They do things like fix air conditioners, ",
         {
                 "text": "AC maintenance",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , keep them working well, clean them, and put in new ones. Our experienced technicians serve homeowners and businesses throughout Al Manara with reliable workmanship and fast response whenever cooling problems occur."
 ]
@@ -746,7 +746,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

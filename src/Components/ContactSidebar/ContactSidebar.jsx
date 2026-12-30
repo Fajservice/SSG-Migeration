@@ -216,7 +216,7 @@ const ContactSidebar = ({
 	const sidebarClassName = [
 		"contact-sidebar",
 		isOpen ? "contact-sidebar--open" : "",
-		pathname?.replace(/\/$/, "") === "/services/air-conditioning-repair/ac-service" ? "contact-sidebar--ac-service" : "",
+		pathname?.replace(/\/$/, "") === "/services/air-conditioning/ac-service" ? "contact-sidebar--ac-service" : "",
 		className,
 	]
 		.filter(Boolean)

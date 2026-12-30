@@ -4,13 +4,13 @@
  */
 export const SERVICE_LINES = [
   {
-    path: "/services/air-conditioning-repair/",
+    path: "/services/air-conditioning/",
     name: "Air Conditioning",
     serviceType: "Air conditioner repair and maintenance",
     subServices: [
-      { path: "/services/air-conditioning-repair/ac-service/", name: "AC Service" },
+      { path: "/services/air-conditioning/ac-service/", name: "AC Service" },
       {
-        path: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+        path: "/services/air-conditioning/ac-annual-maintenance-contract/",
         name: "AMC (Maintenance Contract)",
       },
     ],

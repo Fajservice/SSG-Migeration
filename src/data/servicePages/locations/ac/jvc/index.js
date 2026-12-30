@@ -599,7 +599,7 @@ const servicesOfferedData = {
           "Our ",
           {
             text: "AMC plans",
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           " involve scheduled inspections, maintenance and priority service to help keep cooling running smoothly.",
         ],
@@ -645,7 +645,7 @@ const servicesOfferedCardsData = {
           "Our ",
           {
             text: "AMC plans",
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           " involve scheduled inspections, maintenance and priority service to help keep cooling running smoothly.",
         ],
@@ -821,7 +821,7 @@ const whyChooseUsData = {
           'With ',
           {
             text: 'annual maintenance contract',
-            href: '/services/air-conditioning-repair/ac-annual-maintenance-contract/',
+            href: '/services/air-conditioning/ac-annual-maintenance-contract/',
           },
           ', you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.',
         ],

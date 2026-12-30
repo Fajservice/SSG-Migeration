@@ -203,7 +203,7 @@ const DaewooAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -299,7 +299,7 @@ const DaewooAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Daewoo AC Maintenance and Services</h2>
 
                 <p className="mb-2">
-                  If you&apos;re in Dubai and need Daewoo <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/"> air conditioner repair</a>, FAJ is the solution for you!
+                  If you&apos;re in Dubai and need Daewoo <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/"> air conditioner repair</a>, FAJ is the solution for you!
                   Our expert team ensures your AC systems work efficiently in Dubai and Sharjah, providing reliable service for your comfort all year round. Enjoy a cool, refreshing environment with our assistance!
                 </p>
 
@@ -545,7 +545,7 @@ const DaewooAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your Daewoo AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your Daewoo AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -640,7 +640,7 @@ const DaewooAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <p className="mb-0"> <strong>  Daewoo AC Cleaning Service in Dubai: </strong> AC Deep cleaning your air conditioner brings several key benefits: </p>
                 <p className="mb-0"> <strong>  Improved Air Quality: </strong> It removes dust, allergens, and bacteria, leading to healthier air, especially for those with allergies. </p>
                 <p className="mb-0"> <strong>  Reduced Energy Consumption: </strong> A clean unit operates more efficiently, lowering your electricity bills. </p>
-                <p className="mb-0"> <strong>  Extended Lifespan: </strong> Regular <a href="/services/air-conditioning-repair/ac-service/">AC maintenance</a> prevents wear and tear, prolonging the life of your AC and minimising costly repairs. </p>
+                <p className="mb-0"> <strong>  Extended Lifespan: </strong> Regular <a href="/services/air-conditioning/ac-service/">AC maintenance</a> prevents wear and tear, prolonging the life of your AC and minimising costly repairs. </p>
                 <p className="mb-0"> <strong> Odour Elimination: </strong> It eliminates mold and mildew, resulting in fresher indoor air. </p>
                 <p className="mb-0"> <strong>  Reduced Mold Growth: </strong> Regular cleaning prevents the growth of mold and bacteria, which is crucial in humid climates. </p>
                 <p className="mb"> <strong>  Better Breathing: </strong> Cleaner air improves overall well-being. In short, deep cleaning your AC is an investment in your health, comfort, and energy efficiency. </p>

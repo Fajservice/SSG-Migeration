@@ -83,7 +83,7 @@ const overviewData = {
         " has been serving Dubai since 2010. We do ",
         {
           text: "AC repair",
-          href: "/services/air-conditioning-repair/ac-service/",
+          href: "/services/air-conditioning/ac-service/",
         },
         ", installation, maintenance, and cleaning in Al Karama and the areas around it. Our technicians are very good at what they do. They work on AC systems in homes and offices. They respond fast and do a great job. We provide services for your air conditioning system so you can get a cool and comfortable space.",
       ],
@@ -779,7 +779,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

@@ -154,7 +154,7 @@ const AcRepairInAlWarqaDetail = ({
 								</h2>
 								<p className="mb-2">
 									When searching for{" "}
-									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+									<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 										AC Repair Near Me
 									</Link>{" "}
 									or an AC Service Near Me in Al Warqa, finding the actual cause
@@ -355,7 +355,7 @@ const AcRepairInAlWarqaDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											An{" "}
-											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
+											<Link href="/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>{" "}
 											includes scheduled inspections and preventive servicing.
@@ -381,7 +381,7 @@ const AcRepairInAlWarqaDetail = ({
 							Why is AC Maintenance Service Important in Al Warqa?
 						</h2>
 						<p>
-							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 								AC Maintenance
 							</Link>{" "}
 							is important in Al Warqa because cooling systems may run for long
@@ -593,7 +593,7 @@ const AcRepairInAlWarqaDetail = ({
 								<p>
 									AC problems can become urgent when the system stops cooling
 									during very hot weather. Quick{" "}
-									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+									<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 										Emergency AC Repair
 									</Link>{" "}
 									can help restore cooling and reduce the risk of further
@@ -665,7 +665,7 @@ const AcRepairInAlWarqaDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

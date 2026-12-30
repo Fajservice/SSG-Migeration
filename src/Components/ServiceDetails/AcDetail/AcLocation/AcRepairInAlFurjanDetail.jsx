@@ -132,7 +132,7 @@ const AcRepairInAlFurjanDetail = ({
 							</Link>{" "}
 							has been providing trusted AC repair and maintenance services
 							across Dubai since 2010. We provide AC repair,{" "}
-							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="https://www.fajservices.ae/services/air-conditioning/ac-service/" prefetch={false}>
 								AC cleaning
 							</Link>
 							, AC maintenance and AC installation services for homes and
@@ -665,7 +665,7 @@ const AcRepairInAlFurjanDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

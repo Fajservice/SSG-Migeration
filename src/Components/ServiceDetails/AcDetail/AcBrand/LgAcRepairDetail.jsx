@@ -196,7 +196,7 @@ const LgAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -287,7 +287,7 @@ const LgAcRepair = ({ subtitle, title, reviewsbg }) => {
               <div className="col-md-6">
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">LG AC Maintenance and Servicing</h2>
                 <p className="mb-2">
-                  In Dubai, LG <a href="/services/air-conditioning-repair/ac-service/">air conditioner repair</a> are available. It is imperative to select a qualified LG AC technician.
+                  In Dubai, LG <a href="/services/air-conditioning/ac-service/">air conditioner repair</a> are available. It is imperative to select a qualified LG AC technician.
                   <br />Our specialized team focuses on the service and maintenance of LG air conditioning systems throughout Dubai and Sharjah. FAJ is dedicated to delivering reliable solutions that enhance indoor comfort consistently throughout the year, while also ensuring that your system operates with optimal efficiency.
                 </p>
 
@@ -342,7 +342,7 @@ const LgAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <ul className="mb-0">
                   <li><strong> Extreme Weather: </strong> During the sweltering summer months, temperatures can soar above 40°C (104°F), resulting in an uncomfortable atmosphere. It’s essential to ensure that your LG air conditioning systems are functioning at their best. </li>
                   <li><strong> Energy Efficiency: </strong> A well-maintained LG air conditioner operates efficiently, yielding significant energy savings and lower Dewa electricity costs. </li>
-                  <li><strong> Longevity of Equipment: </strong> Regular LG <b><a href="/services/air-conditioning-repair/ac-service/" className="text-decoration-underline">AC maintenance</a></b> is essential for optimal performance and longevity. It enhances energy efficiency, reduces aircon repair costs, and leads to savings for both residential and commercial users. </li>
+                  <li><strong> Longevity of Equipment: </strong> Regular LG <b><a href="/services/air-conditioning/ac-service/" className="text-decoration-underline">AC maintenance</a></b> is essential for optimal performance and longevity. It enhances energy efficiency, reduces aircon repair costs, and leads to savings for both residential and commercial users. </li>
                   <li><strong> Improved Air Quality: </strong> Routine LG air conditioner cleaning service prevents dust and allergens from getting in, resulting in improved air quality.</li>
                   <li><strong> Enhanced Comfort: </strong> Providing regular LG air conditioner maintenance in Dubai is vital for achieving optimal comfort and efficiency, ensuring a friendly indoor environment daily. </li>
                 </ul>
@@ -529,7 +529,7 @@ const LgAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

@@ -70,7 +70,7 @@ const AcAnnualMaintenanceContractDetail = ({}) => {
       "image": [
         "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/FajLogo1/public"
       ],
-      "url": "https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+      "url": "https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/",
       "telephone": "+971 4 330 0002",
       "aggregateRating": {
         "@type": "AggregateRating",
@@ -146,7 +146,7 @@ const AcAnnualMaintenanceContractDetail = ({}) => {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/#faq",
+      "@id": "https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -200,7 +200,7 @@ const AcAnnualMaintenanceContractDetail = ({}) => {
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/#breadcrumb",
+      "@id": "https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -218,13 +218,13 @@ const AcAnnualMaintenanceContractDetail = ({}) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "AC Annual Maintenance Contract",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/"
         }
       ]
     }

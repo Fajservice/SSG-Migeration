@@ -41,11 +41,11 @@ const contactData = {
 
 const heroData = {
   "id": "fridge-near-me-hero",
-  "title": "Same-Day and Repair Near Me Refrigerator and Fridge Service Center in Dubai",
+  "title": "Same-Day Repair Near Me Refrigerator - Fridge Service Center",
   "paragraphs": [
-    "Are you having problems with your refrigerator losing its cool? Don't worry! Get affordable refrigerator repair near me with our expert team.",
+    "Are you having problems with your refrigerator losing its cooling? Don't worry! Get affordable refrigerator repair near me with our expert team.",
     "Whether you need a fridge freezer repair, have a leaking freezer, or a freezing fridge, our specialists are ready to help you get everything back on track.",
-    "We service most refrigerator brands and offer easy booking with flexible slots. Enjoy peace of mind with our parts and labor guarantee."
+    "We service all major brands with easy booking and flexible slots, plus a guarantee on parts and labor."
   ],
   "image": {
     "id": "fridgerepair",
@@ -57,9 +57,21 @@ const heroData = {
 
 const serviceOverviewData = {
   "id": "refrigerator-repair-near-you",
-  "title": "Refrigerator Repair & Service Near You",
+  "title": "Refrigerator Service and Repair Near You",
   "paragraphs": [
-    "Is your fridge or freezer not cooling properly? Has your food spoiled? You can easily book online fridge repair and freezer repair in Dubai / Sharjah near me service with FAJ Experts. We repair most major brands of refrigerators and freezers, offering same-day fridge service at affordable prices. Choose a time slot that works best for you!",
+    {
+      "parts": [
+        "At ",
+        {
+          "text": "FAJ Technical Services L.L.C",
+          "href": "https://maps.app.goo.gl/diZ7rAj5yytb28w16",
+          "external": true,
+          "strong": true
+        },
+        ", we understand that appliance breakdowns can occur at the most inconvenient times. That's why our trained and qualified technicians are committed to providing reliable refrigerator and freezer repair services."
+      ]
+    },
+    "With our expertise, you can avoid the cost of purchasing a new appliance and have your fridge up and running again quickly, allowing you to relieve any stress associated with the breakdown.",
     {
       "parts": [
         "At ",

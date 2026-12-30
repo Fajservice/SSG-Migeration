@@ -230,7 +230,7 @@ const CoolineAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -334,7 +334,7 @@ const CoolineAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Cooline AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  For Cooline <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a>, hiring a qualified AC technician is essential. This service specializes in the Cooline AC repair and cleaning service in Dubai and Sharjah, ensuring consistent temperature regulation year-round.
+                  For Cooline <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a>, hiring a qualified AC technician is essential. This service specializes in the Cooline AC repair and cleaning service in Dubai and Sharjah, ensuring consistent temperature regulation year-round.
                 </p>
 
                 <h2 className="cs_fs_24 mb-1 pt-1 mt-0 text-align-left">Top Common Signs That You Need Cooline AC Maintenance</h2>
@@ -400,7 +400,7 @@ const CoolineAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <ul className="mb-0">
                   <li> <strong>  Extreme Weather: </strong> During summer, temperatures can reach over 40°C (104°F). <a href="https://www.linkedin.com/company/faj-technical-services-llc" className="fw-bold text-decoration-underline">Regular maintenance</a> ensures that Cooline air conditioning systems operate efficiently in these conditions. </li>
                   <li> <strong>  Energy Efficiency: </strong> A well-maintained Cooline air conditioning unit runs more efficiently, which helps save energy and reduce electricity bills. </li>
-                  <li> <strong>  Longevity of Equipment: </strong> Regular Cooline <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> can extend its lifespan, reduce the need for costly repairs and replacements, and ultimately save you money. </li>
+                  <li> <strong>  Longevity of Equipment: </strong> Regular Cooline <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> can extend its lifespan, reduce the need for costly repairs and replacements, and ultimately save you money. </li>
                   <li> <strong>  Improved Air Quality: </strong> Regular Cooline AC cleaning service prevents the buildup of dust and allergens, ensuring cleaner air quality. </li>
                   <li> <strong>  Enhanced Comfort: </strong> Regular Cooline AC cleaning service in Dubai ensures comfort, efficiency, and consistent cooling on a daily basis. </li>
                 </ul>
@@ -603,7 +603,7 @@ const CoolineAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

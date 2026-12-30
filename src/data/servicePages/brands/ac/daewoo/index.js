@@ -471,7 +471,7 @@ const areaOverviewData = {
         {
           strong: true,
           text: "AC repair",
-          href: "/services/air-conditioning-repair/ac-service/",
+          href: "/services/air-conditioning/ac-service/",
         },
         ", service, and maintenance across Dubai and Sharjah. Count on the FAJ team to deliver exceptional service and ensure your comfort throughout the year.",
       ],
@@ -615,7 +615,7 @@ const servicesOfferedCardsData = {
       "For reliable ",
       {
         text: "AC service",
-        href: "/services/air-conditioning-repair/ac-service/",
+        href: "/services/air-conditioning/ac-service/",
         external: true,
       },
       " and repair in Dubai, choose FAJ. Our experienced technicians deliver exceptional service every time. Book now by calling, emailing, chatting on WhatsApp, or visiting our website to experience the difference!",
@@ -900,7 +900,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

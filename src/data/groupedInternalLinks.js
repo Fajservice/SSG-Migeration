@@ -430,7 +430,7 @@ export const COFFEE_BRAND_GROUPS = [
 ];
 
 export const SERVICE_LINK_CONFIG = {
-  "/services/air-conditioning-repair/": {
+  "/services/air-conditioning/": {
     areaLabel: "AC repair in",
     brandLabel: "AC repair",
     areaHub: "/services/air-conditioning-repair/coverage-area/",

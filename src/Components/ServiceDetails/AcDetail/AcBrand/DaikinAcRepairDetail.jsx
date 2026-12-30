@@ -254,7 +254,7 @@ const DaikinAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -354,7 +354,7 @@ const DaikinAcRepair = ({ subtitle, title, reviewsbg }) => {
                   When it comes to Daikin air conditioner repairs, it&apos;s vital to choose a professional and dependable technician for your home or office.
                   <br />
 
-                  We are the experts in Daikin <a href="/services/air-conditioning-repair/ac-service/">AC repair</a>, service, and maintenance across Dubai and Sharjah.
+                  We are the experts in Daikin <a href="/services/air-conditioning/ac-service/">AC repair</a>, service, and maintenance across Dubai and Sharjah.
                   Count the FAJ team to deliver exceptional service and ensure your comfort throughout the year.
 
                 </p>
@@ -402,7 +402,7 @@ const DaikinAcRepair = ({ subtitle, title, reviewsbg }) => {
 
             <h2 className="cs_fs_30">Why is Daikin AC Maintenance Service Important in Dubai?</h2>
             <p>
-              To keep your Daikin air conditioner running efficiently in Dubai, regular <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/"> AC maintenance</a> is key. At FAJ, our experienced team is here to ensure your comfort.
+              To keep your Daikin air conditioner running efficiently in Dubai, regular <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/"> AC maintenance</a> is key. At FAJ, our experienced team is here to ensure your comfort.
               <br />For convenient AC maintenance in your area, contact us!
 
             </p>
@@ -607,7 +607,7 @@ const DaikinAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

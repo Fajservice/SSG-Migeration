@@ -14,7 +14,7 @@
 ---
 
 ## Primary Service Categories
-- [Air Conditioning Repair & Servicing](https://www.fajservices.ae/services/air-conditioning-repair/): Comprehensive AC diagnosis, compressor repairs, chemical coil cleaning, gas charging, fan motor replacement, duct sanitization, and VRV/VRF central cooling system maintenance.
+- [Air Conditioning Repair & Servicing](https://www.fajservices.ae/services/air-conditioning/): Comprehensive AC diagnosis, compressor repairs, chemical coil cleaning, gas charging, fan motor replacement, duct sanitization, and VRV/VRF central cooling system maintenance.
 - [Home Appliances Repair & Servicing](https://www.fajservices.ae/services/home-appliances-repair/): Onsite repair and workshop overhaul for freestanding and built-in refrigerators, washing machines, dryers, dishwashers, cooking ranges, and ovens.
 - [Commercial Kitchen Equipment Maintenance](https://www.fajservices.ae/services/kitchen-equipment-maintenance/): Preventative maintenance and repair for commercial convection ovens, combi steamers, cooking ranges, industrial fryers, meat grinders, and food preparation machinery.
 - [Commercial Coffee Machine Repair](https://www.fajservices.ae/services/coffee-machine/): Servicing, descaling, boiler pressure testing, group head calibration, and preventative maintenance for commercial cafe espresso machines and residential bean-to-cup units.
@@ -39,8 +39,8 @@
 ## Air Conditioning Brands Serviced (41 Major Brands)
 FAJ provides specialized diagnostics, genuine parts, and certified maintenance for all major AC manufacturers:
 
-- [AC Annual Maintenance Contract](https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/)
-- [AC Service](https://www.fajservices.ae/services/air-conditioning-repair/ac-service/)
+- [AC Annual Maintenance Contract](https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/)
+- [AC Service](https://www.fajservices.ae/services/air-conditioning/ac-service/)
 - [Brands](https://www.fajservices.ae/services/air-conditioning-repair/brands/)
 - [Aftron](https://www.fajservices.ae/services/air-conditioning-repair/brands/aftron/)
 - [Blue Star](https://www.fajservices.ae/services/air-conditioning-repair/brands/blue-star/)

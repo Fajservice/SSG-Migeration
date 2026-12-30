@@ -203,7 +203,7 @@ const LennoxAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -355,7 +355,7 @@ const LennoxAcRepair = ({ subtitle, title, reviewsbg }) => {
                   <li> <strong>  Extreme Weather: </strong> During extremely hot summer months, temperatures can surpass 40°C (104°F). It is crucial to ensure that your Lennox air conditioning systems are functioning efficiently. </li>
                   <li> <strong>  Energy Efficiency: </strong> A properly maintained Lennox air conditioner operates efficiently, resulting in substantial energy savings and reduced DEWA electricity expenses. </li>
                   <li> <strong>  Longevity of Equipment: </strong> Standard Lennox AC maintenance is crucial for optimal performance and efficiency, as it helps reduce repair costs and saves money for both residential and commercial properties. </li>
-                  <li> <strong>  Improved Air Quality: </strong> Routine Lennox <strong><a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" className="text-decoration-underline">air conditioning maintenance</a></strong> not only reduces dust and allergens in our spaces but also improves air quality, fostering a healthier environment. </li>
+                  <li> <strong>  Improved Air Quality: </strong> Routine Lennox <strong><a href="https://www.fajservices.ae/services/air-conditioning/ac-service/" className="text-decoration-underline">air conditioning maintenance</a></strong> not only reduces dust and allergens in our spaces but also improves air quality, fostering a healthier environment. </li>
                   <li> <strong>  Enhanced Comfort: </strong> Regular maintenance of Lennox air conditioners in Dubai is vital for optimal comfort and efficiency, ensuring a pleasant indoor environment. </li>
                 </ul>
               </div>
@@ -540,7 +540,7 @@ const LennoxAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -625,7 +625,7 @@ const LennoxAcRepair = ({ subtitle, title, reviewsbg }) => {
             <div className="row">
               <div className="col-12">
                 <p className="mb-0"><strong>  Lennox Split Air Conditioner Service: </strong> FAJ is a trusted provider of <a href="https://www.google.com/search?q=faj+technical+llc+gmb&rlz=1C1GCEU_en-GBPK1161PK1162&oq=&gs_lcrp=EgZjaHJvbWUqCQgAECMYJxjqAjIJCAAQIxgnGOoCMgkIARAjGCcY6gIyCQgCECMYJxjqAjIJCAMQIxgnGOoCMgkIBBAjGCcY6gIyCQgFECMYJxjqAjIPCAYQLhgnGK8BGMcBGOoCMgkIBxAjGCcY6gLSAQsyNzQ0OTUwajBqN6gCCLACAfEFNHg2jm1mi9w&sourceid=chrome&ie=UTF-8#lpc=lpc&prid=5820948940647875925">Lennox air conditioning repair</a> and maintenance services in Dubai. Our skilled technicians specialize in Lennox VRF air conditioning units, central AC ensuring optimal performance. Whether for routine maintenance or urgent repairs, we are committed to delivering customized services that prioritize client comfort.</p>
-                <p className="mb-0"><strong>  Lennox Central Air Conditioner Repair and Service: </strong> FAJ is a major service provider specializing in the Lennox <a href="/services/air-conditioning-repair/ac-service/">AC repair</a> and maintenance in Dubai. The company proficiently addresses the requirements of its clients, guaranteeing exceptional service quality and customer satisfaction, whether for routine aircon maintenance or urgent repair needs.</p>
+                <p className="mb-0"><strong>  Lennox Central Air Conditioner Repair and Service: </strong> FAJ is a major service provider specializing in the Lennox <a href="/services/air-conditioning/ac-service/">AC repair</a> and maintenance in Dubai. The company proficiently addresses the requirements of its clients, guaranteeing exceptional service quality and customer satisfaction, whether for routine aircon maintenance or urgent repair needs.</p>
                 <p className="mb-0"><strong>  Lennox AC Service and Repair: </strong> At Lennox AC Service, we bring you peace of mind with our skilled AC technicians. <br /> At FAJ, we are dedicated to delivering efficient and reliable Lennox AC maintenance, repair, and installation. Trust our expert team to keep your HVAC system in prime condition, ensuring your comfort every day of the year! </p>
                 <p className="mb-0"><strong>  Lennox Inverter Air Conditioner Maintenance: </strong> Trust our dedicated team to quickly address and resolve any issues with your Lennox air conditioner maintenance, ensuring it is restored to optimal performance without delay! </p>
                 <p className="mb-0"><strong>  Lennox HVAC Repair: </strong> We specialize in Lennox HVAC, cassette and package unit AC systems, providing reliable repairs to ensure your units operate efficiently.</p>

@@ -84,12 +84,12 @@ const overviewData = {
         " has been providing ",
         {
           text: "AC Repair service",
-          href: "/services/air-conditioning-repair/ac-service/",
+          href: "/services/air-conditioning/ac-service/",
         },
         ", ",
         {
           text: "AC Maintenance",
-          href: "/services/air-conditioning-repair/ac-service/",
+          href: "/services/air-conditioning/ac-service/",
         },
         " Dubai, AC cleaning and Air Conditioning Services since 2010. Our AC technicians handle cooling problems, leaks, electrical faults, unusual sounds and other issues for residential and commercial properties in Al Sufouh.",
       ],

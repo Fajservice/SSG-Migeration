@@ -10,8 +10,8 @@ const arabicServicePath = "/services/air-conditioning-repair/تصليح-مكيف
 export function serviceParams() {
   // Dedicated routes avoid the catalog bundle and select the Arabic root layout.
   return paths.filter(path =>
-    path !== "/services/air-conditioning-repair/ac-service/" &&
-    path !== "/services/air-conditioning-repair/ac-annual-maintenance-contract/" &&
+    path !== "/services/air-conditioning/ac-service/" &&
+    path !== "/services/air-conditioning/ac-annual-maintenance-contract/" &&
     path !== arabicServicePath
   )
     .map(path => ({ segments: path.slice("/services/".length, -1).split("/") }));

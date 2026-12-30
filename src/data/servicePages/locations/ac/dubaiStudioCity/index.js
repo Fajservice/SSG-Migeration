@@ -82,7 +82,7 @@ const overviewData = {
         " has been in operation since 2010. Our dedicated facilities team has extensive experience in ",
         {
           text: "AC service",
-          href: "/services/air-conditioning-repair/ac-service/"
+          href: "/services/air-conditioning/ac-service/"
         },
         ", AC maintenance, AC repair near me Dubai Studio City, and AC installation of various residential and commercial air conditioning units in Dubai and Sharjah."
       ]
@@ -237,13 +237,13 @@ const areaOverviewData = {
         {
           text: "AC repair",
           strong: true,
-          href: "/services/air-conditioning-repair/ac-service/"
+          href: "/services/air-conditioning/ac-service/"
         },
         " near me in Dubai Studio City, it's essential to hire a professional and trustworthy ",
         {
           text: "AC technician",
           strong: true,
-          href: "/services/air-conditioning-repair/ac-service/"
+          href: "/services/air-conditioning/ac-service/"
         },
         " near me for your home AC or office AC."
       ]

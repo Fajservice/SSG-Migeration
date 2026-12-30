@@ -114,7 +114,7 @@ const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <h1 className="cs_fs_30">Reliable AC Repair and Maintenance Services in Al Barsha South, Dubai | AC Service Near Me</h1>
             <p>Al Barsha South has villas, apartments, schools and clinics. People work there, and they use their air conditioners for a long time every day. When an AC stops cooling, it gets really uncomfortable inside, especially during Dubai's hot months.</p>
-            <p><Link href="https://www.fajservices.ae" prefetch={false}>FAJ Technical Services L.L.C</Link> has been fixing air conditioners in Dubai since 2010. Our technicians can repair, clean, maintain and install AC units for homes and businesses in Al Barsha South and nearby areas. We help with all kinds of HVAC systems from room units to big cooling systems for large properties. Our team provides support and does good work. <Link href="https://www.fajservices.ae/services/air-conditioning-repair/" prefetch={false}>AC repair</Link> is our speciality. </p>
+            <p><Link href="https://www.fajservices.ae" prefetch={false}>FAJ Technical Services L.L.C</Link> has been fixing air conditioners in Dubai since 2010. Our technicians can repair, clean, maintain and install AC units for homes and businesses in Al Barsha South and nearby areas. We help with all kinds of HVAC systems from room units to big cooling systems for large properties. Our team provides support and does good work. <Link href="https://www.fajservices.ae/services/air-conditioning/" prefetch={false}>AC repair</Link> is our speciality. </p>
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
                 <WhatsappIconButton />
@@ -472,7 +472,7 @@ const AcRepairInAlBarshaSouthDetail = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

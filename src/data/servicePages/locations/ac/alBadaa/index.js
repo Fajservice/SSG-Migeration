@@ -76,7 +76,7 @@ const overviewData = {
         " has been providing professional air conditioning services across Dubai since 2010. Our technicians provide ",
         {
           "text": "AC repair",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         ", AC cleaning, AC maintenance, and AC installation services for homes or businesses in Al Badaa and nearby areas."
       ]

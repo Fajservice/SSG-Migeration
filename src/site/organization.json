@@ -118,9 +118,9 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "@id": "https://www.fajservices.ae/services/air-conditioning-repair/#service",
+              "@id": "https://www.fajservices.ae/services/air-conditioning/#service",
               "name": "Air Conditioning Repair and Maintenance",
-              "url": "https://www.fajservices.ae/services/air-conditioning-repair/"
+              "url": "https://www.fajservices.ae/services/air-conditioning/"
             }
           },
           {

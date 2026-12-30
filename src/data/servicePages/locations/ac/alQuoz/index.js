@@ -80,7 +80,7 @@ const overviewData = {
         " has been providing AC solutions across Dubai since 2010. We offer ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , cleaning, maintenance, and installation services for residential and commercial properties throughout Al Quoz. Our team understands the cooling needs of this area and provides reliable support for all types of AC systems."
 ]

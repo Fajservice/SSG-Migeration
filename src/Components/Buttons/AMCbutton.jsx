@@ -5,7 +5,7 @@ const AMCbutton = () => {
     return (
         <div>
             <Link
-                href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}
+                href="/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}
                 className="ac-service-btn"
                 aria-label="AC Repair & Services"
             >

@@ -80,7 +80,7 @@ const overviewData = {
         " has been providing services in Dubai for air conditioner problems since 2010. We repair air conditioners, clean them do ",
         {
                 "text": "AC maintenance",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " work and install them in Al Khawaneej for people's homes, villas, offices and commercial buildings. Our technicians are very experienced. Can handle all kinds of air conditioning systems, and they always find a solution quickly."
 ]

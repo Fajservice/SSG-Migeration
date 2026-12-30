@@ -162,7 +162,7 @@ const AcRepairInAlWaslDetail = ({
 								</p>
 								<p>
 									FAJ Technical Services L.L.C provides{" "}
-									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+									<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 										AC Repair
 									</Link>
 									, AC Maintenance and Air Conditioning Services in Al Wasl. Our
@@ -359,7 +359,7 @@ const AcRepairInAlWaslDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											An{" "}
-											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
+											<Link href="/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>{" "}
 											offers regular maintenance and scheduled inspections.
@@ -674,7 +674,7 @@ const AcRepairInAlWaslDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

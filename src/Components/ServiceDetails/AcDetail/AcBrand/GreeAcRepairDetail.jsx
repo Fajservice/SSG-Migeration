@@ -205,7 +205,7 @@ const GreeAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -295,7 +295,7 @@ const GreeAcRepair = ({ subtitle, title, reviewsbg }) => {
               <div className="col-md-6">
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Gree AC Maintenance and Servicing</h2>
                 <p className="mb-2">
-                  When it comes to Gree <a href="/services/air-conditioning-repair/ac-service/">AC repair</a>, it is important to hire a professional and reliable Gree AC technician for your home or office.
+                  When it comes to Gree <a href="/services/air-conditioning/ac-service/">AC repair</a>, it is important to hire a professional and reliable Gree AC technician for your home or office.
                   <br />We specialise in Gree air conditioner (AC) repair, service, and maintenance throughout Dubai and Sharjah. The <a href="https://www.facebook.com/FAJTechnicalServicesLLC">FAJ team</a> is committed to ensuring a comfortable temperature for you all year round.
                 </p>
                 <h2 className="cs_fs_24 mb-1 pt-1 mt-0 text-align-left">Top Common Signs That You Need Gree AC Maintenance</h2>
@@ -334,7 +334,7 @@ const GreeAcRepair = ({ subtitle, title, reviewsbg }) => {
 
             <h3 className="cs_fs_30">Why is Gree AC Maintenance Service Important in Dubai?</h3>
             <p className="mb-0">
-              Regular maintenance of Gree air conditioners (AC) in Dubai is essential for optimal performance. FAJ provides comprehensive services to ensure your system operates efficiently. With our proactive approach, you can be confident that your Gree AC is functioning at its best. If you need Gree <a href="/services/air-conditioning-repair/ac-service/"> AC maintenance near you</a>, please contact us.
+              Regular maintenance of Gree air conditioners (AC) in Dubai is essential for optimal performance. FAJ provides comprehensive services to ensure your system operates efficiently. With our proactive approach, you can be confident that your Gree AC is functioning at its best. If you need Gree <a href="/services/air-conditioning/ac-service/"> AC maintenance near you</a>, please contact us.
             </p>
 
             <div className="row align-items-center">
@@ -539,7 +539,7 @@ const GreeAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

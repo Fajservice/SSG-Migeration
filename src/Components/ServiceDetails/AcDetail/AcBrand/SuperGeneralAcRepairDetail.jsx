@@ -213,7 +213,7 @@ const SuperGeneralAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -305,7 +305,7 @@ const SuperGeneralAcRepair = ({ subtitle, title, reviewsbg }) => {
             <div className="row gx-md-5 align-items-center expert_section_wrapper">
               <div className="col-md-6">
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Best Super General AC Repair in Dubai</h2>
-                <p className="mb-2">If you find yourself in Dubai and are in need of Super General <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">air conditioner repair</a>, look no further than FAJ!<br />Our skilled team of professionals is dedicated to ensuring that your air conditioning systems operate at peak performance throughout Dubai and Sharjah.</p>
+                <p className="mb-2">If you find yourself in Dubai and are in need of Super General <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">air conditioner repair</a>, look no further than FAJ!<br />Our skilled team of professionals is dedicated to ensuring that your air conditioning systems operate at peak performance throughout Dubai and Sharjah.</p>
                 <h2 className="cs_fs_24 mb-1 pt-1 mt-0 text-align-left">Top Common Signs That You Need Super General AC Maintenance</h2>
                 <p className="mb-2">If you notice any of these AC signs, please contact us via phone or WhatsApp chat. We are here to assist your AC cooling system in getting optimal efficiency.</p>
                 <div className="row">
@@ -353,7 +353,7 @@ const SuperGeneralAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <ul className="mb-0">
                   <li><strong>Extreme Weather: </strong>As summer approaches, we can expect temperatures to soar above 40&deg;C (104&deg;F), creating discomfort. It's essential to ensure that your Super General air conditioning systems are primed for optimal performance.</li>
                   <li><strong>Energy Efficiency: </strong>A well-maintained Super General air conditioner operates efficiently, resulting in significant energy savings and lower DEWA electricity costs.</li>
-                  <li><strong>Longevity of Equipment: </strong>Keeping up with the Super General <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> is really important for getting the best performance and efficiency. It helps lower repair costs and can save money for both homes and businesses.</li>
+                  <li><strong>Longevity of Equipment: </strong>Keeping up with the Super General <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> is really important for getting the best performance and efficiency. It helps lower repair costs and can save money for both homes and businesses.</li>
                   <li><strong>Improved Air Quality: </strong>Routine Super General air conditioner cleaning service prevents dust and allergens from getting in, resulting in improved air quality.</li>
                   <li><strong>Enhanced Comfort: </strong>Regular air conditioner maintenance in Dubai is vital for optimal efficiency and a comfortable indoor environment.</li>
                 </ul>
@@ -521,7 +521,7 @@ const SuperGeneralAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

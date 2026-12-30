@@ -165,7 +165,7 @@ const AcRepairInAlSafaDetail = ({
 								<p className="mb-2">
 									When your air conditioner stops working properly, it is
 									crucial to find the right{" "}
-									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+									<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 										AC repair
 									</Link>{" "}
 									company to help you out. FAJ Technical Services L.L.C is an
@@ -371,7 +371,7 @@ const AcRepairInAlSafaDetail = ({
 										<p className="p-2 mb-0">
 											Scheduled inspections, routine servicing and priority
 											support are all covered in our{" "}
-											<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
+											<Link href="https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>
 											. It enables customers to keep their air conditioning
@@ -682,7 +682,7 @@ const AcRepairInAlSafaDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

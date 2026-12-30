@@ -132,7 +132,7 @@ const AcRepairInDubaiMarinaDetail = ({
 							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been offering
 							services in Dubai since 2010. We are good at fixing air
 							conditioners, cleaning them deeply and doing{" "}
-							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 								AC maintenance
 							</Link>{" "}
 							work in Dubai Marina. We can help you whether you live in a
@@ -634,7 +634,7 @@ const AcRepairInDubaiMarinaDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

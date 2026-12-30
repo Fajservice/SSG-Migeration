@@ -443,7 +443,7 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
               </div>
               <div className="usptext">
                 <h3>شعور بالطمأنينة</h3>
-                <p>مع <a href="/services/air-conditioning-repair/ac-service/">عقد الصيانة السنوية</a>، تحصل على خدمة كاملة لمدة عام، مما يضمن عمل التكييف بسلاسة ويوفر راحة البال.
+                <p>مع <a href="/services/air-conditioning/ac-service/">عقد الصيانة السنوية</a>، تحصل على خدمة كاملة لمدة عام، مما يضمن عمل التكييف بسلاسة ويوفر راحة البال.
                 </p>
               </div>
             </div>

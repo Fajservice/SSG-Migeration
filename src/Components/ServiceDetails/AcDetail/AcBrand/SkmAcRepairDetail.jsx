@@ -207,7 +207,7 @@ const SkmAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -300,7 +300,7 @@ const SkmAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">SKM AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  In Dubai, it&apos;s crucial to choose experienced technicians for SKM <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a>. Our team specializes in servicing SKM AC systems, ensuring your indoor comfort year-round.
+                  In Dubai, it&apos;s crucial to choose experienced technicians for SKM <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a>. Our team specializes in servicing SKM AC systems, ensuring your indoor comfort year-round.
                   We focus on keeping your system efficient for a refreshing climate!
                 </p>
 
@@ -541,7 +541,7 @@ const SkmAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -625,7 +625,7 @@ const SkmAcRepair = ({ subtitle, title, reviewsbg }) => {
             <h3 className="cs_fs_24 text-align-left">We specialise in SKM AC services for the following types</h3>
             <div className="row">
               <div className="col-12">
-                <p className="mb-0"> <strong>  SKM Split Air Conditioner Service:</strong> FAJ is a trusted provider of SKM AC cleaning service and maintenance in Dubai. Our skilled technicians specialise in SKM VRF central AC units, ensuring optimal performance. Whether you need routine <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC maintenance</a> or urgent repairs, we prioritise delivering personalised service for your comfort. </p>
+                <p className="mb-0"> <strong>  SKM Split Air Conditioner Service:</strong> FAJ is a trusted provider of SKM AC cleaning service and maintenance in Dubai. Our skilled technicians specialise in SKM VRF central AC units, ensuring optimal performance. Whether you need routine <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a> or urgent repairs, we prioritise delivering personalised service for your comfort. </p>
                 <p className="mb-0"> <strong>  SKM Central Air Conditioner Repair and Service:</strong> FAJ is a premier service provider for SKM air conditioner repair and maintenance in Dubai. The company effectively addresses its clients' needs, ensuring high-quality service and customer satisfaction, whether for routine maintenance or urgent repairs. </p>
                 <p className="mb-0"> <strong>  SKM AC Service and Repair:</strong> At SKM AC Service, we provide peace of mind with our team of experienced technicians. At FAJ, we specialise in efficient and reliable maintenance, repair, and installation of SKM AC systems. You can trust our expert team to keep your HVAC system in excellent condition, ensuring your comfort throughout the year! </p>
                 <p className="mb-0"> <strong>  SKM Inverter Air Conditioner Maintenance:</strong> Depend on our dedicated team to swiftly address and resolve any issues with your SKM air conditioner maintenance, ensuring it is restored to peak performance without delay! </p>

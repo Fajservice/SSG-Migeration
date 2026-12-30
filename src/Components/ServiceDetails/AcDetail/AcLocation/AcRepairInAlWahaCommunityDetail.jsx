@@ -612,7 +612,7 @@ const AcRepairInAlWahaCommunityDetail = ({
 								</ul>
 								<p className="mb-0">
 									We provide{" "}
-									<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+									<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 										AC repair
 									</Link>{" "}
 									support for residential and commercial properties in Al Waha
@@ -667,7 +667,7 @@ const AcRepairInAlWahaCommunityDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

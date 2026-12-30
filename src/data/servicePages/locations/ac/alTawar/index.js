@@ -76,7 +76,7 @@ const overviewData = {
         " has been serving customers since 2010 with professional AC Repair Dubai, ",
         {
                 "text": "AC Maintenance service",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , AC deep Cleaning and Air Conditioning Services in Al Twar near you. We offer same-day professional services with the best affordable price at your doorstep in the UAE and Dubai."
 ]

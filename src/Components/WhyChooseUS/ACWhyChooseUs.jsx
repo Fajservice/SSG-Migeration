@@ -27,7 +27,7 @@ const WhyChooseUS = () => (
             </div>
             <div className="usptext">
               <h3>Feeling Of Calm</h3>
-              <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/"><b>annual maintenance contract</b></a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.</p>
+              <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/"><b>annual maintenance contract</b></a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.</p>
             </div>
           </div>
           <div className="uspitem mb-0">

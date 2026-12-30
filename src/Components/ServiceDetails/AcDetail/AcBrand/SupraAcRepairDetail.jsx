@@ -206,7 +206,7 @@ const SupraAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -334,7 +334,7 @@ const SupraAcRepair = ({ subtitle, title, reviewsbg }) => {
         <section className="section cs_py_30 bg-light-gray">
           <div className="container">
             <h2 className="cs_fs_30">Why is Supra AC Maintenance Service Important in Dubai?</h2>
-            <p className="mb-2">To guarantee your Supra central air conditioner functions efficiently in Dubai's intense heat, regular <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system&rsquo;s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.</p>
+            <p className="mb-2">To guarantee your Supra central air conditioner functions efficiently in Dubai's intense heat, regular <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system&rsquo;s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.</p>
             <div className="row align-items-center">
               <div className="col-md-6">
                 <img className="blue-border" src={getImageSrc('fujitsu-ac-service')} alt="Supra AC Repair" />
@@ -507,7 +507,7 @@ const SupraAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -596,7 +596,7 @@ const SupraAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <p className="mb-0"><strong>Post-Installation Support: </strong>We provide advice on operating your new air conditioner, including tips on energy efficiency and maintenance.</p>
                 <p className="mb-0"><strong>Warranty and Service Packages:</strong> To ensure your peace of mind, we offer warranty options and additional service packages for maintenance and repair in Dubai and Sharjah.</p>
                 <p className="mb-0"><strong>Supra AC AMC Services in Dubai:</strong> We offer comprehensive air conditioning AMC (Annual Maintenance Contract) and PPM (Planned Preventive Maintenance) services, along with repair support, throughout the year for both contract and non-contract customers. While we are dedicated to serving all our clients, please note that those with service contracts may receive priority assistance.</p>
-                <p className="mb-0"><strong>Supra Air Conditioner Repair in Dubai:</strong> Stay cool during the hot Dubai summer with our expert Supra inverter <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a> in Dubai and Sharjah. Our team provides efficient and reliable cooling solutions tailored to your needs. We guide you through the selection and installation process for optimal comfort. Contact us today to schedule your installation and beat the heat!</p>
+                <p className="mb-0"><strong>Supra Air Conditioner Repair in Dubai:</strong> Stay cool during the hot Dubai summer with our expert Supra inverter <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a> in Dubai and Sharjah. Our team provides efficient and reliable cooling solutions tailored to your needs. We guide you through the selection and installation process for optimal comfort. Contact us today to schedule your installation and beat the heat!</p>
                 <p className="mb-0"><strong>Supra AC Cleaning Service in Dubai:</strong> AC Deep cleaning your air conditioner brings several key benefits:</p>
                 <p className="mb-0"><strong>Improved Air Quality:</strong> It removes dust, allergens, and bacteria, leading to healthier air, especially for those with allergies.</p>
                 <p className="mb-0"><strong>Reduced Energy Consumption:</strong> A clean unit operates more efficiently, lowering your electricity bills.</p>

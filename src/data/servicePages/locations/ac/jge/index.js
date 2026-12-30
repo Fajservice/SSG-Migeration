@@ -88,7 +88,7 @@ const overviewData = {
         " has been in operation since 2010. Our dedicated facilities team has extensive experience in ",
         {
           "text": "AC service",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         ", AC maintenance, AC repair near me JGE, and AC installation of various residential and commercial air conditioning units in Dubai and Sharjah."
       ]
@@ -675,7 +675,7 @@ const whyChooseUsData = {
           {
             "text": "annual maintenance contract",
             "strong": true,
-            "href": "/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+            "href": "/services/air-conditioning/ac-annual-maintenance-contract/"
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind."
         ]

@@ -7,7 +7,7 @@ const AcRepairService = () => {
     return (
         <div>
             <Link
-                href="/services/air-conditioning-repair/ac-service/" prefetch={false}
+                href="/services/air-conditioning/ac-service/" prefetch={false}
                 className="ac-service-btn"
                 aria-label="AC Repair & Services"
             >

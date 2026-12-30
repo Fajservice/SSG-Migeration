@@ -70,7 +70,7 @@ const SCHEMA = {
       "@type": "LocalBusiness",
       "name": "AC Repair Dubai - FAJ Technical Services L.L.C",
       "image": ["https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/FajLogo1/public"],
-      "url": "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/",
+      "url": "https://www.fajservices.ae/services/air-conditioning/ac-service/",
       "telephone": "+971 4 330 0002",
       "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.2", "reviewCount": "607", "bestRating": "5" },
       "areaServed": [
@@ -111,7 +111,7 @@ const SCHEMA = {
     },
     {
       "@type": "VideoObject",
-      "@id": "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/#video",
+      "@id": "https://www.fajservices.ae/services/air-conditioning/ac-service/#video",
       "name": "Air Conditioning Repair Services: Your Home's Cooling Solution | FAJ",
       "description": "Expert advice on air conditioning repair and maintenance in Dubai.",
       "thumbnailUrl": "https://img.youtube.com/vi/prUR0-lZlzg/maxresdefault.jpg",
@@ -122,7 +122,7 @@ const SCHEMA = {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/#faq",
+      "@id": "https://www.fajservices.ae/services/air-conditioning/ac-service/#faq",
       "mainEntity": [
         { "@type": "Question", "name": "How much is AC service in Dubai?", "acceptedAnswer": { "@type": "Answer", "text": "AC service in Dubai typically costs between AED 230 to AED 765 depending on the type of service." } },
         { "@type": "Question", "name": "Why is my AC not cooling in Dubai?", "acceptedAnswer": { "@type": "Answer", "text": "Your AC may not be cooling due to dirty filters, low refrigerant levels, or a malfunctioning compressor." } },
@@ -135,12 +135,12 @@ const SCHEMA = {
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/#breadcrumb",
+      "@id": "https://www.fajservices.ae/services/air-conditioning/ac-service/#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home",                   "item": "https://www.fajservices.ae/" },
         { "@type": "ListItem", "position": 2, "name": "Services",               "item": "https://www.fajservices.ae/services/" },
-        { "@type": "ListItem", "position": 3, "name": "Air Conditioning Repair","item": "https://www.fajservices.ae/services/air-conditioning-repair/" },
-        { "@type": "ListItem", "position": 4, "name": "AC Service",             "item": "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" }
+        { "@type": "ListItem", "position": 3, "name": "Air Conditioning Repair","item": "https://www.fajservices.ae/services/air-conditioning/" },
+        { "@type": "ListItem", "position": 4, "name": "AC Service",             "item": "https://www.fajservices.ae/services/air-conditioning/ac-service/" }
       ]
     }
   ]
@@ -337,7 +337,7 @@ const ACBrandsSection = memo(() => (
         <div className="col-md-5 px-md-4">
           <h3 className="cs_fs_20 text-align-left"><strong>Key AC Repair Services &amp; Common Issues</strong></h3>
           <ul>
-            <li><strong>Emergency AC Repair: </strong>Urgent 7-day AC repair and service for breakdowns is available from providers like FAJ Technical Services L.L.C and AC Repairman.</li>
+            <li><strong>Emergency AC Repair: </strong>Urgent 7-day AC repair and service for breakdowns is available from providers like FAJ Technical Services L.L.C.</li>
             <li><strong>AC (Gas) Refrigerant Issues:</strong> Repairing AC gas leaks in AC units and AC gas filling to repair cooling efficiency is offered by FAJ.</li>
             <li><strong>AC Spare Parts Repair / Replacement:</strong> Fixing of AC compressors, AC condenser coils, AC motors or AC thermostat.</li>
             <li><strong>AC Electrical Issues:</strong> Addressing faulty AC thermostats, AC sensors, and AC (PCB) control modules.</li>
@@ -497,7 +497,7 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Our AC Repair &amp; Service</h2>
                 <p className="mb-1">
                   When looking for{' '}
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/">AC repair &amp; service in Dubai</a>,
+                  <a href="https://www.fajservices.ae/services/air-conditioning/">AC repair &amp; service in Dubai</a>,
                   choose a qualified and reputable company that meets your residential or commercial needs.
                 </p>
                 <p className="mb-1">

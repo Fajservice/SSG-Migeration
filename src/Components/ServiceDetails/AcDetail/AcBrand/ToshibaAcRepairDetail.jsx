@@ -204,7 +204,7 @@ const ToshibaAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -297,7 +297,7 @@ const ToshibaAcRepair = ({ subtitle, title, reviewsbg }) => {
 
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Toshiba AC Maintenance and Services </h2>
                 <p className="mb-2">
-                  If you are in Dubai and need Toshiba <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">air conditioner repair</a>, FAJ is ready to assist you!
+                  If you are in Dubai and need Toshiba <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">air conditioner repair</a>, FAJ is ready to assist you!
                   <br />Our expert team ensures that your AC systems operate smoothly across Dubai and Sharjah, delivering reliable solutions for optimal indoor comfort throughout the year. Enjoy a cool and refreshing environment with our support!
 
                 </p>
@@ -349,7 +349,7 @@ const ToshibaAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <ul className="mb-0">
                   <li> <strong> Extreme Weather: </strong> As summer approaches, we can expect temperatures to soar above 40°C (104°F), creating discomfort. it&apos;s essential to ensure that your Toshiba air conditioning systems are primed for optimal performance. </li>
                   <li> <strong> Energy Efficiency: </strong> A well-maintained Toshiba air conditioner operates efficiently, resulting in significant energy savings and lower DEWA electricity costs. </li>
-                  <li> <strong> Longevity of Equipment: </strong> Keeping up with the Toshiba <a href="/services/air-conditioning-repair/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> is really important for getting the best performance and efficiency. It helps lower repair costs and can save money for both homes and businesses. </li>
+                  <li> <strong> Longevity of Equipment: </strong> Keeping up with the Toshiba <a href="/services/air-conditioning/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> is really important for getting the best performance and efficiency. It helps lower repair costs and can save money for both homes and businesses. </li>
                   <li> <strong> Improved Air Quality: </strong> Routine Toshiba air conditioner cleaning service prevents dust and allergens from getting in, resulting in improved air quality. </li>
                   <li> <strong> Enhanced Comfort: </strong> Regular air conditioner maintenance in Dubai is vital for optimal efficiency and a comfortable indoor environment. </li>
 
@@ -539,7 +539,7 @@ const ToshibaAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

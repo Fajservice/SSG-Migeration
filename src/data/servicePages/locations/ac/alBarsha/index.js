@@ -76,7 +76,7 @@ const overviewData = {
         " has been serving the Dubai community with AC solutions since 2010. Our skilled professionals can handle ",
         {
           "text": "AC repairs",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         ", deep cleaning and new installations for both homes and commercial spaces in Al Barsha and surrounding communities."
       ]

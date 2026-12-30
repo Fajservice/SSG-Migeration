@@ -228,7 +228,7 @@ const FujitsuAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -363,7 +363,7 @@ const FujitsuAcRepair = ({ subtitle, title, reviewsbg }) => {
 
             <h2 className="cs_fs_30">Why is Fujitsu AC Maintenance Service Important in Dubai?</h2>
             <p className="mb-0">
-              To keep your Fujitsu air conditioner running efficiently in Dubai, regular <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC maintenance</a> is key. At FAJ, our experienced team is here to ensure your comfort.
+              To keep your Fujitsu air conditioner running efficiently in Dubai, regular <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a> is key. At FAJ, our experienced team is here to ensure your comfort.
               For convenient AC maintenance in your area, contact us!
 
             </p>
@@ -564,7 +564,7 @@ const FujitsuAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -649,7 +649,7 @@ const FujitsuAcRepair = ({ subtitle, title, reviewsbg }) => {
             <div className="row">
               <div className="col-12">
 
-                <p className="mb-0"><strong>  Fujitsu Split Air Conditioner Service: </strong> FAJ provides dependable Fujitsu <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a> and maintenance services in Dubai. Our team consists of professionals specializing in Fujitsu split systems, Fujitsu VRV, and Fujitsu central air conditioning units. </p>
+                <p className="mb-0"><strong>  Fujitsu Split Air Conditioner Service: </strong> FAJ provides dependable Fujitsu <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a> and maintenance services in Dubai. Our team consists of professionals specializing in Fujitsu split systems, Fujitsu VRV, and Fujitsu central air conditioning units. </p>
                 <p className="mb-0"><strong>  Fujitsu Central Air Conditioner Repair and Service: </strong> FAJ is a Dubai-based service provider specializing in Fujitsu AC repair services. The company focuses on Fujitsu air conditioning systems and offers a range of services, including repairs and regular maintenance. </p>
                 <p className="mb-0"><strong>  Fujitsu AC Service and Repair: </strong> Fujitsu AC service offers peace of mind with skilled professionals. At FAJ, we prioritize efficiency and reliability in all our work. Our expert team ensures that your air conditioning system operates at its best, whether you require maintenance, repairs, or installation. Trust us with your HVAC needs—your comfort is our highest priority. </p>
                 <p className="mb-0"><strong>  Fujitsu Inverter Air Conditioner Maintenance: </strong> Rely on our expert team to swiftly address any issues with your Fujitsu air conditioner and restore its full functionality. </p>

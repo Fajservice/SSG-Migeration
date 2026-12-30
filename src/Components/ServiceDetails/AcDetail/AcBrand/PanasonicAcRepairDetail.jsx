@@ -213,7 +213,7 @@ const PanasonicAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -544,7 +544,7 @@ const PanasonicAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -633,7 +633,7 @@ const PanasonicAcRepair = ({ subtitle, title, reviewsbg }) => {
 
                 <p className="mb-0"> <strong>  Panasonic Central Air Conditioner Repair and Service: </strong> FAJ is a leading service provider for Panasonic air conditioners in Dubai, specializing in the repair and maintenance of these innovative cooling systems. Whether you need a routine maintenance check or an urgent repair, FAJ is dedicated to meeting the diverse needs of its clients with professionalism and expertise.</p>
 
-                <p className="mb-0"> <strong>  Panasonic AC Service and Repair: </strong> Panasonic AC Service provides peace of mind with our skilled technicians. At FAJ, we specialize in efficient and reliable Panasonic <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC maintenance</a>, repair, and installation. You can trust our expert team to keep your HVAC system running smoothly and ensure your comfort throughout the year!</p>
+                <p className="mb-0"> <strong>  Panasonic AC Service and Repair: </strong> Panasonic AC Service provides peace of mind with our skilled technicians. At FAJ, we specialize in efficient and reliable Panasonic <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a>, repair, and installation. You can trust our expert team to keep your HVAC system running smoothly and ensure your comfort throughout the year!</p>
 
                 <p className="mb-0"> <strong>  Panasonic Inverter Air Conditioner Maintenance: </strong> Count on our dedicated team to promptly resolve any concerns with your Panasonic air conditioner maintenance and bring it back to peak performance!</p>
 
@@ -645,7 +645,7 @@ const PanasonicAcRepair = ({ subtitle, title, reviewsbg }) => {
 
                 <p className="mb-0"> <strong>  Panasonic Ducted Split AC Service and Repair: </strong> For trustworthy repair and maintenance of Panasonic ducted split air conditioners (AC) in Dubai, our skilled technicians are here to help. With expertise in diagnosing a wide range of Panasonic AC issues and error fixes, we ensure minimal disruption to your comfort. Trust us for quick and effective service that provides the cooling relief you need.</p>
 
-                <p> <strong>  Panasonic Wall-Mounted Air Conditioner Service and Repair: </strong> Mitigate the extreme heat of Dubai through our professional Panasonic <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/"> air conditioner repair</a> and maintenance services. We are committed to ensuring that your unit operates at optimal efficiency, thereby maintaining a cool and comfortable indoor environment while outdoor temperatures remain elevated.</p>
+                <p> <strong>  Panasonic Wall-Mounted Air Conditioner Service and Repair: </strong> Mitigate the extreme heat of Dubai through our professional Panasonic <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/"> air conditioner repair</a> and maintenance services. We are committed to ensuring that your unit operates at optimal efficiency, thereby maintaining a cool and comfortable indoor environment while outdoor temperatures remain elevated.</p>
                 <p>
                   <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barsha/">Al Barsha</a> &nbsp;|&nbsp;
                   <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali/">Jebel Ali</a> &nbsp;|&nbsp;

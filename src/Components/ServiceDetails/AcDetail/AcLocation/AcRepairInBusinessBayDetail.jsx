@@ -122,7 +122,7 @@ const AcRepairInBusinessBayDetail = ({
 						<p>
 							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been an AC
 							cleaning,{" "}
-							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 								AC maintenance
 							</Link>
 							, installing air conditioners and AC repair near me in Business
@@ -603,7 +603,7 @@ const AcRepairInBusinessBayDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

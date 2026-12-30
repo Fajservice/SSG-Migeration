@@ -136,7 +136,7 @@ const AcRepairInDipDetail = ({
 							</Link>{" "}
 							has been providing professional AC solutions in Dubai since 2010.
 							We offer{" "}
-							<Link href="/services/air-conditioning-repair" prefetch={false}>AC repair</Link>, AC
+							<Link href="/services/air-conditioning" prefetch={false}>AC repair</Link>, AC
 							cleaning, AC maintenance, and AC installation services across
 							Dubai Investment Park for different residential and commercial
 							requirements.
@@ -678,7 +678,7 @@ const AcRepairInDipDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

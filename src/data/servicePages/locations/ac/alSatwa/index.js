@@ -84,7 +84,7 @@ const overviewData = {
         " has been operating in Dubai since 2010. We provide ",
         {
           "text": "AC repair",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         ", maintenance, cleaning, and installation services in Al Satwa and nearby locations. Our technicians handle all types of air conditioning systems in homes, shops, and offices. Fast response and reliable service are always a priority."
       ]
@@ -784,7 +784,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

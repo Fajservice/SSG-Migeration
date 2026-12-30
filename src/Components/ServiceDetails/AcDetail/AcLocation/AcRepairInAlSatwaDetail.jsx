@@ -131,7 +131,7 @@ const AcRepairInAlSatwaDetail = ({
 								FAJ Technical Services L.L.C
 							</Link>{" "}
 							has been operating in Dubai since 2010. We provide{" "}
-							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, maintenance, cleaning, and installation services in Al Satwa and
@@ -631,7 +631,7 @@ const AcRepairInAlSatwaDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

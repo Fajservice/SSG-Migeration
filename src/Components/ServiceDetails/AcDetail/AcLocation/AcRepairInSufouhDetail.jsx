@@ -133,7 +133,7 @@ const AcRepairInSufouhDetail = ({
 						<p>
 							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been
 							providing{" "}
-							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 								AC Repair service
 							</Link>
 							, AC Maintenance Dubai, AC cleaning and Air Conditioning Services
@@ -362,7 +362,7 @@ const AcRepairInSufouhDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											In our{" "}
-											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
+											<Link href="/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>
 											, we provide scheduled inspections and we check your AC
@@ -676,7 +676,7 @@ const AcRepairInSufouhDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

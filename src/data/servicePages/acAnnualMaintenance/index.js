@@ -8,7 +8,7 @@ const seoData = {
   keywords: "AC annual maintenance contract Dubai, AC AMC Dubai, air conditioning maintenance contract, AC PPM services, annual AC service contract",
   author: "FAJ Technical Services L.L.C.",
   businessName: "FAJ AC Annual Maintenance Services",
-  url: "https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+  url: "https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/",
   image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/What-is-covered-in-an-AC-Maintenance-Contract/public",
   rating: {
     ratingValue: "4.9",
@@ -19,8 +19,8 @@ const seoData = {
   breadcrumbs: [
     { name: "Home", url: "https://www.fajservices.ae/" },
     { name: "Services", url: "https://www.fajservices.ae/services/" },
-    { name: "Air Conditioning Repair", url: "https://www.fajservices.ae/services/air-conditioning-repair/" },
-    { name: "AC Annual Maintenance Contract", url: "https://www.fajservices.ae/services/air-conditioning-repair/ac-annual-maintenance-contract/" },
+    { name: "Air Conditioning", url: "https://www.fajservices.ae/services/air-conditioning/" },
+    { name: "AC Annual Maintenance Contract", url: "https://www.fajservices.ae/services/air-conditioning/ac-annual-maintenance-contract/" },
   ],
 };
 
@@ -216,7 +216,7 @@ const servicesOfferedData = {
       title: "REPAIR SERVICE:",
       description: "Efficient repair services for all air conditioner components, ensuring quick resolution of any issues, such as leaks, electrical failures, and system malfunctions. Feel free to reach out if you need specific services or have any questions!",
       actionLabel: "REQUEST REPAIR",
-      href: "/services/air-conditioning-repair/"
+      href: "/services/air-conditioning/"
     },
     {
       icon: "contract",

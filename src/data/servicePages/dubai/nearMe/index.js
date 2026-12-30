@@ -50,7 +50,8 @@ const heroData = {
   "id": "near-me-hero",
   "title": "Repair Near Me in Dubai",
   "paragraphs": [
-    "Are you looking for a reliable home appliance repair service near me? We provide expert repair and support for a wide range of commercial and residential appliances, including air conditioners, laundry machines, washing machines, dryers, refrigerators, ovens, dishwashers, and more. Our experienced technicians deliver fast and efficient repair services, ensuring your appliances are fixed effectively and affordably."
+    "Are you looking for a reliable home appliance repair service near me? ",
+    "We provide expert technicians for repair and support for a wide range of commercial and residential appliances, including HVAC, laundry machines, washing machines, dryers, refrigerators, ovens, and dishwashers. "
   ],
   "image": {
     "id": "fajteam",
@@ -63,8 +64,19 @@ const heroData = {
 
 const categoriesData = {
   "id": "repair-categories",
-  "title": "Reliable Home Appliance Repair Services – Quick and Affordable",
-  "description": "At FAJ Technical Services L.L.C, we simplify the process of selecting the right repair service for your commercial, small, and large appliances. Whether you need washing machine repair, refrigerator service, AC maintenance, or any other appliance repair, our categorized services make it easy for you to quickly find the best solution.",
+  "title": "Reliable Home Appliance Repair Services – Quick - Affordable",
+  "description": {
+    "parts": [
+      "At ",
+      {
+        "text": "FAJ Technical Services L.L.C.",
+        "strong": true,
+        "href": "https://maps.app.goo.gl/diZ7rAj5yytb28w16",
+        "external": true
+      },
+      ", we make it easy to choose the right repair service for your appliances, whether they are commercial, small, or large. Whether you need repair, maintenance, or any other appliance service, our categorised offerings help you quickly find the best solution for your needs."
+    ]
+  },
   "searchLabel": "Search repair categories",
   "searchPlaceholder": "Search repair service category",
   "initialCount": 13,
@@ -116,12 +128,13 @@ const categoriesData = {
 
 const serviceCentersData = {
   "id": "why-choose-appliance-repair",
-  "title": "Why Choose Our Appliance Repair Service? – Trusted & Reliable Home Appliance Repairs",
+  "title": "Why Choose Our Appliance Repair Service? - Trusted & Reliable",
   "description": "When it comes to home appliance repair, you need a trusted service provider that guarantees quality repairs, fast service, and expert technicians...",
   "subtitle": "We are Home Appliance Repair Service Centers",
   "paragraphs": [
-    "We repair All brands and models of Home appliances including; washing machines, fridge freezers, dishwashers, tumble dryers, washer dryers, cookers, ovens, hobs. All our repairs are performed by trained engineers .",
-    "We are the appliance repair experts and our engineers have already successfully repairing washing machines, fridge freezers, dishwashers, tumble dryers, washer dryers, cookers, ovens, hobs, Whether it is your Washing Machine, Fridge, freezer, Cooker, Dishwasher or Tumble Dryer that has developed a fault we will do all we can to fix it for you, fast! All our repairs are guaranteed and you can book online 24/7, 365 days a year ."
+    "For reliable home appliance repair, choose a trusted provider that offers quality service and expert technicians.",
+    "We fix all brands and models of appliances, including washing machines, fridge freezers, dishwashers, tumble dryers, cookers, ovens, and hobs. Our trained engineers guarantee fast repairs.",
+    "Whether you have a faulty washing machine, fridge, or cooker, we’re here to help. All repairs are guaranteed, and you can easily book online 24/7, all year round."
   ],
   "image": "Refrigerator-Appliances-to-Repair",
   "imageAlt": "Why Choose Our Appliance Repair Service"

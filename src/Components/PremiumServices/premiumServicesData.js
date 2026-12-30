@@ -4,7 +4,7 @@ export const premiumServices = [
     title: "Air Conditioning",
     description:
       "Professional installation, rapid repair, and detailed chemical cleaning for split, ducted, and central AC systems.",
-    path: "/services/air-conditioning-repair/",
+    path: "/services/air-conditioning/",
     icon: "fan",
     image: {
       id: "new-homepage-design-images/premium-services/air-conditioning-1024",

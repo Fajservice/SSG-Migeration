@@ -76,7 +76,7 @@ const overviewData = {
         " has been fixing air conditioners in Dubai since 2010. Our technicians can repair, clean, maintain and install AC units for homes and businesses in Al Barsha South and nearby areas. We help with all kinds of HVAC systems from room units to big cooling systems for large properties. Our team provides support and does good work. ",
         {
           "text": "AC repair",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         " is our speciality."
       ]

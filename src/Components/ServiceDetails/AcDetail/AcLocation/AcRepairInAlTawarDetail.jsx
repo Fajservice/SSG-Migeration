@@ -130,7 +130,7 @@ const AcRepairInAlTawarDetail = ({
 						<p>
 							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been serving
 							customers since 2010 with professional AC Repair Dubai,{" "}
-							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 								AC Maintenance service
 							</Link>
 							, AC deep Cleaning and Air Conditioning Services in Al Twar near
@@ -160,7 +160,7 @@ const AcRepairInAlTawarDetail = ({
 									When an AC starts giving trouble, finding an experienced AC
 									repair company can save time and prevent unnecessary part
 									replacement. FAJ Technical Services L.L.C provides{" "}
-									<Link href="/services/air-conditioning-repair/" prefetch={false}>
+									<Link href="/services/air-conditioning/" prefetch={false}>
 										top-rated Air Conditioner Repair
 									</Link>{" "}
 									and AC Service Near Me for residential and commercial
@@ -362,7 +362,7 @@ const AcRepairInAlTawarDetail = ({
 									<div className="inner-apcs-feat-desc">
 										<p className="p-2 mb-0">
 											An{" "}
-											<Link href="/services/air-conditioning-repair/ac-annual-maintenance-contract/" prefetch={false}>
+											<Link href="/services/air-conditioning/ac-annual-maintenance-contract/" prefetch={false}>
 												Annual Maintenance Contract
 											</Link>{" "}
 											provides scheduled inspections and preventive servicing.
@@ -679,7 +679,7 @@ const AcRepairInAlTawarDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

@@ -107,8 +107,8 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
         <section className="section cs_py_30">
           <div className="container">
-            <h1 className="cs_fs_30">Best Plumbing Services & Water Pump Repair Near You In Dubai</h1>
-            <p className="cs_fs_24">Plumbing problems need quick clarity: what is leaking, what can be fixed now, and which actions should be prioritised for further breakdown? <br /> To prevent costly repair and delays, it's important to hire only the most skilled and cost-effective plumbers in Dubai for any plumbing work in your home or property.<br />Book now for <a href="https://www.google.com/search?q=faj+technical+services+llc&num=10&sca_esv=11b517be6cd30da4&authuser=2&sxsrf=ANbL-n6H7y6_YeayVdY9KQn7LrKLmNm3dw%3A1775559210000&source=hp&ei=KeLUacWVOs7I1sQPtoawmAY&iflsig=AFdpzrgAAAAAadTwOuqxN88WumrS3mR2Ct-RzMS1zp_6&gs_ssp=eJwFwUEOQDAQAMC4SnzAqRdnW7SyfYJfrLWoNo0gUr83U1bt1mp9hoQh4geFayD3YlaLSBaAWGR2kMnqTs-dWYwZiXCY6pUO9QjvyTNFdcv1epZbxcg_6LMZjQ&oq=&gs_lp=Egdnd3Mtd2l6IgAqAggAMg0QLhjHARgnGOoCGK8BMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCMg0QIxjwBRgnGOoCGJ4GMgcQIxgnGOoCMgcQIxgnGOoCMgcQIxgnGOoCSJELUABYAHACeACQAQCYAQCgAQCqAQC4AQHIAQCYAgKgAhCoAgqYAwvxBbkrwqiUHvHAkgcBMqAHALIHALgHAMIHBTItMS4xyAcNgAgA&sclient=gws-wiz#lpstate=pid:1489398280092926303">emergency plumbing service</a> today. It's essential for ensuring both your home or property comfort and your health.</p>
+            <h1 className="cs_fs_30">Plumbing Services & Water Pump Repair in Dubai</h1>
+            <p className="cs_fs_24">Fast leak detection, pipe repairs, drain unblocking, and water pump servicing across Dubai. <br /> Trusted by homeowners and businesses since 2010 for same-day and emergency plumbing service. It's essential for ensuring both your home or property comfort and your health.</p>
 
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
@@ -122,15 +122,9 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
           <div className="container">
             <div className="row gx-md-5">
               <div className="col-md-6">
-                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why Choose FAJ Technical Services L.L.C For Plumbing Services?</h2>
-                <p className="mb-1"><strong>We possess in-depth knowledge of the plumbing systems in Dubai</strong></p>
-                <p className="mb-0"><a href="https://maps.app.goo.gl/3ErL8pKCJLLERkrG8">FAJ Technical Services L.L.C</a> was established in 2010 as a licensed company set to provide <a href="https://youtube.com/shorts/535QgUE72bk?feature=share">professional plumbing services</a> to local communities. This experience means we know what to expect before we reach you.</p>
-                <p className="mb-0">We also offer plumbing maintenance in Dubai, which we strongly recommend as a preventative action.</p>
-                <p className="mb-1"><strong>We are fully ready to handle plumbing emergencies.</strong></p>
-                <p className="mb-0">We regularly provide replacement parts gratitude to our dedicated warehouse and reliable supplier connections. A quick response to emergencies can significantly lower your DEWA (water) bills!</p>
-                <p className="mb-1"><strong>We provide a comprehensive warranty on both our services and parts.</strong></p>
-                <p className="mb-0">We take pride in our work and are confident that we have the best plumbers in Dubai. We offer a 3-month service warranty.</p>
-                <p className="mb-0">Our exercise in plumbing regulations and standards, combined with our post-service quality warranty, ensures that your long-term satisfaction is always our top priority.</p>
+                <h2 className="cs_fs_24 mb-1 text-left mt-0">Why Choose FAJ Technical Services L.L.C for Plumbing in Dubai?</h2>
+                <p className="mb-1">Established in 2010, FAJ Technical Services L.L.C is a licensed maintenance company with hands-on experience in Dubai’s residential and commercial plumbing systems. </p>
+                <p className="mb-0">From our base near Umm Suqeim Road (easily accessible from Al Khail Road and Sheikh Zayed Road), we dispatch technicians equipped to resolve issues quickly and prevent costly water waste.</p>
               </div>
 
               <div className="col-md-6 ">

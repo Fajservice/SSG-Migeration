@@ -80,7 +80,7 @@ const overviewData = {
         " has been providing professional AC solutions in Dubai since 2010. We offer ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         ", AC cleaning, AC maintenance, and AC installation services across Dubai Investment Park for different residential and commercial requirements."
 ]

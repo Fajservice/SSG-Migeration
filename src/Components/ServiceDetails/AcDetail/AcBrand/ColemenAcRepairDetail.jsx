@@ -252,7 +252,7 @@ const ColemenAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -389,7 +389,7 @@ const ColemenAcRepair = ({ subtitle, title, reviewsbg }) => {
 
             <h2 className="cs_fs_30">Why is Coleman AC Maintenance Service Important in Dubai?</h2>
             <p>
-              Regular maintenance of Coleman air conditioners (AC) in Dubai is essential for optimal performance. FAJ provides comprehensive services to ensure your system operates efficiently. With our proactive approach, you can be confident that your Coleman AC is functioning at its best. If you need Coleman <a href="/services/air-conditioning-repair/ac-service/"> AC maintenance near you</a>, please contact us.
+              Regular maintenance of Coleman air conditioners (AC) in Dubai is essential for optimal performance. FAJ provides comprehensive services to ensure your system operates efficiently. With our proactive approach, you can be confident that your Coleman AC is functioning at its best. If you need Coleman <a href="/services/air-conditioning/ac-service/"> AC maintenance near you</a>, please contact us.
             </p>
 
             <div className="row align-items-center">
@@ -592,7 +592,7 @@ const ColemenAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

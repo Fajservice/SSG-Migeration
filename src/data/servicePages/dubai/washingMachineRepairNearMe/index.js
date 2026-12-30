@@ -41,9 +41,11 @@ const contactData = {
 
 const heroData = {
   "id": "washer-near-me-hero",
-  "title": "Same-Day and Repair Near Me Washing Machine & Dryer Service Center in Dubai",
+  "title": "Same-Day Repair Near Me Washing Machine & Dryer Service Center",
   "paragraphs": [
-    "Do you have any problem with your washing machine not spinning, door locks, motor faults, drain pump, drainage, door seal leaks, or PCB errors? A broken washing machine can be a major inconvenience. Our qualified technicians are available in your area for washing machine repair near me. We service most brands and provide a straightforward booking process. Enjoy flexible time slots that fit your schedule, along with a guarantee on parts and labor for your peace of mind."
+    "Do you have any problem with your washing machine not spinning, door locks, motor faults, drain pump, drainage, door seal leaks, or PCB errors? A broken washing machine can be a major inconvenience.",
+    "Our qualified technicians are available in your area for washing machine repair near me. We service most brands and provide a straightforward booking process.",
+    "Enjoy flexible time slots that fit your schedule, along with a guarantee on parts and labor for your peace of mind."
   ],
   "image": {
     "id": "washing-machine",
@@ -55,21 +57,10 @@ const heroData = {
 
 const serviceOverviewData = {
   "id": "expert-washing-machine-repair",
-  "title": "Get Expert Washing Machine Repair in Dubai",
+  "title": "Get Expert Washing Machine Repair Service Near You",
   "paragraphs": [
-    "If your washing machine is not draining properly or making strange noises, it’s time to book a washing machine repair service with Fantastic Services. The washing machine technician we work with are fully trained to handle a wide range of repair on all makes and models of washing machines, dryers, including Daewoo, LG, Electrolux, AEG, Beko, Bosch, Indesit, Miele, Samsung, GE, Maytag, Hoover, and many more. They can diagnose and troubleshoot any issue while adhering to all safety standards and codes.",
-    "Schedule your appointment online for quick and reliable help with any household or commercial laundry equipment maintenance. A broken washing machine or dryer can lead to chaos in an organized household, especially if an interview, important event, or wedding is approaching.",
-    {
-      "parts": [
-        "If you require repairs for your coffee machine, stand mixer, vacuum cleaner, or other domestic appliances or commercial equipment, please contact us. The ",
-        {
-          "text": "FAJ workshop",
-          "href": "https://www.google.com/maps/dir//Warehouse+No+-+S-02+Gate+35+Street+18b+-+Al+Quoz+-+Al+Quoz+Industrial+Area+4+-+Dubai+-+United+Arab+Emirates/@25.1105958,55.1452595,22158m/data=!3m1!1e3!4m8!4m7!1m0!1m5!1m1!1s0x3e5f699a600aceeb:0xa6121b25d557aa94!2m2!1d55.227661!2d25.1106186?entry=ttu&g_ep=EgoyMDI1MDQyOS4wIKXMDSoASAFQAw%3D%3D",
-          "external": true
-        },
-        " is located near the Umm Suqeim road and is easily accessible from Al Khail Road and Sheikh Zayed Road. When you drop off your appliance at the workshop, you will receive a discount on the technical inspection fee and other services."
-      ]
-    }
+    "If you need same-day and reliable washing machine repair services, contact us today! ",
+    "Our technicians are fully trained to handle a wide range of repairs on all makes and models of washing machines and dryers, including brands like Daewoo, LG, Electrolux, AEG, Beko, Bosch, Indesit, Miele, Samsung, GE, Maytag, Hoover, and many more. They can effectively diagnose and troubleshoot any issues while adhering to all safety standards and codes.",
   ],
   "image": "The-Most-Common-Reasons-for-Appliance-Breakdowns",
   "imageAlt": "Expert Washing Machine Repair in Dubai"

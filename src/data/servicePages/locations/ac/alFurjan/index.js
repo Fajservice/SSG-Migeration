@@ -80,7 +80,7 @@ const overviewData = {
         " has been providing trusted AC repair and maintenance services across Dubai since 2010. We provide AC repair, ",
         {
           "text": "AC cleaning",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         ", AC maintenance and AC installation services for homes and commercial properties throughout Al Furjan and nearby communities."
       ]

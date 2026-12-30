@@ -254,7 +254,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 3,
       "name": "Air Conditioning Repair",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/"
     },
     {
       "@type": "ListItem",
@@ -352,7 +352,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left" style={{ fontSize: "24px" }}>Bryant AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  In Dubai, choosing skilled technicians for Bryant <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC repair</a> is essential to keep your space comfortable year-round.
+                  In Dubai, choosing skilled technicians for Bryant <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a> is essential to keep your space comfortable year-round.
                   <br />Our dedicated team excels in servicing Bryant AC systems, prioritizing efficiency to ensure you enjoy the perfect climate control, no matter the season!
                 </p>
 
@@ -593,7 +593,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>
@@ -678,7 +678,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
             <h3 className="cs_fs_24 text-align-left">We specialise in Bryant AC services for the following types</h3>
             <div className="row">
               <div className="col-12">
-                <p className="mb-0"> <strong>  Bryant Split Air Conditioner Service: </strong> FAJ is a reputable provider of Bryant air conditioning cleaning services and maintenance in Dubai. Our team of skilled technicians specializes in Bryant VRF central air conditioning units, ensuring they operate at optimal levels. Whether you require routine <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC maintenance</a> or immediate repairs, we are committed to delivering tailored services that prioritize your comfort.</p>
+                <p className="mb-0"> <strong>  Bryant Split Air Conditioner Service: </strong> FAJ is a reputable provider of Bryant air conditioning cleaning services and maintenance in Dubai. Our team of skilled technicians specializes in Bryant VRF central air conditioning units, ensuring they operate at optimal levels. Whether you require routine <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a> or immediate repairs, we are committed to delivering tailored services that prioritize your comfort.</p>
                 <p className="mb-0"> <strong>  Bryant Central Air Conditioner Repair and Service: </strong> FAJ is a leading service provider for Bryant air conditioner repair and maintenance in Dubai. Committed to excellence, the company meets the diverse needs of its clients through routine maintenance and urgent repairs. With skilled technicians and a focus on high-quality service, FAJ ensures customer satisfaction while enhancing the performance and longevity of Bryant systems.</p>
                 <p className="mb-0"> <strong>  Bryant AC Service and Repair: </strong> At Bryant AC Service, we’re dedicated to providing you with peace of mind through our skilled team of experienced technicians. At FAJ, we focus on delivering efficient and reliable maintenance, repair, and installation services for Bryant AC systems. You can count on our knowledgeable team to keep your Bryant HVAC system running smoothly, ensuring your comfort all year round!</p>
                 <p className="mb-0"> <strong>  Bryant Inverter Air Conditioner Maintenance: </strong> Trust on our dedicated team to quickly address and resolve any issues with your Bryant air conditioner maintenance, ensuring it is restored to optimal performance without delay!</p>

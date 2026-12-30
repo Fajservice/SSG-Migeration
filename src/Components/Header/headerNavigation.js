@@ -1,16 +1,16 @@
 export const servicesNavigation = [
   {
     label: "Air Conditioning",
-    path: "/services/air-conditioning-repair/",
+    path: "/services/air-conditioning/",
     description: "",
     children: [
       {
         label: "AC Service",
-        path: "/services/air-conditioning-repair/ac-service/",
+        path: "/services/air-conditioning/ac-service/",
       },
       {
         label: "AMC (Maintenance Contract)",
-        path: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+        path: "/services/air-conditioning/ac-annual-maintenance-contract/",
       },
     ],
   },

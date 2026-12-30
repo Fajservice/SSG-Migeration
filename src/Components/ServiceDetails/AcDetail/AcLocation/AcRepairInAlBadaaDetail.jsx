@@ -129,7 +129,7 @@ const AcRepairInAlBadaaDetail = ({
 							<Link href="/" prefetch={false}>FAJ Technical Services L.L.C</Link> has been
 							providing professional air conditioning services across Dubai
 							since 2010. Our technicians provide{" "}
-							<Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="/services/air-conditioning/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, AC cleaning, AC maintenance, and AC installation services for
@@ -624,7 +624,7 @@ const AcRepairInAlBadaaDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

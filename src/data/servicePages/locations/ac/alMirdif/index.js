@@ -80,7 +80,7 @@ const overviewData = {
         " has been repairing and maintaining air conditioners in Dubai since 2010. Our team provides ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , air conditioning repair, AC service, AC maintenance, AC cleaning, and new AC installation services for homes and businesses in Al Mirdif. We have worked on many AC units in this area and we know the common problems that come up here."
 ]
@@ -746,7 +746,7 @@ const whyChooseUsData = {
           {
             text: "annual maintenance contract",
             strong: true,
-            href: "/services/air-conditioning-repair/ac-annual-maintenance-contract/",
+            href: "/services/air-conditioning/ac-annual-maintenance-contract/",
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.",
         ],

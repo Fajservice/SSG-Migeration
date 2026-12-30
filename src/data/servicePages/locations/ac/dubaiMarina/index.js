@@ -76,7 +76,7 @@ const overviewData = {
         " has been offering services in Dubai since 2010. We are good at fixing air conditioners, cleaning them deeply and doing ",
         {
           "text": "AC maintenance",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         " work in Dubai Marina. We can help you whether you live in a building, have a house, or own a business. Our team is very good at what they do. We can fix your air conditioner quickly when you need us to."
       ]

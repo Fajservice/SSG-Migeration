@@ -136,7 +136,7 @@ const TCLAcRepair = ({
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">TCL AC Maintenance and Services </h2>
 
                 <p className="mb-2">
-                  If you find yourself in Dubai and are in need of TCL <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">air conditioner repair</a>, look no further than FAJ!
+                  If you find yourself in Dubai and are in need of TCL <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">air conditioner repair</a>, look no further than FAJ!
                   <br />Our skilled team of professionals is dedicated to ensuring that your air conditioning systems operate at peak performance throughout Dubai and Sharjah.</p>
 
                 <h2 className="cs_fs_24 mb-1 pt-1 mt-0 text-align-left">Top Common Signs That You Need TCL AC Maintenance</h2>
@@ -175,7 +175,7 @@ const TCLAcRepair = ({
 
             <h2 className="cs_fs_30">Why is TCL AC Maintenance Service Important in Dubai?</h2>
             <p className="mb-2">
-              To guarantee your TCL central air conditioner functions efficiently in Dubai's intense heat, regular <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system’s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.
+              To guarantee your TCL central air conditioner functions efficiently in Dubai's intense heat, regular <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a> is essential. At FAJ, we offer expert aircon services designed to enhance your system’s performance and comfort year-round. Trust us to keep your air conditioner operating at its best.
             </p>
 
             <div className="row align-items-center">
@@ -378,7 +378,7 @@ const TCLAcRepair = ({
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

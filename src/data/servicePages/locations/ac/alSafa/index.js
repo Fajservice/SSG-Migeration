@@ -106,7 +106,7 @@ const areaOverviewData = {
         "When your air conditioner stops working properly, it is crucial to find the right ",
         {
           "text": "AC repair",
-          "href": "/services/air-conditioning-repair/ac-service/"
+          "href": "/services/air-conditioning/ac-service/"
         },
         " company to help you out. FAJ Technical Services L.L.C is an expert Air Conditioner Repair, AC servicing, installation and preventive maintenance company that services residential and commercial properties in Al Safa."
       ]
@@ -683,7 +683,7 @@ const whyChooseUsData = {
           {
             "text": "annual maintenance contract",
             "strong": true,
-            "href": "/services/air-conditioning-repair/ac-annual-maintenance-contract/"
+            "href": "/services/air-conditioning/ac-annual-maintenance-contract/"
           },
           ", you get a full year of service, ensuring your AC runs smoothly and providing peace of mind."
         ]

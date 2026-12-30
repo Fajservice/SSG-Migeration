@@ -33,9 +33,9 @@ const urls = [
   { loc: "/dubai/refrigerator-repair-near-me/" },
   { loc: "/dubai/washing-machine-repair-near-me/" },
 
-  { loc: "/services/air-conditioning-repair/" },
-  { loc: "/services/air-conditioning-repair/ac-service/", priority: "0.90" },
-  { loc: "/services/air-conditioning-repair/ac-annual-maintenance-contract/" },
+  { loc: "/services/air-conditioning/" },
+  { loc: "/services/air-conditioning/ac-service/", priority: "0.90" },
+  { loc: "/services/air-conditioning/ac-annual-maintenance-contract/" },
 
   { loc: "/services/home-appliances-repair/air-purifier-and-humidifier/" },
   { loc: "/services/home-appliances-repair/garment-steamer/" },

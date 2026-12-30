@@ -210,7 +210,7 @@ const McQuayAcRepair = ({ subtitle, title, reviewsbg }) => {
           "@type": "ListItem",
           "position": 3,
           "name": "Air Conditioning Repair",
-          "item": "https://www.fajservices.ae/services/air-conditioning-repair/"
+          "item": "https://www.fajservices.ae/services/air-conditioning/"
         },
         {
           "@type": "ListItem",
@@ -304,7 +304,7 @@ const McQuayAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">McQuay AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  When addressing McQuay <a href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/">air conditioning repair</a>, it is essential to engage a qualified technician for residential or commercial needs.
+                  When addressing McQuay <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">air conditioning repair</a>, it is essential to engage a qualified technician for residential or commercial needs.
                   We specialize in McQuay AC repair and maintenance throughout Dubai and Sharjah. The FAJ team is dedicated to ensuring year-round comfort for our clients.
 
                 </p>
@@ -360,7 +360,7 @@ const McQuayAcRepair = ({ subtitle, title, reviewsbg }) => {
                   <li> <strong>  Extreme Weather: </strong> In summer, temperatures can exceed 40°C (104°F). Routine maintenance ensures McQuay AC SYSTEMS operate efficiently under these conditions. </li>
                   <li> <strong>  Energy Efficiency: </strong> A well-maintained McQuay AC unit operates more efficiently, saving energy and lowering electricity bills. </li>
                   <li> <strong>  Longevity of Equipment: </strong> Regular maintenance of your McQuay air conditioner can extend its lifespan, decrease the need for expensive repair and replacements, and ultimately save you money. </li>
-                  <li> <strong>  Improved Air Quality: </strong> Regular McQuay <a href="/services/air-conditioning-repair/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> of units prevents dust and allergens from accumulating, ensuring cleaner air. </li>
+                  <li> <strong>  Improved Air Quality: </strong> Regular McQuay <a href="/services/air-conditioning/ac-service/" className="fw-bold text-decoration-underline">AC maintenance</a> of units prevents dust and allergens from accumulating, ensuring cleaner air. </li>
                   <li> <strong>  Enhanced Comfort: </strong> Regular McQuay air conditioner maintenance in Dubai ensures daily comfort, efficiency, and consistent cooling. </li>
 
                 </ul>
@@ -545,7 +545,7 @@ const McQuayAcRepair = ({ subtitle, title, reviewsbg }) => {
                   </div>
                   <div className="usptext">
                     <h3>Feeling Of Calm</h3>
-                    <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                    <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                     </p>
                   </div>
                 </div>

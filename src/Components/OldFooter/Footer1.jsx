@@ -230,7 +230,7 @@ const aboutLinks = [
 ];
 
 const exploreLinks = [
-  { path: "/services/air-conditioning-repair/ac-service/", text: "AC Repair and Maintenance" },
+  { path: "/services/air-conditioning/ac-service/", text: "AC Repair and Maintenance" },
   { path: "/services/coffee-machine/coffee-machine-service-center/", text: "Coffee Machine Repair and Maintenance" },
   { path: "/services/home-appliances-repair/appliances-repair-service/", text: "Home Appliances Services" },
   { path: "/services/kitchen-equipment-maintenance/commercial-kitchen-equipment-maintenance-services/", text: "Commercial Kitchen Equipment Maintenance" },

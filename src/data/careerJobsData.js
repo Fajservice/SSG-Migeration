@@ -46,7 +46,7 @@ export const careerJobs = [
         links: [
           {
             label: "View related AC services",
-            href: "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/",
+            href: "https://www.fajservices.ae/services/air-conditioning/ac-service/",
           },
           {
             label: "View office location",
@@ -153,7 +153,7 @@ export const careerJobs = [
         links: [
           {
             label: "View AC services",
-            href: "https://www.fajservices.ae/services/air-conditioning-repair/ac-service/",
+            href: "https://www.fajservices.ae/services/air-conditioning/ac-service/",
           },
           {
             label: "View office location",

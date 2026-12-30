@@ -81,7 +81,7 @@ const overviewData = {
         " has been helping people in Dubai with their air conditioning needs since 2010. We are experts in AC maintenance, ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " and AC services near you in Dubai and the UAE. We install new air conditioning systems. Our technicians are very good at their jobs. They work quickly to help people in Jebel Ali Free Zone with their residential and commercial air conditioning systems."
 ]

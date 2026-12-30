@@ -131,7 +131,7 @@ const AcRepairInAlMamzarDetail = ({
 							</Link>{" "}
 							provides professional air conditioning solutions in Al Mamzar,
 							including{" "}
-							<Link href="https://www.fajservices.ae/services/air-conditioning-repair/ac-service/" prefetch={false}>
+							<Link href="https://www.fajservices.ae/services/air-conditioning/ac-service/" prefetch={false}>
 								AC repair
 							</Link>
 							, cleaning, maintenance and installation services. Since 2010, our
@@ -674,7 +674,7 @@ const AcRepairInAlMamzarDetail = ({
 										<h3>Feeling Of Calm</h3>
 										<p>
 											With{" "}
-											<a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">
+											<a href="/services/air-conditioning/ac-annual-maintenance-contract/">
 												annual maintenance contract
 											</a>
 											, you get a full year of service, ensuring your AC runs

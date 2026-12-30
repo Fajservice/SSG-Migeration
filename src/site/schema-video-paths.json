@@ -1,6 +1,6 @@
 {
-  "/services/air-conditioning-repair/ac-service/": "video",
-  "/services/air-conditioning-repair/": "video",
+  "/services/air-conditioning/ac-service/": "video",
+  "/services/air-conditioning/": "video",
   "/services/refrigeration-equipment/": "video",
   "/services/home-appliances-repair/appliances-repair-service/": "video",
   "/services/coffee-machine/coffee-machine-service-center/": "video",

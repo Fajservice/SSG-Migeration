@@ -133,7 +133,7 @@ const AcRepairInEmiratesHillsDetail = ({ subtitle, title, reviewsbg }) => {
                         <div className="row gx-md-5 expert_section_wrapper">
                             <div className="col-md-6">
                                 <h2 className="cs_fs_24 mb-1 text-align-left">Best AC Repair in Emirates Hills</h2>
-                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC repair</b></Link> near me in Emirates Hills, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
+                                <p className="mb-2">When it comes to <Link href="/services/air-conditioning/ac-service/" prefetch={false}><b>AC repair</b></Link> near me in Emirates Hills, it’s essential to hire a professional and trustworthy <Link href="/services/air-conditioning/ac-service/" prefetch={false}><b>AC technician</b></Link> near me for your home AC or office AC.</p>
 
                                 <p>We specialise in air conditioner (AC) repair, service, and maintenance near me in Emirates Hills Dubai. The <a href="https://www.facebook.com/FAJTechnicalServicesLLC">FAJ team</a> is dedicated to ensuring a comfortable temperature all year round.</p>
 
@@ -182,7 +182,7 @@ const AcRepairInEmiratesHillsDetail = ({ subtitle, title, reviewsbg }) => {
                     <div className="container">
                         <h2 className="cs_fs_30">Why is AC Maintenance Service Important in Emirates Hills?</h2>
                         <p>
-                            Regular air conditioner (AC) maintenance service in Emirates Hills is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning-repair/ac-service/" prefetch={false}>AC maintenance</Link> near you in Emirates Hills, contact us.
+                            Regular air conditioner (AC) maintenance service in Emirates Hills is essential for optimal performance. FAJ offers comprehensive services to keep your system running efficiently. With our proactive approach, you can feel confident that AC is functioning at its best. If you need <Link href="/services/air-conditioning/ac-service/" prefetch={false}>AC maintenance</Link> near you in Emirates Hills, contact us.
                         </p>
 
                         <div className="row align-items-center">
@@ -380,7 +380,7 @@ const AcRepairInEmiratesHillsDetail = ({ subtitle, title, reviewsbg }) => {
                                     </div>
                                     <div className="usptext">
                                         <h3>Feeling Of Calm</h3>
-                                        <p>With <a href="/services/air-conditioning-repair/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
+                                        <p>With <a href="/services/air-conditioning/ac-annual-maintenance-contract/">annual maintenance contract</a>, you get a full year of service, ensuring your AC runs smoothly and providing peace of mind.
                                         </p>
                                     </div>
                                 </div>

@@ -80,7 +80,7 @@ const overviewData = {
         " provides professional air conditioning solutions in Al Mamzar, including ",
         {
                 "text": "AC repair",
-                "href": "/services/air-conditioning-repair/ac-service/"
+                "href": "/services/air-conditioning/ac-service/"
         },
         " , cleaning, maintenance and installation services. Since 2010, our technicians have been helping customers keep their cooling systems working efficiently with proper inspection and reliable repairs."
 ]
