@@ -3,6 +3,7 @@ node_modules
 .generated/
 .migration/
 dist/
+dist.rar
 .env
 .env.local
 .env.*.local
