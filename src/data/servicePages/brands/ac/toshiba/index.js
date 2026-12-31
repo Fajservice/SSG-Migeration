@@ -503,7 +503,7 @@ const seoData = {
   keywords:
     "Toshiba AC Repair in Dubai, Toshiba AC Maintenance Service, Toshiba Air Conditioner Repair, Toshiba AC Service Near Me, Toshiba AC Cleaning Service, Toshiba Air Conditioner Installation, Toshiba AC AMC Dubai, Toshiba AC Repair Near Me",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/toshiba/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/toshiba/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -512,7 +512,7 @@ const seoData = {
     title: "Best Toshiba AC Repair and Maintenance Services in Dubai",
     description:
       "Get high-quality Toshiba AC repair and Cassette, Ducted Inverter Split, and VRF ACs. Toshiba AC Services in Dubai. Call at 043300002 for the best prices",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/toshiba/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/toshiba/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -652,14 +652,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer fast repair services for Toshiba air conditioners, addressing leaks, electrical problems, and malfunctions. Contact us for further details or inquiries!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Toshiba maintenance helps prevent sudden breakdowns. Toshiba AC Inspection: We offer accurate fault diagnosis to pinpoint system issues, along with comprehensive quotes and eligibility assessments to address your concerns.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -672,7 +672,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

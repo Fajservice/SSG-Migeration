@@ -7,7 +7,7 @@ const seoData = {
   title: "Cheap & Reliable AC Repair Services Near Me in Al Warqa, Dubai",
   description: "Do you have an A/C cooling problem? Call us at 043300002 for AC repair or service in Al Warqa. We specialize in central air conditioning maintenance",
   keywords: "ac service in Al Warqa, AC repair in Al Warqa, AC maintenance in Al Warqa, air conditioning service Al Warqa",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-warqa/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-warqa/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Cheap & Reliable AC Repair Services Near Me in Al Warqa, Dubai",
     description: "Do you have an A/C cooling problem? Call us at 043300002 for AC repair or service in Al Warqa. We specialize in central air conditioning maintenance",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-warqa/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-warqa/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -828,7 +828,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

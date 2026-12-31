@@ -3,14 +3,14 @@ const seoData = {
   title: "Best Central AC Repair Service in Cedre Villas Silicon Oasis Dubai",
   description: "Is your AC not cooling? Call 043300002 for fast AC repair and services in Cedre Villas, Silicon Oasis, Dubai, for centralised air conditioning repair",
   keywords: "ac service in cedre villas silicon oasis dubai, AC repair in cedre villas silicon oasis dubai, AC maintenance in cedre villas silicon oasis dubai, AC gas filling in cedre villas silicon oasis dubai, AC installation in cedre villas silicon oasis dubai, AC cleaning in cedre villas silicon oasis dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/cedre-villas-silicon-oasis-dubai/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/cedre-villas-silicon-oasis-dubai/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/cedre-villas-silicon-oasis-dubai/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/cedre-villas-silicon-oasis-dubai/",
         telephone: "+97143300002",
         priceRange: "AED 215 - AED 765",
         address: {
@@ -791,7 +791,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

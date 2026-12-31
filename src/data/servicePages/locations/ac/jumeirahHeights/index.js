@@ -7,7 +7,7 @@ const seoData = {
   title: "Expert Air Conditioner Repair & Service in Jumeirah Heights, Dubai",
   description: "Book the best air conditioner repair and service in Jumeirah Heights, Dubai. We offer FCU, ducted split and central aircon maintenance solutions near you",
   keywords: "AC Services In Jumeirah Heights, AC Repair in Jumeirah Heights, AC Maintenance in Jumeirah Heights, Air Conditioning Service in Jumeirah Heights, Centralized A/C System Repairing in Jumeirah Heights, A/C Fixing in Jumeirah Heights",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-heights/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-heights/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Expert Air Conditioner Repair & Service in Jumeirah Heights, Dubai",
     description: "Book the best air conditioner repair and service in Jumeirah Heights, Dubai. We offer FCU, ducted split and central aircon maintenance solutions near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-heights/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-heights/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -836,7 +836,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

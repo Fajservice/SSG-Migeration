@@ -7,7 +7,7 @@ const seoData = {
   title: "Emergency AC Repair and Maintenance Service Knowledge Village",
   description: "Book the best AC repair in Knowledge Village, Dubai, choose FAJ! We offer maintenance for central & split air conditioning services nearby. Call us today!",
   keywords: "ac service in knowledge village, AC repair in knowledge village, AC maintenance in knowledge village, AC installation in knowledge village, AC cleaning in knowledge village, AC technician in knowledge village, AC service near me, AC repair near me, AC maintenance near me, AC installation near me, AC cleaning near me, AC technician near me",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/knowledge-village/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/knowledge-village/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Emergency AC Repair and Maintenance Service Knowledge Village",
     description: "Book the best AC repair in Knowledge Village, Dubai, choose FAJ! We offer maintenance for central & split air conditioning services nearby. Call us today!",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/knowledge-village/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/knowledge-village/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

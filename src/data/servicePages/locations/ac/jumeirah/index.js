@@ -7,7 +7,7 @@ const seoData = {
   title: "Fast AC Repair and AC Maintenance Service in Jumeirah, Dubai",
   description: "For top AC repair in Jumeirah, Dubai, choose FAJ! We provide affordable maintenance for central and split air conditioning services nearby. Call us today!",
   keywords: "ac services in jumeirah, AC repair in jumeirah, AC maintenance in jumeirah, AC service near me, AC repair near me, AC maintenance near me, air conditioning services in jumeirah, air conditioning repair in jumeirah, air conditioning maintenance in jumeirah, aircon compressor fixing in jumeirah",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Fast AC Repair and AC Maintenance Service in Jumeirah, Dubai",
     description: "For top AC repair in Jumeirah, Dubai, choose FAJ! We provide affordable maintenance for central and split air conditioning services nearby. Call us today!",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -836,7 +836,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

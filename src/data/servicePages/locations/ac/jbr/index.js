@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "ac services in jbr, AC repair in jbr, AC maintenance in jbr, air conditioning services in jbr, air conditioner repair in jbr, aircon service in jbr, chilled water fcus repair in jbr, chilled water fcus maintenance in jbr, chilled water fcus service in jbr",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jbr/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/jbr/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Top AC Repair and Cleaning Service in JBR, Dubai | Fix FCU AC",
     description:
       "Get top-notch AC repair and cleaning service in JBR, Dubai. We offer the best maintenance for chiller fan coil unit FCU air conditioner with part warranty",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jbr/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jbr/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
   },
@@ -935,7 +935,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

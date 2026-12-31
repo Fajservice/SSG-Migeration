@@ -494,88 +494,88 @@ const AcAnnualMaintenanceContractDetail = ({}) => {
             <div className="row">
               <div className="col-12">
                 <ul className="mb-0">
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/lg/">LG Air Conditioner Maintenance</a>:</strong> FAJ offers reliable LG AC Maintenance, and services in Dubai. With professionals, who are experts in split, vrf and central air conditioning units.</li>
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/samsung/">Samsung Air Conditioner Maintenance and Service</a>:</strong> Based in Dubai, FAJ is your go-to destination for Samsung AC Maintenance in Dubai. Specializing in Samsung air conditioner systems, we offer comprehensive services ranging from repairs to Maintenance.</li>
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/york/">York AC Maintenance and Service</a>:</strong> The York AC Maintenance service ensures you don&rsquo;t need to worry because you are in the right place. Yes, FAJ is where efficiency and reliability are prioritized.</li>
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/daikin/">Daikin Air Conditioner Maintenance</a>:</strong> Trust our skilled team to efficiently resolve all issues with your Daikin air conditioner and restore its functionality.</li>
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/trane/">Trane HVAC Maintenance</a>:</strong> With extensive knowledge of Trane air conditioning systems, we provide effective repairs to keep your unit running smoothly.</li>
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/panasonic/">Panasonic AC Maintenance and Service</a>:</strong> No matter the issue with your Panasonic air conditioner, our experts can accurately diagnose and fix it.</li>
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/gree/">Gree AC Maintenance and Service</a>:</strong> Has your AC stopped working? No need to endure unpleasant temperatures and stuffy air or suffer losses due to damaged equipment (broken gree air conditioning in a room, for example, can be a disaster!) &ndash; FAJ get your gree air conditioning back up and running in no time!</li>
-                  <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/services/air-conditioning-repair/brands/o-general/">O General AC Maintenance and Service</a>:</strong> O General AC maintenance in Dubai requires expert help because only specialized ones know how to address aircon issues. We are a hassle-free air condition Maintenance service provider.</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/lg/">LG Air Conditioner Maintenance</a>:</strong> FAJ offers reliable LG AC Maintenance, and services in Dubai. With professionals, who are experts in split, vrf and central air conditioning units.</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/samsung/">Samsung Air Conditioner Maintenance and Service</a>:</strong> Based in Dubai, FAJ is your go-to destination for Samsung AC Maintenance in Dubai. Specializing in Samsung air conditioner systems, we offer comprehensive services ranging from repairs to Maintenance.</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/york/">York AC Maintenance and Service</a>:</strong> The York AC Maintenance service ensures you don&rsquo;t need to worry because you are in the right place. Yes, FAJ is where efficiency and reliability are prioritized.</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/daikin/">Daikin Air Conditioner Maintenance</a>:</strong> Trust our skilled team to efficiently resolve all issues with your Daikin air conditioner and restore its functionality.</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/trane/">Trane HVAC Maintenance</a>:</strong> With extensive knowledge of Trane air conditioning systems, we provide effective repairs to keep your unit running smoothly.</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/panasonic/">Panasonic AC Maintenance and Service</a>:</strong> No matter the issue with your Panasonic air conditioner, our experts can accurately diagnose and fix it.</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/gree/">Gree AC Maintenance and Service</a>:</strong> Has your AC stopped working? No need to endure unpleasant temperatures and stuffy air or suffer losses due to damaged equipment (broken gree air conditioning in a room, for example, can be a disaster!) &ndash; FAJ get your gree air conditioning back up and running in no time!</li>
+                  <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/o-general/">O General AC Maintenance and Service</a>:</strong> O General AC maintenance in Dubai requires expert help because only specialized ones know how to address aircon issues. We are a hassle-free air condition Maintenance service provider.</li>
                   <li><strong><a className='text-decoration-underline' href="https://fajservices.ae/mitsubishi-ac-repair-in-dubai/">Mitsubishi Air Conditioner Maintenance and Service</a>:</strong> Seeking relief from scorching heat? Discover the secret to keeping your Mitsubishi AC running smoothly in Dubai! Our expert Mitsubishi AC services ensure your AC stays cool and efficient, providing comfort and peace of mind.</li>
                 </ul>
                 <br />
 
                 <p className="mb-0">
-                  <Link href="/services/air-conditioning-repair/brands/sanyo/" prefetch={false}>Sanyo AC</Link>
+                  <Link href="/services/air-conditioning/brands/sanyo/" prefetch={false}>Sanyo AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/rheem/" prefetch={false}>Rheem Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/rheem/" prefetch={false}>Rheem Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/skm/" prefetch={false}>SKM AC</Link>
+                  <Link href="/services/air-conditioning/brands/skm/" prefetch={false}>SKM AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/daewoo/" prefetch={false}>Daewoo AC Maintenance Dubai</Link>
+                  <Link href="/services/air-conditioning/brands/daewoo/" prefetch={false}>Daewoo AC Maintenance Dubai</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/midea/" prefetch={false}>Midea Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/midea/" prefetch={false}>Midea Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/lennox/" prefetch={false}>Lennox Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/lennox/" prefetch={false}>Lennox Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/goodman/" prefetch={false}>Goodman Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/goodman/" prefetch={false}>Goodman Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/coleman/" prefetch={false}>Coleman AC</Link>
+                  <Link href="/services/air-conditioning/brands/coleman/" prefetch={false}>Coleman AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/westpoint/" prefetch={false}>Westpoint Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/westpoint/" prefetch={false}>Westpoint Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/aftron/" prefetch={false}>Aftron AC</Link>
+                  <Link href="/services/air-conditioning/brands/aftron/" prefetch={false}>Aftron AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/crafft/" prefetch={false}>Crafft Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/crafft/" prefetch={false}>Crafft Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/bryant/" prefetch={false}>Bryant AC</Link>
+                  <Link href="/services/air-conditioning/brands/bryant/" prefetch={false}>Bryant AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/ruud/" prefetch={false}>Ruud Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/ruud/" prefetch={false}>Ruud Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/mcquay/" prefetch={false}>McQuay Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/mcquay/" prefetch={false}>McQuay Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/blue-star/" prefetch={false}>Blue Star Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/blue-star/" prefetch={false}>Blue Star Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/supra/" prefetch={false}>Supra AC</Link>
+                  <Link href="/services/air-conditioning/brands/supra/" prefetch={false}>Supra AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/toshiba/" prefetch={false}>Toshiba Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/toshiba/" prefetch={false}>Toshiba Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/whirlpool/" prefetch={false}>Whirlpool Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/whirlpool/" prefetch={false}>Whirlpool Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/super-general/" prefetch={false}>Super General AC</Link>
+                  <Link href="/services/air-conditioning/brands/super-general/" prefetch={false}>Super General AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/hitachi/" prefetch={false}>Hitachi AC</Link>
+                  <Link href="/services/air-conditioning/brands/hitachi/" prefetch={false}>Hitachi AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/o-general/" prefetch={false}>O General Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/o-general/" prefetch={false}>O General Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/cooline/" prefetch={false}>Cooline Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/cooline/" prefetch={false}>Cooline Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/white-westinghouse/" prefetch={false}>White Westinghouse AC</Link>
+                  <Link href="/services/air-conditioning/brands/white-westinghouse/" prefetch={false}>White Westinghouse AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/panasonic/" prefetch={false}>Panasonic Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/panasonic/" prefetch={false}>Panasonic Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/daikin/" prefetch={false}>Daikin AC</Link>
+                  <Link href="/services/air-conditioning/brands/daikin/" prefetch={false}>Daikin AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/daikool/" prefetch={false}>Daikool Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/daikool/" prefetch={false}>Daikool Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/fujitsu/" prefetch={false}>Fujitsu Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/fujitsu/" prefetch={false}>Fujitsu Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/gree/" prefetch={false}>Gree AC</Link>
+                  <Link href="/services/air-conditioning/brands/gree/" prefetch={false}>Gree AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/haier/" prefetch={false}>Haier Air Condition</Link>
+                  <Link href="/services/air-conditioning/brands/haier/" prefetch={false}>Haier Air Condition</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/lg/" prefetch={false}>LG Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/lg/" prefetch={false}>LG Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/nikai/" prefetch={false}>Nikai AC</Link>
+                  <Link href="/services/air-conditioning/brands/nikai/" prefetch={false}>Nikai AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/samsung/" prefetch={false}>Samsung Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/samsung/" prefetch={false}>Samsung Air Conditioning</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/trane/" prefetch={false}>Trane Air Conditioner</Link>
+                  <Link href="/services/air-conditioning/brands/trane/" prefetch={false}>Trane Air Conditioner</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/sub-zero/" prefetch={false}>Sub Zero AC</Link>
+                  <Link href="/services/air-conditioning/brands/sub-zero/" prefetch={false}>Sub Zero AC</Link>
                   <span>&nbsp;-&nbsp;</span>
-                  <Link href="/services/air-conditioning-repair/brands/york/" prefetch={false}>York Air Conditioning</Link>
+                  <Link href="/services/air-conditioning/brands/york/" prefetch={false}>York Air Conditioning</Link>
                 </p>
               </div>
             </div>

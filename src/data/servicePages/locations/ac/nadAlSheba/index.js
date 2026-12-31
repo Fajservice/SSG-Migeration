@@ -7,7 +7,7 @@ const seoData = {
   title: "Best Air Conditioner Repair and AC Service in Nad Al Sheba, Dubai",
   description: "Get cost-effective AC repair in Nad Al Sheba, Dubai. We specialise in the ducted split & central AC maintenance service for both office and villa properties",
   keywords: " AC Services In Nad Al Sheba, AC Repair in Nad Al Sheba, AC Maintenance in Nad Al Sheba, AC Installation in Nad Al Sheba, Air Conditioner Service in Nad Al Sheba, Air Conditioner Repair in Nad Al Sheba, Air Conditioner Maintenance in Nad Al Sheba, Air Conditioner Installation in Nad Al Sheba",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/nad-al-sheba/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/nad-al-sheba/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best Air Conditioner Repair and AC Service in Nad Al Sheba, Dubai",
     description: "Get cost-effective AC repair in Nad Al Sheba, Dubai. We specialise in the ducted split & central AC maintenance service for both office and villa properties",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/nad-al-sheba/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/nad-al-sheba/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

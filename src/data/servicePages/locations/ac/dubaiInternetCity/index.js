@@ -2,7 +2,7 @@ const seoData = {
   "title": "Best AC Repair and Maintenance Service in Dubai Internet City",
   "description": "Get reliable AC repair and service in Dubai Internet City. We provide top-rated cleaning, maintenance, repair for residential and commercial systems",
   "keywords": "ac service in dubai internet city, AC repair in dubai internet city, AC cleaning in dubai internet city, AC maintenance in dubai internet city, AC technician in dubai internet city, AC servicing in dubai internet city, AC installation in dubai internet city",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-internet-city/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-internet-city/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Best AC Repair and Maintenance Service in Dubai Internet City",
     "description": "Get reliable AC repair and service in Dubai Internet City. We provide top-rated cleaning, maintenance, repair for residential and commercial systems",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-internet-city/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-internet-city/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public"
   },
   "twitter": {
@@ -741,7 +741,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: '/services/air-conditioning-repair/brands/' + slug + '/',
+  href: '/services/air-conditioning/brands/' + slug + '/',
   ...(description ? { description } : {}),
 }));
 

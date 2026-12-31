@@ -305,7 +305,7 @@ const seoData = {
   title: "Best Super General Split AC Repair and Service in Dubai - Sharjah",
   description: "We provide the best quality Super General split AC repair in Dubai. Additionally, we offer refrigerator, washing machine, stove, & oven service with warranty",
   keywords: "Super General AC Repair in Dubai, Super General AC Maintenance in Dubai, Super General AC Fix in Dubai, Super General AC Service in Dubai, Super General Air Condition Repair in Dubai, Super General Air Con",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/brands/super-general/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/brands/super-general/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -313,7 +313,7 @@ const seoData = {
     locale: "en_US",
     title: "Best Super General Split AC Repair and Service in Dubai - Sharjah",
     description: "We provide the best quality Super General split AC repair in Dubai. Additionally, we offer refrigerator, washing machine, stove, & oven service with warranty",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/super-general/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/super-general/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
   twitter: {

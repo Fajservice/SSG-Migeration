@@ -2,7 +2,7 @@ const seoData = {
   "title": "Best AC Repair and Maintenance Servicing in Umm Al Sheif, Dubai",
   "description": "Experiencing water leakage or need AC repair services in Umm Al Sheif, Dubai? Contact us today for the best air conditioning maintenance in your area",
   "keywords": "AC Repair in Umm Al Sheif, Air Conditioning Service in Umm Al Sheif, Air Con Maintenance & AC Installation in Umm Al Sheif",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/umm-al-sheif/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/umm-al-sheif/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Best AC Repair and Maintenance Servicing in Umm Al Sheif, Dubai",
     "description": "Experiencing water leakage or need AC repair services in Umm Al Sheif, Dubai? Contact us today for the best air conditioning maintenance in your area",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/umm-al-sheif/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/umm-al-sheif/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public"
   },
   "twitter": {
@@ -731,7 +731,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

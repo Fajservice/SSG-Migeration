@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "ac repair in damac hills, AC service in damac hills, AC maintenance in damac hills, gree AC repair in damac hills, gree AC service in damac hills, gree AC maintenance in damac hills, AC technician in damac hills, AC cleaning in damac hills, AC installation in damac hills, AC gas refilling in damac hills",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/damac-hills/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/damac-hills/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "AC Repair & Maintenance Service in Damac Hills, Dubai",
     description:
       "Book the Best AC repair and maintenance in Damac Hills, Dubai. Call at 043300002 for air conditioning cleaning service & fix errors near me",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/damac-hills/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/damac-hills/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -815,7 +815,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

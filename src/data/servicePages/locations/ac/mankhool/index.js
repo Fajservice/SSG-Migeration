@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "ac service in mankhool, AC repair in mankhool, AC maintenance in mankhool, AC servicing in mankhool, AC cleaning in mankhool, air conditioning service in mankhool, air conditioning repair in mankhool, air conditioning maintenance in mankhool, air conditioning servicing in mankhool, air conditioning cleaning in mankhool",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/mankhool/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/mankhool/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Best AC Services and AC Repair Near you Mankhool, Dubai",
     description:
       "Highly rated AC service and repair in Mankhool, Dubai. Book today for central air conditioner and split A/C repairing and servicing in my location",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/mankhool/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/mankhool/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -815,7 +815,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

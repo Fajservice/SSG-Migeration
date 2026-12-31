@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Cleaning Service and AC Repair in Dubai Silicon Oasis",
   description: "If you urgently need AC Service in Dubai Silicon Oasis. Call now 043300002 for ceiling & central air conditioning repair & maintenance near your location",
   keywords: "AC Repair Dubai Silicon Oasis, AC Service Silicon Oasis, AC Maintenance DSO, Air Conditioning Repair Dubai Silicon Oasis, AC Installation DSO",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-silicon-oasis/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-silicon-oasis/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Cleaning Service and AC Repair in Dubai Silicon Oasis",
     description: "If you urgently need AC Service in Dubai Silicon Oasis. Call now 043300002 for ceiling & central air conditioning repair & maintenance near your location",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-silicon-oasis/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-silicon-oasis/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

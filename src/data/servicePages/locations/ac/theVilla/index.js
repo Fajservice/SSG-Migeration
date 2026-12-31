@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair & Maintenance Services Near you, The Villa Dubai",
   description: "Are you looking for AC repair and cleaning services in The Villa, Dubai? We offer HVAC and ducted air conditioning maintenance & servicing near you",
   keywords: "AC Repair in The Villa, Air Conditioning Service in The Villa, Air Con Maintenance & AC Installation in The Villa Dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-villa/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-villa/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair & Maintenance Services Near you, The Villa Dubai",
     description: "Are you looking for AC repair and cleaning services in The Villa, Dubai? We offer HVAC and ducted air conditioning maintenance & servicing near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-villa/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-villa/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -850,7 +850,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

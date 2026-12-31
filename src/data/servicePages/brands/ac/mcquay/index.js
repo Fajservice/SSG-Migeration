@@ -446,7 +446,7 @@ const seoData = {
   keywords:
     "MacQuay AC Repair in Dubai, McQuay Air Conditioner Maintenance, McQuay AC Service, McQuay AC Fix, McQuay Air Condition Repair, McQuay Air Condition Maintenance, McQuay Air Con Service",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/mcquay/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/mcquay/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -455,7 +455,7 @@ const seoData = {
     title: "Top McQuay Air Conditioning Repair & Maintenance Service Dubai",
     description:
       "FAJ offers ongoing maintenance & on-demand McQuay AC repair and cleaning services in Dubai, as well as air conditioner repairs near you. Call us today",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/mcquay/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/mcquay/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -593,14 +593,14 @@ const servicesOfferedCardsData = {
       description:
         "Prompt and effective repair services for all McQuay AC components, addressing issues such as leaks, electrical failures, and system malfunctions. Contact us for specific services or any questions you may have!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine McQuay maintenance helps prevent sudden breakdowns. McQuay AC Diagnostics: Through fault diagnosis to accurately identify issues. We provide eligibility assessments and detailed quotes to address any concerns regarding your system.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -613,7 +613,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

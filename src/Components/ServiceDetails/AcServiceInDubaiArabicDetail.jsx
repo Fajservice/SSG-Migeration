@@ -515,65 +515,65 @@ const AcServiceInDubaiArabicDetail = ({ subtitle, title, reviewsbg }) => {
             <h3>نحن متخصصون في خدمات تكييف الهواء للعلامات التجارية التالية</h3>
 
             <ul className="mb-0">
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/lg/">خدمة تكييف LG:</a></strong> تقدم اف ايه جيه خدمة إصلاح تكييف LG موثوقة في دبي. مع محترفين خبراء في وحدات التقسيم، vrf، والتكييف المركزي. احصل على خدمة تكييف سريعة وموثوقة بالقرب مني، إصلاح تكييف، وصيانة تكييف في دبي.</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/samsung/">إصلاح وخدمة تكييف Samsung:</a></strong> مقرنا في دبي، اف ايه جيه هو وجهتك المفضلة لإصلاح تكييف Samsung في دبي. متخصصون في أنظمة تكييف Samsung، نقدم خدمة شاملة تتراوح من إصلاح التكييف إلى خدمة تنظيف التكييف وصيانة التكييف.</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/york/">خدمة وإصلاح تكييف York:</a></strong> يضمن إصلاح وخدمة تكييف York أنك لست بحاجة للقلق لأنك في المكان الصحيح. نعم، اف ايه جيه هو المكان الذي يتم فيه إعطاء الأولوية للكفاءة والموثوقية، وتقديم خدمات تكييف الهواء بالقرب مني، خدمة تنظيف التكييف، وإصلاح التكييف.</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/daikin/">صيانة تكييف Daikin:</a></strong> اعتمد على فريقنا ذو الخبرة لمعالجة أي تحديات تواجهها مع وحدة تكييف Daikin الخاصة بك بشكل سريع وفعال. نحن متخصصون في خدمة تنظيف التكييف وإصلاح التكييف في دبي لضمان عملها بأفضل أداء، وتوفير بيئة باردة ومريحة عندما تحتاج إليها.</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/trane/">إصلاح Trane HVAC:</a></strong> مع خبرة متعمقة في إصلاح أنظمة تكييف الهواء Trane، نقدم خدمات تنظيف تكييف شاملة مصممة لضمان عمل الوحدة بأعلى كفاءة. خدمات صيانة وإصلاح تكييف Trane المتخصصة متاحة بسهولة في منطقتك، وتقديم حلول سريعة وفعالة للحفاظ على عمل نظام تكييف الهواء الخاص بك بسلاسة وموثوقية. سواء كنت بحاجة إلى صيانة روتينية أو إصلاح عاجل، نحن هنا لمساعدتك في الحفاظ على بيئة مريحة في منزلك أو عملك.</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/panasonic/">خدمة وإصلاح تكييف Panasonic:</a></strong> بغض النظر عن المشكلة في مكيف الهواء Panasonic الخاص بك، يمكن لفنيينا المهرة في دبي والشارقة تشخيصها وإصلاحها بسرعة. نقدم خدمات تكييف هواء موثوقة بالقرب مني وإصلاح تكييف في منطقتك، مما يضمن عودة نظامك للعمل بسلاسة مرة أخرى.</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/gree/">خدمة وصيانة تكييف Gree:</a></strong> هل وحدة تكييف الهواء الخاصة بك لا تعمل بشكل صحيح، أو هل ترى خطأ Gree AC معروضًا على الشاشة؟ لم يعد عليك التعامل مع درجات حرارة غير مريحة أو هواء راكد. في FAJ، نحن متخصصون في استعادة تكييف Gree الخاص بك إلى الأداء الأمثل بسرعة. تضمن خدمات إصلاح وصيانة تكييف الهواء الموثوقة لدينا أن نظامك يعمل بكفاءة وفعالية، مما يمنع أي ضرر إضافي وانزعاج. سواء كنت بحاجة إلى خدمات إصلاح تكييف خبير، خدمات صيانة تكييف روتينية، أو خدمات تكييف هواء شاملة في دبي، نحن نغطي احتياجاتك! استمتع ببيئة منعشة وباردة مرة أخرى مع حلولنا الاحترافية!</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/o-general/">خدمة وإصلاح تكييف O General:</a></strong> لخدمات تنظيف تكييف الهواء في دبي، المساعدة المتخصصة ضرورية للإدارة الفعالة لمشاكل التكييف. تقدم شركتنا خدمات إصلاح وصيانة تكييف خالية من المتاعب، متاحة بسهولة في كل من دبي والشارقة. ثق بنا للحفاظ على منزلك مريحًا طوال العام.</li>
-              <li><strong><a className='text-decoration-underline' href="https://www.fajservices.ae/services/air-conditioning-repair/brands/mitsubishi/">خدمة وإصلاح تكييف Mitsubishi:</a></strong> هل تبحث عن الراحة من الحرارة الشديدة؟ اكتشف سر الحفاظ على عمل تكييف Mitsubishi الخاص بك بسلاسة في دبي! تضمن خدمة تنظيف وإصلاح تكييف Mitsubishi الخبيرة لدينا بقاء التكييف باردًا وفعالاً، مما يوفر الراحة وراحة البال. خدمة تنظيف تكييف الهواء بالقرب مني في دبي والشارقة، إصلاح التكييف وخدمة صيانة التكييف في دبي</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/lg/">خدمة تكييف LG:</a></strong> تقدم اف ايه جيه خدمة إصلاح تكييف LG موثوقة في دبي. مع محترفين خبراء في وحدات التقسيم، vrf، والتكييف المركزي. احصل على خدمة تكييف سريعة وموثوقة بالقرب مني، إصلاح تكييف، وصيانة تكييف في دبي.</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/samsung/">إصلاح وخدمة تكييف Samsung:</a></strong> مقرنا في دبي، اف ايه جيه هو وجهتك المفضلة لإصلاح تكييف Samsung في دبي. متخصصون في أنظمة تكييف Samsung، نقدم خدمة شاملة تتراوح من إصلاح التكييف إلى خدمة تنظيف التكييف وصيانة التكييف.</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/york/">خدمة وإصلاح تكييف York:</a></strong> يضمن إصلاح وخدمة تكييف York أنك لست بحاجة للقلق لأنك في المكان الصحيح. نعم، اف ايه جيه هو المكان الذي يتم فيه إعطاء الأولوية للكفاءة والموثوقية، وتقديم خدمات تكييف الهواء بالقرب مني، خدمة تنظيف التكييف، وإصلاح التكييف.</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/daikin/">صيانة تكييف Daikin:</a></strong> اعتمد على فريقنا ذو الخبرة لمعالجة أي تحديات تواجهها مع وحدة تكييف Daikin الخاصة بك بشكل سريع وفعال. نحن متخصصون في خدمة تنظيف التكييف وإصلاح التكييف في دبي لضمان عملها بأفضل أداء، وتوفير بيئة باردة ومريحة عندما تحتاج إليها.</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/trane/">إصلاح Trane HVAC:</a></strong> مع خبرة متعمقة في إصلاح أنظمة تكييف الهواء Trane، نقدم خدمات تنظيف تكييف شاملة مصممة لضمان عمل الوحدة بأعلى كفاءة. خدمات صيانة وإصلاح تكييف Trane المتخصصة متاحة بسهولة في منطقتك، وتقديم حلول سريعة وفعالة للحفاظ على عمل نظام تكييف الهواء الخاص بك بسلاسة وموثوقية. سواء كنت بحاجة إلى صيانة روتينية أو إصلاح عاجل، نحن هنا لمساعدتك في الحفاظ على بيئة مريحة في منزلك أو عملك.</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/panasonic/">خدمة وإصلاح تكييف Panasonic:</a></strong> بغض النظر عن المشكلة في مكيف الهواء Panasonic الخاص بك، يمكن لفنيينا المهرة في دبي والشارقة تشخيصها وإصلاحها بسرعة. نقدم خدمات تكييف هواء موثوقة بالقرب مني وإصلاح تكييف في منطقتك، مما يضمن عودة نظامك للعمل بسلاسة مرة أخرى.</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/gree/">خدمة وصيانة تكييف Gree:</a></strong> هل وحدة تكييف الهواء الخاصة بك لا تعمل بشكل صحيح، أو هل ترى خطأ Gree AC معروضًا على الشاشة؟ لم يعد عليك التعامل مع درجات حرارة غير مريحة أو هواء راكد. في FAJ، نحن متخصصون في استعادة تكييف Gree الخاص بك إلى الأداء الأمثل بسرعة. تضمن خدمات إصلاح وصيانة تكييف الهواء الموثوقة لدينا أن نظامك يعمل بكفاءة وفعالية، مما يمنع أي ضرر إضافي وانزعاج. سواء كنت بحاجة إلى خدمات إصلاح تكييف خبير، خدمات صيانة تكييف روتينية، أو خدمات تكييف هواء شاملة في دبي، نحن نغطي احتياجاتك! استمتع ببيئة منعشة وباردة مرة أخرى مع حلولنا الاحترافية!</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/o-general/">خدمة وإصلاح تكييف O General:</a></strong> لخدمات تنظيف تكييف الهواء في دبي، المساعدة المتخصصة ضرورية للإدارة الفعالة لمشاكل التكييف. تقدم شركتنا خدمات إصلاح وصيانة تكييف خالية من المتاعب، متاحة بسهولة في كل من دبي والشارقة. ثق بنا للحفاظ على منزلك مريحًا طوال العام.</li>
+              <li><strong><a className='text-decoration-underline' href="/services/air-conditioning/brands/mitsubishi/">خدمة وإصلاح تكييف Mitsubishi:</a></strong> هل تبحث عن الراحة من الحرارة الشديدة؟ اكتشف سر الحفاظ على عمل تكييف Mitsubishi الخاص بك بسلاسة في دبي! تضمن خدمة تنظيف وإصلاح تكييف Mitsubishi الخبيرة لدينا بقاء التكييف باردًا وفعالاً، مما يوفر الراحة وراحة البال. خدمة تنظيف تكييف الهواء بالقرب مني في دبي والشارقة، إصلاح التكييف وخدمة صيانة التكييف في دبي</li>
               <li><strong>إصلاح وخدمة تكييف Carrier في دبي:</strong> نحن ندرك مدى أهمية تكييف الهواء Carrier لمنزلك أو عملك. تقدم اف ايه جيه خدمات صيانة تكييف Carrier سريعة وموثوقة وفعالة. عادةً ما تكون خدمة التنظيف المنتظمة لوحدات Carrier VRF (تدفق المبرد المتغير)، المركزية، المنفصلة، الوحدة المجمعة، أو النوع الكاسيت في دبي والشارقة كافية للحفاظ على عمل نظامك بسلاسة. ومع ذلك، إذا تعرض نظام تكييف الهواء Carrier الخاص بك لعطل أو عيب أو خلل، فقد يؤثر ذلك سلبًا على بيئتك الداخلية.</li>
 
             </ul>
             <p className="mb-0">
-              <Link href="/services/air-conditioning-repair/brands/sanyo/" prefetch={false}>خدمة تكييف Sanyo دبي</Link>
+              <Link href="/services/air-conditioning/brands/sanyo/" prefetch={false}>خدمة تكييف Sanyo دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/rheem/" prefetch={false}>خدمة تكييف Rheem</Link>
+              <Link href="/services/air-conditioning/brands/rheem/" prefetch={false}>خدمة تكييف Rheem</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/skm/" prefetch={false}>خدمة تكييف SKM دبي</Link>
+              <Link href="/services/air-conditioning/brands/skm/" prefetch={false}>خدمة تكييف SKM دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/daewoo/" prefetch={false}>خدمة تكييف Daewoo دبي</Link>
+              <Link href="/services/air-conditioning/brands/daewoo/" prefetch={false}>خدمة تكييف Daewoo دبي</Link>
               <span>&nbsp;-&nbsp;</span>
               <Link href="#" prefetch={false}>خدمة تكييف Carrier</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/midea/" prefetch={false}>خدمة تكييف Midea بالقرب مني</Link>
+              <Link href="/services/air-conditioning/brands/midea/" prefetch={false}>خدمة تكييف Midea بالقرب مني</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/lennox/" prefetch={false}>خدمات تكييف الهواء Lennox</Link>
+              <Link href="/services/air-conditioning/brands/lennox/" prefetch={false}>خدمات تكييف الهواء Lennox</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/goodman/" prefetch={false}>خدمة تكييف Goodman دبي</Link>
+              <Link href="/services/air-conditioning/brands/goodman/" prefetch={false}>خدمة تكييف Goodman دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/coleman/" prefetch={false}>خدمات تكييف Coleman</Link>
+              <Link href="/services/air-conditioning/brands/coleman/" prefetch={false}>خدمات تكييف Coleman</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/westpoint/" prefetch={false}>خدمة تكييف Westpoint</Link>
+              <Link href="/services/air-conditioning/brands/westpoint/" prefetch={false}>خدمة تكييف Westpoint</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/aftron/" prefetch={false}>خدمة صيانة تكييف Aftron بالقرب مني</Link>
+              <Link href="/services/air-conditioning/brands/aftron/" prefetch={false}>خدمة صيانة تكييف Aftron بالقرب مني</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/crafft/" prefetch={false}>خدمة تكييف Crafft</Link>
+              <Link href="/services/air-conditioning/brands/crafft/" prefetch={false}>خدمة تكييف Crafft</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/bryant/" prefetch={false}>خدمة تكييف Bryant دبي</Link>
+              <Link href="/services/air-conditioning/brands/bryant/" prefetch={false}>خدمة تكييف Bryant دبي</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/ruud/" prefetch={false}>خدمة تكييف Ruud</Link>
+              <Link href="/services/air-conditioning/brands/ruud/" prefetch={false}>خدمة تكييف Ruud</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/mcquay/" prefetch={false}>خدمة تكييف McQuay</Link>
+              <Link href="/services/air-conditioning/brands/mcquay/" prefetch={false}>خدمة تكييف McQuay</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/blue-star/" prefetch={false}>Blue Star</Link>
+              <Link href="/services/air-conditioning/brands/blue-star/" prefetch={false}>Blue Star</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/supra/" prefetch={false}>خدمة تكييف Supra</Link>
+              <Link href="/services/air-conditioning/brands/supra/" prefetch={false}>خدمة تكييف Supra</Link>
               <span>&nbsp;-&nbsp;</span>
 
-              <Link href="/services/air-conditioning-repair/brands/toshiba/" prefetch={false}>خدمة تكييف Toshiba</Link>
+              <Link href="/services/air-conditioning/brands/toshiba/" prefetch={false}>خدمة تكييف Toshiba</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/whirlpool/" prefetch={false}>خدمة تكييف Whirlpool</Link>
+              <Link href="/services/air-conditioning/brands/whirlpool/" prefetch={false}>خدمة تكييف Whirlpool</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/super-general/" prefetch={false}>خدمة تكييف Super General</Link>
+              <Link href="/services/air-conditioning/brands/super-general/" prefetch={false}>خدمة تكييف Super General</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/hitachi/" prefetch={false}>خدمة تكييف Hitachi</Link>
+              <Link href="/services/air-conditioning/brands/hitachi/" prefetch={false}>خدمة تكييف Hitachi</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/o-general/" prefetch={false}>خدمة تكييف O General</Link>
+              <Link href="/services/air-conditioning/brands/o-general/" prefetch={false}>خدمة تكييف O General</Link>
               <span>&nbsp;-&nbsp;</span>
-              <Link href="/services/air-conditioning-repair/brands/cooline/" prefetch={false}>خدمة تكييف Cooline بالقرب مني</Link>
+              <Link href="/services/air-conditioning/brands/cooline/" prefetch={false}>خدمة تكييف Cooline بالقرب مني</Link>
             </p>
 
 

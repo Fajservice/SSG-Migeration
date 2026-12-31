@@ -2,7 +2,7 @@ const seoData = {
   "title": "Best AC Repair and Service in Al Tawar | Central AC Near Me",
   "description": "Are you finding AC repair in Al Tawar? Contact us at 043300002 for your central, split, VRF air conditioning maintenance and service needs in your area",
   "keywords": "AC Repair in Al Tawar, Air Conditioning Service in Al Tawar, Air Con Maintenance & Air Con Installation in Al Tawar",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-tawar/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-tawar/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Best AC Repair and Service in Al Tawar | Central AC Near Me",
     "description": "Are you finding AC repair in Al Tawar? Contact us at 043300002 for your central, split, VRF air conditioning maintenance and service needs in your area",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-tawar/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-tawar/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public"
   },
   "twitter": {
@@ -744,7 +744,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: '/services/air-conditioning-repair/brands/' + slug + '/',
+  href: '/services/air-conditioning/brands/' + slug + '/',
   ...(description ? { description } : {}),
 }));
 

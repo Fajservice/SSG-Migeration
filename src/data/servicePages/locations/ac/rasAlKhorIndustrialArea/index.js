@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and AC Cleaning in Ras Al Khor Industrial Area",
   description: "Reliable AC repair and cleaning services in Ras Al Khor Industrial Area. Call experts for central and split air conditioning maintenance near you, Dubai",
   keywords: "AC Services in Ras Al Khor Industrial Area, AC Repair in Ras Al Khor Industrial Area, AC Maintenance in Ras Al Khor Industrial Area, Air Conditioner Repair in Ras Al Khor Industrial Area, Air Conditioning Service in Ras Al Khor Industrial Area, Split AC Repair in Ras Al Khor Industrial Area, Ceiling AC Repair in Ras Al Khor Industrial Area, Dubai AC Fixing, Dubai AC Service, Dubai AC Repair",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/ras-al-khor-industrial-area/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/ras-al-khor-industrial-area/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and AC Cleaning in Ras Al Khor Industrial Area",
     description: "Reliable AC repair and cleaning services in Ras Al Khor Industrial Area. Call experts for central and split air conditioning maintenance near you, Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/ras-al-khor-industrial-area/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/ras-al-khor-industrial-area/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

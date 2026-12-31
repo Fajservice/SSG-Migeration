@@ -7,7 +7,7 @@ const seoData = {
   title: "Expert AC Repair and Cleaning Service in Victory Heights, Dubai",
   description: "FAJ offers the best AC repair and cleaning services in Victory Heights, Dubai. We specialise in the service and maintenance of split and central units",
   keywords: "AC Repair in Victory Heights, AC Service Victory Heights, AC Maintenance in Victory Heights Dubai, Air Conditioning Service Victory Heights",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/victory-heights/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/victory-heights/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Expert AC Repair and Cleaning Service in Victory Heights, Dubai",
     description: "FAJ offers the best AC repair and cleaning services in Victory Heights, Dubai. We specialise in the service and maintenance of split and central units",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/victory-heights/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/victory-heights/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

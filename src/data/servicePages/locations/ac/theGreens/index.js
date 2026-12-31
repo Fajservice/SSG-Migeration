@@ -2,7 +2,7 @@ const seoData = {
   "title": "Same-Day Air Conditioner Repair and Service in The Greens",
   "description": "If you are looking for the best AC repair in Greens Dubai, call FAJ at 043300002 for emergency centralised FCU A/C system maintenance and servicing",
   "keywords": "AC Repair in The Greens, Air Conditioning Service in The Greens, Air Con Maintenance & AC Installation in The Greens",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-greens/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-greens/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Same-Day Air Conditioner Repair and Service in The Greens",
     "description": "If you are looking for the best AC repair in Greens Dubai, call FAJ at 043300002 for emergency centralised FCU A/C system maintenance and servicing",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-greens/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-greens/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public"
   },
   "twitter": {
@@ -731,7 +731,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

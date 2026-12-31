@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and Maintenance Servicing in IMPZ, Dubai",
   description: "Affordable and fast AC repair and maintenance in IMPZ, Dubai. We are experts in central and split air conditioner cleaning services near your area Dubai",
   keywords: "ac service in impz, AC repair in impz, AC maintenance in impz, AC servicing in impz, AC cleaning in impz, AC technician in impz, AC installation in impz, AC service near me, AC repair near me, AC maintenance near me, AC servicing near me, AC cleaning near me, AC technician near me",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/impz/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/impz/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and Maintenance Servicing in IMPZ, Dubai",
     description: "Affordable and fast AC repair and maintenance in IMPZ, Dubai. We are experts in central and split air conditioner cleaning services near your area Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/impz/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/impz/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

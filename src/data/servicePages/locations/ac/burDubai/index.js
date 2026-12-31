@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "AC Repair in Bur Dubai, AC Service in Bur Dubai, Air Conditioning Service in Bur Dubai, AC Maintenance in Bur Dubai, AC Installation in Bur Dubai, Split AC Service in Bur Dubai, Window AC Service in Bur Dubai, Air Conditioner Repair in Bur Dubai, Air Conditioner Service in Bur Dubai, Air Conditioner Maintenance in Bur Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/bur-dubai/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/bur-dubai/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Top Split & Window AC Repair Service in Bur Dubai with Low Cost",
     description:
       "Book the best and fastest AC repair and maintenance services in Bur Dubai. Call us at 043300002 for window and split AC servicing near you in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/bur-dubai/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/bur-dubai/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -113,7 +113,7 @@ const areaOverviewData = {
         {
           strong: true,
           text: "commercial AC maintenance",
-          href: "https://www.fajservices.ae/services/air-conditioning/ac-service/",
+          href: "/services/air-conditioning/ac-service/",
         },
         " in Dubai.",
       ],
@@ -830,7 +830,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

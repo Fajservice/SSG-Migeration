@@ -502,7 +502,7 @@ const seoData = {
   keywords:
     "Whirpool Air Conditioner Repair in Dubai, Whirlpool AC Maintenance, Whirlpool AC Service, Whirlpool Air Conditioner Installation, Whirlpool AC Cleaning Service, Whirlpool AC Repair Dubai, Whirlpool AC AMC Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/whirlpool/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/whirlpool/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -511,7 +511,7 @@ const seoData = {
     title: "Best Whirlpool AC and Whirlpool Appliance Repair Service in Dubai",
     description:
       "Top Whirlpool AC repair & service in Dubai. We are offering fridge, washing machine, dryer, laundry, dishwasher, oven, and maintenance with part warranty",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/whirlpool/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/whirlpool/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -650,14 +650,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer fast repair services for Whirlpool air conditioners, addressing leaks, electrical problems, and malfunctions. Contact us for further details or inquiries!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Whirlpool maintenance helps prevent sudden breakdowns. Whirlpool AC Diagnostics: We offer accurate fault diagnosis to pinpoint system issues, along with comprehensive quotes and eligibility assessments to address your concerns.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -670,7 +670,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

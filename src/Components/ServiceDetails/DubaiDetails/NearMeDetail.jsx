@@ -462,112 +462,112 @@ const NearMeDetail = ({ subtitle, title, reviewsbg }) => {
             <span className="d-block seprator-line mb-3"></span>
 
             <div className="near-me-grid">
-              <a href="/services/air-conditioning-repair/brands/aftron/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/aftron/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Aftron</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/bluestar/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/bluestar/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Bluestar</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/bryant/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/bryant/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Bryant</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/coleman/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/coleman/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Coleman</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/cooline/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/cooline/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Cooline</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/crafft/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/crafft/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Crafft</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/daewoo/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/daewoo/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Daewoo</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/daikin/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/daikin/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Daikin</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/daikool/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/daikool/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Daikool</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/fujitsu/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/fujitsu/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Fujitsu</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/goodman/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/goodman/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Goodman</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/gree/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/gree/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Gree</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/haier/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/haier/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Haier</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/hitachi/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/hitachi/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Hitachi</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/lg/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/lg/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">LG</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/lennox/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/lennox/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Lennox</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/mcquay/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/mcquay/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">MC Quay</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/midea/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/midea/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Midea</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/mitsubishi/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/mitsubishi/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Mitsubishi</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/nikai/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/nikai/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Nikai</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/o-general/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/o-general/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">O General</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/panasonic/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/panasonic/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Panasonic</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/rheem/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/rheem/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Rheem</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/ruud/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/ruud/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Ruud</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/samsung/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/samsung/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Samsung</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/sanyo/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/sanyo/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Sanyo</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/supra/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/supra/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">SKM</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/sub-zero/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/sub-zero/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Subzero</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/super-general/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/super-general/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Super General</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/supra/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/supra/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Supra</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/tcl/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/tcl/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">TCL</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/toshiba/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/toshiba/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Toshiba</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/trane/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/trane/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Trane</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/westpoint/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/westpoint/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Westpoint</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/whirlpool/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/whirlpool/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">Whirlpool</div>
               </a>
-              <a href="/services/air-conditioning-repair/brands/york/" className="brand-near-me-service-box">
+              <a href="/services/air-conditioning/brands/york/" className="brand-near-me-service-box">
                 <div className="brand-near-me-service-title">York</div>
               </a>
 

@@ -463,7 +463,7 @@ const seoData = {
   keywords:
     "Bryant AC Repair in Dubai, Bryant AC Maintenance in Dubai, Bryant AC Fix in Dubai, Bryant AC Service in Dubai, Bryant Air Condition Repair in Dubai, Bryant Air Condition Maintenance in Dubai, Bryant Air Con Repair in Dubai, Bryant Air Con Maintenance in Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/bryant/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/bryant/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -472,7 +472,7 @@ const seoData = {
     title: "Expert Bryant Air Conditioning | Bryant Repair & Services in Dubai",
     description:
       "Trusted Bryant AC Repair in Dubai. Get expert Bryant HVAC, central AC, and FCU A/C maintenance with the best price for cleaning services near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/bryant/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/bryant/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -610,14 +610,14 @@ const servicesOfferedCardsData = {
       description:
         "Professional Bryant AC repair services for homes and businesses. We fix cooling issues, refrigerant leaks, compressor faults, and electrical errors with fast response across Dubai.",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Bryant maintenance helps prevent sudden breakdowns, improves cooling efficiency, and extends system lifespan through extreme Dubai summer heat.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -630,7 +630,7 @@ const servicesOfferedCardsData = {
       description:
         "Deep coil cleaning, filter sanitization, and drain clearing remove built-up dust and bacteria, restoring airflow and clean indoor air.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

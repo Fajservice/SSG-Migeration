@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and Maintenance Servicing in Al Wasl",
   description: "Dial 043300002 for the low cost AC repair & services in Al Wasl, Dubai. We specialize in HVAC and split AC maintenance & fix A/C error near you in Dubai",
   keywords: "ac service in Al Wasl, AC repair in Al Wasl, AC maintenance in Al Wasl, air conditioning service Al Wasl",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-wasl/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-wasl/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and Maintenance Servicing in Al Wasl",
     description: "Dial 043300002 for the low cost AC repair & services in Al Wasl, Dubai. We specialize in HVAC and split AC maintenance & fix A/C error near you in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-wasl/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-wasl/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -828,7 +828,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

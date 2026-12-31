@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "ac repair in dubai hills estate, AC service in dubai hills estate, gree AC maintenance in dubai hills estate, AC repair near me, AC service near me, gree AC repair in dubai hills estate, gree AC service in dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-hills-estate/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-hills-estate/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Best AC Repair and Cleaning Service in Dubai Hills Estate",
     description:
       "Book the best AC repair and service in Dubai Hills Estate. Our experts in central and HVAC maintenance and cleaning, as well as AC servicing",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-hills-estate/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-hills-estate/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -815,7 +815,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

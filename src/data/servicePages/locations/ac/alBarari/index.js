@@ -7,7 +7,7 @@ const seoData = {
   title: "AC Service Al Barari - Chiller FCU AC Repair & Maintenance",
   description: "We are providing AC Service in Al Barari Dubai. We are experts in central, chiller air conditioner repair and maintenance near me Dubai 043300002",
   keywords: "AC Service Al Barari, AC Repair Al Barari, Chiller AC Service Al Barari, FCU AC Repair Al Barari, Air Conditioner Maintenance Al Barari, Central AC Service Al Barari, Air Conditioning Service Al Barari, AC Installation Al Barari, HVAC Service Al Barari",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barari/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-barari/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "AC Service Al Barari - Chiller FCU AC Repair & Maintenance",
     description: "We are providing AC Service in Al Barari Dubai. We are experts in central, chiller air conditioner repair and maintenance near me Dubai 043300002",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barari/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-barari/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

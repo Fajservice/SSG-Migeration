@@ -2,7 +2,7 @@ const seoData = {
   "title": "Get Best AC Repair & Maintenance Services in Arabian Ranches 2",
   "description": "Expert AC repair and service in Arabian Ranches 2, Dubai. We specialize in central, Carrier, and LG air conditioning maintenance and repairs near you",
   "keywords": "AC Repair in Arabian Ranches 2, Air Conditioning Service in Arabian Ranches 2, Air Con Maintenance & AC Installation in Arabian Ranches 2",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/arabian-ranches-2/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/arabian-ranches-2/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Get Best AC Repair & Maintenance Services in Arabian Ranches 2",
     "description": "Expert AC repair and service in Arabian Ranches 2, Dubai. We specialize in central, Carrier, and LG air conditioning maintenance and repairs near you",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/arabian-ranches-2/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/arabian-ranches-2/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public"
   },
   "twitter": {
@@ -731,7 +731,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

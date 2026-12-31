@@ -9,14 +9,14 @@ const seoData = {
   keywords:
     "AC Repair JVC, AC Services Jumeirah Village Circle, AC Maintenance JVC, AC Cleaning Service JVC, Air Conditioner Repair JVC, Central AC Repair JVC, Split AC Repair JVC, Best AC Repair Near Me JVC, AC Technician JVC, Emergency AC Repair JVC",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvc/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/jvc/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
     title: "Best AC Repair and Maintenance Service in JVC, Dubai",
     description:
       "Book top-quality AC cleaning and AC repair service in JVC, Dubai. We provide maintenance solutions for ducted, split, and central AC systems near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvc/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jvc/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
     type: "website",
@@ -956,7 +956,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

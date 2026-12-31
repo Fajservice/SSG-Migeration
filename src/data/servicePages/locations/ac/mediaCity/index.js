@@ -3,14 +3,14 @@ const seoData = {
   title: "Fast AC Cleaning and Affordable AC Repair in Media City, Dubai",
   description: "Fast AC cleaning and AC repair in Media City, Dubai. Keep your system efficient & grow its lifespan with the maintenance service experts at FAJ",
   keywords: "ac services in media city, AC repair in media city, AC maintenance in media city, air conditioning services in media city, air conditioning repair in media city, air conditioning maintenance in media city, AC service dubai, AC repair dubai, AC maintenance dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/media-city/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/media-city/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/media-city/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/media-city/",
         telephone: "+97143300002",
         priceRange: "AED 215 - AED 765",
         address: {
@@ -791,7 +791,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repairs and Services in Burj Khalifa Lake & Downtown",
   description: "Get the Best AC Repair in Burj Khalifa Lake Dubai - FAJ experts here for help your Central HVAC, Split Chiller FCU Aircon Servicing & Maintenance Dubai",
   keywords: "AC Service in Burj Khalifa Lake, AC Repair in Burj Khalifa Lake, Air Conditioning Service in Burj Khalifa Lake, Air Con Fixing in Burj Khalifa Lake, Central HVAC Service in Burj Khalifa Lake, Split Chiller FCU Air Condition Repair in Burj Khalifa Lake",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/burj-khalifa-lake/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/burj-khalifa-lake/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repairs and Services in Burj Khalifa Lake & Downtown",
     description: "Get the Best AC Repair in Burj Khalifa Lake Dubai - FAJ experts here for help your Central HVAC, Split Chiller FCU Aircon Servicing & Maintenance Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/burj-khalifa-lake/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/burj-khalifa-lake/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -3,14 +3,14 @@ const seoData = {
   title: "Best AC Repair and Cleaning Services in Umm Ramool, Dubai",
   description: "Book the best AC repair and cleaning services in Umm Ramool. We specialise in the maintenance of central air conditioning and compressor gas refills",
   keywords: "AC Services in Umm Ramool, AC Repair in Umm Ramool, AC Maintenance in Umm Ramool, Air Conditioning Services in Umm Ramool, Air Conditioner Repair in Umm Ramool, Air Conditioner Maintenance in Umm Ramool",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/umm-ramool/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/umm-ramool/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/umm-ramool/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/umm-ramool/",
         telephone: "+97143300002",
         priceRange: "AED 215 - AED 765",
         address: {
@@ -791,7 +791,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

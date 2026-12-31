@@ -31,7 +31,7 @@ const seoData = {
     { name: "Home", url: "https://www.fajservices.ae/" },
     { name: "Services", url: "https://www.fajservices.ae/services/" },
     {
-      name: "Air Conditioning Repair",
+      name: "Air Conditioning",
       url: "https://www.fajservices.ae/services/air-conditioning/",
     },
   ],

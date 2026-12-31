@@ -416,7 +416,7 @@ const seoData = {
   keywords:
     "Coleman AC Repair in Dubai, Coleman Air Conditioner Maintenance, Coleman AC Service, Coleman AC Fix, Coleman Air Condition Repair, Coleman Air Condition Maintenance, Coleman AC Service in Dubai, Coleman Air Conditioner Repair in Dubai, Coleman Air Conditioner Service in Dubai, Coleman AC Repair Dubai, Coleman AC Service Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/coleman/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/coleman/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -425,7 +425,7 @@ const seoData = {
     title: "The #1 Coleman Air Conditioning Cleaning & Maintenance Services",
     description:
       "Enjoy top-notch residential and commercial Coleman AC repair service. We specialise in HVAC and central Coleman AC maintenance near you in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/coleman/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/coleman/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -563,14 +563,14 @@ const servicesOfferedCardsData = {
       description:
         "Professional Coleman AC repair services for homes and businesses. We fix cooling issues, refrigerant leaks, compressor faults, and electrical errors with fast response across Dubai.",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Coleman maintenance helps prevent sudden breakdowns, improves cooling efficiency, and extends system lifespan through extreme Dubai summer heat.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -583,7 +583,7 @@ const servicesOfferedCardsData = {
       description:
         "Deep coil cleaning, filter sanitization, and drain clearing remove built-up dust and bacteria, restoring airflow and clean indoor air.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

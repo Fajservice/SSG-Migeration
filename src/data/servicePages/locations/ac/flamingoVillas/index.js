@@ -7,7 +7,7 @@ const seoData = {
   title: "Best Central AC Cleaning Service and Repair in Al Flamingo Villas",
   description: "Contact 043300002 for Expert AC repair and services in Flamingo Villas, Dubai. We specialise in central and split air conditioning maintenance nearby",
   keywords: "AC Repair in Flamingo Villas, Air Conditioning Service in Flamingo Villas, Air Con Maintenance & AC Installation in Flamingo Villas",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/flamingo-villas/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/flamingo-villas/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best Central AC Cleaning Service and Repair in Al Flamingo Villas",
     description: "Contact 043300002 for Expert AC repair and services in Flamingo Villas, Dubai. We specialise in central and split air conditioning maintenance nearby",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/flamingo-villas/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/flamingo-villas/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -850,7 +850,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

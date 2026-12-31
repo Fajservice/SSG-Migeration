@@ -7,7 +7,7 @@ const seoData = {
   title: "Top Air Conditioning Repair & Service in The Ritz Carlton DIFC",
   description: "Top AC repair and service in The Ritz Carlton DIFC, Dubai. We specialise in HVAC repairs and central A/C maintenance. Contact us today at 04-3300002",
   keywords: "AC Repair The Ritz-Carlton DIFC, AC Service Ritz Carlton DIFC, Air Conditioning Repair DIFC, Luxury AC Maintenance Dubai DIFC",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-ritz-carlton-difc/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-ritz-carlton-difc/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Top Air Conditioning Repair & Service in The Ritz Carlton DIFC",
     description: "Top AC repair and service in The Ritz Carlton DIFC, Dubai. We specialise in HVAC repairs and central A/C maintenance. Contact us today at 04-3300002",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-ritz-carlton-difc/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-ritz-carlton-difc/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

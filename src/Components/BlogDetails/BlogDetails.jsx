@@ -17,6 +17,20 @@ const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 const supabase = supabaseUrl && supabaseKey ? createClient(supabaseUrl, supabaseKey) : null;
 
 const getImageSrc = (imgPath) => getCloudflareImageUrl(imgPath, "desktop");
+const getAcNavigationHref = (href) => {
+  try {
+    const url = new URL(href.trim(), "https://www.fajservices.ae");
+    if (
+      ["www.fajservices.ae", "fajservices.ae"].includes(url.hostname) &&
+      /^\/services\/air-conditioning(?:-repair)?(?:\/|$)/.test(url.pathname)
+    ) {
+      return url.pathname + url.search + url.hash;
+    }
+  } catch {
+    // Leave other links unchanged when their value is not a valid URL.
+  }
+  return href;
+};
 const FacebookIcon = ({ size = 14, color = "currentColor" }) => (
   <svg width={size} height={size} viewBox="0 0 320 512" fill={color}>
     <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" />
@@ -204,9 +218,9 @@ const BlogDetails = ({ blogPost, allPosts }) => {
             let finalUrl = linkUrl;
             if (linkUrl.startsWith('http://')) finalUrl = linkUrl.replace('http://', 'https://');
             else if (linkUrl.startsWith('www.')) finalUrl = 'https://' + linkUrl;
-            parts.push(<a key={`link-${key++}`} href={finalUrl} target="_blank" rel="noopener noreferrer">{linkText}</a>);
+            parts.push(<a key={`link-${key++}`} href={getAcNavigationHref(finalUrl)} target="_blank" rel="noopener noreferrer">{linkText}</a>);
           } else if (isAbsolutePath) {
-            parts.push(<a key={`link-${key++}`} href={`https://www.fajservices.ae${linkUrl}`} target="_blank" rel="noopener noreferrer">{linkText}</a>);
+            parts.push(<a key={`link-${key++}`} href={getAcNavigationHref(`https://www.fajservices.ae${linkUrl}`)} target="_blank" rel="noopener noreferrer">{linkText}</a>);
           } else {
             parts.push(<Link key={`router-link-${key++}`} href={linkUrl} prefetch={false}>{linkText}</Link>);
           }
@@ -245,10 +259,10 @@ const BlogDetails = ({ blogPost, allPosts }) => {
             const key = `mixed-link-${index}-${partIndex}`;
             if (/^(?:https?:\/\/|www\.)/.test(linkData.url)) {
               const href = linkData.url.replace(/^http:\/\//, 'https://').replace(/^www\./, 'https://www.');
-              return <a key={key} href={href} target="_blank" rel="noopener noreferrer">{label}</a>;
+              return <a key={key} href={getAcNavigationHref(href)} target="_blank" rel="noopener noreferrer">{label}</a>;
             }
             if (linkData.url.startsWith('/')) {
-              return <a key={key} href={`https://www.fajservices.ae${linkData.url}`} target="_blank" rel="noopener noreferrer">{label}</a>;
+              return <a key={key} href={getAcNavigationHref(`https://www.fajservices.ae${linkData.url}`)} target="_blank" rel="noopener noreferrer">{label}</a>;
             }
             return <Link key={key} href={linkData.url} prefetch={false}>{label}</Link>;
           });

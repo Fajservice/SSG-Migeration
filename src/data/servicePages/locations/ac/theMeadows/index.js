@@ -2,7 +2,7 @@ const seoData = {
   "title": "Top AC Repair Service and Maintenance in The Meadows, Dubai",
   "description": "Best AC repair services in The Meadows. Book now at 043300002 for ceiling and HVAC air conditioning maintenance, and to fix water leakage problems",
   "keywords": "AC Repair in The Meadows, Air Conditioning Service in The Meadows, Air Con Maintenance & AC Installation in The Meadows",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-meadows/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-meadows/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Top AC Repair Service and Maintenance in The Meadows, Dubai",
     "description": "Best AC repair services in The Meadows. Book now at 043300002 for ceiling and HVAC air conditioning maintenance, and to fix water leakage problems",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-meadows/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-meadows/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public"
   },
   "twitter": {
@@ -731,7 +731,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -65,7 +65,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
       "image": [
         "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/FajLogo1/public"
       ],
-      "url": "https://www.fajservices.ae/services/air-conditioning-repair/brands/bryant/",
+      "url": "https://www.fajservices.ae/services/air-conditioning/brands/bryant/",
       "telephone": "+971 4 330 0002",
       "aggregateRating": {
         "@type": "AggregateRating",
@@ -161,7 +161,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
     },
     {
       "@type": "FAQPage",
-      "@id": "https://www.fajservices.ae/services/air-conditioning-repair/brands/bryant/#faq",
+      "@id": "https://www.fajservices.ae/services/air-conditioning/brands/bryant/#faq",
       "mainEntity": [{
         "@type": "Question",
         "name": "How to read Bryant AC model numbers?",
@@ -236,7 +236,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
     },
    {
   "@type": "BreadcrumbList",
-  "@id": "https://www.fajservices.ae/services/air-conditioning-repair/brands/bryant/#breadcrumb",
+  "@id": "https://www.fajservices.ae/services/air-conditioning/brands/bryant/#breadcrumb",
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -260,13 +260,13 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
       "@type": "ListItem",
       "position": 4,
       "name": "Brands",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/brands/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/brands/"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Bryant",
-      "item": "https://www.fajservices.ae/services/air-conditioning-repair/brands/bryant/"
+      "item": "https://www.fajservices.ae/services/air-conditioning/brands/bryant/"
     }
   ]
 }
@@ -352,7 +352,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left" style={{ fontSize: "24px" }}>Bryant AC Maintenance and Servicing</h2>
 
                 <p className="mb-2">
-                  In Dubai, choosing skilled technicians for Bryant <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC repair</a> is essential to keep your space comfortable year-round.
+                  In Dubai, choosing skilled technicians for Bryant <a href="/services/air-conditioning/ac-service/">AC repair</a> is essential to keep your space comfortable year-round.
                   <br />Our dedicated team excels in servicing Bryant AC systems, prioritizing efficiency to ensure you enjoy the perfect climate control, no matter the season!
                 </p>
 
@@ -678,7 +678,7 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
             <h3 className="cs_fs_24 text-align-left">We specialise in Bryant AC services for the following types</h3>
             <div className="row">
               <div className="col-12">
-                <p className="mb-0"> <strong>  Bryant Split Air Conditioner Service: </strong> FAJ is a reputable provider of Bryant air conditioning cleaning services and maintenance in Dubai. Our team of skilled technicians specializes in Bryant VRF central air conditioning units, ensuring they operate at optimal levels. Whether you require routine <a href="https://www.fajservices.ae/services/air-conditioning/ac-service/">AC maintenance</a> or immediate repairs, we are committed to delivering tailored services that prioritize your comfort.</p>
+                <p className="mb-0"> <strong>  Bryant Split Air Conditioner Service: </strong> FAJ is a reputable provider of Bryant air conditioning cleaning services and maintenance in Dubai. Our team of skilled technicians specializes in Bryant VRF central air conditioning units, ensuring they operate at optimal levels. Whether you require routine <a href="/services/air-conditioning/ac-service/">AC maintenance</a> or immediate repairs, we are committed to delivering tailored services that prioritize your comfort.</p>
                 <p className="mb-0"> <strong>  Bryant Central Air Conditioner Repair and Service: </strong> FAJ is a leading service provider for Bryant air conditioner repair and maintenance in Dubai. Committed to excellence, the company meets the diverse needs of its clients through routine maintenance and urgent repairs. With skilled technicians and a focus on high-quality service, FAJ ensures customer satisfaction while enhancing the performance and longevity of Bryant systems.</p>
                 <p className="mb-0"> <strong>  Bryant AC Service and Repair: </strong> At Bryant AC Service, we’re dedicated to providing you with peace of mind through our skilled team of experienced technicians. At FAJ, we focus on delivering efficient and reliable maintenance, repair, and installation services for Bryant AC systems. You can count on our knowledgeable team to keep your Bryant HVAC system running smoothly, ensuring your comfort all year round!</p>
                 <p className="mb-0"> <strong>  Bryant Inverter Air Conditioner Maintenance: </strong> Trust on our dedicated team to quickly address and resolve any issues with your Bryant air conditioner maintenance, ensuring it is restored to optimal performance without delay!</p>
@@ -689,43 +689,43 @@ const BryantAcRepair = ({ subtitle, title, reviewsbg }) => {
                 <p className="mb-0"> <strong>  Bryant Wall-Mounted Air Conditioner Service and Repair: </strong> In Dubai, UAE, where extreme heat is prevalent, maintaining a relaxing indoor climate is essential. Our Bryant package unit AC repair and maintenance, cleaning services assure optimal unit performance, helping you stay cool and comfortable even in high temperatures.</p>
 
                 <p>
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barsha/">Al Barsha</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali/">Jebel Ali</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-free-zone/">JAFZA</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-free-zone/">Jebel Ali Free Zone</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/palm-jumeirah/">Palm Jumeirah</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-hills-estate/">Dubai Hills Estate</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/damac-hills/">Damac Hills</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barari/">Al Barari</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-barsha-south/">Al Barsha South</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-safa/">Al Safa</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/arabian-ranches/">Arabian Ranches</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-silicon-oasis/">Dubai Silicon Oasis</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dip/">Dubai Investments Park</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dip/">DIP</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-production-city/">Dubai Production City</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/impz/">IMPZ</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-sport-city/">Dubai Sports City</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-studio-city/">Dubai Studio City</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jbr/">JBR</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-beach-residence/">Jumeirah Beach Residence</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jlt/">JLT</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jlt/">Jumeirah Lake Towers</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvc/">JVC</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvc/">Jumeirah Village Circle</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvt/">JVT</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvt/">Jumeirah Village Triangle</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-village/">Jebel Ali Village</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah/">Jumeirah</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-golf-estates/">Jumeirah Golf Estates</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-meadows/">Meadows</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/motor-city/">Motor City</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/town-square/">Town Square</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/emirates-hills/">Emirates Hills</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/al-barsha/">Al Barsha</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jebel-ali/">Jebel Ali</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jebel-ali-free-zone/">JAFZA</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jebel-ali-free-zone/">Jebel Ali Free Zone</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/palm-jumeirah/">Palm Jumeirah</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/dubai-hills-estate/">Dubai Hills Estate</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/damac-hills/">Damac Hills</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/al-barari/">Al Barari</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/al-barsha-south/">Al Barsha South</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/al-safa/">Al Safa</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/arabian-ranches/">Arabian Ranches</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/dubai-silicon-oasis/">Dubai Silicon Oasis</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/dip/">Dubai Investments Park</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/dip/">DIP</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/dubai-production-city/">Dubai Production City</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/impz/">IMPZ</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/dubai-sport-city/">Dubai Sports City</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/dubai-studio-city/">Dubai Studio City</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jbr/">JBR</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jumeirah-beach-residence/">Jumeirah Beach Residence</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jlt/">JLT</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jlt/">Jumeirah Lake Towers</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jvc/">JVC</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jvc/">Jumeirah Village Circle</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jvt/">JVT</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jvt/">Jumeirah Village Triangle</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jebel-ali-village/">Jebel Ali Village</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jumeirah/">Jumeirah</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/jumeirah-golf-estates/">Jumeirah Golf Estates</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/the-meadows/">Meadows</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/motor-city/">Motor City</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/town-square/">Town Square</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/emirates-hills/">Emirates Hills</a> &nbsp;|&nbsp;
                   Townhouses &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/umm-suqeim/">Umm Suqeim</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/ras-al-khor-industrial-area/">Ras Al Khor</a> &nbsp;|&nbsp;
-                  <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/deira/">Deira</a>
+                  <a href="/services/air-conditioning/coverage-area/umm-suqeim/">Umm Suqeim</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/ras-al-khor-industrial-area/">Ras Al Khor</a> &nbsp;|&nbsp;
+                  <a href="/services/air-conditioning/coverage-area/deira/">Deira</a>
                 </p>
               </div>
 

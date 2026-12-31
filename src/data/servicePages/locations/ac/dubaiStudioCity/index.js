@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and Maintenance Service in Dubai Studio City",
   description: "Do you need AC repair and services in Dubai Studio City? Call 043300002 for central, ceiling, and FCU air conditioner cleaning & maintenance near you",
   keywords: "AC Repair in Dubai Studio City, Air Conditioning Service in Dubai Studio City, Air Con Maintenance & AC Installation in Dubai Studio City",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-studio-city/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-studio-city/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and Maintenance Service in Dubai Studio City",
     description: "Do you need AC repair and services in Dubai Studio City? Call 043300002 for central, ceiling, and FCU air conditioner cleaning & maintenance near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-studio-city/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-studio-city/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -747,7 +747,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -7,7 +7,7 @@ const seoData = {
   title: "Ac Repair In Al Jafza - Air Conditioner Maintenance Service",
   description: "Finding exemplary Central & Split AC Repair in Jafza Dubai can be difficult, however. But that&apos;s why We&apos;re here to help with aircon cleaning service",
   keywords: "AC Repair in Jafza, Air Conditioner Maintenance in Jafza, Air Conditioning Fix in JAZA, AMC Service in Jebel Ali Free Zone Dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jafza/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jafza/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Ac Repair In Al Jafza - Air Conditioner Maintenance Service",
     description: "Finding exemplary Central & Split AC Repair in Jafza Dubai can be difficult, however. But that&apos;s why We&apos;re here to help with aircon cleaning service",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jafza/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jafza/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

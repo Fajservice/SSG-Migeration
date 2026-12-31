@@ -684,7 +684,7 @@ const KenmoreAppliancesServiceDetail = ({ subtitle, title, reviewsbg }) => {
                                     <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/town-square/">Town Square</a>
                                     <span>&nbsp;|&nbsp;</span>
 
-                                    <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/emirates-hills/">Emirates Hills</a>
+                                    <a href="/services/air-conditioning/coverage-area/emirates-hills/">Emirates Hills</a>
                                     <span>&nbsp;|&nbsp;</span>
 
                                     <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/umm-suqeim/">Umm Suqeim</a>

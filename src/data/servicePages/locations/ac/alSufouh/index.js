@@ -7,7 +7,7 @@ const seoData = {
   title: "AC Service & AC Repair Near Me in Al Sufouh | Expert Technicians",
   description: "Best AC cleaning service in Al Sufouh, Dubai. We are experts in central & split air conditioning repairs & maintenance. Also AC compressor & motor fix",
   keywords: "AC Repair in Al Sufouh, Air Conditioning Service in Al Sufouh, Air Con Maintenance & AC Installation in Al Sufouh",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-sufouh/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-sufouh/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "AC Service & AC Repair Near Me in Al Sufouh | Expert Technicians",
     description: "Best AC cleaning service in Al Sufouh, Dubai. We are experts in central & split air conditioning repairs & maintenance. Also AC compressor & motor fix",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-sufouh/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-sufouh/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -830,7 +830,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

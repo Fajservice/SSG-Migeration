@@ -10,7 +10,7 @@ const seoData = {
   robots:
     "index, follow",
   url:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/",
   image:
     "https://imagedelivery.net/diswasherrr/public",
 };
@@ -620,151 +620,151 @@ const brandsDirectoryData = {
       name: "Daikin AC",
       description:
         'Daikin, a Japanese manufacturer, claims to be "the world\'s number one air conditioning company." Founded in 1924, it has developed a strong internationalization strategy focused on quality, innovation, and effective commercialization. We work with Daikin air conditioning products.',
-      href: "/services/air-conditioning-repair/brands/daikin/",
+      href: "/services/air-conditioning/brands/daikin/",
     },
     {
       name: "Gree AC",
       description:
         "Gree Electric Appliances, Inc., founded in 1991 in Zhuhai, is a key player in the global air conditioning market. Starting with air conditioners, Gree has expanded its product lines to include various home appliances and became China's largest air conditioner manufacturer.",
-      href: "/services/air-conditioning-repair/brands/gree/",
+      href: "/services/air-conditioning/brands/gree/",
     },
     {
       name: "O General AC",
       description:
         "O General AC, a brand of Fujitsu General, is renowned for its Japanese engineering and high-quality air conditioner solutions.",
-      href: "/services/air-conditioning-repair/brands/o-general/",
+      href: "/services/air-conditioning/brands/o-general/",
     },
     {
       name: "Mitsubishi AC",
       description:
         "Founded in 1954, Mitsubishi Air Conditioning has been producing air conditioning systems for nearly 70 years and is renowned for its reliability and energy efficiency.",
-      href: "/services/air-conditioning-repair/brands/mitsubishi/",
+      href: "/services/air-conditioning/brands/mitsubishi/",
     },
     {
       name: "Samsung AC",
       description:
         "Samsung AC is a globally recognized name, known for pushing boundaries. Since 1969, they have continued to shape and lead innovations in air conditioning technology.",
-      href: "/services/air-conditioning-repair/brands/samsung/",
+      href: "/services/air-conditioning/brands/samsung/",
     },
     {
       name: "York AC",
       description:
         "YORK® has been an industry leader since our founding in 1874.",
-      href: "/services/air-conditioning-repair/brands/york/",
+      href: "/services/air-conditioning/brands/york/",
     },
     {
       name: "LG AC",
       description:
         "LG began its air conditioning business in 1968 with the launch of its first unit.",
-      href: "/services/air-conditioning-repair/brands/lg/",
+      href: "/services/air-conditioning/brands/lg/",
     },
     {
       name: "Trane AC",
       description:
         "Trane developed its first air conditioning unit in 1931.",
-      href: "/services/air-conditioning-repair/brands/trane/",
+      href: "/services/air-conditioning/brands/trane/",
     },
     {
       name: "Rheem AC",
       description:
         "Rheem AC was founded in 1925 in California, initially making steel drums. It rapidly transitioned to manufacturing water heaters and, in the 1940s and 1950s, expanded into furnaces, split, and central air conditioning systems to meet the growing demand for home comfort. Today, Rheem is a leading global HVAC provider known for its innovation and diverse heating and cooling solutions.",
-      href: "/services/air-conditioning-repair/brands/rheem/",
+      href: "/services/air-conditioning/brands/rheem/",
     },
     {
       name: "SKM AC",
-      href: "/services/air-conditioning-repair/brands/skm/",
+      href: "/services/air-conditioning/brands/skm/",
     },
     {
       name: "York AC",
-      href: "/services/air-conditioning-repair/brands/york/",
+      href: "/services/air-conditioning/brands/york/",
     },
     {
       name: "Lennox AC",
-      href: "/services/air-conditioning-repair/brands/lennox/",
+      href: "/services/air-conditioning/brands/lennox/",
     },
     {
       name: "Aftron AC",
-      href: "/services/air-conditioning-repair/brands/aftron/",
+      href: "/services/air-conditioning/brands/aftron/",
     },
     {
       name: "Bryant AC",
-      href: "/services/air-conditioning-repair/brands/bryant/",
+      href: "/services/air-conditioning/brands/bryant/",
     },
     {
       name: "Blue Star AC",
-      href: "/services/air-conditioning-repair/brands/blue-star/",
+      href: "/services/air-conditioning/brands/blue-star/",
     },
     {
       name: "Toshiba AC",
-      href: "/services/air-conditioning-repair/brands/toshiba/",
+      href: "/services/air-conditioning/brands/toshiba/",
     },
     {
       name: "Supra AC",
-      href: "/services/air-conditioning-repair/brands/supra/",
+      href: "/services/air-conditioning/brands/supra/",
     },
     {
       name: "Super General AC",
-      href: "/services/air-conditioning-repair/brands/super-general/",
+      href: "/services/air-conditioning/brands/super-general/",
     },
     {
       name: "Hitachi AC",
-      href: "/services/air-conditioning-repair/brands/hitachi/",
+      href: "/services/air-conditioning/brands/hitachi/",
     },
     {
       name: "Whirlpool AC",
-      href: "/services/air-conditioning-repair/brands/whirlpool/",
+      href: "/services/air-conditioning/brands/whirlpool/",
     },
     {
       name: "Daewoo AC",
-      href: "/services/air-conditioning-repair/brands/daewoo/",
+      href: "/services/air-conditioning/brands/daewoo/",
     },
     {
       name: "Coleman AC",
-      href: "/services/air-conditioning-repair/brands/coleman/",
+      href: "/services/air-conditioning/brands/coleman/",
     },
     {
       name: "Cooline AC",
-      href: "/services/air-conditioning-repair/brands/cooline/",
+      href: "/services/air-conditioning/brands/cooline/",
     },
     {
       name: "Crafft AC",
-      href: "/services/air-conditioning-repair/brands/crafft/",
+      href: "/services/air-conditioning/brands/crafft/",
     },
     {
       name: "Daikool AC",
-      href: "/services/air-conditioning-repair/brands/daikool/",
+      href: "/services/air-conditioning/brands/daikool/",
     },
     {
       name: "Fujitsu AC",
-      href: "/services/air-conditioning-repair/brands/fujitsu/",
+      href: "/services/air-conditioning/brands/fujitsu/",
     },
     {
       name: "Goodman AC",
-      href: "/services/air-conditioning-repair/brands/goodman/",
+      href: "/services/air-conditioning/brands/goodman/",
     },
     {
       name: "Haier AC",
-      href: "/services/air-conditioning-repair/brands/haier/",
+      href: "/services/air-conditioning/brands/haier/",
     },
     {
       name: "McQuay AC",
-      href: "/services/air-conditioning-repair/brands/mcquay/",
+      href: "/services/air-conditioning/brands/mcquay/",
     },
     {
       name: "Midea AC",
-      href: "/services/air-conditioning-repair/brands/midea/",
+      href: "/services/air-conditioning/brands/midea/",
     },
     {
       name: "Panasonic AC",
-      href: "/services/air-conditioning-repair/brands/panasonic/",
+      href: "/services/air-conditioning/brands/panasonic/",
     },
     {
       name: "Ruud AC",
-      href: "/services/air-conditioning-repair/brands/ruud/",
+      href: "/services/air-conditioning/brands/ruud/",
     },
     {
       name: "West Point AC",
-      href: "/services/air-conditioning-repair/brands/westpoint/",
+      href: "/services/air-conditioning/brands/westpoint/",
     },
   ],
 };

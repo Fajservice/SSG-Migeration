@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Cleaning Service and AC Repair Near Me Deira, Dubai",
   description: "Book the Best AC cleaning service in Deira, Dubai. Contact us for central and split air conditioner repair, maintenance, and AC leakage inspection nearby",
   keywords: "ac services in deira, AC repair in deira, AC maintenance in deira, AC service near me, AC repair near me, AC maintenance near me, air conditioning services in deira, air conditioning repair in deira, air conditioning maintenance in deira, aircon service in deira, aircon repair in deira, aircon maintenance in deira",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/deira/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/deira/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Cleaning Service and AC Repair Near Me Deira, Dubai",
     description: "Book the Best AC cleaning service in Deira, Dubai. Contact us for central and split air conditioner repair, maintenance, and AC leakage inspection nearby",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/deira/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/deira/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

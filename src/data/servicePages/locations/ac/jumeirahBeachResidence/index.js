@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Maintenance & Repair in Jumeirah Beach Residence Near",
   description: "Book expert AC maintenance and repair in Jumeirah Beach Residence, Dubai. We offer central and chiller FCU AC (air conditioning) services near you",
   keywords: "AC Repair in Jumeirah Beach Residence, Air Conditioning Service in Jumeirah Beach Residence, Air Con Maintenance & AC Installation in JBR",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-beach-residence/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-beach-residence/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Maintenance & Repair in Jumeirah Beach Residence Near",
     description: "Book expert AC maintenance and repair in Jumeirah Beach Residence, Dubai. We offer central and chiller FCU AC (air conditioning) services near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-beach-residence/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-beach-residence/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -850,7 +850,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -3,14 +3,14 @@ const seoData = {
   title: "Best AC Repair and AC Cleaning Service in Remraam 2, Dubai",
   description: "Fast and expert AC repair and services in Remraam 2, Dubai. Call FAJ for HVAC, maintenance, or central air conditioning servicing in your area, Dubai",
   keywords: "AC Services In Remraam 2, Air Condition Repairs Near Me, AC Repair Dubai, AC Service Dubai, Air Conditioning Service Dubai, Air Conditioner Repair Dubai, Air Conditioning Repair Dubai, AC Maintenance Dubai, AC Installation Dubai, Central Air Conditioner Repair Dubai, HVAC Services Dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/remraam-2/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/remraam-2/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/remraam-2/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/remraam-2/",
         telephone: "+97143300002",
         priceRange: "AED 215 - AED 765",
         address: {
@@ -791,7 +791,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

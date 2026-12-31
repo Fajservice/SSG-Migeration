@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "AC Services In The Views, AC Maintenance In The Views, AC Repair In The Views, Air Conditioner Service In The Views, Air Conditioning Service In The Views, Chiller Service In The Views, Chiller Repair In The Views, HVAC Service In The Views, HVAC Repair In The Views",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-views/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-views/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Best AC Repair and Maintenance Services in The Views, Dubai",
     description:
       "Get affordable AC repair and services in The Views, Dubai. Call FAJ at 043300002 for the best central air conditioner cleaning and maintenance near me",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-views/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-views/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -815,7 +815,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

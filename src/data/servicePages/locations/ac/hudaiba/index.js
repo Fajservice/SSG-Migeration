@@ -7,7 +7,7 @@ const seoData = {
   title: "Expert AC Maintenance and Repair Services in Al Hudaiba, Dubai",
   description: "Fast AC maintenance and repair in Al Hudaiba, Dubai. Keep your system efficient & grow its lifespan with the service experts at FAJ Air Conditioning",
   keywords: "ac service in hudaiba, AC repair in hudaiba, AC maintenance in hudaiba, AC cleaning in hudaiba, AC installation in hudaiba, AC technician in hudaiba, AC servicing in hudaiba, air conditioning service in hudaiba, air conditioning repair in hudaiba, air conditioning maintenance in hudaiba",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/hudaiba/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/hudaiba/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Expert AC Maintenance and Repair Services in Al Hudaiba, Dubai",
     description: "Fast AC maintenance and repair in Al Hudaiba, Dubai. Keep your system efficient & grow its lifespan with the service experts at FAJ Air Conditioning",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/hudaiba/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/hudaiba/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

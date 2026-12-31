@@ -7,7 +7,7 @@ const seoData = {
   title: "Top AC Repair and AC Maintenance Service in Oud Metha, Dubai",
   description: "Fast AC repair and AC cleaning in Oud Metha, Dubai. Keep your system efficient & grow its lifespan with the maintenance service experts at FAJ",
   keywords: "AC Repair in Oud Metha, AC Service Oud Metha, Air Conditioner Maintenance Oud Metha, AC Fixing Oud Metha, Split AC Repair Oud Metha Dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/oud-metha/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/oud-metha/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Top AC Repair and AC Maintenance Service in Oud Metha, Dubai",
     description: "Fast AC repair and AC cleaning in Oud Metha, Dubai. Keep your system efficient & grow its lifespan with the maintenance service experts at FAJ",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/oud-metha/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/oud-metha/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

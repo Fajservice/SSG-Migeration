@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "AC Services In Al Karama, AC Maintenance, AC Repair, Air Conditioner Service, Air Conditioner Repair, Air Conditioner Maintenance, Central AC Service, Split AC Service, Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-karama/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-karama/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Emergency AC Repair and Service in Al Karama | Aircon Fixing",
     description:
       "Best AC repair and service in Al Karama. We also offer AC compressor replacement, AC motor changing, and AC gas refill, with AC spare parts warranty",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-karama/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-karama/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
   },
@@ -899,7 +899,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

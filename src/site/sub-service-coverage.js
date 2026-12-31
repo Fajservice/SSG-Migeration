@@ -18,9 +18,9 @@ function routeItems(prefix, { areas = false, excludeSage = false } = {}) {
     });
 }
 
-const acAreas = routeItems("/services/air-conditioning-repair/coverage-area/", { areas: true });
+const acAreas = routeItems("/services/air-conditioning/coverage-area/", { areas: true });
 const applianceAreas = routeItems("/services/home-appliances-repair/coverage-area/", { areas: true });
-const acBrands = routeItems("/services/air-conditioning-repair/brands/");
+const acBrands = routeItems("/services/air-conditioning/brands/");
 const applianceBrands = routeItems("/services/home-appliances-repair/brands/", { excludeSage: true });
 const coffeeBrands = [
   ...routeItems("/services/coffee-machine/brands/"),

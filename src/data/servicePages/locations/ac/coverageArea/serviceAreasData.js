@@ -3,63 +3,63 @@ import { acCoverageLocations106 } from "../../../acCoverageLocations106";
 const popularAreas = [
   {
     name: "Dubai Marina",
-    href: "/services/air-conditioning-repair/coverage-area/dubai-marina/",
+    href: "/services/air-conditioning/coverage-area/dubai-marina/",
   },
   {
     name: "JBR (Jumeirah Beach Residence)",
-    href: "/services/air-conditioning-repair/coverage-area/jbr/",
+    href: "/services/air-conditioning/coverage-area/jbr/",
   },
   {
     name: "The Meadows",
-    href: "/services/air-conditioning-repair/coverage-area/the-meadows/",
+    href: "/services/air-conditioning/coverage-area/the-meadows/",
   },
   {
     name: "Downtown Dubai",
-    href: "/services/air-conditioning-repair/coverage-area/downtown/",
+    href: "/services/air-conditioning/coverage-area/downtown/",
   },
   {
     name: "Business Bay",
-    href: "/services/air-conditioning-repair/coverage-area/business-bay/",
+    href: "/services/air-conditioning/coverage-area/business-bay/",
   },
   {
     name: "Arabian Ranches",
-    href: "/services/air-conditioning-repair/coverage-area/arabian-ranches/",
+    href: "/services/air-conditioning/coverage-area/arabian-ranches/",
   },
   {
     name: "Motor City",
-    href: "/services/air-conditioning-repair/coverage-area/motor-city/",
+    href: "/services/air-conditioning/coverage-area/motor-city/",
   },
   {
     name: "The Springs",
-    href: "/services/air-conditioning-repair/coverage-area/the-springs/",
+    href: "/services/air-conditioning/coverage-area/the-springs/",
   },
   {
     name: "JLT (Jumeirah Lake Towers)",
-    href: "/services/air-conditioning-repair/coverage-area/jlt/",
+    href: "/services/air-conditioning/coverage-area/jlt/",
   },
   {
     name: "Dubai Hills Estate",
-    href: "/services/air-conditioning-repair/coverage-area/dubai-hills-estate/",
+    href: "/services/air-conditioning/coverage-area/dubai-hills-estate/",
   },
   {
     name: "Palm Jumeirah",
-    href: "/services/air-conditioning-repair/coverage-area/palm-jumeirah/",
+    href: "/services/air-conditioning/coverage-area/palm-jumeirah/",
   },
   {
     name: "Silicon Oasis",
-    href: "/services/air-conditioning-repair/coverage-area/dubai-silicon-oasis/",
+    href: "/services/air-conditioning/coverage-area/dubai-silicon-oasis/",
   },
   {
     name: "JVC (Jumeirah Village Circle)",
-    href: "/services/air-conditioning-repair/coverage-area/jvc/",
+    href: "/services/air-conditioning/coverage-area/jvc/",
   },
   {
     name: "Discovery Gardens",
-    href: "/services/air-conditioning-repair/coverage-area/discovery-gardens/",
+    href: "/services/air-conditioning/coverage-area/discovery-gardens/",
   },
   {
     name: "Sports City",
-    href: "/services/air-conditioning-repair/coverage-area/dubai-sport-city/",
+    href: "/services/air-conditioning/coverage-area/dubai-sport-city/",
   },
 ];
 

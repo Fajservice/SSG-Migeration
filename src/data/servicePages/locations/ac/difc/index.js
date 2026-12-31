@@ -7,7 +7,7 @@ const seoData = {
   title: "Fast AC Repair and AC Maintenance & Servicing in DIFC, Dubai",
   description: "Contact us at 0433 00002 for the best AC service in DIFC. Our team is an expert in chiller FCU, central HVAC maintenance & repair, AC servicing in Dubai",
   keywords: "ac services in difc, AC repair in difc, AC maintenance in difc, AC service in difc, AC repair near me, AC maintenance near me, AC service near me, AC repair company in difc, AC maintenance company in difc, AC service company in difc",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/difc/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/difc/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Fast AC Repair and AC Maintenance & Servicing in DIFC, Dubai",
     description: "Contact us at 0433 00002 for the best AC service in DIFC. Our team is an expert in chiller FCU, central HVAC maintenance & repair, AC servicing in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/difc/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/difc/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

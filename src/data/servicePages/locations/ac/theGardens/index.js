@@ -2,7 +2,7 @@ const seoData = {
   "title": "Best AC Cleaning Service and FCU AC Repair in The Gardens",
   "description": "Reliable AC service and repair in The Gardens, Dubai. Keep your system efficient and extend its lifespan with FAJ Air Conditioning maintenance experts",
   "keywords": "ac service in the gardens, AC repair in the gardens, AC maintenance in the gardens, AC cleaning in the gardens, AC installation in the gardens, AC technician in the gardens, air conditioning service in the gardens, air conditioning repair in the gardens, air conditioning maintenance in the gardens, air conditioning cleaning in the gardens, air conditioning installation in the gardens",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-gardens/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-gardens/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Best AC Cleaning Service and FCU AC Repair in The Gardens",
     "description": "Reliable AC service and repair in The Gardens, Dubai. Keep your system efficient and extend its lifespan with FAJ Air Conditioning maintenance experts",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-gardens/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-gardens/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public"
   },
   "twitter": {
@@ -741,7 +741,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: '/services/air-conditioning-repair/brands/' + slug + '/',
+  href: '/services/air-conditioning/brands/' + slug + '/',
   ...(description ? { description } : {}),
 }));
 

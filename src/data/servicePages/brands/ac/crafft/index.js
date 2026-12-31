@@ -296,7 +296,7 @@ const seoData = {
   title: "Affordable Crafft Air Conditioning Repair and Maintenance Dubai",
   description: "Need fast and the best Crafft air conditioning repair in Dubai? Get expert VRF, central, split AC installation, service, and emergency repairs near you",
   keywords: "Crafft AC Repair, Crafft AC Maintenance, Crafft Air Conditioner Service, Crafft Air Conditioner Repair, Crafft Air Conditioner Maintenance, Crafft Air Conditioner Fix, Crafft Air Conditioner Installation, Crafft Air Conditioner Cleaning Service",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/brands/crafft/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/brands/crafft/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -304,7 +304,7 @@ const seoData = {
     locale: "en_US",
     title: "Affordable Crafft Air Conditioning Repair and Maintenance Dubai",
     description: "Need fast and the best Crafft air conditioning repair in Dubai? Get expert VRF, central, split AC installation, service, and emergency repairs near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/crafft/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/crafft/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
   twitter: {

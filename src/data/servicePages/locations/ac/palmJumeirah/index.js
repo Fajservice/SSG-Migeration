@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "AC Services In Palm Jumeirah, AC Repair in Palm Jumeirah, AC Maintenance in Palm Jumeirah, Central Cooling System in Palm Jumeirah, Trane AC Service in Palm Jumeirah, Chiller FCU AC Service in Palm Jumeirah",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/palm-jumeirah/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/palm-jumeirah/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Best Air Conditioning Servicing and AC Repair in Palm Jumeirah",
     description:
       "Get low-cost Air Conditioning servicing in Palm Jumeirah, Dubai. We specialise in the ducted & central AC repair & maintenance for both office & villas",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/palm-jumeirah/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/palm-jumeirah/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -815,7 +815,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

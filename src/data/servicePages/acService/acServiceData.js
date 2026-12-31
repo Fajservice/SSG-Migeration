@@ -694,7 +694,7 @@ const linkedBrands = [
   name,
   href: slug === "carrier"
     ? "/services/air-conditioning/"
-    : `/services/air-conditioning-repair/brands/${slug}/`,
+    : `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

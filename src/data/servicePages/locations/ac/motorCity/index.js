@@ -3,14 +3,14 @@ const seoData = {
   title: "Best Air Conditioner Repair and Service in Motor City, Dubai",
   description: "Same-day Air Conditioner repair and service in Motor City, Dubai. Keep your system efficient & grow its lifespan with the maintenance experts at FAJ",
   keywords: "ac services in motor city, AC repair in motor city, AC maintenance in motor city, air conditioner service in motor city, air conditioner repair in motor city, air conditioner maintenance in motor city, AC technician in motor city, AC cleaning in motor city, AC installation in motor city, AC gas refilling in motor city",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/motor-city/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/motor-city/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/motor-city/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/motor-city/",
         telephone: "+97143300002",
         priceRange: "AED 215 - AED 765",
         address: {
@@ -791,7 +791,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

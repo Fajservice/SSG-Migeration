@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Service Al Bada - Air Conditioning Repair Near Me",
   description: "Call an 043300002 AC Services in Al Bada Dubai. FAJ here help in split & central AC (Air Conditioner) cleaning service near me Dubai Fixing aircon",
   keywords: "AC Service Al Bada, AC Repair Al Bada, Air Conditioning Service Al Bada, Air Conditioner Repair Al Bada, Split AC Service Al Bada, Central AC Service Al Bada, Aircon Cleaning Al Bada, Air Conditioner Maintenance Al Bada",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-bada/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-bada/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Service Al Bada - Air Conditioning Repair Near Me",
     description: "Call an 043300002 AC Services in Al Bada Dubai. FAJ here help in split & central AC (Air Conditioner) cleaning service near me Dubai Fixing aircon",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-bada/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-bada/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

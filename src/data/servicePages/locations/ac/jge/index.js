@@ -2,7 +2,7 @@ const seoData = {
   "title": "Best AC Repair in JGE | Daikin VRV AC & Mitsubishi VRF Services",
   "description": "Experts in AC repair and maintenance services in JGE Dubai. We specialise in central & multi-split AC (air conditioner) fix and maintenance near you",
   "keywords": "ac services in jge, AC repair in jge, AC maintenance in jge, AC installation in jge, AC cleaning in jge, AC service near me, AC repair near me, AC maintenance near me, AC installation near me, AC cleaning near me",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jge/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/jge/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Best AC Repair in JGE | Daikin VRV AC & Mitsubishi VRF Services",
     "description": "Experts in AC repair and maintenance services in JGE Dubai. We specialise in central & multi-split AC (air conditioner) fix and maintenance near you",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jge/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/jge/",
     "siteName": "FAJ Technical Services L.L.C",
     "images": [
       {
@@ -756,94 +756,94 @@ const brandsData = {
   "items": [
     {
       "name": "Daikin AC",
-      "href": "/services/air-conditioning-repair/brands/daikin/",
+      "href": "/services/air-conditioning/brands/daikin/",
       "description": "Daikin air conditioning systems is a leading Japanese manufacturer. Founded in 1924, the company has built a strong international presence by focusing on quality, innovation, and effective communication."
     },
     {
       "name": "Gree AC",
-      "href": "/services/air-conditioning-repair/brands/gree/",
+      "href": "/services/air-conditioning/brands/gree/",
       "description": "Gree Air Conditioning, founded in 1991 in Zhuhai, is a major global player in air conditioners. Initially focused on AC, it has expanded into home appliances & became China's largest AC manufacturer by 2000."
     },
     {
       "name": "O General AC",
-      "href": "/services/air-conditioning-repair/brands/o-general/",
+      "href": "/services/air-conditioning/brands/o-general/",
       "description": "O General Air Conditioning, formerly part of Fujitsu General Limited, was founded in January, 1936, by Keijiro Yao as Yaou Shoten Co Ltd. The company has since manufactured appliances & air conditioners."
     },
     {
       "name": "Mitsubishi AC",
-      "href": "/services/air-conditioning-repair/brands/mitsubishi/",
+      "href": "/services/air-conditioning/brands/mitsubishi/",
       "description": "Founded in 1954, Mitsubishi Air Conditioning has been producing residential & commercial HVAC (Mr. Slim & City Multi) AC systems for nearly 75 years & is renowned for its reliability & energy efficiency."
     },
     {
       "name": "Samsung AC",
-      "href": "/services/air-conditioning-repair/brands/samsung/",
+      "href": "/services/air-conditioning/brands/samsung/",
       "description": "Samsung Air Conditioning is a leading brand recognised for innovation since 1969, specialising in air conditioner technology for homes & commercial HVAC systems (including VRF, multi-split & ducted systems)."
     },
     {
       "name": "York AC",
-      "href": "/services/air-conditioning-repair/brands/york/",
+      "href": "/services/air-conditioning/brands/york/",
       "description": "YORK Air Conditioning was established in 1874 as the York Manufacturing Company in Pennsylvania. It began with ice-making machines & later expanded into HVAC, VRF, central AC systems & refrigeration."
     },
     {
       "name": "LG AC",
-      "href": "/services/air-conditioning-repair/brands/lg/",
+      "href": "/services/air-conditioning/brands/lg/",
       "description": "LG Air Conditioning, a division of LG Electronics, has established a legacy of innovation since its founding in 1958. Once Korea's first consumer electronics company, it has evolved into a Smart Life Solution Company."
     },
     {
       "name": "Trane AC",
-      "href": "/services/air-conditioning-repair/brands/trane/",
+      "href": "/services/air-conditioning/brands/trane/",
       "description": "Trane Air Conditioning launched its first AC unit in 1931 & acquired General Electric's Central AC Division in 1982. This acquisition added key features, such as compressors & condensor coil, which are still in products today."
     },
     {
       "name": "Rheem AC",
-      "href": "/services/air-conditioning-repair/brands/rheem/",
+      "href": "/services/air-conditioning/brands/rheem/",
       "description": "Rheem Air Conditioner, founded in 1925 in California, started with steel drums & later shifted to water heaters. In the 1940s & 1950s, the company expanded into AC systems. Now Rheem is leading global HVAC provider known for its innovative solutions."
     },
     {
       "name": "SKM AC",
-      "href": "/services/air-conditioning-repair/brands/skm/",
+      "href": "/services/air-conditioning/brands/skm/",
       "description": "S.K.M Air Conditioning LLC (SKM) was established in 1974 in Sharjah, United Arab Emirates, to manufacture heating, ventilation, and air conditioning (HVAC) equipment tailored for the harsh Gulf climates."
     },
     {
       "name": "Lennox AC",
-      "href": "/services/air-conditioning-repair/brands/lennox/",
+      "href": "/services/air-conditioning/brands/lennox/",
       "description": "Lennox Air Conditioning was established in 1895 when Dave Lennox built the first riveted-steel coal-fired furnace in Marshalltown, Iowa. The company later entered the air conditioning market in the early 1950s."
     },
     {
       "name": "Aftron AC",
-      "href": "/services/air-conditioning-repair/brands/aftron/"
+      "href": "/services/air-conditioning/brands/aftron/"
     },
     {
       "name": "Bryant AC",
-      "href": "/services/air-conditioning-repair/brands/bryant/"
+      "href": "/services/air-conditioning/brands/bryant/"
     },
     {
       "name": "Blue Star AC",
-      "href": "/services/air-conditioning-repair/brands/blue-star/"
+      "href": "/services/air-conditioning/brands/blue-star/"
     },
     {
       "name": "Supra AC",
-      "href": "/services/air-conditioning-repair/brands/supra/"
+      "href": "/services/air-conditioning/brands/supra/"
     },
     {
       "name": "Toshiba AC",
-      "href": "/services/air-conditioning-repair/brands/toshiba/"
+      "href": "/services/air-conditioning/brands/toshiba/"
     },
     {
       "name": "Super General AC",
-      "href": "/services/air-conditioning-repair/brands/super-general/"
+      "href": "/services/air-conditioning/brands/super-general/"
     },
     {
       "name": "Hitachi AC",
-      "href": "/services/air-conditioning-repair/brands/hitachi/"
+      "href": "/services/air-conditioning/brands/hitachi/"
     },
     {
       "name": "Whirlpool AC",
-      "href": "/services/air-conditioning-repair/brands/whirlpool/"
+      "href": "/services/air-conditioning/brands/whirlpool/"
     },
     {
       "name": "Daewoo AC",
-      "href": "/services/air-conditioning-repair/brands/daewoo/"
+      "href": "/services/air-conditioning/brands/daewoo/"
     }
   ],
   "showCta": false,

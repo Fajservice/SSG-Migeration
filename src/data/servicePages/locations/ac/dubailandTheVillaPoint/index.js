@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Service and AC Repair in Dubai Land The Villa Point",
   description: "FAJ is here to help you with AC Services in Dubailand, The Villa Point. Call 043300002 for Ducted split & central AC maintenance nearby in Dubai",
   keywords: "ac services in dubailand the villa point, AC repair dubai, AC maintenance dubai, AC service dubai, AC cleaning service dubai, AC installation dubai, AC technician dubai, air conditioning service dubai, air conditioning repair dubai, air conditioning maintenance dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubailand-the-villa-point/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubailand-the-villa-point/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Service and AC Repair in Dubai Land The Villa Point",
     description: "FAJ is here to help you with AC Services in Dubailand, The Villa Point. Call 043300002 for Ducted split & central AC maintenance nearby in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubailand-the-villa-point/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubailand-the-villa-point/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

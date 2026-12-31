@@ -7,7 +7,7 @@ const seoData = {
   title: "Emergency AC Repair and Maintenance Service The Lakes, Dubai",
   description: "If you are seeking the best AC repair and services in the Lakes, Dubai, call FAJ at 043300002 for HVAC and central air conditioner maintenance and fixing",
   keywords: "AC Services In The Lakes, AC Repair In The Lakes, AC Maintenance In The Lakes, Air Conditioning Services In The Lakes, Air Conditioner Service In The Lakes, Air Conditioner Repair In The Lakes, Air Conditioner Maintenance In The Lakes, AC Installation In The Lakes, AC Cleaning In The Lakes",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-lakes/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-lakes/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Emergency AC Repair and Maintenance Service The Lakes, Dubai",
     description: "If you are seeking the best AC repair and services in the Lakes, Dubai, call FAJ at 043300002 for HVAC and central air conditioner maintenance and fixing",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-lakes/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-lakes/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -836,7 +836,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

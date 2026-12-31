@@ -12,7 +12,7 @@ const seoData = {
     "index, follow",
 
   url:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/",
 
   image:
     "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",

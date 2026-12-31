@@ -7,7 +7,7 @@ const seoData = {
   title: "Expert AC Repair Service and Maintenance in Mudon, Dubai",
   description: "Get the best AC repair service in Mudon, Dubai. Keep your system efficient and extend its lifespan with the central & ducted maintenance experts at FAJ",
   keywords: "ac services in mudon, AC repair in mudon, AC maintenance in mudon, air conditioning services in mudon, air conditioner repair in mudon, aircon fix in mudon, AC service near me mudon, AC technician in mudon, AC cleaning service in mudon",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/mudon/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/mudon/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Expert AC Repair Service and Maintenance in Mudon, Dubai",
     description: "Get the best AC repair service in Mudon, Dubai. Keep your system efficient and extend its lifespan with the central & ducted maintenance experts at FAJ",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/mudon/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/mudon/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

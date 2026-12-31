@@ -502,7 +502,7 @@ const seoData = {
   keywords:
     "White Westinghouse AC Repair In Dubai, White Westinghouse AC Maintenance In Dubai, White Westinghouse AC Fix In Dubai, White Westinghouse AC Service In Dubai, White Westinghouse Air Condition Repair In Dubai, White Westinghouse Air Conditioner Repair In Dubai, White Westinghouse Air Conditioner Service In Dubai, White Westinghouse Air Conditioner Maintenance In Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/white-westinghouse/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/white-westinghouse/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -511,7 +511,7 @@ const seoData = {
     title: "White Westinghouse AC & Home Appliances Repair Service Dubai",
     description:
       "Best White Westinghouse AC service & repair in Dubai. We are offering fridge freezer, washing machine, dryer, laundry, maintenance with part warranty",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/white-westinghouse/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/white-westinghouse/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -650,14 +650,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer fast repair services for White Westinghouse air conditioners, addressing leaks, electrical problems, and malfunctions. Contact us for further details or inquiries!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine White-Westinghouse maintenance helps prevent sudden breakdowns. White Westinghouse AC Inspection: We offer accurate fault diagnosis to pinpoint system issues, along with comprehensive quotes and eligibility assessments to address your concerns.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -670,7 +670,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

@@ -7,7 +7,7 @@ const seoData = {
   title: "Fast AC Repair and AC Maintenance Services in Jebel Ali, Dubai",
   description: "Get the best AC repair and AC maintenance in Jebel Ali, Dubai. We are here to help you with ducted split & ceiling air conditioner cleaning service near me",
   keywords: "ac service in jebel ali, AC repair in jebel ali, AC maintenance in jebel ali, AC cleaning in jebel ali, AC installation in jebel ali, air conditioning service in jebel ali, air conditioning repair in jebel ali, air conditioning maintenance in jebel ali, air conditioning cleaning in jebel ali, air conditioning installation in jebel ali",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jebel-ali/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Fast AC Repair and AC Maintenance Services in Jebel Ali, Dubai",
     description: "Get the best AC repair and AC maintenance in Jebel Ali, Dubai. We are here to help you with ducted split & ceiling air conditioner cleaning service near me",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jebel-ali/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -836,7 +836,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -2,7 +2,7 @@ const seoData = {
   "title": "Expert AC Service and AC Repair in Jumeirah Lake Towers, Dubai",
   "description": "Choose the premier AC service & AC repair in Jumeirah Lake Towers, Dubai. We offer maintenance solutions for FCU, ducted split & central AC near you",
   "keywords": "ac services in jumeirah lake towers, AC repair in jumeirah lake towers, AC maintenance in jumeirah lake towers, AC installation in jumeirah lake towers, AC cleaning in jumeirah lake towers, AC service near me, AC service dubai, AC service sharjah",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-lake-towers/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-lake-towers/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Expert AC Service and AC Repair in Jumeirah Lake Towers, Dubai",
     "description": "Choose the premier AC service & AC repair in Jumeirah Lake Towers, Dubai. We offer maintenance solutions for FCU, ducted split & central AC near you",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-lake-towers/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-lake-towers/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public"
   },
   "twitter": {
@@ -741,7 +741,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: '/services/air-conditioning-repair/brands/' + slug + '/',
+  href: '/services/air-conditioning/brands/' + slug + '/',
   ...(description ? { description } : {}),
 }));
 

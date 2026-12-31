@@ -3,14 +3,14 @@ const seoData = {
   title: "Best AC Service and AC Repair in Index Tower DIFC, Dubai",
   description: "Get AC service and repair at Index Tower, DIFC, Dubai. Maintain your system's efficiency & extend its lifespan with the experts at FAJ Air Conditioning",
   keywords: "ac service in index tower difc, AC repair in index tower difc, AC maintenance in index tower difc, AC servicing in index tower difc, AC cleaning in index tower difc, AC installation in index tower difc, AC technician in index tower difc, AC company in index tower difc",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/index-tower-difc/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/index-tower-difc/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/index-tower-difc/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/index-tower-difc/",
         telephone: "+97143300002",
         priceRange: "AED 230 - AED 765",
         address: {
@@ -765,7 +765,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

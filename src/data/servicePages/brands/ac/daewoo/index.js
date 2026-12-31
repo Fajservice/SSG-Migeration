@@ -252,7 +252,7 @@ const seoData = {
   title: "Best Daewoo AC Repair Service and Split AC Maintenance Dubai",
   description: "Are you looking for professional Daewoo split AC repair in Dubai? FAJ offers Daewoo window AC maintenance and cleaning services in Sharjah near you",
   keywords: "Daewoo AC Repair in Dubai, Daewoo AC Maintenance in Dubai, Daewoo AC Service in Dubai, Daewoo Air Conditioner Repair in Dubai, Daewoo Air Conditioner Maintenance in Dubai, Daewoo Air Con Repair in Dubai, Daewoo Air Con Service in Dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/brands/daewoo/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/brands/daewoo/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -260,7 +260,7 @@ const seoData = {
     locale: "en_US",
     title: "Best Daewoo AC Repair Service and Split AC Maintenance Dubai",
     description: "Are you looking for professional Daewoo split AC repair in Dubai? FAJ offers Daewoo window AC maintenance and cleaning services in Sharjah near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/daewoo/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/daewoo/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
   twitter: {

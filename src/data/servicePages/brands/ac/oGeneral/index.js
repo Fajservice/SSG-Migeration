@@ -410,7 +410,7 @@ const seoData = {
   keywords:
     "Ogeneral AC Repair in Dubai, O General AC Maintenance in Dubai, O General AC Fix in Dubai, O General AC Service in Dubai, O General Air Condition Repair in Dubai, O General Air Condition Maintenance in Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/o-general/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/o-general/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -419,7 +419,7 @@ const seoData = {
     title: "O General AC| Best O General AC Repair & Service in Dubai",
     description:
       "We provide professional O General AC repair and service for VRF, central, & split air conditioning system with AMC maintenance near you in Dubai, UAE",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/o-general/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/o-general/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -557,14 +557,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer fast O General AC repair service components, including leaks, electrical failures, and malfunctions. Contact us for details or inquiries!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine O General maintenance helps prevent sudden breakdowns. O General AC Inspection: Detailed fault diagnosis to accurately identify system issues. We provide comprehensive quotes and eligibility assessments to address any concerns you may have.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -577,7 +577,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

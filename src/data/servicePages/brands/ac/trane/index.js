@@ -402,7 +402,7 @@ const seoData = {
   keywords:
     "Trane AC Repair, Trane Air Conditioner Maintenance, Trane AC Service, Trane HVAC Repair, Trane Air Conditioning Cleaning Service, Trane AC Installation, Trane AC Repair Dubai, Trane Air Conditioner Service Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/trane/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/trane/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -411,7 +411,7 @@ const seoData = {
     title: "Trane Air Conditioning | Trane AC Repair and Maintenance Service",
     description:
       "Find trustworthy Trane AC repair and services in Dubai. Book the best HVAC, central & Ducted Split Trane air conditioning maintenance servicing near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/trane/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/trane/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -550,14 +550,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer fast repair services for Trane air conditioners, addressing leaks, electrical problems, and malfunctions. Contact us for more information!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Trane maintenance helps prevent sudden breakdowns. Trane AC Inspection: We provide precise fault diagnosis to identify system issues, along with detailed quotes and eligibility assessments to address your concerns.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -570,7 +570,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and AC Services In Dubai Healthcare City",
   description: "If you are looking for the best AC Services in Dubai Healthcare City. Contact us 043300002 for Air Conditioner maintenance, repairs near me and  A/C fix",
   keywords: "ac service in dubai healthcare city, AC repair in dubai healthcare city, AC maintenance in dubai healthcare city, air conditioning service in dubai healthcare city, air conditioner repair in dubai healthcare city, air conditioning maintenance in dubai healthcare city",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-healthcare-city/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-healthcare-city/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and AC Services In Dubai Healthcare City",
     description: "If you are looking for the best AC Services in Dubai Healthcare City. Contact us 043300002 for Air Conditioner maintenance, repairs near me and  A/C fix",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-healthcare-city/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-healthcare-city/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

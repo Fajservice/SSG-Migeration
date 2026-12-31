@@ -3,14 +3,14 @@ const seoData = {
   title: "Best AC Cleaning and AC Repair Service in South Ridge, Dubai",
   description: "Expert AC repair and service in South Ridge, Dubai. We specialise in HVAC repairs and central A/C maintenance. Contact us today at 04-3300002",
   keywords: "AC Services in South Ridge, AC Repair in South Ridge, AC Maintenance in South Ridge, AC Installation in South Ridge, Air Conditioning Services in South Ridge, Air Conditioner Repair in South Ridge, Air Conditioner Maintenance in South Ridge, Air Conditioner Installation in South Ridge",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/south-ridge/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/south-ridge/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/south-ridge/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/south-ridge/",
         telephone: "+97143300002",
         priceRange: "AED 230 - AED 765",
         address: {
@@ -765,7 +765,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

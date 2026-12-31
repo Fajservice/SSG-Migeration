@@ -406,7 +406,7 @@ const seoData = {
   keywords:
     "York AC Repair, York Air Conditioner Maintenance, York AC Service Dubai, York Air Conditioner Repair Dubai, York AC Installation Dubai, York AC Cleaning Dubai, York Air Conditioner Service Dubai, York Air Conditioner Maintenance Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/york/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/york/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -415,7 +415,7 @@ const seoData = {
     title: "York Air Conditioning | York AC Repair and Maintenance Services",
     description:
       "Find the best York AC repair in Dubai. Call 0433000002 for residential and commercial needs. We also provide York HVAC maintenance services near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/york/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/york/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -555,14 +555,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer quick repair services for York air conditioner, fixing leaks, electrical issues, and malfunctions. Contact us for more info!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine York maintenance helps prevent sudden breakdowns. York AC Inspection: We provide precise fault diagnosis to identify system issues, along with detailed quotes and eligibility assessments to address your concerns.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -575,7 +575,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

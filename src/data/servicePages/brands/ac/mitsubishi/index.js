@@ -500,7 +500,7 @@ const seoData = {
   keywords:
     "Mitsubishi AC Repair, Mitsubishi AC Service, Mitsubishi Air Conditioner Maintenance, Mitsubishi HVAC Repair, Mitsubishi VRF System Service, Mitsubishi Ducted Split AC Repair, Mitsubishi Wall-Mounted AC Service",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/mitsubishi/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/mitsubishi/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -509,7 +509,7 @@ const seoData = {
     title: "Best Mitsubishi AC Repair and Maintenance Services in Dubai",
     description:
       "Top-rated Mitsubishi AC repair and service in Dubai. Call us for expert technicians in Mitsubishi VRF, central & split air conditioning maintenance near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/mitsubishi/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/mitsubishi/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -647,14 +647,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer fast and effective repair services for all Mitsubishi AC components, addressing issues such as leaks, electrical failures, and system malfunctions. Please contact us for specific services or any questions you may have!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Mitsubishi maintenance helps prevent sudden breakdowns. Mitsubishi AC Inspection: Comprehensive fault diagnosis to identify issues accurately. We provide detailed quotes and eligibility assessments to address concerns regarding your system.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -667,7 +667,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

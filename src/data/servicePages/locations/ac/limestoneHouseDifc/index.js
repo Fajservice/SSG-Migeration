@@ -2,7 +2,7 @@ const seoData = {
   "title": "Best AC Services and AC Repair in Limestone House DIFC, Dubai",
   "description": "Get the best AC repair and service in Limestone House DIFC, Dubai. We provide cleaning, maintenance & installation for residential and commercial unit",
   "keywords": "AC Repair in Limestone House DIFC, Air Conditioning Service in Limestone House DIFC, Air Con Maintenance & AC Installation in Limestone House DIFC",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/limestone-house-difc/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/limestone-house-difc/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Best AC Services and AC Repair in Limestone House DIFC, Dubai",
     "description": "Get the best AC repair and service in Limestone House DIFC, Dubai. We provide cleaning, maintenance & installation for residential and commercial unit",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/limestone-house-difc/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/limestone-house-difc/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public"
   },
   "twitter": {
@@ -731,7 +731,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -7,7 +7,7 @@ const seoData = {
   title: "AC Maintenance & Service Dubai International Financial Centre",
   description: "Book an appointment for AC cleaning services at Dubai International Financial Centre. We are experts in FCU AC maintenance and nearby Dubai AC fixes",
   keywords: "ac service in Dubai International Financial Centre, AC repair in Dubai International Financial Centre, AC maintenance in Dubai International Financial Centre, AC cleaning service in Dubai International Financial Centre, AC technician in Dubai International Financial Centre, AC servicing in Dubai International Financial Centre, central AC maintenance service near me Dubai, AC fix Dubai International Financial Centre",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-international-financial-centre/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-international-financial-centre/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "AC Maintenance & Service Dubai International Financial Centre",
     description: "Book an appointment for AC cleaning services at Dubai International Financial Centre. We are experts in FCU AC maintenance and nearby Dubai AC fixes",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-international-financial-centre/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-international-financial-centre/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

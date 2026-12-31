@@ -3,14 +3,14 @@ const seoData = {
   title: "Best AC Repair and AC Cleaning Service in Nad Al Hammar, Dubai",
   description: "Get expert AC repair in Nad Al Hammar, Dubai. We specialise in the air conditioner maintenance  of central & ducted split for both residential & commercial",
   keywords: "ac service in nad al hammar, AC repair in nad al hammar, AC maintenance in nad al hammar, AC cleaning in nad al hammar, AC installation in nad al hammar, air conditioning service in nad al hammar, air conditioning repair in nad al hammar, air conditioning maintenance in nad al hammar, air conditioning cleaning in nad al hammar, air conditioning installation in nad al hammar",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/nad-al-hammar/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/nad-al-hammar/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/nad-al-hammar/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/nad-al-hammar/",
         telephone: "+97143300002",
         priceRange: "AED 230 - AED 765",
         address: {
@@ -765,7 +765,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

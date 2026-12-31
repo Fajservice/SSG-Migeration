@@ -7,7 +7,7 @@ const seoData = {
   title: "AC Services In Dubai Investments Park - Split Aircon Fixing",
   description: "Dial 043300002 for AC Services in Dubai Investments Park. We are experts in central & split Air Conditioner repair & maintenance near me Dubai",
   keywords: "ac services in dubai investments park, AC repair in dubai investments park, AC maintenance in dubai investments park, split AC service in dubai investments park, central AC service in dubai investments park, air conditioning service in dubai investments park, aircon service in dubai investments park, AC technician in dubai investments park, AC installation in dubai investments park, AC cleaning in dubai investments park",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-investments-park/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-investments-park/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "AC Services In Dubai Investments Park - Split Aircon Fixing",
     description: "Dial 043300002 for AC Services in Dubai Investments Park. We are experts in central & split Air Conditioner repair & maintenance near me Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubai-investments-park/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubai-investments-park/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

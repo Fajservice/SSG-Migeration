@@ -178,10 +178,10 @@ const GALLERY_ITEMS = [
 ];
 
 const BRANDS_LIST = [
-  { name: "Rheem AC Repair & Service",                     url: "/services/air-conditioning-repair/brands/rheem/" },
+  { name: "Rheem AC Repair & Service",                     url: "/services/air-conditioning/brands/rheem/" },
   { name: "SKM AC Maintenance Dubai",                      url: "" },
   { name: "Carrier AC Repair",                             url: "" },
-  { name: "Lennox Air Conditioning Maintenance Service",   url: "/services/air-conditioning-repair/brands/lennox/" },
+  { name: "Lennox Air Conditioning Maintenance Service",   url: "/services/air-conditioning/brands/lennox/" },
   { name: "Aftron AC Maintenance Service",                 url: "" },
   { name: "Bryant AC Repair Service Dubai",                url: "" },
   { name: "Blue Star AC Repair",                           url: "" },
@@ -308,14 +308,14 @@ const ACBrandsSection = memo(() => (
     <div className="container">
       <h3 className="cs_fs_24 text-align-left">We specialise in air conditioning services for the following brands</h3>
       <ul className="mb-3">
-        <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/daikin/"><strong>Daikin Air Conditioning Services</strong></a><strong>:</strong> Daikin, a Japanese manufacturer, claims to be "the world's number one air conditioning company." Founded in 1924, it has developed a strong international presence through its focus on quality, innovation, and effective communication. We work with Daikin air conditioning products because the company continuously invests in research and development.</li>
-        <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/gree/"><strong>Gree AC Repair and Service</strong></a><strong>:</strong> Gree Electric Appliances, Inc., founded in 1991 in Zhuhai, is a key player in the global air conditioning market. Starting with air conditioners, Gree has expanded its product line to include various home appliances and became China's largest air conditioner manufacturer by 2000.</li>
+        <li><a href="/services/air-conditioning/brands/daikin/"><strong>Daikin Air Conditioning Services</strong></a><strong>:</strong> Daikin, a Japanese manufacturer, claims to be "the world's number one air conditioning company." Founded in 1924, it has developed a strong international presence through its focus on quality, innovation, and effective communication. We work with Daikin air conditioning products because the company continuously invests in research and development.</li>
+        <li><a href="/services/air-conditioning/brands/gree/"><strong>Gree AC Repair and Service</strong></a><strong>:</strong> Gree Electric Appliances, Inc., founded in 1991 in Zhuhai, is a key player in the global air conditioning market. Starting with air conditioners, Gree has expanded its product line to include various home appliances and became China's largest air conditioner manufacturer by 2000.</li>
         <li><strong>O General AC Repair and Maintenance</strong><strong>:</strong> O General AC, a brand of Fujitsu General, is renowned for its Japanese engineering and high-quality air conditioning solutions.</li>
-        <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/mitsubishi/"><strong>Mitsubishi AC Service and Repair</strong></a><strong>:</strong> Founded in 1954, Mitsubishi Air Conditioning has been producing air conditioning systems for nearly 75 years and is renowned for its reliability and energy efficiency.</li>
-        <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/samsung/"><strong>Samsung AC Maintenance Service</strong></a><strong>:</strong> Samsung AC is a globally recognized name, known for pushing boundaries. Since 1969, they have continued to shape the future with innovative air conditioning technology.</li>
-        <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/york/"><strong>York AC Servicing and Repair</strong></a><strong>:</strong> YORK® has been an industry leader since our founding in 1874.</li>
-        <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/lg/"><strong>LG AC Maintenance and Service</strong></a><strong>:</strong> LG history in air conditioning began in 1968 with the launch of its first unit.</li>
-        <li><a href="https://www.fajservices.ae/services/air-conditioning-repair/brands/trane/"><strong>Trane HVAC Repair and Maintenance:</strong></a> Trane developed its first air conditioning unit in 1931.</li>
+        <li><a href="/services/air-conditioning/brands/mitsubishi/"><strong>Mitsubishi AC Service and Repair</strong></a><strong>:</strong> Founded in 1954, Mitsubishi Air Conditioning has been producing air conditioning systems for nearly 75 years and is renowned for its reliability and energy efficiency.</li>
+        <li><a href="/services/air-conditioning/brands/samsung/"><strong>Samsung AC Maintenance Service</strong></a><strong>:</strong> Samsung AC is a globally recognized name, known for pushing boundaries. Since 1969, they have continued to shape the future with innovative air conditioning technology.</li>
+        <li><a href="/services/air-conditioning/brands/york/"><strong>York AC Servicing and Repair</strong></a><strong>:</strong> YORK® has been an industry leader since our founding in 1874.</li>
+        <li><a href="/services/air-conditioning/brands/lg/"><strong>LG AC Maintenance and Service</strong></a><strong>:</strong> LG history in air conditioning began in 1968 with the launch of its first unit.</li>
+        <li><a href="/services/air-conditioning/brands/trane/"><strong>Trane HVAC Repair and Maintenance:</strong></a> Trane developed its first air conditioning unit in 1931.</li>
         <li><strong>Carrier AC Repair and Services in Dubai:</strong> Since 1902, Carrier HVAC has cultivated a history of proven innovation in the heating, air-conditioning and refrigeration industries.</li>
         <li><strong>Rheem AC Repair &amp; Service Near Me:</strong> Rheem AC was founded in 1925 in California, initially making steel drums. It quickly transitioned to manufacturing water heaters and, in the 1940s and 1950s, expanded into furnaces, split, central air conditioning systems to meet the growing demand for home comfort. Today, Rheem is a leading global HVAC provider known for its innovation and diverse heating and cooling solutions.</li>
       </ul>
@@ -497,7 +497,7 @@ const AcServiceInDubai = ({ subtitle, title, reviewsbg }) => {
                 <h2 className="cs_fs_24 mb-1 mt-0 text-align-left">Our AC Repair &amp; Service</h2>
                 <p className="mb-1">
                   When looking for{' '}
-                  <a href="https://www.fajservices.ae/services/air-conditioning/">AC repair &amp; service in Dubai</a>,
+                  <a href="/services/air-conditioning/">AC repair &amp; service in Dubai</a>,
                   choose a qualified and reputable company that meets your residential or commercial needs.
                 </p>
                 <p className="mb-1">

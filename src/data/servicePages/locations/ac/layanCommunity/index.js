@@ -2,7 +2,7 @@ const seoData = {
   "title": "Best AC Repair and Service in Layan Community, Dubai",
   "description": "For the best AC repair in the Layan Community, Dubai, choose FAJ! We provide maintenance for both central and split air conditioning services nearby",
   "keywords": "ac repair al qusais, AC service al qusais, AC maintenance al qusais, AC installation al qusais, central AC service al qusais, split AC service al qusais, air conditioning repair al qusais, air conditioning service al qusais, air conditioning maintenance al qusais",
-  "canonical": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/layan-community/",
+  "canonical": "https://www.fajservices.ae/services/air-conditioning/coverage-area/layan-community/",
   "author": "FAJ Technical Services L.L.C",
   "robots": "index, follow",
   "openGraph": {
@@ -10,7 +10,7 @@ const seoData = {
     "locale": "en_US",
     "title": "Best AC Repair and Service in Layan Community, Dubai",
     "description": "For the best AC repair in the Layan Community, Dubai, choose FAJ! We provide maintenance for both central and split air conditioning services nearby",
-    "url": "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/layan-community/",
+    "url": "https://www.fajservices.ae/services/air-conditioning/coverage-area/layan-community/",
     "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public"
   },
   "twitter": {
@@ -741,7 +741,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: '/services/air-conditioning-repair/brands/' + slug + '/',
+  href: '/services/air-conditioning/brands/' + slug + '/',
   ...(description ? { description } : {}),
 }));
 

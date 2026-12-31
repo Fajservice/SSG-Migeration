@@ -416,7 +416,7 @@ const seoData = {
   keywords:
     "Midea AC Repair, Midea AC Maintenance, Midea Air Conditioner Service, Midea AC Installation, Midea AC Cleaning, Midea AC Service Dubai, Midea Air Conditioning Repair Dubai, Midea Split AC Service Dubai, Midea Central AC Service Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/midea/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/midea/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -425,7 +425,7 @@ const seoData = {
     title: "Best Midea AC Repair & HVAC Maintenance Service in Dubai UAE",
     description:
       "Experienced AC technicians with specialised knowledge and tools quickly diagnose and provide Midea AC repair and cleaning services in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/midea/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/midea/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -563,14 +563,14 @@ const servicesOfferedCardsData = {
       description:
         "We provide prompt and effective repair services for all Midea AC components, addressing issues such as leaks, electrical failures, and system malfunctions. Feel free to contact us for specific services or any questions you may have!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Midea maintenance helps prevent sudden breakdowns. Midea AC Diagnostics: Comprehensive fault diagnosis to accurately identify issues. We provide eligibility assessments and detailed quotes to address concerns regarding your system.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -583,7 +583,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

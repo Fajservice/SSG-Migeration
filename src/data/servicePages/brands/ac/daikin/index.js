@@ -504,7 +504,7 @@ const seoData = {
   keywords:
     "Daikin AC Repair in Dubai, Daikin Air Conditioner Maintenance, Daikin AC Service, Daikin Air Conditioning Repair, Daikin AC Fix, Daikin Air Conditioner Service, Daikin AC Cleaning, Daikin Air Conditioner Installation",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/daikin/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/daikin/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -513,7 +513,7 @@ const seoData = {
     title: "Daikin Air Conditioning | Daikin AC Repair & Maintenance Services",
     description:
       "FAJ technicians specialise in Daikin AC repair and VRV systems, as well as ducted split systems, utilising Daikin maintenance service for all repairs Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/daikin/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/daikin/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },

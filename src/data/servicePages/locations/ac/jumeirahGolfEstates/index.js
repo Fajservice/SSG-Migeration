@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and Maintenance Service in Jumeirah Golf Estates",
   description: "Book expert AC repair and maintenance service in Jumeirah Golf Estates, Dubai. We offer inverter AC and VRF & VRV air conditioning solutions near you",
   keywords: "AC services in jumeirah golf estates, AC repair in jumeirah golf estates, AC maintenance in jumeirah golf estates, AC installation in jumeirah golf estates, AC cleaning in jumeirah golf estates, AC service in jumeirah golf estates, AC technician in jumeirah golf estates, AC company in jumeirah golf estates",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-golf-estates/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-golf-estates/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and Maintenance Service in Jumeirah Golf Estates",
     description: "Book expert AC repair and maintenance service in Jumeirah Golf Estates, Dubai. We offer inverter AC and VRF & VRV air conditioning solutions near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-golf-estates/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-golf-estates/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -810,7 +810,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

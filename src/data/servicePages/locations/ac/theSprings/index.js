@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Air Conditioning Repair and Maintenance in The Springs",
   description: "Get same-day AC repair and services in the Springs, Dubai. We are experts in central air conditioner maintenance near you. Contact us at 043300002",
   keywords: "AC Repair in The Springs, Air Conditioning Service in The Springs, Air Con Maintenance & AC Installation in The Springs",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-springs/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-springs/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Air Conditioning Repair and Maintenance in The Springs",
     description: "Get same-day AC repair and services in the Springs, Dubai. We are experts in central air conditioner maintenance near you. Contact us at 043300002",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/the-springs/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/the-springs/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -747,7 +747,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

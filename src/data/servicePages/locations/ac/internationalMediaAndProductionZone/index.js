@@ -7,7 +7,7 @@ const seoData = {
   title: "AC Repair & Service in International Media and Production Zone",
   description: "Best AC repair and services in International Media and Production Zone, Dubai. Keep your system efficient & grow its lifespan with AC maintenance",
   keywords: "AC Repair in International Media and Production Zone, Air Conditioning Service in International Media and Production Zone, Air Con Maintenance & AC Installation in International Media and Production Zone",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/international-media-and-production-zone/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/international-media-and-production-zone/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "AC Repair & Service in International Media and Production Zone",
     description: "Best AC repair and services in International Media and Production Zone, Dubai. Keep your system efficient & grow its lifespan with AC maintenance",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/international-media-and-production-zone/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/international-media-and-production-zone/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -747,7 +747,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

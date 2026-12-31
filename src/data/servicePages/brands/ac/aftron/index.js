@@ -392,7 +392,7 @@ const seoData = {
   keywords:
     "Aftron AC Repair, Aftron AC Maintenance, Aftron AC Service, Aftron Air Conditioner Repair Dubai, Aftron Air Conditioner Service Dubai, Aftron Air Conditioner Maintenance Dubai, Aftron Air Conditioner Installation Dubai, Aftron Air Conditioner Cleaning Dubai, Aftron AC Repair Dubai, Aftron AC Service Dubai, Aftron AC Maintenance Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/aftron/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/aftron/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -401,7 +401,7 @@ const seoData = {
     title: "Best Aftron Split AC Repair, Maintenance Servicing in Dubai",
     description:
       "Need affordable Aftron air conditioning repair this summer? Call 043300002 for Aftron AC repair and maintenance services near you in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/aftron/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/aftron/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -540,14 +540,14 @@ const servicesOfferedCardsData = {
       description:
         "Professional Aftron AC repair services for homes and businesses. We fix cooling issues, refrigerant leaks, compressor faults, and electrical errors with fast response across Dubai.",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Aftron maintenance helps prevent sudden breakdowns, improves cooling efficiency, and extends system lifespan through extreme Dubai summer heat.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -560,7 +560,7 @@ const servicesOfferedCardsData = {
       description:
         "Deep coil cleaning, filter sanitization, and drain clearing remove built-up dust and bacteria, restoring airflow and clean indoor air.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

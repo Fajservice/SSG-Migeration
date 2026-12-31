@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "AC Repair  in Business Bay, Air Conditioning Service in Business Bay, Air Con Maintenance & AC Installation in Business Bay",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/business-bay/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/business-bay/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Best AC Repair in Business Bay | Same-Day AC Servicing",
     description:
       "Get the Best AC Repair in Burj Khalifa Lake Dubai - FAJ experts here for help your Central HVAC, Split Chiller FCU Aircon Servicing & Maintenance Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/business-bay/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/business-bay/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -903,7 +903,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

@@ -7,7 +7,7 @@ const seoData = {
   title: "Affordable AC Maintenance and Cleaning Service in Bay Square",
   description: "Contact us 043300002 for AC Maintenance in Bay Square Dubai - Best Price and Quality in Chiller FCU, Central, Ducted Split, Aircon Repair and Service",
   keywords: "AC Repair in Bay Square, AC Service in Bay Square, Air Conditioner Repair in Bay Square, Air Conditioner Service in Bay Square, AC Maintenance in Bay Square, AC Installation in Bay Square, Ducted AC Service in Bay Square, Split AC Service in Bay Square",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/bay-square/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/bay-square/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Affordable AC Maintenance and Cleaning Service in Bay Square",
     description: "Contact us 043300002 for AC Maintenance in Bay Square Dubai - Best Price and Quality in Chiller FCU, Central, Ducted Split, Aircon Repair and Service",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/bay-square/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/bay-square/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

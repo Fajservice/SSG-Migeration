@@ -502,7 +502,7 @@ const seoData = {
   title: "Best Hitachi AC Repair and Maintenance Service in Dubai | FAJ",
   description: "Looking for cost-effective Hitachi AC repair and maintenance in Dubai? Get the best Hitachi Cooling & Heating AC system cleaning service near you",
   keywords: "Hitachi AC Repair in Dubai, Hitachi AC Maintenance in Dubai, Hitachi AC Fix in Dubai, Hitachi AC Service in Dubai, Hitachi Air Condition Repair in Dubai, Hitachi Air Condition Maintenance in Dubai, Hitachi",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/brands/hitachi/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/brands/hitachi/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -510,7 +510,7 @@ const seoData = {
     locale: "en_US",
     title: "Best Hitachi AC Repair and Maintenance Service in Dubai | FAJ",
     description: "Looking for cost-effective Hitachi AC repair and maintenance in Dubai? Get the best Hitachi Cooling & Heating AC system cleaning service near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/hitachi/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/hitachi/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
   },
   twitter: {

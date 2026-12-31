@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and Service in Dubai Land Mazaya Queue",
   description: "Trusted AC repair and cleaning in the Dubai Land Mazaya Queue. We are experts in central AC maintenance & cleaning near me Dubai. Call 043300002",
   keywords: "Ac Services In Dubailand Mazaya Queue, AC Repair in Dubailand Mazaya Queue, AC Maintenance in Dubailand Mazaya Queue, York central air conditioner repair, AC fix near me Dubai, AC service near me Dubai",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubailand-mazaya-queue/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubailand-mazaya-queue/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and Service in Dubai Land Mazaya Queue",
     description: "Trusted AC repair and cleaning in the Dubai Land Mazaya Queue. We are experts in central AC maintenance & cleaning near me Dubai. Call 043300002",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/dubailand-mazaya-queue/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/dubailand-mazaya-queue/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

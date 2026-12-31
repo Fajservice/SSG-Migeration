@@ -7,7 +7,7 @@ const seoData = {
   title: "AC Cleaning Services and Maintenance in Downtown, Dubai",
   description: "Are you looking for the best AC Repair Service in Downtown, Dubai? Contact us 043300002 for Chiller FCU air conditioner cleaning & maintenance near",
   keywords: "ac repair in downtown, AC service in downtown, AC maintenance in downtown, AC installation in downtown, AC cleaning in downtown, AC technician in downtown, air conditioning service in downtown, air conditioner repair in downtown, air conditioner service in downtown, air conditioner maintenance in downtown",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/downtown/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/downtown/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "AC Cleaning Services and Maintenance in Downtown, Dubai",
     description: "Are you looking for the best AC Repair Service in Downtown, Dubai? Contact us 043300002 for Chiller FCU air conditioner cleaning & maintenance near",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/downtown/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/downtown/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

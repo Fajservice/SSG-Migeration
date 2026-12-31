@@ -261,147 +261,147 @@ const acBrandsData = {
   "items": [
     {
       "name": "Aftron",
-      "path": "/services/air-conditioning-repair/brands/aftron/"
+      "path": "/services/air-conditioning/brands/aftron/"
     },
     {
       "name": "Bluestar",
-      "path": "/services/air-conditioning-repair/brands/bluestar/"
+      "path": "/services/air-conditioning/brands/bluestar/"
     },
     {
       "name": "Bryant",
-      "path": "/services/air-conditioning-repair/brands/bryant/"
+      "path": "/services/air-conditioning/brands/bryant/"
     },
     {
       "name": "Coleman",
-      "path": "/services/air-conditioning-repair/brands/coleman/"
+      "path": "/services/air-conditioning/brands/coleman/"
     },
     {
       "name": "Cooline",
-      "path": "/services/air-conditioning-repair/brands/cooline/"
+      "path": "/services/air-conditioning/brands/cooline/"
     },
     {
       "name": "Crafft",
-      "path": "/services/air-conditioning-repair/brands/crafft/"
+      "path": "/services/air-conditioning/brands/crafft/"
     },
     {
       "name": "Daewoo",
-      "path": "/services/air-conditioning-repair/brands/daewoo/"
+      "path": "/services/air-conditioning/brands/daewoo/"
     },
     {
       "name": "Daikin",
-      "path": "/services/air-conditioning-repair/brands/daikin/"
+      "path": "/services/air-conditioning/brands/daikin/"
     },
     {
       "name": "Daikool",
-      "path": "/services/air-conditioning-repair/brands/daikool/"
+      "path": "/services/air-conditioning/brands/daikool/"
     },
     {
       "name": "Fujitsu",
-      "path": "/services/air-conditioning-repair/brands/fujitsu/"
+      "path": "/services/air-conditioning/brands/fujitsu/"
     },
     {
       "name": "Goodman",
-      "path": "/services/air-conditioning-repair/brands/goodman/"
+      "path": "/services/air-conditioning/brands/goodman/"
     },
     {
       "name": "Gree",
-      "path": "/services/air-conditioning-repair/brands/gree/"
+      "path": "/services/air-conditioning/brands/gree/"
     },
     {
       "name": "Haier",
-      "path": "/services/air-conditioning-repair/brands/haier/"
+      "path": "/services/air-conditioning/brands/haier/"
     },
     {
       "name": "Hitachi",
-      "path": "/services/air-conditioning-repair/brands/hitachi/"
+      "path": "/services/air-conditioning/brands/hitachi/"
     },
     {
       "name": "LG",
-      "path": "/services/air-conditioning-repair/brands/lg/"
+      "path": "/services/air-conditioning/brands/lg/"
     },
     {
       "name": "Lennox",
-      "path": "/services/air-conditioning-repair/brands/lennox/"
+      "path": "/services/air-conditioning/brands/lennox/"
     },
     {
       "name": "MC Quay",
-      "path": "/services/air-conditioning-repair/brands/mcquay/"
+      "path": "/services/air-conditioning/brands/mcquay/"
     },
     {
       "name": "Midea",
-      "path": "/services/air-conditioning-repair/brands/midea/"
+      "path": "/services/air-conditioning/brands/midea/"
     },
     {
       "name": "Mitsubishi",
-      "path": "/services/air-conditioning-repair/brands/mitsubishi/"
+      "path": "/services/air-conditioning/brands/mitsubishi/"
     },
     {
       "name": "Nikai",
-      "path": "/services/air-conditioning-repair/brands/nikai/"
+      "path": "/services/air-conditioning/brands/nikai/"
     },
     {
       "name": "O General",
-      "path": "/services/air-conditioning-repair/brands/o-general/"
+      "path": "/services/air-conditioning/brands/o-general/"
     },
     {
       "name": "Panasonic",
-      "path": "/services/air-conditioning-repair/brands/panasonic/"
+      "path": "/services/air-conditioning/brands/panasonic/"
     },
     {
       "name": "Rheem",
-      "path": "/services/air-conditioning-repair/brands/rheem/"
+      "path": "/services/air-conditioning/brands/rheem/"
     },
     {
       "name": "Ruud",
-      "path": "/services/air-conditioning-repair/brands/ruud/"
+      "path": "/services/air-conditioning/brands/ruud/"
     },
     {
       "name": "Samsung",
-      "path": "/services/air-conditioning-repair/brands/samsung/"
+      "path": "/services/air-conditioning/brands/samsung/"
     },
     {
       "name": "Sanyo",
-      "path": "/services/air-conditioning-repair/brands/sanyo/"
+      "path": "/services/air-conditioning/brands/sanyo/"
     },
     {
       "name": "SKM",
-      "path": "/services/air-conditioning-repair/brands/supra/"
+      "path": "/services/air-conditioning/brands/supra/"
     },
     {
       "name": "Subzero",
-      "path": "/services/air-conditioning-repair/brands/sub-zero/"
+      "path": "/services/air-conditioning/brands/sub-zero/"
     },
     {
       "name": "Super General",
-      "path": "/services/air-conditioning-repair/brands/super-general/"
+      "path": "/services/air-conditioning/brands/super-general/"
     },
     {
       "name": "Supra",
-      "path": "/services/air-conditioning-repair/brands/supra/"
+      "path": "/services/air-conditioning/brands/supra/"
     },
     {
       "name": "TCL",
-      "path": "/services/air-conditioning-repair/brands/tcl/"
+      "path": "/services/air-conditioning/brands/tcl/"
     },
     {
       "name": "Toshiba",
-      "path": "/services/air-conditioning-repair/brands/toshiba/"
+      "path": "/services/air-conditioning/brands/toshiba/"
     },
     {
       "name": "Trane",
-      "path": "/services/air-conditioning-repair/brands/trane/"
+      "path": "/services/air-conditioning/brands/trane/"
     },
     {
       "name": "Westpoint",
-      "path": "/services/air-conditioning-repair/brands/westpoint/"
+      "path": "/services/air-conditioning/brands/westpoint/"
     },
     {
       "name": "Whirlpool",
-      "path": "/services/air-conditioning-repair/brands/whirlpool/"
+      "path": "/services/air-conditioning/brands/whirlpool/"
     },
     {
       "name": "York",
-      "path": "/services/air-conditioning-repair/brands/york/"
+      "path": "/services/air-conditioning/brands/york/"
     }
   ]
 };

@@ -10,7 +10,7 @@ const coverageIntroData = {
         {
           text: "Al Quoz",
           href:
-            "/services/air-conditioning-repair/coverage-area/al-quoz/",
+            "/services/air-conditioning/coverage-area/al-quoz/",
         },
 
         " , ",
@@ -18,7 +18,7 @@ const coverageIntroData = {
         {
           text: "Al Barsha",
           href:
-            "/services/air-conditioning-repair/coverage-area/al-barsha/",
+            "/services/air-conditioning/coverage-area/al-barsha/",
         },
 
         ", ",
@@ -26,7 +26,7 @@ const coverageIntroData = {
         {
           text: "Dubai Marina",
           href:
-            "/services/air-conditioning-repair/coverage-area/dubai-marina/",
+            "/services/air-conditioning/coverage-area/dubai-marina/",
         },
 
         ", ",
@@ -34,7 +34,7 @@ const coverageIntroData = {
         {
           text: "Palm Jumeirah",
           href:
-            "/services/air-conditioning-repair/coverage-area/palm-jumeirah/",
+            "/services/air-conditioning/coverage-area/palm-jumeirah/",
         },
 
         ", ",
@@ -42,7 +42,7 @@ const coverageIntroData = {
         {
           text: "Jebel Ali",
           href:
-            "/services/air-conditioning-repair/coverage-area/jebel-ali/",
+            "/services/air-conditioning/coverage-area/jebel-ali/",
         },
 
         ", ",
@@ -50,7 +50,7 @@ const coverageIntroData = {
         {
           text: "DIP",
           href:
-            "/services/air-conditioning-repair/coverage-area/dip/",
+            "/services/air-conditioning/coverage-area/dip/",
         },
 
         ", ",
@@ -58,7 +58,7 @@ const coverageIntroData = {
         {
           text: "JAFZA",
           href:
-            "/services/air-conditioning-repair/coverage-area/jebel-ali-free-zone/",
+            "/services/air-conditioning/coverage-area/jebel-ali-free-zone/",
         },
 
         ", ",
@@ -66,7 +66,7 @@ const coverageIntroData = {
         {
           text: "Business Bay",
           href:
-            "/services/air-conditioning-repair/coverage-area/business-bay/",
+            "/services/air-conditioning/coverage-area/business-bay/",
         },
 
         ", ",
@@ -74,7 +74,7 @@ const coverageIntroData = {
         {
           text: "Dubai Hills",
           href:
-            "/services/air-conditioning-repair/coverage-area/dubai-hills-estate/",
+            "/services/air-conditioning/coverage-area/dubai-hills-estate/",
         },
 
         ", ",
@@ -82,7 +82,7 @@ const coverageIntroData = {
         {
           text: "The Springs",
           href:
-            "/services/air-conditioning-repair/coverage-area/the-springs/",
+            "/services/air-conditioning/coverage-area/the-springs/",
         },
 
         ", ",
@@ -90,7 +90,7 @@ const coverageIntroData = {
         {
           text: "Damac Hills",
           href:
-            "/services/air-conditioning-repair/coverage-area/damac-hills/",
+            "/services/air-conditioning/coverage-area/damac-hills/",
         },
 
         ", ",
@@ -98,7 +98,7 @@ const coverageIntroData = {
         {
           text: "Dubai Silicon Oasis",
           href:
-            "/services/air-conditioning-repair/coverage-area/dubai-silicon-oasis/",
+            "/services/air-conditioning/coverage-area/dubai-silicon-oasis/",
         },
 
         ", ",
@@ -106,7 +106,7 @@ const coverageIntroData = {
         {
           text: "Sports City",
           href:
-            "/services/air-conditioning-repair/coverage-area/dubai-sport-city/",
+            "/services/air-conditioning/coverage-area/dubai-sport-city/",
         },
 
         ", ",
@@ -114,7 +114,7 @@ const coverageIntroData = {
         {
           text: "Motor City",
           href:
-            "/services/air-conditioning-repair/coverage-area/motor-city/",
+            "/services/air-conditioning/coverage-area/motor-city/",
         },
 
         ", and more. These neighbourhoods have become hotspots for homeowners and business owners looking to enhance their indoor comfort with discreet, high-performance air conditioning. This is especially important for modern flats, luxury apartments, villas, and listed buildings where external units are not permitted.",

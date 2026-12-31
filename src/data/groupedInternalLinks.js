@@ -433,9 +433,9 @@ export const SERVICE_LINK_CONFIG = {
   "/services/air-conditioning/": {
     areaLabel: "AC repair in",
     brandLabel: "AC repair",
-    areaHub: "/services/air-conditioning-repair/coverage-area/",
+    areaHub: "/services/air-conditioning/coverage-area/",
     areaHubLabel: "All AC Service Coverage Areas",
-    brandHub: "/services/air-conditioning-repair/brands/",
+    brandHub: "/services/air-conditioning/brands/",
     brandHubLabel: "All AC Brands We Repair",
     areaGroups: AREA_GROUPS,
     brandGroups: AC_BRAND_GROUPS,

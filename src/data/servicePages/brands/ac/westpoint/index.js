@@ -394,7 +394,7 @@ const seoData = {
   keywords:
     "Westpoint AC repair in Dubai, Westpoint AC maintenance in Dubai, Westpoint AC service in Dubai, Westpoint air conditioner repair in Dubai, Westpoint split AC repair in Dubai, Westpoint wall mounted AC repair in Dubai, Westpoint ductless AC repair in Dubai, Westpoint aircon repair in Dubai",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/westpoint/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/westpoint/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -403,7 +403,7 @@ const seoData = {
     title: "Best West Point Split AC Repair and Window Maintenance Service",
     description:
       "Trusted Westpoint Window and Split AC repair & service in Dubai. We are offering Westpoint fridge, washing machine, oven repairs with part warranty",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/westpoint/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/westpoint/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -542,14 +542,14 @@ const servicesOfferedCardsData = {
       description:
         "We offer fast repair services for Westpoint air conditioners, addressing leaks, electrical problems, and malfunctions. Contact us for further details or inquiries!",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Westpoint maintenance helps prevent sudden breakdowns. Westpoint AC Inspection: We offer accurate fault diagnosis to pinpoint system issues, along with comprehensive quotes and eligibility assessments to address your concerns.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -562,7 +562,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

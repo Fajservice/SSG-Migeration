@@ -3,14 +3,14 @@ const seoData = {
   title: "Best AC Repair and Maintenance Servicing in JLT, Dubai",
   description: "Experts in AC repair and maintenance services in JLT, Dubai. We specialise in central & chiller FCU AC (air conditioning) fix and maintenance near you",
   keywords: "ac service jlt, AC repair jlt, AC maintenance jlt, air conditioning service jlt, air conditioning repair jlt, air conditioning maintenance jlt, AC technician jlt, AC cleaning jlt, AC installation jlt, central AC service jlt, central AC repair jlt, central AC maintenance jlt",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jlt/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jlt/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jlt/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jlt/",
         telephone: "+97143300002",
         priceRange: "AED 230 - AED 765",
         address: {
@@ -765,7 +765,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

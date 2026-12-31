@@ -7,7 +7,7 @@ const seoData = {
   title: "Top Air Conditioning Repair and Services in Jumeirah Islands",
   description: "Book the best air conditioning repair and service in Jumeirah Islands, Dubai. We offer maintenance solutions for FCU, ducted split & central AC near you",
   keywords: "AC Repair in Jumeirah Islands, Air Conditioning Service in Jumeirah Islands, Air Con Maintenance & AC Installation in Jumeirah Islands",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-islands/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-islands/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Top Air Conditioning Repair and Services in Jumeirah Islands",
     description: "Book the best air conditioning repair and service in Jumeirah Islands, Dubai. We offer maintenance solutions for FCU, ducted split & central AC near you",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jumeirah-islands/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jumeirah-islands/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -747,7 +747,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

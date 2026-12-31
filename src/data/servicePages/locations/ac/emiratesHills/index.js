@@ -3,14 +3,14 @@ const seoData = {
   title: "Best AC Repair & AC Maintenance Service in Emirates Hills, Dubai",
   description: "Do you need AC repair and service in Emirates Hills? Call 043300002 for cleaning and maintenance of central, & chiller FCU air conditioners near Dubai",
   keywords: "ac services in emirates hills, AC repair in emirates hills, AC maintenance in emirates hills, AC installation in emirates hills, AC cleaning in emirates hills, air conditioning services in emirates hills, air conditioner repair in emirates hills, air conditioner maintenance in emirates hills, air conditioner installation in emirates hills, air conditioner cleaning in emirates hills",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/emirates-hills/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/emirates-hills/",
   schema: {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "LocalBusiness",
         name: "FAJ Technical Services L.L.C",
-        url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/emirates-hills/",
+        url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/emirates-hills/",
         telephone: "+97143300002",
         priceRange: "AED 230 - AED 765",
         address: {
@@ -765,7 +765,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

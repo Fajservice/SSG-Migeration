@@ -5,7 +5,7 @@ const seoData = {
   keywords:
     "AC Service in Al Satwa, AC Repair in Al Satwa, AC Maintenance in Al Satwa, Air Conditioning Service in Al Satwa, Air Conditioning Repair in Al Satwa, Air Conditioning Maintenance in Al Satwa",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-satwa/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-satwa/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -14,7 +14,7 @@ const seoData = {
     title: "Best AC Cleaning Services in Al Satwa  | AC Maintenance Near You",
     description:
       "Trusted AC repair and service in Al Satwa, Dubai. We provide 7-day emergency repair for central and split AC (air conditioning) units near you.",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-satwa/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-satwa/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
@@ -904,7 +904,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

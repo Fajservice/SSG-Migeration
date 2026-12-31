@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair and Maintenance Servicing in Al Waha Community",
   description: "Get quality & reliability in AC repair in Al Waha Community, Dubai. We are experts in central aircon maintenance services near you for AC repairs in Dubai",
   keywords: "ac service in al waha community, AC repair in al waha community, AC maintenance in al waha community, AC cleaning in al waha community, AC installation in al waha community, AC technician in al waha community, AC servicing in al waha community, AC service near me, AC repair near me, AC maintenance near me, AC cleaning near me, AC installation near me, AC technician near me",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-waha-community/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-waha-community/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair and Maintenance Servicing in Al Waha Community",
     description: "Get quality & reliability in AC repair in Al Waha Community, Dubai. We are experts in central aircon maintenance services near you for AC repairs in Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-waha-community/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-waha-community/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -805,7 +805,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

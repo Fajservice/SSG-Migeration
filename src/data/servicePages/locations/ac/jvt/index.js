@@ -9,14 +9,14 @@ const seoData = {
   keywords:
     "ac service in jvt, AC repair in jvt, AC maintenance in jvt, AC cleaning in jvt, AC installation in jvt, AC technician in jvt, AC service near me, AC repair near me, AC maintenance near me, AC cleaning near me, AC installation near me",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvt/",
+    "https://www.fajservices.ae/services/air-conditioning/coverage-area/jvt/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
     title: "Best AC Repair Service and Maintenance in JVT, Dubai",
     description:
       "Get top-quality AC repair and service in JVT, Dubai. We offer maintenance solutions for ducted, split, and central AC systems nearby",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jvt/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jvt/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac filter/public",
     type: "website",
@@ -956,7 +956,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

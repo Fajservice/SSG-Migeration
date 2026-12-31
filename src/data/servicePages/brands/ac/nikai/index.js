@@ -500,7 +500,7 @@ const seoData = {
   keywords:
     "Nikai AC Repair in Dubai, Nikai Air Conditioner Maintenance, Nikai AC Service, Nikai AC Cleaning, Nikai AC Installation, Nikai AC Repair Service",
   canonical:
-    "https://www.fajservices.ae/services/air-conditioning-repair/brands/nikai/",
+    "https://www.fajservices.ae/services/air-conditioning/brands/nikai/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -509,7 +509,7 @@ const seoData = {
     title: "Best Price of Nikai Split AC Repair and Maintenance Service Dubai",
     description:
       "Our expert A/C technicians provide prompt, professional maintenance for Nikai window AC repair and service in Dubai, with fast, low cost cleaning",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/brands/nikai/",
+    url: "https://www.fajservices.ae/services/air-conditioning/brands/nikai/",
     image:
       "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/daikin-ac-repair/public",
   },
@@ -647,14 +647,14 @@ const servicesOfferedCardsData = {
       description:
         "Professional Nikai AC repair services for homes and businesses. We fix cooling issues, refrigerant leaks, compressor faults, and electrical errors with fast response across Dubai.",
       linkText: "REQUEST AC REPAIR",
-      linkUrl: "/services/air-conditioning-repair/ac-repair/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC MAINTENANCE SERVICE",
       description:
         "Routine Nikai maintenance helps prevent sudden breakdowns, improves cooling efficiency, and extends system lifespan through extreme Dubai summer heat.",
       linkText: "PLAN AC MAINTENANCE",
-      linkUrl: "/services/air-conditioning-repair/ac-maintenance/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "AC INSTALLATION SERVICE",
@@ -667,7 +667,7 @@ const servicesOfferedCardsData = {
       description:
         "Professional AC cleaning removes dust, dirt and bacteria from filters, coils and drains. It improves airflow, helps your AC cool faster and keeps indoor air fresh and healthy for your family and home.",
       linkText: "BOOK AC CLEANING",
-      linkUrl: "/services/air-conditioning-repair/ac-cleaning/",
+      linkUrl: "/services/air-conditioning/ac-service/",
     },
     {
       title: "ANNUAL MAINTENANCE CONTRACT (AMC)",

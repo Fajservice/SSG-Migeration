@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Maintenance Service & AC Repair in Jebel Ali | DIP Dubai",
   description: "Fast AC maintenance services are available in Jebel Ali, DIP. FAJ provides central HVAC, split AC, and repair services. Contact us for service near you ",
   keywords: "AC Repair in Jebel Ali Dip, Air Conditioning Service in Jebel Ali Dip, Air Con Maintenance & AC Installation in Jebel Ali Dip",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-dip/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jebel-ali-dip/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Maintenance Service & AC Repair in Jebel Ali | DIP Dubai",
     description: "Fast AC maintenance services are available in Jebel Ali, DIP. FAJ provides central HVAC, split AC, and repair services. Contact us for service near you ",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/jebel-ali-dip/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/jebel-ali-dip/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -850,7 +850,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

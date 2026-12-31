@@ -728,7 +728,7 @@ const DeDietrichFridgeRepairDetail = ({ subtitle, title, reviewsbg }) => {
                     <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/town-square/">Town Square</a>
                     
 
-                    <a href="https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/emirates-hills/">Emirates Hills</a>
+                    <a href="/services/air-conditioning/coverage-area/emirates-hills/">Emirates Hills</a>
                     
 
                     <a href="https://www.fajservices.ae/services/home-appliances-repair/coverage-area/umm-suqeim/">Umm Suqeim</a>

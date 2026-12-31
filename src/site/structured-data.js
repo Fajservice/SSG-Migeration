@@ -78,6 +78,11 @@ function breadcrumbs(path, seo) {
       if (all.slice(index + 1).some(next => (next.url || next.item) === url) || seen.has(url)) return false;
       seen.add(url);
       return true;
+    }).map(crumb => {
+      const url = crumb.url || crumb.item;
+      return url === `${SITE_ORIGIN}/services/air-conditioning/` && crumb.name === "Air Conditioning Repair"
+        ? { ...crumb, name: "Air Conditioning" }
+        : crumb;
     });
   }
   const segments = path.split("/").filter(Boolean);

@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Service In Al Aweer - Central AC Repair & Maintenance",
   description: "Book An AC Service in Al Aweer. We are here to assist you in ceiling & split, HVAC air conditioner maintenance nearby & repair cc Dubai",
   keywords: "AC Service in Al Aweer, AC Repair in Al Aweer, Central AC Service in Al Aweer, Split AC Service in Al Aweer, HVAC Air Conditioner Maintenance in Al Aweer",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-aweer/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-aweer/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Service In Al Aweer - Central AC Repair & Maintenance",
     description: "Book An AC Service in Al Aweer. We are here to assist you in ceiling & split, HVAC air conditioner maintenance nearby & repair cc Dubai",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/al-aweer/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/al-aweer/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-service-page/ac-repair-top-hero-banner/public"
   },
   twitter: {
@@ -838,7 +838,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 

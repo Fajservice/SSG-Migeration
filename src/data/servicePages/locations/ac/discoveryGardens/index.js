@@ -7,7 +7,7 @@ const seoData = {
   title: "Best AC Repair & AC Maintenance Servicing in Discovery Gardens",
   description: "Are you looking for the best AC Repair in Discovery Gardens, Dubai? Contact us 043300002 for Chiller FCU air conditioner service & maintenance near by",
   keywords: "AC Repair in Discovery Gardens, Air Conditioning Service in Discovery Gardens, Air Con Maintenance & AC Installation in Discovery Gardens",
-  canonical: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/discovery-gardens/",
+  canonical: "https://www.fajservices.ae/services/air-conditioning/coverage-area/discovery-gardens/",
   author: "FAJ Technical Services L.L.C",
   robots: "index, follow",
   openGraph: {
@@ -15,7 +15,7 @@ const seoData = {
     locale: "en_US",
     title: "Best AC Repair & AC Maintenance Servicing in Discovery Gardens",
     description: "Are you looking for the best AC Repair in Discovery Gardens, Dubai? Contact us 043300002 for Chiller FCU air conditioner service & maintenance near by",
-    url: "https://www.fajservices.ae/services/air-conditioning-repair/coverage-area/discovery-gardens/",
+    url: "https://www.fajservices.ae/services/air-conditioning/coverage-area/discovery-gardens/",
     image: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Experts-AC-Service-and-Maintenance/public",
   },
   twitter: {
@@ -747,7 +747,7 @@ const linkedBrands = [
   ["Daewoo AC", "daewoo"],
 ].map(([name, slug, description]) => ({
   name,
-  href: `/services/air-conditioning-repair/brands/${slug}/`,
+  href: `/services/air-conditioning/brands/${slug}/`,
   ...(description ? { description } : {}),
 }));
 
