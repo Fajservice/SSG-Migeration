@@ -24,9 +24,9 @@ export const heroData = {
 
 export const introData = {
   eyebrow: "BEST SERVICES",
-  title: "FAJ: The Leading and Top-Rated Maintenance Services Company in Dubai, UAE.",
+  title: "Fast, Reliable Repair & Maintenance Services in Dubai, UAE",
   description:
-    ["Since 2010, we have been providing high-quality, reliable, and guaranteed repair and maintenance services for HVAC systems, appliances, refrigeration units, coffee machines equipments, commercial kitchen equipment, and more.","We also have official service center agreements with certified engineers and technicians. ","Our services cater to homes, businesses, and industries, and we offer annual maintenance contracts in Dubai, Sharjah, and Abu Dhabi."],
+    ["Since 2010, we have been offering high-quality and reliable services for villas, apartments, restaurants, and industrial facilities throughout Dubai, including Al Quoz, Downtown, and Marina, as well as in Sharjah and Abu Dhabi. ","Every job comes with transparent diagnostics, genuine spare parts, and documented workmanship warranties."],
 };
 
 export const servicesList = [

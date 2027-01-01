@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "Annual AC Maintenance Contract | Best AMC Services in Dubai",
-  description: "Get residential & commercial annual AC maintenance contract services in Dubai. A regular AMC service agreement saves costs in your yearly budget",
+  title: "AC Annual Maintenance Contract - AMC Services in Dubai",
+  description: " AC annual maintenance contracts in Dubai for residential and commercial systems. Preventive servicing, clear coverage terms & reliable HVAC support.",
   keywords: "AC annual maintenance contract Dubai, AC AMC Dubai, air conditioning maintenance contract, AC PPM services, annual AC service contract",
   author: "FAJ Technical Services L.L.C.",
   businessName: "FAJ AC Annual Maintenance Services",
@@ -32,9 +32,9 @@ const contactData = {
 };
 
 const heroData = {
-  title: "Annual AC Maintenance Contracts | AMC Services - Top-Quality and Reliable",
+  title: "AC & HVAC Annual Maintenance Contracts (AMC) Services",
   paragraphs: [
-    "Are you looking reliable annual AC maintenance contract in Dubai? We offer professional AMC services (agreement) for all types of AC and HVAC systems, specifically tailored for property owners, landlords, and tenants.", "Our customized AMC packages include best preventive maintenance conducted by certified HVAC experts. This ensures that your cooling systems operate efficiently, reliably, and in an energy-saving manner throughout the year."
+    "Are you looking for a trusted AC annual maintenance contract in Dubai, UAE? We offer professional AMC services (agreement) for all types of AC and HVAC systems, specifically tailored for property owners, landlords, and tenants.", "Our customised AMC packages include preventive maintenance by certified HVAC experts. This ensures that your cooling systems operate efficiently, reliably, and in an energy-saving manner throughout the year."
   ],
   highlights: [
     {
@@ -77,15 +77,23 @@ const overviewData = {
 
 const serviceOverviewData = {
   eyebrow: "PROVEN HVAC EXPERTISE",
-  title: "AC SYSTEM WITH ANNUAL AC MAINTENANCE CONTRACT",
+  title: "AC Annual Maintenance Contracts (AMC) Services in Dubai",
   videoId: "R-YSpErBWbM",
   videoUrl: "https://www.youtube.com/embed/R-YSpErBWbM",
   posterImage: "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/ac-repair-2/public",
   paragraphs: [
-    "Ensure consistent efficiency for your AC system with an Annual Maintenance Contract (AMC). Keep your AC functioning optimally throughout the year with our reliable maintenance contract in Dubai and Sharjah, UAE.",
-    "This will help maintain excellent cooling performance and prevent costly malfunctions!",
-    "Keeping an AC AMC in place can help you avoid unexpected costs, improve energy efficiency, and ensure a comfortable indoor environment.",
-    "It's essential to select a reputable service provider to get the most out of your contract.",
+    "Scheduled preventive AC AMC services and 365-day emergency support for homes, offices, villas, and commercial properties across Dubai.",
+    {
+      parts: [
+        "AC maintenance contract packages include planned seasonal tune-ups, coil and drain checks, priority breakdown response, and optional MEP (electrical and plumbing) add-ons from ",
+        {
+          text: "FAJ Technical Services L.L.C.",
+          href: "https://maps.app.goo.gl/xZFHKMqNxQXzd7U69",
+          external: true,
+        },
+        " (operating in Dubai since 2010).",
+      ],
+    },
   ],
   showCta: true,
   cta: {
@@ -230,8 +238,8 @@ const servicesOfferedData = {
 
 const benefitsData = {
   eyebrow: "PREVENTIVE MAINTENANCE OUTCOMES",
-  title: "BENEFITS OF REGULAR AC SERVICE AND MAINTENANCE IN DUBAI",
-  description: "Regular AC maintenance can significantly reduce breakdown risks and keep energy costs lower year-round.",
+  title: "Benefits of an Annual AC Maintenance Contract Service",
+  description: ["Owning or renting property in Dubai comes with unique challenges. The extreme summer heat strains HVAC systems, while sandstorms can block filters and corrode fittings.","High humidity accelerates wear on plumbing and materials. When issues arise—such as a failing AC compressor in June or July, or an electrical fault at midnight—finding a reliable technician quickly can become stressful and expensive."],
   stats: [
     { value: "2010", label: "Established Since", detail: "Serving Dubai with technical expertise" },
     { value: "7 Days", label: "Service Response", detail: "Fast assistance across Dubai" }

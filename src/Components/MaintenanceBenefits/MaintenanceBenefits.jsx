@@ -28,9 +28,12 @@ function MaintenanceBenefits({
   showWhatsapp,
 }) {
   const effectiveDescription = description || subtitle;
+  const descriptionParagraphs = (
+    Array.isArray(effectiveDescription) ? effectiveDescription : [effectiveDescription]
+  ).filter((paragraph) => typeof paragraph === "string" && paragraph.trim());
   const hasEyebrow = Boolean(eyebrow?.trim());
   const hasTitle = Boolean(title?.trim());
-  const hasDescription = Boolean(effectiveDescription?.trim());
+  const hasDescription = descriptionParagraphs.length > 0;
 
   const benefitsList =
     Array.isArray(benefits) && benefits.length > 0
@@ -121,9 +124,11 @@ function MaintenanceBenefits({
 
             {hasDescription && (
               <ScrollZoomText as="div" delay={0.16}>
-                <p className="maintenance-benefits__description">
-                  {effectiveDescription}
-                </p>
+                {descriptionParagraphs.map((paragraph, index) => (
+                  <p className="maintenance-benefits__description" key={index}>
+                    {paragraph}
+                  </p>
+                ))}
               </ScrollZoomText>
             )}
 

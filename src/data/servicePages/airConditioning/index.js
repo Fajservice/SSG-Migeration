@@ -101,17 +101,57 @@ const heroData = {
 const commercialMaintenanceData = {
   id: "commercial-ac-maintenance",
   eyebrow: "Commercial AC Maintenance",
-  title: "Why Is Air Conditioning Maintenance Important in Dubai?",
+  title: "Why Do You Need Professional Air Conditioning Company In Dubai?",
   paragraphs: [
-    "For homes and businesses operating multiple units in Dubai's extreme heat, we typically recommend servicing air conditioning systems twice a year. ",
-    "Scheduled air conditioning maintenance improves indoor air quality, reduces energy bills, and helps prevent sudden breakdowns, leaks, and drain blockages. ",
-    "Additionally, each home or commercial client receives a customized support list from FAJ Technical Services L.L.C. to track the history and warranty status of their units.",
+    "Selecting a professional air conditioning company is important, as systems often operate continuously in extreme heat and humidity. Proper sizing, safe handling, and preventive care ensure reliable cooling and prevent costly breakdowns.",
+    "For homes and businesses in Dubai with multiple units, we recommend servicing systems twice a year.",
+    "Regular care improves indoor air quality, reduces energy bills, and minimizes the risk of breakdowns and leaks.",
+    "Additionally, clients receive a customized support list from FAJ Technical Services L.L.C. to track their units' history and warranty status",
   ],
   plain: true,
   showCta: true,
   cta: {
     whatsapp: "https://api.whatsapp.com/send?phone=+971507464712&text=Hello",
   },
+};
+
+const keyTakeawaysData = {
+  id: "ac-key-takeaways",
+  eyebrow: "KEY TAKEAWAYS",
+  title: "Key Takeaways: Air Conditioning Fix, Warning Signs & Costs",
+  paragraphs: [
+    {
+      parts: [
+        { text: "Common Failing AC Parts:", strong: true },
+        " Capacitors, compressors, evaporator coils, condenser coils, fan motors, contactors, and thermostats are the most frequent failure points. Dirty filters and extreme heat strain electrical and cooling components first.",
+      ],
+    },
+    {
+      parts: [
+        { text: "Early Warning Signs:", strong: true },
+        " Buzzing or clicking noises, weak airflow, warm air blowing from vents, or an unresponsive thermostat often signal failing electrical or airflow parts. Addressing symptoms early prevents secondary damage to expensive components.",
+      ],
+    },
+    {
+      parts: [
+        { text: "Preventive Maintenance:", strong: true },
+        " Cleaning or replacing air filters regularly, washing indoor/outdoor coils, and scheduling annual or pre-summer tune-ups preserve airflow, lower power bills, and extend system lifespan.",
+      ],
+    },
+    {
+      parts: [
+        { text: "When to Call a Licensed Technician:", strong: true },
+        " For safety and warranty protection, leave high-voltage wiring, capacitors, contactors, refrigerant (gas) leak detection or recharging, and compressor work to certified HVAC professionals at FAJ Technical Services L.L.C.",
+      ],
+    },
+    {
+      parts: [
+        { text: "Estimated Replacement Costs:", strong: true },
+        " Minor component fixes or thermostats often start around AED 200–500+, mid-tier repairs or coil / gas work span roughly AED 350 to 1,500+, and major compressor or coil replacements can reach AED 1,500–3,500+ depending on unit size and type.",
+      ],
+    },
+  ],
+  showCta: false,
 };
 
 const videoData = {
@@ -450,6 +490,7 @@ const airConditioningData = {
   overview: overviewData,
   introduction: introductionData,
   commercialMaintenance: commercialMaintenanceData,
+  keyTakeaways: keyTakeawaysData,
   contracts: contractsData,
   video: videoData,
   professionalMaintenance: professionalMaintenanceData,
@@ -471,6 +512,7 @@ export const hero = heroData;
 export const overview = overviewData;
 export const introduction = introductionData;
 export const commercialMaintenance = commercialMaintenanceData;
+export const keyTakeaways = keyTakeawaysData;
 export const contracts = contractsData;
 export const video = videoData;
 export const professionalMaintenance = professionalMaintenanceData;
@@ -490,6 +532,7 @@ export {
   overviewData,
   introductionData,
   commercialMaintenanceData,
+  keyTakeawaysData,
   contractsData,
   videoData,
   professionalMaintenanceData,

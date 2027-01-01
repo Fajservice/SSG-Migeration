@@ -328,20 +328,18 @@ function EmbeddedVideoSection({ content, tone = "dark", showCta, cta, contact, v
               Array.isArray(content?.paragraphs) ? (
                 content.paragraphs.map((desc, idx) => (
                   <ScrollSlide key={idx} direction="up" delay={0.12 + idx * 0.04}>
-                    <p className="service-landing__video-description">{desc}</p>
+                    <RichText className="service-landing__video-description" value={desc} />
                   </ScrollSlide>
                 ))
               ) : Array.isArray(content?.description) ? (
                 content.description.map((desc, idx) => (
                   <ScrollSlide key={idx} direction="up" delay={0.12 + idx * 0.04}>
-                    <p className="service-landing__video-description">{desc}</p>
+                    <RichText className="service-landing__video-description" value={desc} />
                   </ScrollSlide>
                 ))
               ) : content?.description ? (
                 <ScrollSlide direction="up" delay={0.12}>
-                  <p className="service-landing__video-description">
-                    {content.description}
-                  </p>
+                  <RichText className="service-landing__video-description" value={content.description} />
                 </ScrollSlide>
               ) : null
             )}

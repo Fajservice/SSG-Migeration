@@ -3,8 +3,8 @@
 // ==========================================================================
 
 const seoData = {
-  title: "AC Repair Dubai | Fast AC Cleaning and Services",
-  description: "Looking for reliable AC repair in Dubai? FAJ expert technicians provide affordable cleaning and service to keep your system running efficiently. Book now!",
+  title: "AC Repair Dubai | Fast AC Cleaning and Maintenance Services",
+  description: "Looking for reliable AC repair in Dubai? FAJ expert technicians provide best cleaning & maintenance service to keep your AC running efficiently. Book now",
   keywords: "AC service Dubai, AC repair Dubai, air conditioning maintenance, AC cleaning Dubai, emergency AC repair, AC repair near me",
   author: "FAJ Technical Services L.L.C.", businessName: "FAJ Air Conditioning Services",
   url: "https://www.fajservices.ae/services/air-conditioning/ac-service/",
@@ -22,10 +22,21 @@ const seoData = {
 const contactData = { phone: "971507464712", phoneDisplay: "+971 50 746 4712", whatsapp: "971507464712", email: "info@fajservices.ae" };
 
 const heroData = {
-  title: "AC Repair and Cleaning Services in Dubai, UAE - Fast & Reliable",
+  title: "AC Repair and Maintenance Services in Dubai, UAE - Fast & Reliable",
   subtitle: "",
   paragraphs: [
-    "If your AC unit is not cooling properly, is leaking, has an error, or is making strange noises, don’t worry—we’re here to help!", "FAJ Technical Services L.L.C. is the leading fast, reliable AC repair and cleaning services in Dubai. Our certified technicians provide same-day inspections and effective solutions to improve your system’s efficiency."
+    "If your AC unit is not cooling properly, leaking, displaying an error, or making unusual noises, don’t worry—we’re here to help! ",
+    {
+      parts: [
+        {
+          text: "FAJ Technical Services L.L.C.",
+          href: "https://maps.app.goo.gl/xZFHKMqNxQXzd7U69",
+          external: true,
+        },
+        " offers fast and affordable AC repair and maintenance services in Dubai.",
+      ],
+    },
+    "Our certified technicians offer same-day cleaning and inspections to provide effective solutions that enhance your system’s efficiency."
   ],
   highlights: [
     {
@@ -316,9 +327,9 @@ const commonSignsData = {
 const videoData = {
   id: "ac-service-video",
   eyebrow: "Same-Day Emergency Support",
-  title: "Our Express And Emergency AC Repair Service In Dubai",
+  title: "Express & Emergency AC Repair Services in Dubai",
   paragraphs: [
-    "Get same-day AC repair and services across Dubai from certified technicians. We service split, central, ducted split, chilled water FCU units, and VRF units. ","Our team diagnoses cooling failures, gas leaks, and compressor issues, offering upfront pricing along with a warranty on parts and repairs. Enjoy the convenience of our 24/7 online booking service."],
+    "Facing a sudden cooling breakdown? Our certified technicians specialise in split, central, ducted split, chilled water FCU units, and VRF systems to provide same-day emergency AC repair and maintenance across all residential villas, high-rise apartments, and commercial properties in Dubai.","Book online 24/7 for rapid communication, upfront pricing, and a full warranty on parts and repairs."],
   frameTitle: "Air-conditioning repair and maintenance service video",
   videoId: "prUR0-lZlzg",
   image: {

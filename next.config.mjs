@@ -2,6 +2,10 @@
 // Only old URLs that Google indexed or that have backlinks are listed here.
 // Every destination is a live 200 page, so each old URL takes one hop.
 const redirectList = [
+  // Consolidate the three Near Me service pages into the Dubai hub.
+  ["/dubai/ac-repair-near-me/", "/dubai/near-me/"],
+  ["/dubai/refrigerator-repair-near-me/", "/dubai/near-me/"],
+  ["/dubai/washing-machine-repair-near-me/", "/dubai/near-me/"],
   // Renamed AC service line and its two sub-services.
   ["/services/air-conditioning-repair/", "/services/air-conditioning/"],
   ["/services/air-conditioning-repair/ac-service/", "/services/air-conditioning/ac-service/"],
@@ -676,12 +680,12 @@ const config = {
     NEXT_PUBLIC_SUPABASE_ANON_KEY: publicSupabaseKey(configuredKey),
   },
   async redirects() {
-    // AC redirects stay on the current host so previews do not leave Vercel.
+    // AC and Near Me redirects stay on the current host so previews do not leave Vercel.
     // Apex requests still go straight to www and the final path in one hop.
     const oldUrls = redirectList.flatMap(([path, destination]) => {
       const source = encodeURI(path).replace(/\/$/, "").replace(/[\\:*+?(){}[\]]/g, "\\$&");
       const target = encodeURI(destination);
-      if (destination.startsWith("/services/air-conditioning/")) {
+      if (destination.startsWith("/services/air-conditioning/") || destination === "/dubai/near-me/") {
         return [
           { source, has: APEX, destination: SITE + target, statusCode: 301 },
           { source, destination: target, statusCode: 301 },

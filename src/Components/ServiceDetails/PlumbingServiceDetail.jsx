@@ -105,7 +105,7 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
 
       <div className="cs_service_details">
 
-        <section className="section cs_py_30">
+        <section className="section cs_py_30 pb-3">
           <div className="container">
             <h1 className="cs_fs_30">Plumbing Services & Water Pump Repair in Dubai</h1>
             <p className="cs_fs_24">Fast leak detection, pipe repairs, drain unblocking, and water pump servicing across Dubai. <br /> Trusted by homeowners and businesses since 2010 for same-day and emergency plumbing service. It's essential for ensuring both your home or property comfort and your health.</p>
@@ -113,6 +113,39 @@ const PlumbingServiceDetail = ({ subtitle, title, reviewsbg }) => {
             <div id="get-quote" className=" mt-3">
               <div className="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
                 <WhatsappIconButton />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="section cs_py_30 pt-3 pb-5">
+          <div className="container">
+            <h2 className="cs_fs_24 mb-1 mt-0">Best Plumbing Services &amp; Repair in Dubai</h2>
+            <p className="mb-4 text-center">Expert plumbers offering fast repair, preventative maintenance, and a 3-month service warranty</p>
+            <div className="row g-3">
+              <div className="col-md-6 col-lg-3">
+                <div className="p-3 h-100 border rounded-3 bg-light-gray">
+                  <h3 className="cs_fs_16 mb-2 mt-0">Emergency Plumbing Response</h3>
+                  <p className="small mb-0">Fast troubleshooting for burst pipes, major leaks, and overflowing drains to help protect your property and avoid inflated DEWA water bills.</p>
+                </div>
+              </div>
+              <div className="col-md-6 col-lg-3">
+                <div className="p-3 h-100 border rounded-3 bg-light-gray">
+                  <h3 className="cs_fs_16 mb-2 mt-0">In-Stock Replacement Parts</h3>
+                  <p className="small mb-0">Thanks to our dedicated warehouse and trusted supplier network, we carry common valves, seals, fittings, and pump components for faster first-visit repairs.</p>
+                </div>
+              </div>
+              <div className="col-md-6 col-lg-3">
+                <div className="p-3 h-100 border rounded-3 bg-light-gray">
+                  <h3 className="cs_fs_16 mb-2 mt-0">Preventative Maintenance</h3>
+                  <p className="small mb-0">Scheduled plumbing inspections help catch hidden leaks, pressure drops, and worn fixtures before they turn into emergencies.</p>
+                </div>
+              </div>
+              <div className="col-md-6 col-lg-3">
+                <div className="p-3 h-100 border rounded-3 bg-light-gray">
+                  <h3 className="cs_fs_16 mb-2 mt-0">3-Month Service &amp; Parts Warranty</h3>
+                  <p className="small mb-0">Every repair follows local plumbing regulations and is backed by our 3-month quality warranty on both workmanship and supplied parts.</p>
+                </div>
               </div>
             </div>
           </div>

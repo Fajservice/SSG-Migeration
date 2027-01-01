@@ -173,6 +173,11 @@ function ContentCardSection({
                         <RichText content={card.description} />
                       </p>
                     )}
+                    {card.paragraphs?.map((paragraph, paragraphIndex) => (
+                      <p key={paragraphIndex} style={{ margin: "0.75rem 0 0", color: "#374151", lineHeight: 1.65 }}>
+                        <RichText content={paragraph} />
+                      </p>
+                    ))}
                   </div>
                 </article>
               </ScrollSlide>

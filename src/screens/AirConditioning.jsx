@@ -57,50 +57,56 @@ export default function AirConditioning() {
           plain={true}
         />
 
-        {/* Section 3: Professional AC Maintenance & Video Showcase */}
+        {/* Section 3: Key Takeaways */}
+        <ContentCardSection
+          content={pageData.keyTakeaways}
+          tone="white"
+        />
+
+        {/* Section 4: Professional AC Maintenance & Video Showcase */}
         <EmbeddedVideoSection
           content={pageData.video}
           contact={pageData.contact}
           videoSide="left"
-          tone="white"
+          tone="soft"
         />
 
-        {/* Section 4: Shop for Air Conditioner, Spare Parts and Accessories (9 Cards) */}
+        {/* Section 5: Shop for Air Conditioner, Spare Parts and Accessories (9 Cards) */}
         <SearchableDirectorySection
           content={pageData.shop}
           contact={pageData.contact}
-          tone="soft"
+          tone="white"
           variant="compact"
           columns="three"
         />
 
-        {/* Section 5: Customer Testimonials */}
+        {/* Section 6: Customer Testimonials */}
         <TestimonialsSection
           content={pageData.testimonials}
-          tone="white"
+          tone="soft"
         />
 
-        {/* Section 6: News & Updates (3 Blog Cards) */}
+        {/* Section 7: News & Updates (3 Blog Cards) */}
         <ActionCardsSection
           content={pageData.news}
-          tone="soft"
+          tone="white"
           columns="three"
         />
 
-        {/* Section 7: FAQs & Contact Channels (Second-to-Last) */}
+        {/* Section 8: FAQs & Contact Channels (Second-to-Last) */}
         <AccordionSection
           content={pageData.faqs}
           contact={pageData.contact}
-          tone="white"
+          tone="soft"
         />
 
-        {/* Section 8: Booking Appointment Form (Bottom) */}
+        {/* Section 9: Booking Appointment Form (Bottom) */}
         <ModernBookingSection
           content={pageData.booking}
           contact={pageData.contact}
           bookingState={bookingState}
           onAction={openBooking}
-          tone="soft"
+          tone="white"
         />
       </main>
 

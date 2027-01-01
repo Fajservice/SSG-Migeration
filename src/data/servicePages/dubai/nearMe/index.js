@@ -4,11 +4,11 @@
 // ==========================================================================
 
 const seoData = {
-  "title": "Repair Near Me, Fast Home Appliances Service Center in Dubai",
-  "description": "FAJ Company offers repair services near me of fridges, washing machines, dishwashers, ovens, coffee machines, vacuums, freezers, aircon & spare parts",
+  "title": "HVAC and Home Appliance Repair Near Me in Dubai | FAJ",
+  "description": "Looking for repair services near you in Dubai? FAJ provides expert AC, fridge, washing machine, dryer and home appliance repairs backed by a warranty.",
   "keywords": "AC repair and Maintenance Service Near me Dubai, Appliances repair Service Dubai",
   "author": "Faj Technical Servcies",
-  "businessName": "Repair Near Me, Fast Home Appliances Service Center in Dubai - FAJ Technical Services L.L.C",
+  "businessName": "Fast, Reliable HVAC & Home Appliance Repair Service Near Me in Dubai",
   "url": "https://www.fajservices.ae/dubai/near-me/",
   "canonical": "https://www.fajservices.ae/dubai/near-me/",
   "image": "https://imagedelivery.net/7jVKF8FS0aEmjeSSRZqLyA/Refrigerator-Appliances-to-Repair/public",
@@ -37,7 +37,6 @@ const seoData = {
     }
   ]
 };
-
 const contactData = {
   "phone": "97143300002",
   "phoneDisplay": "+971 4 330 0002",
@@ -48,10 +47,9 @@ const contactData = {
 
 const heroData = {
   "id": "near-me-hero",
-  "title": "Repair Near Me in Dubai",
+  "title": "Fast, Reliable HVAC & Home Appliance Repair Service Near Me in Dubai",
   "paragraphs": [
-    "Are you looking for a reliable home appliance repair service near me? ",
-    "We provide expert technicians for repair and support for a wide range of commercial and residential appliances, including HVAC, laundry machines, washing machines, dryers, refrigerators, ovens, and dishwashers. "
+    "Looking for repair services near you in Dubai? FAJ provides best HVAC, fridge, washing machine, dryer and home appliance repairs backed by a warranty."
   ],
   "image": {
     "id": "fajteam",
@@ -61,20 +59,35 @@ const heroData = {
   "contentWidth": "52%",
   "primaryActionLabel": "Book An Appointment"
 };
-
 const categoriesData = {
   "id": "repair-categories",
-  "title": "Reliable Home Appliance Repair Services – Quick - Affordable",
+  "title": "Where can I find HVAC & appliance repair services near me in Dubai?",
   "description": {
     "parts": [
-      "At ",
+      "Finding HVAC and Appliance Repair Services Near Me in Dubai",
       {
-        "text": "FAJ Technical Services L.L.C.",
-        "strong": true,
-        "href": "https://maps.app.goo.gl/diZ7rAj5yytb28w16",
+        "break": true
+      },
+      {
+        "text": "FAJ Technical Services L.L.C ",
+        "href": "https://maps.app.goo.gl/xZFHKMqNxQXzd7U69",
         "external": true
       },
-      ", we make it easy to choose the right repair service for your appliances, whether they are commercial, small, or large. Whether you need repair, maintenance, or any other appliance service, our categorised offerings help you quickly find the best solution for your needs."
+      "has been providing services since 2010 for HVAC and home appliance repair in Dubai.",
+      {
+        "break": true
+      },
+      {
+        "break": true
+      },
+      "You can search for services by your specific community or district, whether it’s HVAC repair, chiller maintenance, or servicing for refrigerators and washing machines.",
+      {
+        "break": true
+      },
+      {
+        "break": true
+      },
+      "We are a local provider operating across residential and commercial areas throughout the city, including Al Barsha, Jumeirah Village Circle (JVC), Business Bay, Al Quoz, Dubai Marina, JBR, JLT, and surrounding areas."
     ]
   },
   "searchLabel": "Search repair categories",
@@ -125,21 +138,18 @@ const categoriesData = {
     }
   ]
 };
-
 const serviceCentersData = {
   "id": "why-choose-appliance-repair",
-  "title": "Why Choose Our Appliance Repair Service? - Trusted & Reliable",
-  "description": "When it comes to home appliance repair, you need a trusted service provider that guarantees quality repairs, fast service, and expert technicians...",
+  "title": "Why Choose Our Appliance Repair Service Near You?",
   "subtitle": "We are Home Appliance Repair Service Centers",
   "paragraphs": [
-    "For reliable home appliance repair, choose a trusted provider that offers quality service and expert technicians.",
-    "We fix all brands and models of appliances, including washing machines, fridge freezers, dishwashers, tumble dryers, cookers, ovens, and hobs. Our trained engineers guarantee fast repairs.",
-    "Whether you have a faulty washing machine, fridge, or cooker, we’re here to help. All repairs are guaranteed, and you can easily book online 24/7, all year round."
+    "FAJ has been a trusted service centre in Dubai since 2010, specialising in consumer electronics, HVAC, and home appliance repair services near me.",
+    "We service all brands and models of home appliances, including washing machines, fridge, freezers, dishwashers, tumble dryers, cookers, ovens, and hobs.",
+    "All repairs near me are performed by trained engineers and come with a guarantee for your peace of mind."
   ],
   "image": "Refrigerator-Appliances-to-Repair",
   "imageAlt": "Why Choose Our Appliance Repair Service"
 };
-
 const serviceCentersCardsData = {
   "id": "why-choose-appliance-repair-cards",
   "items": [
@@ -173,14 +183,14 @@ const serviceCentersCardsData = {
 
 const commonIssuesIntroData = {
   "id": "common-appliance-issues",
-  "title": "Common Appliance Repair Issues We Fix",
+  "title": "Common HVAC and Appliance Repair Service Issues We Fix",
   "paragraphs": [
-    "At FAJ Technical Services L.L.C, we provide expert home appliance repair services for a wide range of issues. If you’re experiencing any of the following problems, our certified technicians are ready to assist you."
+    "We offer expert HVAC and home appliance repair services near you in Dubai for various issues.",
+    "Contact us for any of the HVAC or appliance issues below to see the most common problems our certified technicians resolve daily."
   ],
   "image": "Washing-Machine-Repair-in-Dubai-Call-Out",
   "imageAlt": "Common Appliance Repair Issues We Fix"
 };
-
 const commonIssuesCardsData = {
   "id": "common-appliance-issue-categories",
   "containerWidth": "wide",

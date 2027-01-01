@@ -96,18 +96,21 @@ export const pricingData = {
 
 // Section 2: Workshop Drop-off & Fast Reliable Service Cards
 export const serviceCenterData = {
-  title: "Fast and Reliable Appliance Service Center in Dubai",
-  subtitle: "Choose between on-site doorstep repairs or convenient workshop service",
-  cards: [
+  "title": "Fast and Reliable Appliance Service Center in Dubai",
+  "subtitle": "Choose between on-site doorstep repairs or convenient workshop service",
+  "cards": [
     {
-      title: "Have a Faulty Dyson Vacuum Cleaner? Need It Fixed, Serviced or Repaired? If your Dyson vacuum cleaner is making strange noises, losing suction, or simply not performing as it used to, we understand how frustrating that can be. At FAJ Technical Services L.L.C, our team of Dyson technicians is here to support. We offer comprehensive in-home services that will fix your Dyson vacuum cleaner to peak performance, making it run like new again. Imagine having your Dyson vacuum fully dismantled, deep cleaned, and inspected for wear. If necessary, we will rebuild it with new Dyson spare parts. This Dyson service not only saves you the cost of buying a new machine but also provides peace of mind, knowing that your Dyson is operating efficiently and reliably when you need it most. Book your Dyson service with FAJ today and get your Dyson vacuum cleaner back to its best. Contact us now to schedule a convenient appointment! Dyson Vacuum Cleaner Repair and Service in Dubai",
-      description: "We will schedule an appointment at a time that is convenient for you, either at your home or FAJ workshop. We will confirm the exact appointment time so that you won't have to wait around all day. Get FAJ expert for maintenance of Dyson cordless vacuum cleaners, Fix Dyson robot vacuum cleaners, Dyson wet and dry vacuums repairing, wet floor cleaners servicing, and cordless vacuum repair and cleaning services in Dubai.",
-      icon: "truck"
+      "title": "Have a Faulty Dyson Vacuum Cleaner? Need It Fixed, Serviced or Repaired?",
+      "description": "If your Dyson vacuum cleaner is making strange noises, losing suction, or simply not performing as it used to, we understand how frustrating that can be. At FAJ Technical Services L.L.C, our team of Dyson technicians is here to support. We offer comprehensive in-home services that will fix your Dyson vacuum cleaner to peak performance, making it run like new again. Imagine having your Dyson vacuum fully dismantled, deep cleaned, and inspected for wear. If necessary, we will rebuild it with new Dyson spare parts. This Dyson service not only saves you the cost of buying a new machine but also provides peace of mind, knowing that your Dyson is operating efficiently and reliably when you need it most. Book your Dyson service with FAJ today and get your Dyson vacuum cleaner back to its best. Contact us now to schedule a convenient appointment! Dyson Vacuum Cleaner Repair and Service in Dubai",
+      "icon": "truck"
     },
     {
-      title: "Fast and Reliable Service",
-      description: "We offer convenient on-site doorstep repairs across all Dubai communities as well as walk-in service at our central Dubai workshop. With genuine replacement parts and advanced diagnostics, your Dyson equipment is restored quickly.",
-      icon: "tools"
+      "title": "Fast and Reliable Service",
+      "description": "We offer convenient on-site doorstep repairs across all Dubai communities as well as walk-in service at our central Dubai workshop. With genuine replacement parts and advanced diagnostics, your Dyson equipment is restored quickly.",
+      "icon": "tools",
+      "paragraphs": [
+        "We will schedule an appointment at a time that is convenient for you, either at your home or FAJ workshop. We will confirm the exact appointment time so that you won't have to wait around all day. Get FAJ expert for maintenance of Dyson cordless vacuum cleaners, Fix Dyson robot vacuum cleaners, Dyson wet and dry vacuums repairing, wet floor cleaners servicing, and cordless vacuum repair and cleaning services in Dubai."
+      ]
     }
   ]
 };

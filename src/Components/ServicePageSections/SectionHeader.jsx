@@ -20,6 +20,7 @@ function renderSafeText(val) {
 function renderRichPart(part, key) {
   if (part === null || part === undefined) return null;
   if (typeof part === "string" || typeof part === "number") return part;
+  if (part.break) return <br key={key} />;
   if (part.strong && !part.href) {
     return <strong key={key}>{part.text}</strong>;
   }
